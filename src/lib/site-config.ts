@@ -1,0 +1,46 @@
+// Centralized business/contact configuration.
+// Update values here to change contact info sitewide.
+
+const WHATSAPP_NUMBER = "971528277836"; // international format, no + or spaces (for wa.me links)
+
+export const siteConfig = {
+  name: "Top Tier Technical Services",
+  shortName: "Top Tier",
+  legalName: "Top Tier Technical Services LLC",
+  description:
+    "Professional technical maintenance, repair and renovation services for villas, apartments, offices and commercial properties across Dubai.",
+  url: "https://www.toptiertechservices.com",
+  locale: "en_AE",
+
+  phoneDisplay: "+971 52 827 7836",
+  phoneHref: "tel:+971528277836",
+
+  whatsappNumber: WHATSAPP_NUMBER,
+  whatsappHref: (message?: string) =>
+    `https://wa.me/${WHATSAPP_NUMBER}${
+      message ? `?text=${encodeURIComponent(message)}` : ""
+    }`,
+  whatsappDefaultMessage:
+    "Hi Top Tier Technical Services, I'd like to request a quote for a maintenance service in Dubai.",
+
+  email: "info@toptiertechservices.com",
+
+  address: {
+    locality: "Dubai",
+    region: "Dubai",
+    country: "United Arab Emirates",
+    countryCode: "AE",
+  },
+
+  hours: [
+    { days: "Saturday – Thursday", time: "8:00 AM – 8:00 PM" },
+    { days: "Friday", time: "Emergency call-outs only" },
+  ],
+
+  social: {
+    instagram: "",
+    facebook: "",
+  },
+} as const;
+
+export type SiteConfig = typeof siteConfig;

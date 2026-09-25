@@ -1,0 +1,33 @@
+import Image from "next/image";
+import { Container } from "@/components/ui/Container";
+import { Button } from "@/components/ui/Button";
+import { images } from "@/lib/images";
+
+export function EmergencyCTA() {
+  return (
+    <section className="relative overflow-hidden bg-ink-950 py-16 sm:py-20">
+      <Image
+        src={images.emergencyCta}
+        alt=""
+        fill
+        aria-hidden="true"
+        sizes="100vw"
+        className="object-cover opacity-25"
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-red-900/60 via-ink-950/80 to-ink-950" />
+      <Container className="relative flex flex-col items-center gap-6 text-center">
+        <h2 className="max-w-xl text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+          Need a Technician?
+        </h2>
+        <p className="max-w-lg text-base leading-relaxed text-ink-200 sm:text-lg">
+          Tell us what needs to be fixed and our team will get back to you with next steps.
+        </p>
+        <div className="flex flex-col gap-3 sm:flex-row">
+          <Button href="/contact" size="lg">
+            Get a Free Quote
+          </Button>
+        </div>
+      </Container>
+    </section>
+  );
+}

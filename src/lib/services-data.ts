@@ -1,0 +1,1086 @@
+import {
+  Wind,
+  Zap,
+  Wrench,
+  PaintRoller,
+  Hammer,
+  Flame,
+  Droplets,
+  Grid3x3,
+  PanelsTopLeft,
+  Building2,
+  Home,
+  Building,
+  Briefcase,
+  Wallet,
+  ShieldCheck,
+  PhoneCall,
+  ShieldAlert,
+  Sparkles,
+  Paintbrush,
+  Sofa,
+  Clock3,
+  Ruler,
+  CheckCircle2,
+  Timer,
+  Waves,
+  Smile,
+  Recycle,
+  Users,
+  FileText,
+  Globe,
+  Headphones,
+  TrendingUp,
+} from "lucide-react";
+import type { Service } from "@/types";
+import { images } from "./images";
+
+const genericProcess = (verb: string) => [
+  {
+    title: "Tell Us What You Need",
+    description: `Send your ${verb} request through WhatsApp, phone or our online quote form with a few details and photos if you have them.`,
+  },
+  {
+    title: "Inspection & Quotation",
+    description:
+      "Our team reviews the requirement — by phone, photos, or an on-site visit for larger jobs — and provides a clear, itemized quotation.",
+  },
+  {
+    title: "Schedule the Work",
+    description:
+      "We agree on a date and time that suits you, including flexible slots for occupied villas, apartments and offices.",
+  },
+  {
+    title: "We Complete the Work",
+    description:
+      "Our technicians carry out the agreed scope professionally, clean up after themselves, and confirm the job is done to your satisfaction.",
+  },
+];
+
+export const services: Service[] = [
+  {
+    slug: "ac-maintenance-repair",
+    category: "trade",
+    title: "AC Maintenance & Repair",
+    shortTitle: "AC Maintenance & Repair",
+    tagline: "Keep every room cool, all year round",
+    description:
+      "AC servicing, troubleshooting, repairs, gas charging, installation and replacement for split, central and ducted systems.",
+    overview:
+      "Dubai's heat puts constant strain on air conditioning systems, and a poorly maintained unit not only cools less effectively but also drives up electricity bills and shortens the equipment's lifespan. Our technicians service, repair and install split, ducted and central AC systems across villas, apartments and commercial properties, using proper gas-charging procedures and manufacturer-recommended practices. Whether it's a single unit that needs troubleshooting or a full system replacement, we handle the job from inspection to completion.",
+    icon: Wind,
+    image: images.services["ac-maintenance-repair"],
+    heroImage: images.services["ac-maintenance-repair"],
+    problems: [
+      "AC blowing warm air or cooling weakly",
+      "Unusual noises, vibration or bad odour from the unit",
+      "Water leaking from the indoor unit",
+      "Rising electricity bills from an inefficient system",
+      "Old or faulty units in need of replacement",
+    ],
+    included: [
+      "Full AC servicing and deep cleaning of coils and filters",
+      "Gas pressure checks and refrigerant gas charging",
+      "Fault diagnosis and troubleshooting",
+      "Compressor, capacitor and PCB repairs",
+      "Split and central AC installation and replacement",
+      "Drainage and condensate pipe clearing",
+    ],
+    benefits: [
+      { title: "Lower Bills", description: "A well-serviced AC unit uses less power to cool the same space.", icon: Wallet },
+      { title: "Better Air Quality", description: "Clean filters and coils reduce dust, odours and allergens.", icon: Wind },
+      { title: "Fewer Breakdowns", description: "Preventive servicing catches small issues before they become costly repairs.", icon: ShieldCheck },
+    ],
+    approach: [
+      "We inspect the unit before quoting, so pricing reflects the actual fault.",
+      "Only correct refrigerant types and manufacturer-recommended parts are used.",
+      "Cooling performance is tested before we consider the job complete.",
+      "Filters, coils and drainage are checked as standard, not just the reported issue.",
+    ],
+    subServices: [
+      { title: "AC Gas Refilling", description: "Refrigerant gas top-up and pressure checks to restore full cooling power.", image: images.subServices["ac-maintenance-repair"][0] },
+      { title: "AC Duct Cleaning", description: "Deep cleaning of ductwork to improve airflow and indoor air quality.", image: images.subServices["ac-maintenance-repair"][1] },
+      { title: "Split AC Installation", description: "Professional supply and installation of new split AC units.", image: images.subServices["ac-maintenance-repair"][2] },
+      { title: "Central AC System Repair", description: "Diagnosis and repair of ducted and central cooling systems.", image: images.subServices["ac-maintenance-repair"][3] },
+    ],
+    process: genericProcess("AC maintenance"),
+    faqs: [
+      {
+        question: "Do you service both split and central AC units?",
+        answer:
+          "Yes, our technicians work on split, ducted and central AC systems across villas, apartments and commercial units.",
+      },
+      {
+        question: "Can you supply and fit a new AC unit?",
+        answer:
+          "Yes, we handle AC installation and replacement, including removing the old unit and disposing of it responsibly.",
+      },
+      {
+        question: "How often should AC units be serviced in Dubai?",
+        answer:
+          "Given the Dubai climate, we generally recommend servicing every 3–4 months for continuous-use units, and at least twice a year for occasional use.",
+      },
+      {
+        question: "How long does an AC service usually take?",
+        answer:
+          "A standard service visit for one split unit usually takes under an hour; central or multi-unit jobs take longer depending on scope.",
+      },
+      {
+        question: "Can you service AC units in an occupied office during work hours?",
+        answer:
+          "Yes, we can schedule AC servicing at a time that minimises disruption, including outside peak hours where needed.",
+      },
+    ],
+    relatedSlugs: ["electrical", "water-heater", "villa-maintenance"],
+    metaDescription:
+      "Professional AC maintenance, repair, gas charging and installation in Dubai. Fast response for villas, apartments and offices.",
+  },
+  {
+    slug: "electrical",
+    category: "trade",
+    title: "Electrical Works",
+    shortTitle: "Electrical Works",
+    tagline: "Safe, reliable electrical work you can trust",
+    description:
+      "Electrical repairs, lighting, switches, sockets, DB works and general electrical maintenance for homes and businesses.",
+    overview:
+      "Electrical faults are one of the most common — and most serious — issues in Dubai homes and offices, ranging from a single unresponsive socket to a distribution board that keeps tripping. Our technicians diagnose the root cause rather than just treating the symptom, and carry out repairs, upgrades and new installations in line with safe wiring practices. From a quick fix to a full lighting upgrade, we handle electrical work for villas, apartments and commercial units alike.",
+    icon: Zap,
+    image: images.services.electrical,
+    heroImage: images.services.electrical,
+    problems: [
+      "Sockets or switches that don't work or spark",
+      "Frequent tripping of the distribution board",
+      "Flickering or non-functioning lights",
+      "Old wiring that needs inspection or upgrading",
+      "New lighting or socket points required after a fit-out",
+    ],
+    included: [
+      "Socket, switch and light fixture repairs and replacement",
+      "Distribution board (DB) inspection and repairs",
+      "Lighting installation, including LED upgrades",
+      "Fault-finding for tripping circuits or power loss",
+      "Wiring for new points, partitions and renovations",
+      "General electrical safety checks",
+    ],
+    benefits: [
+      { title: "Safety First", description: "Faulty electrics are a fire risk — our technicians diagnose and fix the root cause.", icon: ShieldCheck },
+      { title: "Energy Efficient", description: "LED upgrades and correct wiring reduce unnecessary power consumption.", icon: Zap },
+      { title: "One Call Away", description: "From a single socket repair to full DB works, one team handles it all.", icon: PhoneCall },
+    ],
+    approach: [
+      "Every fault is traced to its root cause, not just the visible symptom.",
+      "Power is safely isolated before any panel or wiring work begins.",
+      "New installations follow correct load calculations, not guesswork.",
+      "The fix is tested and confirmed to hold before we call the job done.",
+    ],
+    subServices: [
+      { title: "Distribution Board (DB) Repair", description: "Inspection and repair of DBs that trip repeatedly or won't reset.", image: images.subServices["electrical"][0] },
+      { title: "Socket & Switch Replacement", description: "Replacing worn, sparking or non-functioning sockets and switches.", image: images.subServices["electrical"][1] },
+      { title: "Panel Wiring & Circuit Repair", description: "Fault-finding and repair of wiring inside distribution panels.", image: images.subServices["electrical"][2] },
+      { title: "Home Rewiring", description: "Partial or full rewiring for older properties and renovations.", image: images.subServices["electrical"][3] },
+    ],
+    process: genericProcess("electrical"),
+    faqs: [
+      {
+        question: "Can you fix a distribution board that keeps tripping?",
+        answer:
+          "Yes, our technicians diagnose the circuit causing the trip and repair or safely rewire it as needed.",
+      },
+      {
+        question: "Do you install new lighting points?",
+        answer:
+          "Yes, we install new lighting, sockets and switch points for renovations, fit-outs and general upgrades.",
+      },
+      {
+        question: "Is electrical work available for commercial units?",
+        answer:
+          "Yes, we carry out electrical maintenance and repairs for offices, retail units and other commercial properties.",
+      },
+      {
+        question: "Is it safe to leave a socket unused until you arrive?",
+        answer:
+          "If a socket is sparking, hot to the touch, or smells burnt, switch off the circuit at the DB and avoid using it until we've inspected it.",
+      },
+      {
+        question: "Can you upgrade an old fuse box to a modern DB?",
+        answer:
+          "Yes, we can assess an older fuse box and upgrade it to a modern distribution board where needed.",
+      },
+    ],
+    relatedSlugs: ["ac-maintenance-repair", "gypsum-false-ceiling", "renovation-fit-out"],
+    metaDescription:
+      "Licensed electrical repair and maintenance services in Dubai — sockets, lighting, DB works and fault-finding for homes and offices.",
+  },
+  {
+    slug: "plumbing",
+    category: "trade",
+    title: "Plumbing Works",
+    shortTitle: "Plumbing Works",
+    tagline: "Leak-free pipes and reliable water flow",
+    description:
+      "Leak repairs, pipe replacement, sanitary fittings, drainage and water-related repairs for every property type.",
+    overview:
+      "Water-related issues can escalate quickly in Dubai's climate, and a small leak left untreated often leads to damp walls, damaged flooring or a much larger repair bill. Our plumbers handle everything from leak detection and pipe replacement to sanitary ware installation and drain clearing, working cleanly and efficiently in occupied homes and offices. We aim to fix the underlying cause, not just the visible symptom.",
+    icon: Wrench,
+    image: images.services.plumbing,
+    heroImage: images.services.plumbing,
+    problems: [
+      "Leaking pipes, taps or valves",
+      "Blocked drains or slow-draining sinks",
+      "Low or inconsistent water pressure",
+      "Faulty toilets, mixers or sanitary fittings",
+      "Water marks or damp patches from hidden leaks",
+    ],
+    included: [
+      "Leak detection and pipe repairs",
+      "Pipe and fitting replacement",
+      "Toilet, mixer and sanitary ware installation and repair",
+      "Drain unblocking and clearing",
+      "Water pressure diagnosis and correction",
+      "Bathroom and kitchen plumbing works",
+    ],
+    benefits: [
+      { title: "Stop Damage Early", description: "Hidden leaks can damage walls, floors and ceilings — we find and fix them fast.", icon: ShieldAlert },
+      { title: "Reliable Fittings", description: "Correctly installed sanitary ware lasts longer and performs better.", icon: Wrench },
+      { title: "Clean, Tidy Work", description: "Our technicians protect your space and clean up after every job.", icon: Sparkles },
+    ],
+    approach: [
+      "We trace leaks to their source before opening up walls or floors.",
+      "Fittings are pressure-tested after installation, not just visually checked.",
+      "Work areas are protected and cleaned up once the job is done.",
+      "We explain what caused the issue, not just how we fixed it.",
+    ],
+    subServices: [
+      { title: "Leak Detection & Repair", description: "Locating and fixing hidden leaks before they cause structural damage.", image: images.subServices["plumbing"][0] },
+      { title: "Drain Unblocking", description: "Clearing blocked kitchen, bathroom and floor drains.", image: images.subServices["plumbing"][1] },
+      { title: "Bathroom Fittings Installation", description: "Fitting toilets, mixers, basins and other sanitary ware.", image: images.subServices["plumbing"][2] },
+      { title: "Water Pressure Correction", description: "Diagnosing and resolving low or inconsistent water pressure.", image: images.subServices["plumbing"][3] },
+    ],
+    process: genericProcess("plumbing"),
+    faqs: [
+      {
+        question: "Can you find a hidden leak inside a wall or floor?",
+        answer:
+          "Yes, we investigate the source of hidden leaks and carry out the necessary pipe repairs or replacement.",
+      },
+      {
+        question: "Do you replace bathroom fittings like mixers and toilets?",
+        answer:
+          "Yes, we supply and fit or install customer-supplied sanitary ware, mixers, toilets and accessories.",
+      },
+      {
+        question: "Do you handle blocked drains?",
+        answer:
+          "Yes, drain unblocking and clearing for kitchens, bathrooms and floor drains is part of our plumbing service.",
+      },
+      {
+        question: "What should I do if a pipe is actively leaking?",
+        answer:
+          "Shut off the water supply at the nearest valve if possible, then contact us — we'll prioritise active leaks.",
+      },
+      {
+        question: "Can you match existing bathroom fittings?",
+        answer:
+          "We'll do our best to match existing fittings and finishes, though exact matches depend on what's currently available from suppliers.",
+      },
+    ],
+    relatedSlugs: ["water-heater", "waterproofing", "tiling"],
+    metaDescription:
+      "Reliable plumbing services in Dubai — leak repairs, drain unblocking, pipe replacement and sanitary fittings for homes and offices.",
+  },
+  {
+    slug: "painting",
+    category: "trade",
+    title: "Painting Works",
+    shortTitle: "Painting Works",
+    tagline: "Beautiful spaces, lasting impressions",
+    description:
+      "Interior and exterior painting, touch-ups, villa painting and decorative finishes carried out with clean, tidy workmanship.",
+    overview:
+      "A fresh coat of paint is one of the most effective ways to refresh a property, but Dubai's heat and humidity make proper preparation essential for a finish that lasts. Our painters prepare surfaces properly — filling, sanding and priming where needed — before applying interior or exterior paint to villas, apartments and offices. We protect furniture and flooring throughout the job and leave the space clean once finished.",
+    icon: PaintRoller,
+    image: images.services.painting,
+    heroImage: images.services.painting,
+    problems: [
+      "Faded, cracked or peeling paintwork",
+      "Marks and scuffs on walls after tenant move-out",
+      "Water-stained ceilings that need repainting",
+      "Wanting a fresh look before selling or renting",
+      "Uneven finishes from a previous paint job",
+    ],
+    included: [
+      "Interior and exterior painting",
+      "Wall preparation, filling and sanding",
+      "Ceiling and touch-up painting",
+      "Villa and apartment full repaints",
+      "Decorative and feature-wall finishes",
+      "Colour consultation on request",
+    ],
+    benefits: [
+      { title: "Smooth Finish", description: "Careful surface preparation gives a smoother, longer-lasting result.", icon: Paintbrush },
+      { title: "Protected Furniture", description: "Floors and furniture are covered and protected throughout the job.", icon: Sofa },
+      { title: "On-Time Delivery", description: "We plan the work around your schedule and finish within the agreed timeline.", icon: Clock3 },
+    ],
+    approach: [
+      "Surfaces are properly filled, sanded and primed before any paint goes on.",
+      "Furniture and flooring are covered for the full duration of the job.",
+      "We apply the number of coats needed for even coverage, not a fixed minimum.",
+      "A final walkthrough catches any missed spots before we call it done.",
+    ],
+    subServices: [
+      { title: "Interior Wall Painting", description: "Fresh, even interior finishes for any room in the property.", image: images.subServices["painting"][0] },
+      { title: "Exterior & Villa Painting", description: "Weather-resistant exterior coatings suited to Dubai's climate.", image: images.subServices["painting"][1] },
+      { title: "Ceiling & Touch-Up Painting", description: "Spot repairs and full ceiling repaints, including water-stain coverage.", image: images.subServices["painting"][2] },
+      { title: "Decorative & Feature Walls", description: "Accent walls and decorative finishes to elevate a room.", image: images.subServices["painting"][3] },
+    ],
+    process: genericProcess("painting"),
+    faqs: [
+      {
+        question: "Do you paint occupied villas and apartments?",
+        answer:
+          "Yes, we plan the work room by room where needed so occupied properties can continue to be used during painting.",
+      },
+      {
+        question: "Can you match an existing wall colour?",
+        answer:
+          "Yes, our team can match existing colours or help you choose a new palette during the quotation visit.",
+      },
+      {
+        question: "Do you handle exterior villa painting?",
+        answer:
+          "Yes, exterior painting for villas and low-rise buildings is part of our painting service.",
+      },
+      {
+        question: "How long before I can use a room after painting?",
+        answer:
+          "Rooms are usually usable the same day; we'll let you know recommended drying times for the specific paint used.",
+      },
+      {
+        question: "Do you provide the paint or should I supply it?",
+        answer:
+          "We can supply suitable paint as part of the quotation, or work with paint you've already chosen.",
+      },
+    ],
+    relatedSlugs: ["renovation-fit-out", "carpentry", "villa-maintenance"],
+    metaDescription:
+      "Interior and exterior painting services in Dubai for villas, apartments and offices — clean workmanship and lasting finishes.",
+  },
+  {
+    slug: "carpentry",
+    category: "trade",
+    title: "Carpentry Works",
+    shortTitle: "Carpentry Works",
+    tagline: "Doors, cabinets and custom woodwork",
+    description:
+      "Doors, cabinets, partitions, wood repairs and custom carpentry for residential and commercial properties.",
+    overview:
+      "From a door that won't close properly to a full set of custom shelving, carpentry issues affect the everyday usability of a property. Our carpenters repair, adjust and replace doors, cabinets and wardrobes, and can build custom joinery to fit your space exactly. We work with attention to measurement and finish so repairs blend in rather than stand out.",
+    icon: Hammer,
+    image: images.services.carpentry,
+    heroImage: images.services.carpentry,
+    problems: [
+      "Doors that stick, sag or won't close properly",
+      "Damaged or worn kitchen and wardrobe cabinets",
+      "Broken hinges, locks or handles",
+      "Need for custom shelving or partitions",
+      "General wear and tear on wooden fixtures",
+    ],
+    included: [
+      "Door repairs, adjustment and replacement",
+      "Cabinet and wardrobe repairs",
+      "Hinge, lock and handle fitting",
+      "Custom shelving and partitions",
+      "Wood repair and refinishing",
+      "Furniture assembly and fixing",
+    ],
+    benefits: [
+      { title: "Built to Last", description: "Solid joinery and correctly fitted hardware for lasting durability.", icon: Hammer },
+      { title: "Custom Solutions", description: "Shelving, partitions and fittings made to fit your space.", icon: Ruler },
+      { title: "Tidy Installation", description: "Careful measuring and fitting for a clean, professional result.", icon: CheckCircle2 },
+    ],
+    approach: [
+      "We diagnose why a door or cabinet is failing, not just tighten what's loose.",
+      "Hardware is matched to the material it's fitted to for a lasting repair.",
+      "Custom pieces are measured on site, not estimated from a rough guess.",
+      "Finishes are sanded and sealed to blend with existing woodwork.",
+    ],
+    subServices: [
+      { title: "Door Repair & Adjustment", description: "Fixing doors that stick, sag or won't latch properly.", image: images.subServices["carpentry"][0] },
+      { title: "Cabinet & Wardrobe Repair", description: "Repairing damaged kitchen and wardrobe cabinetry.", image: images.subServices["carpentry"][1] },
+      { title: "Custom Shelving & Partitions", description: "Built-to-fit shelving and partitions for any space.", image: images.subServices["carpentry"][2] },
+      { title: "Furniture Assembly", description: "Assembly and fixing of flat-pack and fitted furniture.", image: images.subServices["carpentry"][3] },
+    ],
+    process: genericProcess("carpentry"),
+    faqs: [
+      {
+        question: "Can you fix a door that won't close properly?",
+        answer:
+          "Yes, we adjust hinges, frames and locking mechanisms, or replace the door if it's beyond repair.",
+      },
+      {
+        question: "Do you repair kitchen and wardrobe cabinets?",
+        answer:
+          "Yes, cabinet and wardrobe repairs, including doors, drawers and hardware, are part of our carpentry service.",
+      },
+      {
+        question: "Can you build custom shelving or partitions?",
+        answer:
+          "Yes, we design and install custom shelving and partitions to suit your space and requirements.",
+      },
+      {
+        question: "Can you repair furniture instead of replacing it?",
+        answer:
+          "Where possible, we repair rather than replace — it's usually faster and more cost-effective.",
+      },
+      {
+        question: "Do you build furniture to custom dimensions?",
+        answer:
+          "Yes, we measure on site and build shelving, partitions and similar pieces to fit your exact space.",
+      },
+    ],
+    relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling"],
+    metaDescription:
+      "Carpentry services in Dubai — door repairs, cabinet fixing, custom shelving and woodwork for homes and offices.",
+  },
+  {
+    slug: "water-heater",
+    category: "trade",
+    title: "Water Heater Services",
+    shortTitle: "Water Heater",
+    tagline: "Hot water, whenever you need it",
+    description:
+      "Water heater installation, repair, replacement and maintenance for electric and gas systems.",
+    overview:
+      "Hot water is easy to take for granted until it stops working, and water heater issues in Dubai properties range from inconsistent temperature to full unit failure. We install, repair and maintain both electric and gas water heaters, checking the electrical connection, pressure relief valve and heating element as part of every job. Where a unit is beyond economical repair, we can supply and fit a suitable replacement.",
+    icon: Flame,
+    image: images.services["water-heater"],
+    heroImage: images.services["water-heater"],
+    problems: [
+      "No hot water or inconsistent temperature",
+      "Water heater leaking or making noise",
+      "Old unit due for replacement",
+      "New water heater installation for a fit-out",
+      "Tripping breaker linked to the water heater",
+    ],
+    included: [
+      "Water heater installation and replacement",
+      "Fault diagnosis and repairs",
+      "Thermostat and heating element replacement",
+      "Leak repairs and pressure relief valve checks",
+      "Descaling and maintenance",
+      "Safety and electrical connection checks",
+    ],
+    benefits: [
+      { title: "Consistent Hot Water", description: "Correctly sized and maintained units deliver reliable performance.", icon: Flame },
+      { title: "Safety Checked", description: "Electrical and pressure components are checked as part of every job.", icon: ShieldCheck },
+      { title: "Extended Lifespan", description: "Regular maintenance and descaling helps units last longer.", icon: Timer },
+    ],
+    approach: [
+      "Electrical and gas connections are checked as part of every job, not just the tank.",
+      "We size replacement units to match your actual hot water demand.",
+      "Pressure relief valves are tested, not assumed to be working.",
+      "Old units are removed and disposed of responsibly.",
+    ],
+    subServices: [
+      { title: "Water Heater Installation", description: "Supply and installation of electric or gas water heaters.", image: images.subServices["water-heater"][0] },
+      { title: "Water Heater Repair", description: "Diagnosing and fixing units with no or inconsistent hot water.", image: images.subServices["water-heater"][1] },
+      { title: "Thermostat & Element Replacement", description: "Replacing faulty thermostats and heating elements.", image: images.subServices["water-heater"][2] },
+      { title: "Descaling & Maintenance", description: "Routine descaling to extend the life of your water heater.", image: images.subServices["water-heater"][3] },
+    ],
+    process: genericProcess("water heater"),
+    faqs: [
+      {
+        question: "Can you install a new water heater?",
+        answer:
+          "Yes, we supply and install or fit customer-supplied water heaters, including the necessary plumbing and electrical connections.",
+      },
+      {
+        question: "Why does my water heater keep tripping the breaker?",
+        answer:
+          "This is usually caused by a faulty heating element or wiring issue — our technicians diagnose and repair the cause safely.",
+      },
+      {
+        question: "Do you service both electric and gas water heaters?",
+        answer:
+          "Yes, our team works on both electric and gas water heater systems.",
+      },
+      {
+        question: "How long does a water heater installation take?",
+        answer:
+          "A straightforward replacement usually takes a few hours; new installations may take longer depending on the plumbing and electrical work required.",
+      },
+      {
+        question: "What size water heater do I need?",
+        answer:
+          "This depends on your household size and usage — we can recommend a suitable size during the inspection.",
+      },
+    ],
+    relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
+    metaDescription:
+      "Water heater installation, repair and maintenance in Dubai for villas, apartments and offices.",
+  },
+  {
+    slug: "waterproofing",
+    category: "trade",
+    title: "Waterproofing",
+    shortTitle: "Waterproofing",
+    tagline: "Stop leaks before they cause damage",
+    description:
+      "Roof, terrace, bathroom and water leakage treatment solutions to protect your property from water damage.",
+    overview:
+      "Dubai's rainy season and constant AC condensation can expose weaknesses in a property's waterproofing that go unnoticed until a leak appears. We treat roofs, terraces, balconies and bathrooms with waterproofing membranes and coatings suited to the local climate, first identifying the source of any existing leak before applying treatment. Getting this right the first time protects the structure and finishes beneath it.",
+    icon: Droplets,
+    image: images.services.waterproofing,
+    heroImage: images.services.waterproofing,
+    problems: [
+      "Water seepage through the roof or terrace",
+      "Damp patches or peeling paint from leaks",
+      "Bathroom or wet-area leaks affecting the floor below",
+      "Cracks in the roof or external walls",
+      "Water pooling on flat roofs or balconies",
+    ],
+    included: [
+      "Roof and terrace waterproofing treatment",
+      "Bathroom and wet-area waterproofing",
+      "Leak source detection",
+      "Crack repair and sealing",
+      "Membrane and coating application",
+      "Balcony and podium waterproofing",
+    ],
+    benefits: [
+      { title: "Prevent Damage", description: "Treating leaks early protects walls, ceilings and structural elements.", icon: ShieldAlert },
+      { title: "Long-Lasting Protection", description: "Quality waterproofing materials suited to Dubai's climate.", icon: Waves },
+      { title: "Peace of Mind", description: "Fewer surprises during the rainy season or humid months.", icon: Smile },
+    ],
+    approach: [
+      "We find the actual source of a leak before applying any treatment.",
+      "Materials are chosen to suit Dubai's heat, humidity and rainfall patterns.",
+      "Surfaces are properly prepared and dried before membranes are applied.",
+      "We test treated areas before considering the job finished.",
+    ],
+    subServices: [
+      { title: "Roof Waterproofing", description: "Membrane and coating treatments for flat and sloped roofs.", image: images.subServices["waterproofing"][0] },
+      { title: "Bathroom & Wet Area Waterproofing", description: "Waterproofing beneath tiles in bathrooms and wet areas.", image: images.subServices["waterproofing"][1] },
+      { title: "Balcony & Terrace Waterproofing", description: "Protecting balconies and terraces from water pooling and seepage.", image: images.subServices["waterproofing"][2] },
+      { title: "Crack Repair & Sealing", description: "Sealing cracks that let water into walls and roofs.", image: images.subServices["waterproofing"][3] },
+    ],
+    process: genericProcess("waterproofing"),
+    faqs: [
+      {
+        question: "Can you find the source of a roof leak?",
+        answer:
+          "Yes, our team investigates the source of the leak before recommending and applying the appropriate waterproofing treatment.",
+      },
+      {
+        question: "Do you waterproof bathrooms and wet areas?",
+        answer:
+          "Yes, bathroom and wet-area waterproofing is one of our most requested services, especially before retiling.",
+      },
+      {
+        question: "How long does waterproofing treatment last?",
+        answer:
+          "This depends on the material and application, which we'll explain clearly as part of your quotation.",
+      },
+      {
+        question: "How long does waterproofing take to cure?",
+        answer:
+          "Curing times vary by material and are explained clearly as part of the quotation.",
+      },
+      {
+        question: "Can waterproofing be done while a property is occupied?",
+        answer:
+          "Yes, in most cases, though some areas may need to stay dry and undisturbed for a period during curing.",
+      },
+    ],
+    relatedSlugs: ["plumbing", "tiling", "renovation-fit-out"],
+    metaDescription:
+      "Roof, terrace and bathroom waterproofing services in Dubai to stop leaks and protect your property.",
+  },
+  {
+    slug: "tiling",
+    category: "trade",
+    title: "Tiling Works",
+    shortTitle: "Tiling Works",
+    tagline: "Flooring and tiling done right",
+    description:
+      "Tile replacement, installation, grouting, repairs and flooring works for kitchens, bathrooms and living areas.",
+    overview:
+      "Cracked, loose or dated tiling affects both the look and the safety of a floor or wall, and poor installation is one of the most common causes of tiles failing prematurely. Our tilers handle installation, replacement, grouting and repairs for kitchens, bathrooms and living areas, with careful attention to levelling, spacing and surface preparation. Where possible, we can match and replace individual damaged tiles rather than redoing an entire floor.",
+    icon: Grid3x3,
+    image: images.services.tiling,
+    heroImage: images.services.tiling,
+    problems: [
+      "Cracked, chipped or loose tiles",
+      "Discoloured or damaged grout lines",
+      "Uneven or hollow-sounding floor tiles",
+      "Wanting a flooring upgrade or new layout",
+      "Tile damage after a leak or renovation",
+    ],
+    included: [
+      "Floor and wall tile installation",
+      "Tile replacement and repairs",
+      "Grouting and re-grouting",
+      "Bathroom and kitchen tiling",
+      "Skirting and finishing works",
+      "Surface preparation before tiling",
+    ],
+    benefits: [
+      { title: "Precise Finish", description: "Careful levelling and spacing for a clean, professional look.", icon: Ruler },
+      { title: "Durable Results", description: "Correct surface preparation and adhesive selection for lasting tiling.", icon: ShieldCheck },
+      { title: "Matched Materials", description: "We help source matching tiles for repairs where possible.", icon: Grid3x3 },
+    ],
+    approach: [
+      "Surfaces are levelled and prepared before a single tile is laid.",
+      "Spacing and alignment are checked continuously, not just at the end.",
+      "We match grout colour and tile batch as closely as possible for repairs.",
+      "Newly tiled areas are protected until adhesive and grout fully cure.",
+    ],
+    subServices: [
+      { title: "Floor Tile Installation", description: "Precise installation of new floor tiles in any material.", image: images.subServices["tiling"][0] },
+      { title: "Wall Tiling", description: "Wall tiling for kitchens, bathrooms and feature areas.", image: images.subServices["tiling"][1] },
+      { title: "Grouting & Re-Grouting", description: "Refreshing discoloured or damaged grout lines.", image: images.subServices["tiling"][2] },
+      { title: "Tile Replacement & Repair", description: "Replacing cracked or loose tiles to match existing flooring.", image: images.subServices["tiling"][3] },
+    ],
+    process: genericProcess("tiling"),
+    faqs: [
+      {
+        question: "Can you replace a few cracked tiles without redoing the whole floor?",
+        answer:
+          "Yes, spot repairs and replacement of individual tiles are possible where matching tiles are available.",
+      },
+      {
+        question: "Do you tile bathrooms and kitchens?",
+        answer:
+          "Yes, bathroom and kitchen tiling, including walls and floors, is part of our tiling service.",
+      },
+      {
+        question: "Can you fix hollow-sounding tiles before they crack?",
+        answer:
+          "Yes, hollow tiles usually indicate a debonded area — we assess and re-lay them to prevent future cracking.",
+      },
+      {
+        question: "How long until I can walk on new tiles?",
+        answer:
+          "Foot traffic is usually fine after 24 hours, though full curing of adhesive and grout takes longer.",
+      },
+      {
+        question: "Can you tile over existing tiles?",
+        answer:
+          "In some cases yes, depending on the condition of the existing surface — we'll advise during inspection.",
+      },
+    ],
+    relatedSlugs: ["waterproofing", "renovation-fit-out", "plumbing"],
+    metaDescription:
+      "Tiling, re-grouting and flooring repair services in Dubai for bathrooms, kitchens and living areas.",
+  },
+  {
+    slug: "gypsum-false-ceiling",
+    category: "trade",
+    title: "Gypsum & False Ceiling",
+    shortTitle: "Gypsum & Ceiling",
+    tagline: "Clean ceiling finishes and partitions",
+    description:
+      "Gypsum ceiling installation, repairs, partitions and finishing for a clean, modern interior look.",
+    overview:
+      "Gypsum ceilings and partitions are one of the fastest ways to modernise an interior, concealing wiring and ductwork while creating space for feature lighting. We install new false ceilings and partitions and repair existing gypsum surfaces damaged by leaks, cracking or age, matching the finish to the surrounding area. Our team can also incorporate cove lighting and recessed detailing into new designs.",
+    icon: PanelsTopLeft,
+    image: images.services["gypsum-false-ceiling"],
+    heroImage: images.services["gypsum-false-ceiling"],
+    problems: [
+      "Water-damaged or sagging gypsum ceilings",
+      "Cracks or visible joints in ceiling panels",
+      "Wanting a false ceiling for a new lighting design",
+      "Gypsum partitions needed for a fit-out",
+      "Old ceiling designs in need of an update",
+    ],
+    included: [
+      "False ceiling design and installation",
+      "Gypsum ceiling repair and replacement",
+      "Gypsum board partitions",
+      "Cove and lighting recess detailing",
+      "Ceiling patching after leaks",
+      "Painting and finishing of gypsum surfaces",
+    ],
+    benefits: [
+      { title: "Modern Look", description: "Clean ceiling lines and lighting recesses elevate any interior.", icon: Sparkles },
+      { title: "Hides Services", description: "False ceilings neatly conceal wiring, ducting and pipework.", icon: PanelsTopLeft },
+      { title: "Repaired, Not Replaced", description: "Where possible we repair damaged sections rather than a full redo.", icon: Recycle },
+    ],
+    approach: [
+      "Ceiling designs are planned around your existing lighting and layout.",
+      "We check for moisture or structural issues before closing up a ceiling.",
+      "Joints and edges are finished to sit flush with the surrounding surface.",
+      "Repairs are colour- and texture-matched to the existing ceiling.",
+    ],
+    subServices: [
+      { title: "False Ceiling Design & Installation", description: "New gypsum ceilings designed around your lighting and layout.", image: images.subServices["gypsum-false-ceiling"][0] },
+      { title: "Gypsum Partitions", description: "Partition walls built from gypsum board for offices and homes.", image: images.subServices["gypsum-false-ceiling"][1] },
+      { title: "Cove & Recessed Lighting", description: "Lighting details built into new or existing ceiling designs.", image: images.subServices["gypsum-false-ceiling"][2] },
+      { title: "Ceiling Repair After Leaks", description: "Repairing gypsum ceilings damaged by water leaks.", image: images.subServices["gypsum-false-ceiling"][3] },
+    ],
+    process: genericProcess("gypsum ceiling"),
+    faqs: [
+      {
+        question: "Can you repair a water-damaged section of ceiling?",
+        answer:
+          "Yes, once any leak is fixed, we repair or replace the affected gypsum board section and refinish it to match.",
+      },
+      {
+        question: "Do you build gypsum partitions?",
+        answer:
+          "Yes, gypsum board partitions for offices, villas and apartments are part of our service.",
+      },
+      {
+        question: "Can you add lighting recesses to an existing ceiling?",
+        answer:
+          "Yes, we can design and build cove lighting or recessed lighting details into new or existing ceilings.",
+      },
+      {
+        question: "How long does false ceiling installation take?",
+        answer:
+          "A standard room usually takes a day or two; larger areas or complex designs take longer.",
+      },
+      {
+        question: "Will gypsum work create a lot of dust?",
+        answer:
+          "We take care to minimise dust and protect the surrounding area, though some dust is normal with this type of work.",
+      },
+    ],
+    relatedSlugs: ["electrical", "renovation-fit-out", "painting"],
+    metaDescription:
+      "Gypsum ceiling and partition installation and repair services in Dubai for homes and offices.",
+  },
+  {
+    slug: "renovation-fit-out",
+    category: "trade",
+    title: "Renovation & Fit-Out",
+    shortTitle: "Renovation & Fit-Out",
+    tagline: "Upgrade your property, start to finish",
+    description:
+      "Property upgrades, partitions, ceilings, flooring and renovation works coordinated under one team.",
+    overview:
+      "Larger renovation and fit-out projects usually involve several trades working together — carpentry, electrical, plumbing, painting and flooring — and coordinating them separately can slow a project down and blur accountability. Top Tier manages this as one team, from partitions and ceilings to flooring and finishing, for villas, apartments, offices and retail spaces. We agree the scope and pricing upfront so you know what to expect before work begins.",
+    icon: Building2,
+    image: images.services["renovation-fit-out"],
+    heroImage: images.services["renovation-fit-out"],
+    problems: [
+      "A property that needs a full or partial refresh",
+      "Multiple trades needed but no single point of contact",
+      "Office or retail space requiring a fit-out",
+      "Outdated kitchens, bathrooms or flooring",
+      "Wanting to reconfigure a layout with new partitions",
+    ],
+    included: [
+      "Renovation planning and coordination",
+      "Partitions and layout changes",
+      "Flooring, tiling and ceiling works",
+      "Painting and finishing",
+      "Kitchen and bathroom upgrades",
+      "Office and retail fit-out works",
+    ],
+    benefits: [
+      { title: "One Point of Contact", description: "We coordinate the trades so you don't have to manage multiple contractors.", icon: Users },
+      { title: "Clear Scope & Pricing", description: "A detailed quotation before work begins, so there are no surprises.", icon: FileText },
+      { title: "Minimal Disruption", description: "Work is planned and sequenced to keep disruption to a minimum.", icon: Clock3 },
+    ],
+    approach: [
+      "We agree the full scope and pricing with you before work begins.",
+      "Trades are sequenced so each stage doesn't undo the last.",
+      "You get one point of contact throughout, not separate contractors to manage.",
+      "A final walkthrough confirms every item in the scope was completed.",
+    ],
+    subServices: [
+      { title: "Partitions & Layout Changes", description: "Reconfiguring a space with new partitions and layouts.", image: images.subServices["renovation-fit-out"][0] },
+      { title: "Workstation & Fit-Out Installation", description: "Fitting out offices and retail units with new workstations and joinery.", image: images.subServices["renovation-fit-out"][1] },
+      { title: "Flooring & Finishing", description: "Flooring, painting and finishing to complete a renovation.", image: images.subServices["renovation-fit-out"][2] },
+      { title: "Reception & Lounge Areas", description: "Upgrading reception areas and common spaces to a professional standard.", image: images.subServices["renovation-fit-out"][3] },
+    ],
+    process: genericProcess("renovation"),
+    faqs: [
+      {
+        question: "Can Top Tier manage a multi-trade renovation project?",
+        answer:
+          "Yes, we coordinate the trades required — carpentry, electrical, plumbing, painting, tiling and more — under one team.",
+      },
+      {
+        question: "Do you handle office and retail fit-outs?",
+        answer:
+          "Yes, we carry out office and retail fit-out works including partitions, ceilings, flooring and finishing.",
+      },
+      {
+        question: "Will I get a clear quotation before work starts?",
+        answer:
+          "Yes, we provide a clear scope of work and pricing before any renovation work begins.",
+      },
+      {
+        question: "How long does a typical renovation take?",
+        answer:
+          "This depends heavily on scope — we'll give you a realistic timeline as part of the quotation.",
+      },
+      {
+        question: "Can I stay in the property during renovation?",
+        answer:
+          "For smaller or phased renovations, often yes; for larger projects we'll advise what's practical.",
+      },
+    ],
+    relatedSlugs: ["painting", "tiling", "gypsum-false-ceiling"],
+    metaDescription:
+      "Renovation and fit-out services in Dubai for villas, apartments, offices and retail spaces — one team, start to finish.",
+  },
+  {
+    slug: "villa-maintenance",
+    category: "property",
+    title: "Villa Maintenance",
+    shortTitle: "Villa Maintenance",
+    tagline: "Complete technical care for your villa",
+    description:
+      "Ongoing and on-demand maintenance covering AC, electrical, plumbing, painting and general repairs for villas across Dubai.",
+    overview:
+      "Villas typically have more systems to maintain than an apartment — AC units, electrical circuits, plumbing, exterior surfaces and more — and coordinating separate contractors for each one is time-consuming. We provide complete villa maintenance covering AC, electrical, plumbing, painting, carpentry and general repairs, either as one-off visits or an ongoing arrangement. This gives landlords, owners and tenants a single point of contact for whatever comes up.",
+    icon: Home,
+    image: images.services["villa-maintenance"],
+    heroImage: images.services["villa-maintenance"],
+    problems: [
+      "Multiple maintenance issues across a large property",
+      "Landlords managing villas without an on-call technician",
+      "Seasonal AC and exterior upkeep needs",
+      "Wanting one provider instead of several contractors",
+      "Preparing a villa for new tenants",
+    ],
+    included: [
+      "AC, electrical and plumbing maintenance",
+      "Painting and touch-up works",
+      "Carpentry and general repairs",
+      "Waterproofing and exterior upkeep",
+      "Move-in / move-out property checks",
+      "Scheduled maintenance visits available",
+    ],
+    benefits: [
+      { title: "Single Provider", description: "One technical partner for every maintenance need across your villa.", icon: Home },
+      { title: "Faster Response", description: "A known provider means quicker turnaround when something needs fixing.", icon: Zap },
+      { title: "Landlord Friendly", description: "Clear reporting and quotations suited to landlords and property managers.", icon: Users },
+    ],
+    approach: [
+      "One technician can assess multiple issues in a single visit.",
+      "We keep a record of what's been done so nothing gets repeated unnecessarily.",
+      "Scheduling works around your household, not the other way around.",
+      "Recurring issues are flagged so you can decide on a longer-term fix.",
+    ],
+    subServices: [
+      { title: "Villa AC & Electrical Checks", description: "Combined AC and electrical checks across the whole villa.", image: images.subServices["villa-maintenance"][0] },
+      { title: "Villa Exterior Upkeep", description: "Upkeep of exterior surfaces, paintwork and fixtures.", image: images.subServices["villa-maintenance"][1] },
+      { title: "Villa Painting & Touch-Ups", description: "Interior and exterior painting scheduled around your villa.", image: images.subServices["villa-maintenance"][2] },
+      { title: "Move-In / Move-Out Villa Checks", description: "Condition checks and repairs between tenancies.", image: images.subServices["villa-maintenance"][3] },
+    ],
+    process: genericProcess("villa maintenance"),
+    faqs: [
+      {
+        question: "Do you offer ongoing maintenance contracts for villas?",
+        answer:
+          "Yes, see our Maintenance Contracts page for scheduled and on-demand villa maintenance options.",
+      },
+      {
+        question: "Can you handle multiple issues in one visit?",
+        answer:
+          "Yes, our technicians can address AC, electrical, plumbing and general repairs together where possible to save you time.",
+      },
+      {
+        question: "Do you work with landlords and property managers?",
+        answer:
+          "Yes, we regularly support landlords, property managers and real estate companies with villa maintenance.",
+      },
+      {
+        question: "Can you visit on a regular schedule rather than one-off?",
+        answer:
+          "Yes, see our Maintenance Contracts page for scheduled villa maintenance options.",
+      },
+      {
+        question: "Do you handle garden or pool maintenance?",
+        answer:
+          "Our focus is technical maintenance — AC, electrical, plumbing and general repairs — rather than gardening or pool servicing.",
+      },
+    ],
+    relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
+    metaDescription:
+      "Complete villa maintenance services in Dubai — AC, electrical, plumbing, painting and general repairs from one team.",
+  },
+  {
+    slug: "apartment-maintenance",
+    category: "property",
+    title: "Apartment Maintenance",
+    shortTitle: "Apartment Maintenance",
+    tagline: "Reliable upkeep for apartments and tenants",
+    description:
+      "Technical maintenance and repair services designed for apartments, tailored to tenants, owners and property managers.",
+    overview:
+      "Apartment maintenance often needs to work around tenants, building management access rules and, in many cases, an owner who isn't in the country. We handle AC servicing, plumbing, electrical work, painting and general repairs for apartments, coordinating access and providing clear updates so owners abroad can approve work with confidence. Whether it's a single repair or preparing a unit for a new tenant, we manage the details.",
+    icon: Building,
+    image: images.services["apartment-maintenance"],
+    heroImage: images.services["apartment-maintenance"],
+    problems: [
+      "AC, plumbing or electrical issues in a rented apartment",
+      "Owners needing repairs handled remotely",
+      "Preparing an apartment for a new tenant",
+      "General wear and tear from daily use",
+      "Coordinating access with building management",
+    ],
+    included: [
+      "AC servicing and repairs",
+      "Plumbing and electrical maintenance",
+      "Painting and touch-ups",
+      "Carpentry and fixture repairs",
+      "Move-in / move-out condition checks",
+      "Coordination with building management where required",
+    ],
+    benefits: [
+      { title: "Tenant Friendly", description: "Clear scheduling that respects the tenant's time and privacy.", icon: Smile },
+      { title: "Remote-Owner Support", description: "Owners abroad can request work and approve quotations remotely.", icon: Globe },
+      { title: "Building Compliant", description: "We coordinate access and permits with building management when needed.", icon: Building2 },
+    ],
+    approach: [
+      "We coordinate directly with building management where access is needed.",
+      "Owners abroad receive photo updates before and after the work.",
+      "Visits are scheduled to respect tenants' time and privacy.",
+      "Small repairs are handled without requiring a separate call-out.",
+    ],
+    subServices: [
+      { title: "Apartment AC Servicing", description: "Regular AC servicing suited to apartment living.", image: images.subServices["apartment-maintenance"][0] },
+      { title: "Apartment Plumbing & Electrical", description: "Plumbing and electrical repairs for apartment units.", image: images.subServices["apartment-maintenance"][1] },
+      { title: "Tenant Handover Checks", description: "Condition checks and repairs before a new tenant moves in.", image: images.subServices["apartment-maintenance"][2] },
+      { title: "Remote Owner Coordination", description: "Inspections and updates for owners managing property from abroad.", image: images.subServices["apartment-maintenance"][3] },
+    ],
+    process: genericProcess("apartment maintenance"),
+    faqs: [
+      {
+        question: "Can you coordinate access with my building's management?",
+        answer:
+          "Yes, we can liaise with building management or facilities teams to arrange access and any required permits.",
+      },
+      {
+        question: "I live outside the UAE — can you manage repairs on my behalf?",
+        answer:
+          "Yes, we regularly support owners abroad by inspecting, quoting and completing work with photo updates.",
+      },
+      {
+        question: "Do you handle small repairs, not just large jobs?",
+        answer:
+          "Yes, we take on both small individual repairs and larger, multi-trade maintenance work.",
+      },
+      {
+        question: "Can you liaise directly with my tenant?",
+        answer:
+          "Yes, we can coordinate scheduling directly with a tenant on your behalf.",
+      },
+      {
+        question: "Do you charge a call-out fee?",
+        answer:
+          "Pricing is confirmed as part of your quotation before any work begins.",
+      },
+    ],
+    relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical"],
+    metaDescription:
+      "Apartment maintenance and repair services in Dubai for tenants, owners and property managers.",
+  },
+  {
+    slug: "commercial-maintenance",
+    category: "property",
+    title: "Commercial Maintenance",
+    shortTitle: "Commercial Maintenance",
+    tagline: "Keep your business running without interruption",
+    description:
+      "Technical maintenance for offices, retail units and commercial properties, scheduled to minimise disruption to your business.",
+    overview:
+      "Maintenance issues in an office or retail space don't just need fixing — they need fixing without disrupting the business. We provide AC, electrical, plumbing and general maintenance for commercial properties, scheduling work outside business hours where needed and coordinating across multiple units or floors. The goal is a property that keeps running while the work gets done.",
+    icon: Briefcase,
+    image: images.services["commercial-maintenance"],
+    heroImage: images.services["commercial-maintenance"],
+    problems: [
+      "AC or electrical issues affecting staff or customers",
+      "Maintenance needing to happen outside business hours",
+      "Multiple units or floors requiring coordinated upkeep",
+      "Fit-out or refresh works for a commercial space",
+      "No dedicated maintenance provider on call",
+    ],
+    included: [
+      "Commercial AC, electrical and plumbing maintenance",
+      "Office and retail fit-out support",
+      "Painting and general repairs",
+      "Scheduled maintenance visits",
+      "Out-of-hours work where required",
+      "Multi-unit and multi-floor coordination",
+    ],
+    benefits: [
+      { title: "Minimal Disruption", description: "Work scheduled around your operating hours wherever possible.", icon: Clock3 },
+      { title: "Dedicated Support", description: "A consistent team that understands your property over time.", icon: Headphones },
+      { title: "Scales With You", description: "From a single office to multiple units, the same team can support your growth.", icon: TrendingUp },
+    ],
+    approach: [
+      "Work can be scheduled outside business hours to avoid disrupting staff or customers.",
+      "One team can be coordinated across multiple units or floors.",
+      "We keep a maintenance history so recurring issues are easy to track.",
+      "Response priorities are agreed with you in advance, not decided on the day.",
+    ],
+    subServices: [
+      { title: "Office AC & Electrical Maintenance", description: "Keeping office cooling and electrical systems running reliably.", image: images.subServices["commercial-maintenance"][0] },
+      { title: "Workspace & IT Equipment Care", description: "Keeping desks, workstations and office IT equipment running smoothly.", image: images.subServices["commercial-maintenance"][1] },
+      { title: "Out-of-Hours Scheduled Work", description: "Work scheduled outside business hours to avoid disruption.", image: images.subServices["commercial-maintenance"][2] },
+      { title: "Multi-Floor Coordination", description: "Coordinated maintenance across multiple floors or units.", image: images.subServices["commercial-maintenance"][3] },
+    ],
+    process: genericProcess("commercial maintenance"),
+    faqs: [
+      {
+        question: "Can maintenance be scheduled outside business hours?",
+        answer:
+          "Yes, we can arrange evening or weekend visits for commercial properties to minimise disruption to your operations.",
+      },
+      {
+        question: "Do you support multi-unit or multi-floor properties?",
+        answer:
+          "Yes, we coordinate maintenance across multiple units or floors for landlords, property managers and businesses.",
+      },
+      {
+        question: "Can you provide a maintenance contract for our office?",
+        answer:
+          "Yes, see our Maintenance Contracts page or contact us to discuss a scheduled plan for your commercial property.",
+      },
+      {
+        question: "Can you provide a single invoice for multiple properties?",
+        answer:
+          "Yes, this can be arranged for landlords or businesses managing multiple units — ask us when requesting a quote.",
+      },
+      {
+        question: "Do you offer priority response for contract clients?",
+        answer:
+          "Yes, properties under a maintenance contract typically receive faster response times.",
+      },
+    ],
+    relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
+    metaDescription:
+      "Commercial maintenance services in Dubai for offices, retail units and business properties.",
+  },
+];
+
+export function getServiceBySlug(slug: string) {
+  return services.find((service) => service.slug === slug);
+}
+
+export function getRelatedServices(service: Service) {
+  return service.relatedSlugs
+    .map((slug) => getServiceBySlug(slug))
+    .filter((s): s is Service => Boolean(s));
+}
+
+export const featuredServiceSlugs = [
+  "ac-maintenance-repair",
+  "electrical",
+  "plumbing",
+  "painting",
+  "carpentry",
+  "waterproofing",
+  "tiling",
+  "renovation-fit-out",
+];
+
+export const tradeServices = services.filter((s) => s.category === "trade");
+export const propertyServices = services.filter((s) => s.category === "property");
