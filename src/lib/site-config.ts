@@ -41,6 +41,8 @@ export const siteConfig = {
     instagram: "",
     facebook: "",
   },
+
+  googleAnalyticsId: "G-BYWRM7BCBD",
 } as const;
 
 export type SiteConfig = typeof siteConfig;

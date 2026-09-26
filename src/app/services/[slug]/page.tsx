@@ -6,6 +6,7 @@ import { ServiceHero } from "@/components/services/ServiceHero";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
 import { ServiceSubServices } from "@/components/services/ServiceSubServices";
 import { ServiceBenefits } from "@/components/services/ServiceBenefits";
+import { PaintingBeforeAfter } from "@/components/services/PaintingBeforeAfter";
 import { ServiceApproach } from "@/components/services/ServiceApproach";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
 import { RelatedServices } from "@/components/services/RelatedServices";
@@ -69,6 +70,7 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
       <ServiceHero service={service} />
       <ServiceOverview service={service} />
       <ServiceSubServices shortTitle={service.shortTitle} subServices={service.subServices} />
+      {service.slug === "painting" && <PaintingBeforeAfter />}
       <ServiceBenefits service={service} />
       <ServiceApproach service={service} />
       <ServiceProcess service={service} />
