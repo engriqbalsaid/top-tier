@@ -22,12 +22,25 @@ export function QuoteForm() {
     const form = event.currentTarget;
     const data = new FormData(form);
 
+    const name = String(data.get("name") ?? "");
+    const phone = String(data.get("phone") ?? "");
+    const service = String(data.get("service") ?? "");
+    const description = String(data.get("description") ?? "");
+
+    fetch("/api/quote", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, phone, service, description }),
+    }).catch((error) => {
+      console.error("Failed to submit quote request:", error);
+    });
+
     const lines = [
       "New quote request from the website:",
-      `Name: ${data.get("name")}`,
-      `Phone: ${data.get("phone")}`,
-      `Service needed: ${data.get("service")}`,
-      `Details: ${data.get("description")}`,
+      `Name: ${name}`,
+      `Phone: ${phone}`,
+      `Service needed: ${service}`,
+      `Details: ${description}`,
     ];
 
     window.open(siteConfig.whatsappHref(lines.join("\n")), "_blank", "noopener,noreferrer");
