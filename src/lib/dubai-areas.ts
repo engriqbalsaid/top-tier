@@ -1,3 +1,94 @@
+// Dubai neighbourhoods only — do not add areas outside Dubai (e.g. Abu Dhabi, Sharjah).
+export interface DubaiArea {
+  name: string;
+  slug: string;
+  // Short description of the area's typical properties, used to make
+  // service+area page copy read as genuinely local rather than templated.
+  character: string;
+  // Singular noun for the dominant property type, used in sentence templates.
+  propertyType: string;
+}
+
+export const dubaiAreaList: DubaiArea[] = [
+  {
+    name: "Downtown Dubai",
+    slug: "downtown-dubai",
+    character: "high-rise apartment towers and serviced residences around Burj Khalifa and Dubai Mall",
+    propertyType: "apartment",
+  },
+  {
+    name: "Dubai Marina",
+    slug: "dubai-marina",
+    character: "waterfront apartment towers along the marina promenade",
+    propertyType: "apartment",
+  },
+  {
+    name: "Jumeirah Beach Residence",
+    slug: "jumeirah-beach-residence",
+    character: "beachfront apartment blocks along The Walk",
+    propertyType: "apartment",
+  },
+  {
+    name: "Business Bay",
+    slug: "business-bay",
+    character: "high-rise apartments and commercial office towers along the Dubai Water Canal",
+    propertyType: "apartment or office",
+  },
+  {
+    name: "Jumeirah Village Circle",
+    slug: "jumeirah-village-circle",
+    character: "mid-rise apartment buildings and townhouse clusters",
+    propertyType: "apartment or townhouse",
+  },
+  {
+    name: "Arabian Ranches",
+    slug: "arabian-ranches",
+    character: "detached family villas with private gardens",
+    propertyType: "villa",
+  },
+  {
+    name: "Dubai Hills Estate",
+    slug: "dubai-hills-estate",
+    character: "modern villas and townhouses around the golf course",
+    propertyType: "villa",
+  },
+  {
+    name: "Al Barsha",
+    slug: "al-barsha",
+    character: "a mix of independent villas and low-rise apartment buildings",
+    propertyType: "villa or apartment",
+  },
+  {
+    name: "Mirdif",
+    slug: "mirdif",
+    character: "spacious independent villas with larger plots",
+    propertyType: "villa",
+  },
+  {
+    name: "Jumeirah Lake Towers",
+    slug: "jumeirah-lake-towers",
+    character: "high-rise apartment and office towers set around the lakes",
+    propertyType: "apartment or office",
+  },
+  {
+    name: "The Springs & The Meadows",
+    slug: "the-springs-and-the-meadows",
+    character: "townhouses and villas set around landscaped lakes",
+    propertyType: "villa",
+  },
+  {
+    name: "Dubai Silicon Oasis",
+    slug: "dubai-silicon-oasis",
+    character: "a mixed-use tech park community of apartments and villas",
+    propertyType: "apartment or villa",
+  },
+];
+
+export function getAreaBySlug(slug: string) {
+  return dubaiAreaList.find((area) => area.slug === slug);
+}
+
+// Display names with common abbreviations, kept for anywhere the parenthetical form reads better.
 export const dubaiAreas = [
   "Downtown Dubai",
   "Dubai Marina",
@@ -12,3 +103,7 @@ export const dubaiAreas = [
   "The Springs & The Meadows",
   "Dubai Silicon Oasis",
 ];
+
+// Short forms (no parenthetical abbreviation) for use in keyword-style link
+// anchor text, e.g. "AC Maintenance & Repair in Jumeirah Village Circle".
+export const dubaiAreaShortNames = dubaiAreaList.map((area) => area.name);

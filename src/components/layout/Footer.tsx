@@ -115,6 +115,9 @@ export function Footer() {
             <Link href="/terms" className="hover:text-white">
               Terms &amp; Conditions
             </Link>
+            <a href="/sitemap.xml" className="hover:text-white">
+              Sitemap
+            </a>
           </div>
         </div>
       </Container>

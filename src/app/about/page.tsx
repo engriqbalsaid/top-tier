@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { Target, HeartHandshake, ShieldCheck, Building2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -70,13 +71,44 @@ export default function AboutPage() {
             <p className="text-base leading-relaxed text-ink-600 sm:text-lg">
               Top Tier Technical Services is a Dubai-based technical maintenance and property
               services company. We work with villa owners, apartment residents, landlords,
-              property managers and businesses who need dependable AC, electrical, plumbing,
-              painting, carpentry and general maintenance support.
+              property managers and businesses who need dependable{" "}
+              <Link href="/services/ac-maintenance-repair" className="font-semibold text-primary hover:underline">
+                AC
+              </Link>
+              ,{" "}
+              <Link href="/services/electrical" className="font-semibold text-primary hover:underline">
+                electrical
+              </Link>
+              ,{" "}
+              <Link href="/services/plumbing" className="font-semibold text-primary hover:underline">
+                plumbing
+              </Link>
+              ,{" "}
+              <Link href="/services/painting" className="font-semibold text-primary hover:underline">
+                painting
+              </Link>
+              ,{" "}
+              <Link href="/services/carpentry" className="font-semibold text-primary hover:underline">
+                carpentry
+              </Link>{" "}
+              and general maintenance support.
             </p>
             <p className="text-base leading-relaxed text-ink-600 sm:text-lg">
               Rather than juggling several different contractors for different trades, our
               customers rely on one team that can handle the full range of technical work a
-              property needs — from a single repair to ongoing scheduled maintenance.
+              property needs — from a single repair to{" "}
+              <Link href="/maintenance-contracts" className="font-semibold text-primary hover:underline">
+                ongoing scheduled maintenance
+              </Link>
+              . Take a look at our{" "}
+              <Link href="/services" className="font-semibold text-primary hover:underline">
+                full list of services
+              </Link>{" "}
+              or browse{" "}
+              <Link href="/projects" className="font-semibold text-primary hover:underline">
+                recent projects
+              </Link>{" "}
+              across Dubai.
             </p>
           </div>
         </Container>

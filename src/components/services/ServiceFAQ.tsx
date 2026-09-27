@@ -3,7 +3,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import type { Service } from "@/types";
 
-export function ServiceFAQ({ service }: { service: Service }) {
+export function ServiceFAQ({ service, areaName }: { service: Service; areaName?: string }) {
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -24,7 +24,11 @@ export function ServiceFAQ({ service }: { service: Service }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Container className="flex flex-col gap-10">
-        <SectionHeading eyebrow="FAQ" title={`${service.shortTitle} Questions`} />
+        <SectionHeading
+          eyebrow="FAQ"
+          title={`${service.shortTitle} Questions${areaName ? ` in ${areaName}` : ""}`}
+          compact={Boolean(areaName)}
+        />
         <div className="mx-auto w-full max-w-3xl">
           <Accordion items={service.faqs} />
         </div>

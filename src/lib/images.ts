@@ -7,7 +7,7 @@ function unsplash(id: string, w = 1600, q = 80) {
 }
 
 export const images = {
-  heroHome: unsplash("photo-1681040247900-f91b17480a6a", 1800),
+  heroHome: unsplash("photo-1512453979798-5ea266f8880c", 1800),
   aboutVilla: unsplash("photo-1735320859351-61dd67be547e", 1600),
   aboutTools: unsplash("photo-1585569695919-db237e7cc455", 1400),
   maintenanceContracts: unsplash("photo-1637747019989-fec01a8d70fa", 1600),
@@ -32,12 +32,12 @@ export const images = {
   projects: {
     villa: unsplash("photo-1640877268187-2fa6b2ed7a5f"),
     apartment: unsplash("photo-1722502831726-6cea3afa8ced"),
-    painting: unsplash("photo-1715021927612-63269dacb5ea"),
+    painting: unsplash("photo-1652829069834-2c05031199c5"),
     ac: unsplash("photo-1668602824628-35426cb70003"),
     plumbing: unsplash("photo-1676210134188-4c05dd172f89"),
-    electrical: unsplash("photo-1555963966-b7ae5404b6ed"),
+    electrical: unsplash("photo-1635335874521-7987db781153"),
     renovation: unsplash("photo-1517581177682-a085bb7ffb15"),
-    waterproofing: unsplash("photo-1635424709845-3a85ad5e1f5e"),
+    waterproofing: unsplash("photo-1674485169641-bcb2bf6f1df9"),
   },
 
   // Additional distinct photography for each service's "sub-services" grid.

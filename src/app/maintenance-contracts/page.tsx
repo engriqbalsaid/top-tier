@@ -5,7 +5,6 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
-import { IconBox } from "@/components/ui/IconBox";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { images } from "@/lib/images";
 
@@ -83,9 +82,11 @@ export default function MaintenanceContractsPage() {
             {audiences.map((audience) => (
               <div
                 key={audience.label}
-                className="flex flex-col items-center gap-3 rounded-2xl bg-white p-6 text-center shadow-card"
+                className="flex flex-col items-center gap-3 rounded-2xl border border-dashed border-ink-200 bg-white p-6 text-center shadow-card"
               >
-                <IconBox icon={audience.icon} tone="dark" size="lg" />
+                <span className="flex h-16 w-16 items-center justify-center rounded-full bg-indigo-100 text-indigo-600">
+                  <audience.icon className="h-8 w-8" aria-hidden="true" />
+                </span>
                 <span className="text-sm font-semibold text-ink-800">{audience.label}</span>
               </div>
             ))}

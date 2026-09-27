@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Archivo } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
@@ -7,13 +7,13 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
 import { siteConfig } from "@/lib/site-config";
 
-const bodyFont = Inter({
+const bodyFont = Montserrat({
   variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
 });
 
-const headingFont = Archivo({
+const headingFont = Montserrat({
   variable: "--font-heading",
   subsets: ["latin"],
   weight: ["600", "700", "800"],
@@ -86,7 +86,7 @@ const localBusinessSchema = {
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       opens: "08:00",
       closes: "20:00",
     },

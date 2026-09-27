@@ -15,9 +15,9 @@ export function ServiceHero({ service }: { service: Service }) {
         priority
         aria-hidden="true"
         sizes="100vw"
-        className="object-cover opacity-55"
+        className="object-cover opacity-80"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/85 to-ink-950/40" />
+      <div className="absolute inset-0 bg-gradient-to-r from-ink-950/80 via-ink-950/55 to-ink-950/20" />
 
       <Container className="relative flex flex-col gap-6 py-16 sm:py-20">
         <Breadcrumbs

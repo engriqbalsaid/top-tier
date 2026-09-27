@@ -9,11 +9,15 @@ const cardTones = [
   { badge: "bg-red-100 text-primary", wash: "bg-white/85", ring: "ring-red-100" },
 ];
 
-export function ServiceBenefits({ service }: { service: Service }) {
+export function ServiceBenefits({ service, areaName }: { service: Service; areaName?: string }) {
   return (
     <section className="bg-surface py-16 sm:py-20">
       <Container className="flex flex-col gap-10">
-        <SectionHeading eyebrow="Benefits" title={`Why Choose Top Tier for ${service.shortTitle}`} />
+        <SectionHeading
+          eyebrow="Benefits"
+          title={`Why Choose Top Tier for ${service.shortTitle}${areaName ? ` in ${areaName}` : ""}`}
+          compact={Boolean(areaName)}
+        />
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
           {service.benefits.map((benefit, index) => {
             const tone = cardTones[index % cardTones.length];

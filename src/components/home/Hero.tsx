@@ -14,10 +14,10 @@ export function Hero() {
           fill
           priority
           sizes="100vw"
-          className="object-cover opacity-60"
+          className="object-cover opacity-85"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/95 to-ink-950/60" />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink-950/75 via-ink-950/50 to-ink-950/25" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent" />
       </div>
 
       <Container className="relative flex min-h-[600px] flex-col justify-center gap-8 py-20 sm:min-h-[640px] sm:py-24">

@@ -33,8 +33,8 @@ export const siteConfig = {
   },
 
   hours: [
-    { days: "Saturday – Thursday", time: "8:00 AM – 8:00 PM" },
-    { days: "Friday", time: "Emergency call-outs only" },
+    { days: "Monday – Saturday", time: "8:00 AM – 8:00 PM" },
+    { days: "Sunday", time: "Emergency call-outs only" },
   ],
 
   social: {

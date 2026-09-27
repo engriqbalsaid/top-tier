@@ -31,6 +31,12 @@ export interface Service {
   faqs: { question: string; answer: string }[];
   relatedSlugs: string[];
   metaDescription: string;
+  seoSection: {
+    title: string;
+    // Paragraphs may contain `[[anchor text|/href]]` markers, rendered as
+    // inline links by renderRichText — see src/lib/rich-text.tsx.
+    paragraphs: string[];
+  };
 }
 
 export interface Project {
@@ -38,6 +44,7 @@ export interface Project {
   title: string;
   location: string;
   category: string;
+  serviceSlug: string;
   description: string;
   image: string;
 }

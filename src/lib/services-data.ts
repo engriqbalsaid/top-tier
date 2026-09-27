@@ -134,6 +134,13 @@ export const services: Service[] = [
     relatedSlugs: ["electrical", "water-heater", "villa-maintenance"],
     metaDescription:
       "Professional AC maintenance, repair, gas charging and installation in Dubai. Fast response for villas, apartments and offices.",
+    seoSection: {
+      title: "AC Maintenance in Dubai's Climate",
+      paragraphs: [
+        "Dubai's long, hot summers put constant strain on air conditioning systems, and units that go unserviced tend to lose cooling power, run up electricity bills and break down at the worst possible time. Dust and sand carried in the air also clog filters and coils faster than in most climates, which is why we recommend a proper AC service every three to four months for villas and apartments that run their units almost year-round.",
+        "AC problems rarely show up on their own — a tripping breaker or a unit that won't start is often linked to the property's electrical supply, which is why we also offer [[Electrical Works|/services/electrical]] from the same team. If you manage a villa or building with several units to keep on top of, a [[maintenance contract|/maintenance-contracts]] gives you scheduled visits and priority response instead of waiting until something fails.",
+      ],
+    },
   },
   {
     slug: "electrical",
@@ -211,6 +218,13 @@ export const services: Service[] = [
     relatedSlugs: ["ac-maintenance-repair", "gypsum-false-ceiling", "renovation-fit-out"],
     metaDescription:
       "Licensed electrical repair and maintenance services in Dubai — sockets, lighting, DB works and fault-finding for homes and offices.",
+    seoSection: {
+      title: "Why Electrical Safety Matters in Dubai Properties",
+      paragraphs: [
+        "Many older villas and apartments in Dubai still run on distribution boards and wiring that were never upgraded to handle today's load — multiple AC units, kitchen appliances and EV chargers all drawing power from the same panel. Warm sockets, breakers that trip repeatedly or lights that flicker are early warning signs that shouldn't be left unresolved, since electrical faults are one of the more preventable causes of property damage.",
+        "Because AC units are usually the single heaviest load on a home's electrical system, electrical faults and cooling problems often go hand in hand — our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team frequently works alongside our electricians on the same visit. For landlords managing several units, a [[maintenance contract|/maintenance-contracts]] keeps distribution boards and wiring checked before they become a bigger issue.",
+      ],
+    },
   },
   {
     slug: "plumbing",
@@ -288,6 +302,13 @@ export const services: Service[] = [
     relatedSlugs: ["water-heater", "waterproofing", "tiling"],
     metaDescription:
       "Reliable plumbing services in Dubai — leak repairs, drain unblocking, pipe replacement and sanitary fittings for homes and offices.",
+    seoSection: {
+      title: "Common Plumbing Issues in Dubai Homes",
+      paragraphs: [
+        "Dubai's water is notably hard, which speeds up limescale build-up in pipes, mixer taps and water heaters compared to softer-water cities. In high-rise apartments, water pressure can also vary a lot floor to floor, while villas are more prone to slow, hidden leaks under tiled floors and behind walls that aren't discovered until a damp patch or a high water bill gives it away.",
+        "Because a hidden leak can quietly damage flooring and paintwork before it's noticed, plumbing issues are often found alongside other repairs — see some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it in the same visit rather than sending a second technician out.",
+      ],
+    },
   },
   {
     slug: "painting",
@@ -365,6 +386,13 @@ export const services: Service[] = [
     relatedSlugs: ["renovation-fit-out", "carpentry", "villa-maintenance"],
     metaDescription:
       "Interior and exterior painting services in Dubai for villas, apartments and offices — clean workmanship and lasting finishes.",
+    seoSection: {
+      title: "Choosing the Right Paint for Dubai's Weather",
+      paragraphs: [
+        "Exterior walls in Dubai take a beating from intense UV exposure, heat and occasional heavy rain, so a standard interior-grade paint applied outside will fade, crack or peel far faster than it would elsewhere. We use weather-resistant exterior coatings suited to the local climate, and always start with proper surface preparation — filling cracks and treating damp patches — since paint applied over an unprepared wall rarely lasts.",
+        "Painting is one of the most common finishing touches on larger jobs — you'll see it paired with new partitions and flooring in several of our [[renovation and fit-out projects|/services/renovation-fit-out]], and it's also one of the most requested items on a villa refresh checklist ([[see recent work|/projects]]). Whether it's one accent wall or a full exterior repaint, we protect furniture and flooring throughout.",
+      ],
+    },
   },
   {
     slug: "carpentry",
@@ -442,6 +470,13 @@ export const services: Service[] = [
     relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling"],
     metaDescription:
       "Carpentry services in Dubai — door repairs, cabinet fixing, custom shelving and woodwork for homes and offices.",
+    seoSection: {
+      title: "Common Carpentry Repairs in Dubai Properties",
+      paragraphs: [
+        "Dubai's heat and air conditioning cycles cause wood and MDF fittings to expand and contract more than they would in milder climates, which is a common reason doors start sticking, sagging or failing to latch a year or two after installation. Cabinet hinges and drawer runners in kitchens and wardrobes wear out the same way, especially in rental properties with frequent turnover.",
+        "Carpentry repairs are often bundled with a wider refresh — new shelving alongside a repaint, or wardrobe fixes as part of preparing a unit for a new tenant, which is why it pairs well with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. If you're not sure whether a repair or full replacement makes more sense for your fittings, [[get in touch|/contact]] and we'll advise after a quick inspection.",
+      ],
+    },
   },
   {
     slug: "water-heater",
@@ -519,6 +554,13 @@ export const services: Service[] = [
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
     metaDescription:
       "Water heater installation, repair and maintenance in Dubai for villas, apartments and offices.",
+    seoSection: {
+      title: "Water Heater Care in Dubai Properties",
+      paragraphs: [
+        "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement.",
+        "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
+      ],
+    },
   },
   {
     slug: "waterproofing",
@@ -596,6 +638,13 @@ export const services: Service[] = [
     relatedSlugs: ["plumbing", "tiling", "renovation-fit-out"],
     metaDescription:
       "Roof, terrace and bathroom waterproofing services in Dubai to stop leaks and protect your property.",
+    seoSection: {
+      title: "Why Waterproofing Matters Before Dubai's Rainy Season",
+      paragraphs: [
+        "Dubai doesn't get much rain, but when it does, poorly waterproofed roofs, balconies and bathroom floors are where problems show up fastest — water finds the smallest crack and works its way into ceilings and walls over time. Flat roofs and terraces are particularly exposed to UV degradation year-round, which slowly breaks down membranes that were never an issue when first installed.",
+        "Waterproofing is easiest to get right before a leak appears rather than after, and it's often carried out alongside [[Tiling Works|/services/tiling]] when a bathroom or balcony floor needs to come up anyway. If you've noticed a damp patch or discoloured ceiling and aren't sure where the water is coming from, [[contact us|/contact]] for an inspection before it spreads further.",
+      ],
+    },
   },
   {
     slug: "tiling",
@@ -673,6 +722,13 @@ export const services: Service[] = [
     relatedSlugs: ["waterproofing", "renovation-fit-out", "plumbing"],
     metaDescription:
       "Tiling, re-grouting and flooring repair services in Dubai for bathrooms, kitchens and living areas.",
+    seoSection: {
+      title: "Tiling and Grouting in Dubai Homes",
+      paragraphs: [
+        "Grout is usually the first thing to show wear in a Dubai bathroom or kitchen — humidity and regular water contact cause it to discolour, crack and eventually let water through to the surface underneath. Cracked or loose floor tiles are a similar story, often caused by movement in the subfloor rather than the tile itself, which is why a proper repair addresses the cause, not just the visible crack.",
+        "Because failed grout and damaged subfloors are a common source of hidden leaks, tiling work is closely linked to our [[Waterproofing|/services/waterproofing]] service, and we'll flag it if we spot signs of water damage during a tiling job. Take a look at some of our completed [[bathroom and flooring projects|/projects]] for examples of the finish we aim for.",
+      ],
+    },
   },
   {
     slug: "gypsum-false-ceiling",
@@ -750,6 +806,13 @@ export const services: Service[] = [
     relatedSlugs: ["electrical", "renovation-fit-out", "painting"],
     metaDescription:
       "Gypsum ceiling and partition installation and repair services in Dubai for homes and offices.",
+    seoSection: {
+      title: "Gypsum Ceilings in Dubai Villas and Offices",
+      paragraphs: [
+        "False ceilings are one of the most common ways to modernise a room in Dubai — they neatly hide wiring, AC ducting and pipework while creating space for recessed and cove lighting that a flat ceiling can't offer. They're also one of the first places water damage shows up after a roof or pipe leak, appearing as a brown stain or a sagging section long before the source of the leak is obvious.",
+        "A water-damaged section can usually be repaired without redoing the whole ceiling, provided the underlying leak — often electrical conduit or plumbing running above — is fixed first, which is why this work is frequently paired with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. Read more [[about our team|/about]] and how we sequence ceiling, electrical and plumbing work on the same job.",
+      ],
+    },
   },
   {
     slug: "renovation-fit-out",
@@ -827,6 +890,13 @@ export const services: Service[] = [
     relatedSlugs: ["painting", "tiling", "gypsum-false-ceiling"],
     metaDescription:
       "Renovation and fit-out services in Dubai for villas, apartments, offices and retail spaces — one team, start to finish.",
+    seoSection: {
+      title: "Planning a Renovation or Fit-Out in Dubai",
+      paragraphs: [
+        "A renovation almost always touches more than one trade — painting, flooring, partitions and electrical work usually need to happen in a specific order, and projects slow down fast when different contractors aren't coordinated. Office fit-outs in particular tend to run against a lease deadline, so sequencing the work correctly matters as much as the quality of any single trade.",
+        "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Works|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
+      ],
+    },
   },
   {
     slug: "villa-maintenance",
@@ -904,6 +974,13 @@ export const services: Service[] = [
     relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
     metaDescription:
       "Complete villa maintenance services in Dubai — AC, electrical, plumbing, painting and general repairs from one team.",
+    seoSection: {
+      title: "Keeping a Dubai Villa Running Smoothly",
+      paragraphs: [
+        "A villa has more to maintain than an apartment — multiple AC units, a larger electrical load, exterior walls exposed to the weather and more plumbing runs across a bigger floor plan. Left unchecked, small issues in one area tend to compound; a slow AC leak can stain a ceiling, and exterior paint left too long can let moisture into the render underneath.",
+        "Because villa maintenance covers several trades at once, our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team is often the starting point for a wider inspection that picks up electrical, plumbing and painting needs in the same visit. A [[maintenance contract|/maintenance-contracts]] is worth considering for villa owners who want scheduled visits rather than reacting to issues as they appear.",
+      ],
+    },
   },
   {
     slug: "apartment-maintenance",
@@ -981,6 +1058,13 @@ export const services: Service[] = [
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical"],
     metaDescription:
       "Apartment maintenance and repair services in Dubai for tenants, owners and property managers.",
+    seoSection: {
+      title: "Apartment Maintenance for Tenants, Owners and Landlords",
+      paragraphs: [
+        "Apartments come with their own maintenance pattern — shared building systems, stricter management rules around access and contractors, and a turnover cycle between tenants that needs to happen quickly. AC servicing and plumbing repairs make up the bulk of day-to-day requests, while a full inspection between tenancies helps catch anything a departing tenant didn't report.",
+        "Because apartment jobs often need fast turnaround for owners managing units remotely, we coordinate directly with property managers and can handle [[Plumbing Works|/services/plumbing]] alongside AC and electrical checks in a single visit to minimise the number of access requests needed. If you manage several units, [[get in touch|/contact]] to discuss recurring coverage across your portfolio.",
+      ],
+    },
   },
   {
     slug: "commercial-maintenance",
@@ -1058,6 +1142,13 @@ export const services: Service[] = [
     relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
     metaDescription:
       "Commercial maintenance services in Dubai for offices, retail units and business properties.",
+    seoSection: {
+      title: "Technical Maintenance for Dubai Offices and Retail Units",
+      paragraphs: [
+        "Commercial properties have less tolerance for downtime than a home — a broken AC unit or electrical fault during business hours affects staff and customers, not just comfort. Offices and retail units also tend to have more complex electrical loads and higher footfall wear on fittings, finishes and flooring than residential properties.",
+        "We work around business hours where possible to minimise disruption, and our [[Electrical Works|/services/electrical]] team is often the first call for commercial clients dealing with tripping breakers or lighting faults. For businesses that can't afford unplanned downtime, a [[maintenance contract|/maintenance-contracts]] gives priority response times and scheduled checks across AC, electrical and plumbing systems.",
+      ],
+    },
   },
 ];
 
