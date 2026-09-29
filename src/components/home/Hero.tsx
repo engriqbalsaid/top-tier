@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ShieldCheck, Clock3, Star } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { HeroLocationBadge } from "@/components/home/HeroLocationBadge";
 import { images } from "@/lib/images";
 
 export function Hero() {
@@ -22,10 +23,7 @@ export function Hero() {
 
       <Container className="relative flex min-h-[600px] flex-col justify-center gap-8 py-20 sm:min-h-[640px] sm:py-24">
         <div className="flex max-w-2xl flex-col gap-6 animate-fade-up">
-          <span className="inline-flex w-fit items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-white ring-1 ring-inset ring-white/20 backdrop-blur-sm">
-            <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
-            Dubai, United Arab Emirates
-          </span>
+          <HeroLocationBadge />
 
           <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
             Reliable Technical Services for Homes &amp; Businesses in Dubai
@@ -42,7 +40,7 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="mt-2 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-ink-300">
+          <div className="mt-2 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-ink-100">
             <span className="flex items-center gap-2">
               <ShieldCheck className="h-5 w-5 text-red-500" aria-hidden="true" />
               Residential &amp; commercial

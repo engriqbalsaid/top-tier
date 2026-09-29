@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { services, getServiceBySlug, getRelatedServices } from "@/lib/services-data";
+import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
 import { ServiceHero } from "@/components/services/ServiceHero";
+import { ServiceHeroSplit } from "@/components/services/ServiceHeroSplit";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
 import { ServiceSubServices } from "@/components/services/ServiceSubServices";
+import { ServiceSubServicesShowcase } from "@/components/services/ServiceSubServicesShowcase";
 import { ServiceBenefits } from "@/components/services/ServiceBenefits";
 import { ServiceApproach } from "@/components/services/ServiceApproach";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
+import { ServiceProcessCards } from "@/components/services/ServiceProcessCards";
 import { ServiceSeoContent } from "@/components/services/ServiceSeoContent";
+import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { RelatedServices } from "@/components/services/RelatedServices";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceAreas } from "@/components/services/ServiceAreas";
-import { EmergencyCTA } from "@/components/home/EmergencyCTA";
+import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
 
 export function generateStaticParams() {
@@ -27,13 +31,16 @@ export async function generateMetadata(
   if (!service) return {};
 
   const url = `${siteConfig.url}/services/${service.slug}`;
+  // Painting's title is tuned to match how people actually search for it.
+  const pageTitle =
+    service.slug === "painting" ? "Painting Services in Dubai" : `${service.title} in Dubai`;
 
   return {
-    title: `${service.title} in Dubai`,
+    title: pageTitle,
     description: service.metaDescription,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
-      title: `${service.title} in Dubai | ${siteConfig.name}`,
+      title: `${pageTitle} | ${siteConfig.name}`,
       description: service.metaDescription,
       url,
       images: [{ url: service.heroImage }],
@@ -47,6 +54,8 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
   if (!service) notFound();
 
   const related = getRelatedServices(service);
+  // Painting is piloting a new page style (split hero + bordered process cards).
+  const useSplitStyle = service.slug === "painting";
 
   const schema = {
     "@context": "https://schema.org",
@@ -67,17 +76,22 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <ServiceHero service={service} />
+      {useSplitStyle ? <ServiceHeroSplit service={service} /> : <ServiceHero service={service} />}
       <ServiceOverview service={service} />
-      <ServiceSubServices shortTitle={service.shortTitle} subServices={service.subServices} />
+      {useSplitStyle ? (
+        <ServiceSubServicesShowcase shortTitle={service.shortTitle} subServices={service.subServices} />
+      ) : (
+        <ServiceSubServices shortTitle={service.shortTitle} subServices={service.subServices} />
+      )}
       <ServiceBenefits service={service} />
       <ServiceApproach service={service} />
-      <ServiceProcess service={service} />
+      {useSplitStyle ? <ServiceProcessCards service={service} /> : <ServiceProcess service={service} />}
       <ServiceSeoContent service={service} />
       <RelatedServices services={related} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
-      <EmergencyCTA />
+      <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
+      <ServiceCTA service={service} />
       <QuoteSection />
     </>
   );

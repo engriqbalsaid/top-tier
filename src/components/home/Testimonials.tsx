@@ -25,7 +25,7 @@ export function Testimonials() {
                   />
                 ))}
               </div>
-              <blockquote className="text-sm leading-relaxed text-ink-700">
+              <blockquote className="whitespace-pre-line text-sm leading-relaxed text-ink-700">
                 &ldquo;{testimonial.review}&rdquo;
               </blockquote>
               <figcaption className="mt-auto text-sm">
@@ -38,9 +38,11 @@ export function Testimonials() {
             </figure>
           ))}
         </div>
-        <p className="text-center text-xs text-ink-400">
-          Sample reviews shown for illustration — to be replaced with verified customer feedback.
-        </p>
+        {testimonials.some((testimonial) => testimonial.placeholder) && (
+          <p className="text-center text-xs text-ink-400">
+            Sample reviews shown for illustration — to be replaced with verified customer feedback.
+          </p>
+        )}
       </Container>
     </section>
   );

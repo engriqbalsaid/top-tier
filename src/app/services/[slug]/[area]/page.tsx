@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { MapPin, ArrowRight } from "lucide-react";
-import { services, getServiceBySlug } from "@/lib/services-data";
+import { services, getServiceBySlug, getServiceGalleryImages } from "@/lib/services-data";
 import { dubaiAreaList, getAreaBySlug } from "@/lib/dubai-areas";
 import { getAreaIntroParagraphs } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
@@ -16,7 +16,8 @@ import { ServiceOverview } from "@/components/services/ServiceOverview";
 import { ServiceBenefits } from "@/components/services/ServiceBenefits";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
-import { EmergencyCTA } from "@/components/home/EmergencyCTA";
+import { ServiceGallery } from "@/components/services/ServiceGallery";
+import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
 
 export function generateStaticParams() {
@@ -158,7 +159,8 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
         </Container>
       </section>
 
-      <EmergencyCTA />
+      <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
+      <ServiceCTA service={service} />
       <QuoteSection />
     </>
   );

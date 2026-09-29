@@ -13,6 +13,12 @@ const textareaClasses =
 
 const labelClasses = "mb-1.5 block text-sm font-semibold text-ink-800";
 
+declare global {
+  interface Window {
+    dataLayer?: Record<string, unknown>[];
+  }
+}
+
 export function QuoteForm() {
   const formId = useId();
   const [submitted, setSubmitted] = useState(false);
@@ -45,6 +51,12 @@ export function QuoteForm() {
 
     window.open(siteConfig.whatsappHref(lines.join("\n")), "_blank", "noopener,noreferrer");
 
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "form_submit",
+      form_name: "quote_form",
+    });
+
     setSubmitted(true);
     form.reset();
   }
@@ -71,6 +83,7 @@ export function QuoteForm() {
 
   return (
     <form
+      id="quote-form"
       onSubmit={handleSubmit}
       className="flex flex-col gap-5 rounded-2xl border border-ink-100 bg-white p-6 shadow-card sm:p-8"
       noValidate

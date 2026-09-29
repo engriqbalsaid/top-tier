@@ -65,7 +65,7 @@ export const images = {
     ],
     painting: [
       unsplash("photo-1693985120993-e9b203ce7631"),
-      unsplash("photo-1779292348440-25d0ce2462ab"),
+      unsplash("photo-1704986304051-868895e3b7f3"), // modern white villa exterior, Dubai
       unsplash("photo-1562259949-e8e7689d7828"),
       unsplash("photo-1516962080544-eac695c93791"),
     ],
@@ -122,6 +122,19 @@ export const images = {
       unsplash("photo-1497215842964-222b430dc094"),
       unsplash("photo-1559136555-9303baea8ebd"),
       unsplash("photo-1716703373229-b0e43de7dd5c"),
+    ],
+  } as Record<string, string[]>,
+
+  // Overrides for the "Our Work" gallery on specific service pages, where a
+  // set of interior/exterior lifestyle photos fits better than the
+  // close-up tool shots used elsewhere on the page.
+  galleryOverrides: {
+    painting: [
+      unsplash("photo-1641050075956-82a3f0df6100"), // aerial view of a luxury Dubai villa with palm trees
+      unsplash("photo-1628592102751-ba83b0314276"), // modern apartment living room interior
+      unsplash("photo-1704986304051-868895e3b7f3"), // modern white villa exterior, Dubai
+      unsplash("photo-1680416124510-5eae1beca412"), // luxury apartment interior with skyline view
+      unsplash("photo-1757924461488-ef9ad0670978"), // elegant apartment living room interior
     ],
   } as Record<string, string[]>,
 };

@@ -42,7 +42,7 @@ export const siteConfig = {
     facebook: "",
   },
 
-  googleAnalyticsId: "G-BYWRM7BCBD",
+  googleTagManagerId: "GTM-PXWKC2WB",
 } as const;
 
 export type SiteConfig = typeof siteConfig;

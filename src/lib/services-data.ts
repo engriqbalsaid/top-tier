@@ -64,6 +64,7 @@ export const services: Service[] = [
     title: "AC Maintenance & Repair",
     shortTitle: "AC Maintenance & Repair",
     tagline: "Keep every room cool, all year round",
+    ctaHeading: "Ready to Cool Down Your Home?",
     description:
       "AC servicing, troubleshooting, repairs, gas charging, installation and replacement for split, central and ducted systems.",
     overview:
@@ -148,6 +149,7 @@ export const services: Service[] = [
     title: "Electrical Works",
     shortTitle: "Electrical Works",
     tagline: "Safe, reliable electrical work you can trust",
+    ctaHeading: "Ready to Power Up Your Property?",
     description:
       "Electrical repairs, lighting, switches, sockets, DB works and general electrical maintenance for homes and businesses.",
     overview:
@@ -232,6 +234,7 @@ export const services: Service[] = [
     title: "Plumbing Works",
     shortTitle: "Plumbing Works",
     tagline: "Leak-free pipes and reliable water flow",
+    ctaHeading: "Ready to Fix Your Plumbing for Good?",
     description:
       "Leak repairs, pipe replacement, sanitary fittings, drainage and water-related repairs for every property type.",
     overview:
@@ -316,6 +319,7 @@ export const services: Service[] = [
     title: "Painting Works",
     shortTitle: "Painting Works",
     tagline: "Beautiful spaces, lasting impressions",
+    ctaHeading: "Ready to Transform Your Walls?",
     description:
       "Interior and exterior painting, touch-ups, villa painting and decorative finishes carried out with clean, tidy workmanship.",
     overview:
@@ -329,6 +333,7 @@ export const services: Service[] = [
       "Water-stained ceilings that need repainting",
       "Wanting a fresh look before selling or renting",
       "Uneven finishes from a previous paint job",
+      "Struggling to find a reliable painting contractor nearby",
     ],
     included: [
       "Interior and exterior painting",
@@ -337,6 +342,7 @@ export const services: Service[] = [
       "Villa and apartment full repaints",
       "Decorative and feature-wall finishes",
       "Colour consultation on request",
+      "Same-day quotes and move-out painting for tenants and landlords",
     ],
     benefits: [
       { title: "Smooth Finish", description: "Careful surface preparation gives a smoother, longer-lasting result.", icon: Paintbrush },
@@ -382,15 +388,26 @@ export const services: Service[] = [
         answer:
           "We can supply suitable paint as part of the quotation, or work with paint you've already chosen.",
       },
+      {
+        question: "Do you offer same-day or move-out painting?",
+        answer:
+          "For straightforward jobs we can often provide a same-day quote and fast scheduling, including move-out painting for tenants who need a property repainted before handing back the keys.",
+      },
+      {
+        question: "Are you a local painting contractor in Dubai?",
+        answer:
+          "Yes, Top Tier Technical Services is a Dubai-based painting contractor working across villas, apartments, flats and offices citywide.",
+      },
     ],
     relatedSlugs: ["renovation-fit-out", "carpentry", "villa-maintenance"],
     metaDescription:
-      "Interior and exterior painting services in Dubai for villas, apartments and offices — clean workmanship and lasting finishes.",
+      "Professional house, villa and apartment painting services in Dubai. Interior & exterior wall painting, same-day quotes and trusted local painters.",
     seoSection: {
       title: "Choosing the Right Paint for Dubai's Weather",
       paragraphs: [
         "Exterior walls in Dubai take a beating from intense UV exposure, heat and occasional heavy rain, so a standard interior-grade paint applied outside will fade, crack or peel far faster than it would elsewhere. We use weather-resistant exterior coatings suited to the local climate, and always start with proper surface preparation — filling cracks and treating damp patches — since paint applied over an unprepared wall rarely lasts.",
         "Painting is one of the most common finishing touches on larger jobs — you'll see it paired with new partitions and flooring in several of our [[renovation and fit-out projects|/services/renovation-fit-out]], and it's also one of the most requested items on a villa refresh checklist ([[see recent work|/projects]]). Whether it's one accent wall or a full exterior repaint, we protect furniture and flooring throughout.",
+        "Whether you're searching for house painting, villa painting or apartment painting services near you, our painting contractors handle everything from a single bathroom touch-up to a full exterior repaint. We offer same-day quotes and fast scheduling, including move-out painting for tenants and landlords who need a flat or villa repainted before handover.",
       ],
     },
   },
@@ -400,6 +417,7 @@ export const services: Service[] = [
     title: "Carpentry Works",
     shortTitle: "Carpentry Works",
     tagline: "Doors, cabinets and custom woodwork",
+    ctaHeading: "Ready to Upgrade Your Woodwork?",
     description:
       "Doors, cabinets, partitions, wood repairs and custom carpentry for residential and commercial properties.",
     overview:
@@ -484,6 +502,7 @@ export const services: Service[] = [
     title: "Water Heater Services",
     shortTitle: "Water Heater",
     tagline: "Hot water, whenever you need it",
+    ctaHeading: "Ready for Reliable Hot Water?",
     description:
       "Water heater installation, repair, replacement and maintenance for electric and gas systems.",
     overview:
@@ -568,6 +587,7 @@ export const services: Service[] = [
     title: "Waterproofing",
     shortTitle: "Waterproofing",
     tagline: "Stop leaks before they cause damage",
+    ctaHeading: "Ready to Stop Leaks for Good?",
     description:
       "Roof, terrace, bathroom and water leakage treatment solutions to protect your property from water damage.",
     overview:
@@ -652,6 +672,7 @@ export const services: Service[] = [
     title: "Tiling Works",
     shortTitle: "Tiling Works",
     tagline: "Flooring and tiling done right",
+    ctaHeading: "Ready to Upgrade Your Floors?",
     description:
       "Tile replacement, installation, grouting, repairs and flooring works for kitchens, bathrooms and living areas.",
     overview:
@@ -736,6 +757,7 @@ export const services: Service[] = [
     title: "Gypsum & False Ceiling",
     shortTitle: "Gypsum & Ceiling",
     tagline: "Clean ceiling finishes and partitions",
+    ctaHeading: "Ready to Elevate Your Ceilings?",
     description:
       "Gypsum ceiling installation, repairs, partitions and finishing for a clean, modern interior look.",
     overview:
@@ -820,6 +842,7 @@ export const services: Service[] = [
     title: "Renovation & Fit-Out",
     shortTitle: "Renovation & Fit-Out",
     tagline: "Upgrade your property, start to finish",
+    ctaHeading: "Ready to Reimagine Your Space?",
     description:
       "Property upgrades, partitions, ceilings, flooring and renovation works coordinated under one team.",
     overview:
@@ -904,6 +927,7 @@ export const services: Service[] = [
     title: "Villa Maintenance",
     shortTitle: "Villa Maintenance",
     tagline: "Complete technical care for your villa",
+    ctaHeading: "Ready to Maintain Your Villa?",
     description:
       "Ongoing and on-demand maintenance covering AC, electrical, plumbing, painting and general repairs for villas across Dubai.",
     overview:
@@ -988,6 +1012,7 @@ export const services: Service[] = [
     title: "Apartment Maintenance",
     shortTitle: "Apartment Maintenance",
     tagline: "Reliable upkeep for apartments and tenants",
+    ctaHeading: "Ready to Maintain Your Apartment?",
     description:
       "Technical maintenance and repair services designed for apartments, tailored to tenants, owners and property managers.",
     overview:
@@ -1072,6 +1097,7 @@ export const services: Service[] = [
     title: "Commercial Maintenance",
     shortTitle: "Commercial Maintenance",
     tagline: "Keep your business running without interruption",
+    ctaHeading: "Ready to Maintain Your Business?",
     description:
       "Technical maintenance for offices, retail units and commercial properties, scheduled to minimise disruption to your business.",
     overview:
@@ -1160,6 +1186,35 @@ export function getRelatedServices(service: Service) {
   return service.relatedSlugs
     .map((slug) => getServiceBySlug(slug))
     .filter((s): s is Service => Boolean(s));
+}
+
+// Matches a service slug to its equivalent entry in images.projects, where one exists.
+const projectImageBySlug: Record<string, string> = {
+  "ac-maintenance-repair": images.projects.ac,
+  electrical: images.projects.electrical,
+  plumbing: images.projects.plumbing,
+  painting: images.projects.painting,
+  "renovation-fit-out": images.projects.renovation,
+  waterproofing: images.projects.waterproofing,
+  "villa-maintenance": images.projects.villa,
+  "apartment-maintenance": images.projects.apartment,
+};
+
+// All distinct verified photos available for a service, for the "Our Work"
+// gallery — the service photo, its sub-service photos, and a matching
+// project photo where one exists. Some services override this with a
+// dedicated set of lifestyle photos (see images.galleryOverrides).
+export function getServiceGalleryImages(service: Service): string[] {
+  const override = images.galleryOverrides[service.slug];
+  if (override) return override;
+
+  const candidates = [
+    service.image,
+    ...service.subServices.map((sub) => sub.image),
+    projectImageBySlug[service.slug],
+  ].filter((src): src is string => Boolean(src));
+
+  return Array.from(new Set(candidates));
 }
 
 export const featuredServiceSlugs = [

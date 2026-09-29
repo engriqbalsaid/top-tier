@@ -17,6 +17,7 @@ export interface Service {
   title: string;
   shortTitle: string;
   tagline: string;
+  ctaHeading: string;
   description: string;
   overview: string;
   icon: LucideIcon;

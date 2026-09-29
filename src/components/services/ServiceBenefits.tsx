@@ -24,7 +24,7 @@ export function ServiceBenefits({ service, areaName }: { service: Service; areaN
             return (
               <div
                 key={benefit.title}
-                className={`group relative flex min-h-[220px] flex-col justify-start overflow-hidden rounded-2xl p-6 shadow-card ring-1 ${tone.ring} transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover`}
+                className={`group relative flex flex-col justify-start overflow-hidden rounded-2xl p-6 shadow-card ring-1 ${tone.ring} transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover`}
               >
                 <Image
                   src={service.image}
