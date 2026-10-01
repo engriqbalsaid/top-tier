@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# AI-generated image drafts from scripts/generate-image.mjs (review and
+# manually move approved ones into public/ or src/lib/images.ts)
+/generated-images
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

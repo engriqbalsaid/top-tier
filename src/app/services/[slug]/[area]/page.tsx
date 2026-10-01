@@ -3,8 +3,8 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { MapPin, ArrowRight } from "lucide-react";
-import { services, getServiceBySlug, getServiceGalleryImages } from "@/lib/services-data";
-import { dubaiAreaList, getAreaBySlug } from "@/lib/dubai-areas";
+import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
+import { dubaiAreaList, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { getAreaIntroParagraphs } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
 import { Container } from "@/components/ui/Container";
@@ -34,7 +34,7 @@ export async function generateMetadata(
   const area = getAreaBySlug(areaSlug);
   if (!service || !area) return {};
 
-  const title = `${service.title} in ${area.name}, Dubai`;
+  const title = `${service.title} in ${formatAreaWithCity(area)}`;
   const description = `${service.shortTitle} in ${area.name} — ${service.metaDescription}`;
   const url = `${siteConfig.url}/services/${service.slug}/${area.slug}`;
 
@@ -59,6 +59,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
 
   const otherAreas = dubaiAreaList.filter((a) => a.slug !== area.slug);
   const introParagraphs = getAreaIntroParagraphs(service, area);
+  const relatedServices = getRelatedServices(service);
 
   const schema = {
     "@context": "https://schema.org",
@@ -70,7 +71,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
       name: siteConfig.legalName,
       telephone: siteConfig.phoneDisplay,
     },
-    areaServed: { "@type": "Place", name: `${area.name}, Dubai` },
+    areaServed: { "@type": "Place", name: formatAreaWithCity(area) },
   };
 
   return (
@@ -104,7 +105,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
           <IconBox icon={service.icon} size="lg" tone="light" />
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
-              {service.title} in {area.name}, Dubai
+              {service.title} in {formatAreaWithCity(area)}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
               {service.tagline} for villas, apartments and businesses in {area.name}.
@@ -158,6 +159,30 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
           </Button>
         </Container>
       </section>
+
+      {relatedServices.length > 0 && (
+        <section className="bg-surface py-16 sm:py-20">
+          <Container className="flex flex-col gap-8">
+            <SectionHeading
+              align="left"
+              eyebrow="Also in This Area"
+              title={`Other Services We Provide in ${area.name}`}
+            />
+            <div className="flex flex-wrap gap-3">
+              {relatedServices.map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/services/${related.slug}/${area.slug}`}
+                  className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-primary hover:text-primary"
+                >
+                  <related.icon className="h-4 w-4 text-primary" aria-hidden="true" />
+                  {related.shortTitle} in {area.name}
+                </Link>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
 
       <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
       <ServiceCTA service={service} />

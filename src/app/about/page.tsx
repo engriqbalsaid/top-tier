@@ -114,6 +114,32 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      <section className="py-16 sm:py-20">
+        <Container className="flex flex-col gap-10">
+          <SectionHeading
+            eyebrow="Our City"
+            title="Proudly Serving All of Dubai"
+            description="From desert communities to the Palm, Downtown and beyond — we maintain properties across every corner of Dubai."
+          />
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+            {images.dubaiLandmarks.map((landmark) => (
+              <div
+                key={landmark.src}
+                className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-card"
+              >
+                <Image
+                  src={landmark.src}
+                  alt={landmark.alt}
+                  fill
+                  sizes="(min-width: 640px) 25vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       <section className="bg-surface py-16 sm:py-20">
         <Container className="flex flex-col gap-12">
           <SectionHeading eyebrow="How We Work" title="What You Can Expect From Us" />

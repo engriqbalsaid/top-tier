@@ -10,7 +10,6 @@ import { ServiceSubServicesShowcase } from "@/components/services/ServiceSubServ
 import { ServiceBenefits } from "@/components/services/ServiceBenefits";
 import { ServiceApproach } from "@/components/services/ServiceApproach";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
-import { ServiceProcessCards } from "@/components/services/ServiceProcessCards";
 import { ServiceSeoContent } from "@/components/services/ServiceSeoContent";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { RelatedServices } from "@/components/services/RelatedServices";
@@ -54,8 +53,9 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
   if (!service) notFound();
 
   const related = getRelatedServices(service);
-  // Painting is piloting a new page style (split hero + bordered process cards).
+  // Painting is piloting a new page style (split hero + showcase sub-services).
   const useSplitStyle = service.slug === "painting";
+  const processLabel = service.shortTitle.replace(/ Works$/, "");
 
   const schema = {
     "@context": "https://schema.org",
@@ -85,7 +85,15 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
       )}
       <ServiceBenefits service={service} />
       <ServiceApproach service={service} />
-      {useSplitStyle ? <ServiceProcessCards service={service} /> : <ServiceProcess service={service} />}
+      {useSplitStyle ? (
+        <ServiceProcess
+          service={service}
+          eyebrow="Process"
+          title={`A Simple, Professional ${processLabel} Process`}
+        />
+      ) : (
+        <ServiceProcess service={service} />
+      )}
       <ServiceSeoContent service={service} />
       <RelatedServices services={related} />
       <ServiceFAQ service={service} />

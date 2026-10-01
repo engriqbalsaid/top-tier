@@ -569,15 +569,26 @@ export const services: Service[] = [
         answer:
           "This depends on your household size and usage — we can recommend a suitable size during the inspection.",
       },
+      {
+        question: "Do you offer water heater replacement in Dubai?",
+        answer:
+          "Yes — where a unit is beyond economical repair, we provide full water heater replacement, sized to match your property's actual hot water demand.",
+      },
+      {
+        question: "Can you handle both water heater repair and installation in one visit?",
+        answer:
+          "Yes, our water heater repair and installation service covers diagnosis, repair, and full installation or replacement for both electric and gas systems across Dubai.",
+      },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
     metaDescription:
-      "Water heater installation, repair and maintenance in Dubai for villas, apartments and offices.",
+      "Water heater repair, installation and replacement in Dubai for villas, apartments and offices — fast water heater repair from a trusted local team.",
     seoSection: {
       title: "Water Heater Care in Dubai Properties",
       paragraphs: [
         "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement.",
         "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
+        "If you need water heater repair, installation or replacement across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
       ],
     },
   },
@@ -994,15 +1005,21 @@ export const services: Service[] = [
         answer:
           "Our focus is technical maintenance — AC, electrical, plumbing and general repairs — rather than gardening or pool servicing.",
       },
+      {
+        question: "Are you a villa maintenance company in Dubai?",
+        answer:
+          "Yes, Top Tier Technical Services is a Dubai-based villa maintenance company covering AC, electrical, plumbing, painting and general repairs across the city.",
+      },
     ],
     relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
     metaDescription:
-      "Complete villa maintenance services in Dubai — AC, electrical, plumbing, painting and general repairs from one team.",
+      "Villa maintenance company in Dubai — AC, electrical, plumbing, painting and general repairs from one team.",
     seoSection: {
       title: "Keeping a Dubai Villa Running Smoothly",
       paragraphs: [
         "A villa has more to maintain than an apartment — multiple AC units, a larger electrical load, exterior walls exposed to the weather and more plumbing runs across a bigger floor plan. Left unchecked, small issues in one area tend to compound; a slow AC leak can stain a ceiling, and exterior paint left too long can let moisture into the render underneath.",
         "Because villa maintenance covers several trades at once, our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team is often the starting point for a wider inspection that picks up electrical, plumbing and painting needs in the same visit. A [[maintenance contract|/maintenance-contracts]] is worth considering for villa owners who want scheduled visits rather than reacting to issues as they appear.",
+        "Villas typically run more than one [[water heater|/services/water-heater]] across different wings of the property, so checking these units is usually folded into the same villa maintenance visit as AC and electrical work rather than booked as a separate call-out.",
       ],
     },
   },
@@ -1088,6 +1105,7 @@ export const services: Service[] = [
       paragraphs: [
         "Apartments come with their own maintenance pattern — shared building systems, stricter management rules around access and contractors, and a turnover cycle between tenants that needs to happen quickly. AC servicing and plumbing repairs make up the bulk of day-to-day requests, while a full inspection between tenancies helps catch anything a departing tenant didn't report.",
         "Because apartment jobs often need fast turnaround for owners managing units remotely, we coordinate directly with property managers and can handle [[Plumbing Works|/services/plumbing]] alongside AC and electrical checks in a single visit to minimise the number of access requests needed. If you manage several units, [[get in touch|/contact]] to discuss recurring coverage across your portfolio.",
+        "Inconsistent hot water is one of the most common tenant complaints we're called out for, so [[water heater|/services/water-heater]] repairs and replacements are handled as a standard part of apartment maintenance rather than a separate request.",
       ],
     },
   },

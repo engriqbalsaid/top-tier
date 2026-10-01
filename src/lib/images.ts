@@ -13,13 +13,20 @@ export const images = {
   maintenanceContracts: unsplash("photo-1637747019989-fec01a8d70fa", 1600),
   emergencyCta: unsplash("photo-1652707228067-25672fa0b082", 1800),
 
+  dubaiLandmarks: [
+    { src: "/images/dubai/burj-khalifa-fountain.jpg", alt: "Burj Khalifa and the Dubai Fountain at night" },
+    { src: "/images/dubai/atlantis-palm.jpg", alt: "Atlantis The Palm and Palm Jumeirah at dusk" },
+    { src: "/images/dubai/museum-of-the-future.jpg", alt: "Museum of the Future beside the Dubai skyline" },
+    { src: "/images/dubai/desert-skyline.jpg", alt: "Dubai desert dunes with the city skyline in the distance" },
+  ],
+
   services: {
     "ac-maintenance-repair": unsplash("photo-1741252456359-448849473d01"),
     electrical: unsplash("photo-1621905251918-48416bd8575a"),
     plumbing: unsplash("photo-1607472586893-edb57bdc0e39"),
     painting: unsplash("photo-1652829069862-87874e119527"),
     carpentry: unsplash("photo-1645651964715-d200ce0939cc"),
-    "water-heater": unsplash("photo-1594233078955-e1f73a02ebb2"),
+    "water-heater": "/images/water-heater/hero.jpg",
     waterproofing: unsplash("photo-1634853982486-c06f0e17940f"),
     tiling: unsplash("photo-1570881826833-ad7b98b7dffe"),
     "gypsum-false-ceiling": unsplash("photo-1649083048770-82e8ffd80431"),
@@ -76,10 +83,10 @@ export const images = {
       unsplash("photo-1611021061285-16c871740efa"),
     ],
     "water-heater": [
-      unsplash("photo-1620653713380-7a34b773fef8"),
-      unsplash("photo-1581998136894-c81ee66b1225"),
-      unsplash("photo-1710800918100-e9c6576a976f"),
-      unsplash("photo-1780445392462-b7761551820c"),
+      "/images/water-heater/installation.jpg",
+      "/images/water-heater/repair.jpg",
+      "/images/water-heater/thermostat.jpg",
+      "/images/water-heater/maintenance.jpg",
     ],
     waterproofing: [
       unsplash("photo-1674485169641-bcb2bf6f1df9"),
@@ -135,6 +142,15 @@ export const images = {
       unsplash("photo-1704986304051-868895e3b7f3"), // modern white villa exterior, Dubai
       unsplash("photo-1680416124510-5eae1beca412"), // luxury apartment interior with skyline view
       unsplash("photo-1757924461488-ef9ad0670978"), // elegant apartment living room interior
+    ],
+    "water-heater": [
+      "/images/water-heater/hero.jpg",
+      "/images/water-heater/installation.jpg",
+      "/images/water-heater/repair.jpg",
+      "/images/water-heater/thermostat.jpg",
+      "/images/water-heater/maintenance.jpg",
+      unsplash("photo-1676210132787-7ed33de174d6"), // technician adjusting a water heater's control panel
+      unsplash("photo-1676210134190-3f2c0d5cf58d"), // technician connecting pipework under a water heater
     ],
   } as Record<string, string[]>,
 };

@@ -5,21 +5,31 @@ import type { Service } from "@/types";
 
 const stepIcons = [MessageSquareText, ClipboardCheck, CalendarCheck, HardHat];
 
-export function ServiceProcess({ service }: { service: Service }) {
+interface ServiceProcessProps {
+  service: Service;
+  eyebrow?: string;
+  title?: string;
+}
+
+export function ServiceProcess({
+  service,
+  eyebrow = "Our Process",
+  title = "How It Works",
+}: ServiceProcessProps) {
   return (
     <section className="py-16 sm:py-20">
       <Container className="flex flex-col gap-10">
-        <SectionHeading eyebrow="Our Process" title="How It Works" />
+        <SectionHeading eyebrow={eyebrow} title={title} />
         <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {service.process.map((step, index) => {
             const Icon = stepIcons[index % stepIcons.length];
             return (
-              <li key={step.title} className="flex flex-col gap-3 rounded-2xl border border-dashed border-ink-200 p-6">
-                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-indigo-100 text-indigo-600">
-                  <Icon className="h-6 w-6" aria-hidden="true" />
-                </span>
-                <span className="text-xs font-bold uppercase tracking-wide text-emerald-600">
-                  Step {index + 1}
+              <li
+                key={step.title}
+                className="flex flex-col items-center gap-4 rounded-2xl border border-ink-100 bg-white p-6 text-center shadow-card"
+              >
+                <span className="flex h-24 w-full items-center justify-center rounded-xl bg-red-50 text-primary">
+                  <Icon className="h-9 w-9" strokeWidth={1.5} aria-hidden="true" />
                 </span>
                 <h3 className="text-base font-bold text-ink-900">{step.title}</h3>
                 <p className="text-sm leading-relaxed text-ink-600">{step.description}</p>

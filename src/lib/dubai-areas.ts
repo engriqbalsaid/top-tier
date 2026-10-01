@@ -88,6 +88,12 @@ export function getAreaBySlug(slug: string) {
   return dubaiAreaList.find((area) => area.slug === slug);
 }
 
+// Appends ", Dubai" for areas like "Arabian Ranches", but avoids duplicating
+// it for areas whose name already contains "Dubai" (e.g. "Downtown Dubai").
+export function formatAreaWithCity(area: DubaiArea): string {
+  return area.name.includes("Dubai") ? area.name : `${area.name}, Dubai`;
+}
+
 // Display names with common abbreviations, kept for anywhere the parenthetical form reads better.
 export const dubaiAreas = [
   "Downtown Dubai",
