@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { Caret } from "@/components/ui/Caret";
 import type { FAQItem } from "@/types";
 
 export function Accordion({ items }: { items: FAQItem[] }) {
@@ -27,8 +27,8 @@ export function Accordion({ items }: { items: FAQItem[] }) {
                 className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary sm:px-6"
               >
                 <span className="text-base font-semibold text-ink-900">{item.question}</span>
-                <ChevronDown
-                  className={`h-5 w-5 shrink-0 text-primary transition-transform duration-300 ${
+                <Caret
+                  className={`h-3 w-3 shrink-0 text-primary transition-transform duration-300 ${
                     isOpen ? "rotate-180" : ""
                   }`}
                   aria-hidden="true"

@@ -2,6 +2,7 @@
 
 import { FormEvent, useId, useState } from "react";
 import { Send, CheckCircle2 } from "lucide-react";
+import { Select } from "@/components/ui/Select";
 import { services } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
 
@@ -123,17 +124,13 @@ export function QuoteForm() {
         <label htmlFor={`${formId}-service`} className={labelClasses}>
           Required service <span className="text-primary">*</span>
         </label>
-        <select id={`${formId}-service`} name="service" required defaultValue="" className={inputClasses}>
-          <option value="" disabled>
-            Select a service
-          </option>
-          {services.map((service) => (
-            <option key={service.slug} value={service.title}>
-              {service.title}
-            </option>
-          ))}
-          <option value="Not sure / Multiple services">Not sure / Multiple services</option>
-        </select>
+        <Select
+          id={`${formId}-service`}
+          name="service"
+          placeholder="Select a service"
+          options={[...services.map((service) => service.title), "Not sure / Multiple services"]}
+          className={inputClasses}
+        />
       </div>
 
       <div>

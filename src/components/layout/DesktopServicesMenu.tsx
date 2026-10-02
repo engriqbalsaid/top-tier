@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { ChevronDown, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { Caret } from "@/components/ui/Caret";
 import { tradeServices, propertyServices } from "@/lib/services-data";
 
 export function DesktopServicesMenu() {
@@ -45,8 +46,8 @@ export function DesktopServicesMenu() {
         aria-expanded={open}
       >
         Services
-        <ChevronDown
-          className={`h-4 w-4 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+        <Caret
+          className={`h-2.5 w-2.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
           aria-hidden="true"
         />
       </button>

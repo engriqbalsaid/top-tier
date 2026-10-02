@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import { Caret } from "@/components/ui/Caret";
 import { Button } from "@/components/ui/Button";
 import { tradeServices, propertyServices } from "@/lib/services-data";
 
@@ -81,8 +82,8 @@ export function MobileMenu({ primaryLinks }: MobileMenuProps) {
                   aria-expanded={servicesOpen}
                 >
                   Services
-                  <ChevronDown
-                    className={`h-5 w-5 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`}
+                  <Caret
+                    className={`h-3 w-3 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`}
                     aria-hidden="true"
                   />
                 </button>
