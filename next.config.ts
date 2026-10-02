@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    deviceSizes: [360, 640, 750, 828, 1080, 1280, 1440, 1920],
+    qualities: [60, 75],
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
       {

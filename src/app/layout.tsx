@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Montserrat } from "next/font/google";
+import { Lato } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
@@ -7,21 +7,23 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
 import { siteConfig } from "@/lib/site-config";
 
-const bodyFont = Montserrat({
+const bodyFont = Lato({
   variable: "--font-body",
   subsets: ["latin"],
+  weight: ["400", "700"],
   display: "swap",
 });
 
-const headingFont = Montserrat({
+const headingFont = Lato({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
+  weight: ["700"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
+  applicationName: siteConfig.name,
   title: {
     default: `${siteConfig.name} | Property Maintenance & Technical Services in Dubai`,
     template: `%s | ${siteConfig.name}`,
@@ -93,6 +95,14 @@ const localBusinessSchema = {
   ],
 };
 
+const webSiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: siteConfig.name,
+  alternateName: ["Top Tier", "Top Tier Technical Services Dubai"],
+  url: `${siteConfig.url}/`,
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -118,6 +128,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
         />
         <a
           href="#main-content"

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
@@ -43,7 +43,7 @@ export function ServicesGrid() {
         </div>
 
         <div className="flex justify-center">
-          <Button href="/services" variant="outline" icon={ArrowRight}>
+          <Button href="/services" variant="outline" icon={ChevronRight}>
             View All Services
           </Button>
         </div>

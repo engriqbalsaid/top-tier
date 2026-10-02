@@ -27,7 +27,7 @@ export function ProjectsGallery({ projects, categories }: { projects: Project[];
           </button>
         ))}
       </div>
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {filtered.map((project, index) => (
           <ProjectCard key={project.slug} project={project} priority={index < 3} />
         ))}

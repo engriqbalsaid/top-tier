@@ -11,7 +11,7 @@ const variantClasses: Record<Variant, string> = {
   secondary:
     "bg-secondary text-secondary-foreground hover:bg-ink-800 focus-visible:outline-secondary",
   outline:
-    "border-2 border-ink-900 text-ink-900 hover:bg-ink-900 hover:text-white focus-visible:outline-ink-900",
+    "bg-red-50 text-red-700 hover:bg-red-100 focus-visible:outline-primary",
   outlineLight:
     "border-2 border-white text-white hover:bg-white hover:text-ink-900 focus-visible:outline-white",
   light: "bg-white text-ink-900 hover:bg-ink-100 focus-visible:outline-white shadow-card",
@@ -21,13 +21,13 @@ const variantClasses: Record<Variant, string> = {
 };
 
 const sizeClasses: Record<Size, string> = {
-  sm: "text-sm px-3.5 h-9 gap-1.5",
-  md: "text-sm px-4 h-10 gap-2",
-  lg: "text-base px-5 h-11 gap-2",
+  sm: "text-sm px-4 h-10 gap-1.5",
+  md: "text-sm px-5 h-11 gap-2",
+  lg: "text-base px-6 h-12 gap-2",
 };
 
 const baseClasses =
-  "inline-flex items-center justify-center whitespace-nowrap rounded-lg font-semibold transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-50 disabled:pointer-events-none active:scale-[0.98]";
+  "inline-flex items-center justify-center whitespace-nowrap rounded-md font-semibold transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-50 disabled:pointer-events-none active:scale-[0.98]";
 
 interface CommonProps {
   variant?: Variant;

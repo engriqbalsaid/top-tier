@@ -16,7 +16,7 @@ export function ServiceCTA({ service }: { service: Service }) {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-ink-950/90 via-ink-950/85 to-ink-950/95" />
       <Container className="relative flex flex-col items-center gap-6 text-center">
-        <h2 className="max-w-xl text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+        <h2 className="max-w-xl text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
           {service.ctaHeading}
         </h2>
         <p className="max-w-lg text-base leading-relaxed text-ink-200 sm:text-lg">

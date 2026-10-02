@@ -39,23 +39,20 @@ export function HowItWorks() {
           description="From your first message to the final walkthrough, here's what to expect when you work with Top Tier."
         />
 
-        <div className="relative grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="pointer-events-none absolute left-0 right-0 top-8 hidden h-px bg-ink-200 lg:block" aria-hidden="true" />
+        <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step) => (
-            <div key={step.number} className="relative flex flex-col gap-4">
-              <div className="relative z-10 flex h-16 w-16 items-center justify-center rounded-2xl bg-ink-900 text-white shadow-card">
-                <step.icon className="h-7 w-7" aria-hidden="true" />
-                <span className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-[11px] font-bold text-white">
-                  {step.number}
-                </span>
-              </div>
-              <div>
-                <h3 className="mb-1.5 text-lg font-bold text-ink-900">{step.title}</h3>
-                <p className="text-sm leading-relaxed text-ink-600">{step.description}</p>
-              </div>
-            </div>
+            <li
+              key={step.number}
+              className="flex flex-col items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3 text-center shadow-card"
+            >
+              <span className="flex h-20 w-full items-center justify-center rounded-xl bg-red-50 text-primary">
+                <step.icon className="h-8 w-8" strokeWidth={1.5} aria-hidden="true" />
+              </span>
+              <h3 className="px-2 text-[15px] font-bold text-ink-900">{step.title}</h3>
+              <p className="px-2 pb-2 text-[13px] leading-relaxed text-ink-600">{step.description}</p>
+            </li>
           ))}
-        </div>
+        </ol>
       </Container>
     </section>
   );

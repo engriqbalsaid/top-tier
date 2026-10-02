@@ -28,7 +28,7 @@ export function MaintenanceContracts() {
         </div>
         <div className="order-1 flex flex-col gap-5 lg:order-2">
           <Badge>Maintenance Contracts</Badge>
-          <h2 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">
+          <h2 className="text-2xl font-extrabold tracking-tight text-ink-900 sm:text-3xl">
             Keep Your Property Running Smoothly
           </h2>
           <p className="text-base leading-relaxed text-ink-600 sm:text-lg">

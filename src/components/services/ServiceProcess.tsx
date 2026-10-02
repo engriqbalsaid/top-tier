@@ -26,13 +26,13 @@ export function ServiceProcess({
             return (
               <li
                 key={step.title}
-                className="flex flex-col items-center gap-4 rounded-2xl border border-ink-100 bg-white p-6 text-center shadow-card"
+                className="flex flex-col items-center gap-3 rounded-2xl border border-ink-100 bg-white p-3 text-center shadow-card"
               >
-                <span className="flex h-24 w-full items-center justify-center rounded-xl bg-red-50 text-primary">
-                  <Icon className="h-9 w-9" strokeWidth={1.5} aria-hidden="true" />
+                <span className="flex h-20 w-full items-center justify-center rounded-xl bg-red-50 text-primary">
+                  <Icon className="h-8 w-8" strokeWidth={1.5} aria-hidden="true" />
                 </span>
-                <h3 className="text-base font-bold text-ink-900">{step.title}</h3>
-                <p className="text-sm leading-relaxed text-ink-600">{step.description}</p>
+                <h3 className="px-2 text-[15px] font-bold text-ink-900">{step.title}</h3>
+                <p className="px-2 pb-2 text-[13px] leading-relaxed text-ink-600">{step.description}</p>
               </li>
             );
           })}

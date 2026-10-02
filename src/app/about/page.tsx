@@ -65,7 +65,7 @@ export default function AboutPage() {
             <span className="inline-flex w-fit items-center gap-2 rounded-full bg-red-50 px-4 py-1.5 text-sm font-semibold text-primary ring-1 ring-inset ring-red-200">
               Dubai, United Arab Emirates
             </span>
-            <h2 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900 sm:text-3xl">
               A Technical Partner for Your Property
             </h2>
             <p className="text-base leading-relaxed text-ink-600 sm:text-lg">

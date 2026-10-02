@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProjectCard } from "@/components/ui/ProjectCard";
@@ -22,7 +22,7 @@ export function Projects() {
           ))}
         </div>
         <div className="flex justify-center">
-          <Button href="/projects" variant="outline" icon={ArrowRight}>
+          <Button href="/projects" variant="outline" icon={ChevronRight}>
             View All Projects
           </Button>
         </div>

@@ -107,7 +107,7 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-body), Helvetica, Arial, sans-serif;
 }
 
 h1,
@@ -116,7 +116,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-heading), Helvetica, Arial, sans-serif;
 }
 
 @media (prefers-reduced-motion: reduce) {

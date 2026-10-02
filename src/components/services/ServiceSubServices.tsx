@@ -61,19 +61,19 @@ export function ServiceSubServices({ shortTitle, subServices }: ServiceSubServic
           {subServices.map((sub) => (
             <article
               key={sub.title}
-              className="group flex w-[260px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card transition-shadow duration-300 hover:shadow-card-hover sm:w-[280px]"
+              className="group flex w-[260px] shrink-0 snap-start flex-col rounded-2xl border border-ink-100 bg-white p-3 shadow-card transition-shadow duration-300 hover:shadow-card-hover sm:w-[280px] lg:w-[calc((100%-3.75rem)/4)]"
             >
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-ink-100">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-ink-100">
                 <Image
                   src={sub.image}
                   alt={`${sub.title} — ${shortTitle} service in Dubai`}
                   fill
-                  sizes="280px"
+                  sizes="(min-width: 1024px) 25vw, 280px"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <div className="flex flex-1 flex-col gap-2 p-5">
-                <h3 className="text-base font-bold text-ink-900">{sub.title}</h3>
+              <div className="flex flex-1 flex-col gap-2 px-2 pb-2 pt-4">
+                <h3 className="text-lg font-bold text-ink-900">{sub.title}</h3>
                 <p className="text-sm leading-relaxed text-ink-600">{sub.description}</p>
                 <Link
                   href="#quote"

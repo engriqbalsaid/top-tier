@@ -6,12 +6,12 @@ import { services } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
 
 const inputClasses =
-  "w-full rounded-lg border border-ink-300 bg-white px-3.5 h-10 text-sm text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+  "w-full rounded-md border border-ink-200 bg-white px-4 h-12 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
 
 const textareaClasses =
-  "w-full rounded-lg border border-ink-300 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+  "w-full rounded-md border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
 
-const labelClasses = "mb-1.5 block text-sm font-semibold text-ink-800";
+const labelClasses = "mb-1.5 block text-base font-bold text-ink-800";
 
 declare global {
   interface Window {
@@ -152,7 +152,7 @@ export function QuoteForm() {
 
       <button
         type="submit"
-        className="mt-2 inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-primary px-6 text-base font-semibold text-white transition-colors hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-[0.98]"
+        className="mt-2 inline-flex h-12 items-center justify-center gap-2 rounded-md bg-primary px-6 text-base font-semibold text-white transition-colors hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-[0.98]"
       >
         Request a Free Quote
         <Send className="h-4 w-4" aria-hidden="true" />

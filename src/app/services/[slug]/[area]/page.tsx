@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, ArrowRight } from "lucide-react";
+import { MapPin, ChevronRight } from "lucide-react";
 import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { dubaiAreaList, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { getAreaIntroParagraphs } from "@/lib/area-content";
@@ -158,7 +158,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
               </Link>
             ))}
           </div>
-          <Button href={`/services/${service.slug}`} variant="outline" icon={ArrowRight} className="w-fit">
+          <Button href={`/services/${service.slug}`} variant="outline" icon={ChevronRight} className="w-fit">
             View Full {service.shortTitle} Details
           </Button>
         </Container>

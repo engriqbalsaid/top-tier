@@ -18,7 +18,7 @@ export function SectionHeading({
   compact = false,
 }: SectionHeadingProps) {
   const alignClasses = align === "center" ? "text-center items-center mx-auto" : "text-left items-start";
-  const titleSize = compact ? "text-2xl sm:text-3xl leading-snug" : "text-3xl sm:text-4xl leading-tight";
+  const titleSize = compact ? "text-2xl sm:text-3xl leading-snug" : "text-2xl sm:text-3xl leading-tight";
 
   return (
     <div className={`flex flex-col gap-4 ${compact ? "max-w-3xl" : "max-w-2xl"} ${alignClasses} ${className}`}>
