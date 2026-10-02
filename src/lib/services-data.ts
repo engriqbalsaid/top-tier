@@ -81,6 +81,7 @@ export const services: Service[] = [
     ],
     included: [
       "Full AC servicing and deep cleaning of coils and filters",
+      "AC cleaning for indoor and outdoor units, including drain trays and blower",
       "Gas pressure checks and refrigerant gas charging",
       "Fault diagnosis and troubleshooting",
       "Compressor, capacitor and PCB repairs",
@@ -131,15 +132,26 @@ export const services: Service[] = [
         answer:
           "Yes, we can schedule AC servicing at a time that minimises disruption, including outside peak hours where needed.",
       },
+      {
+        question: "Do you offer AC cleaning in Dubai?",
+        answer:
+          "Yes, AC cleaning is part of our service for split, ducted and central systems — we clean the filters, coils, drain tray and blower, and clear the condensate drain, which restores airflow and reduces dust and odours.",
+      },
+      {
+        question: "How often does an AC need cleaning in Dubai?",
+        answer:
+          "For units running most of the year, a thorough AC cleaning every three to four months is a sensible schedule, since dust and sand clog filters and coils faster here than in most climates.",
+      },
     ],
     relatedSlugs: ["electrical", "water-heater", "villa-maintenance"],
     metaDescription:
-      "Professional AC maintenance, repair, gas charging and installation in Dubai. Fast response for villas, apartments and offices.",
+      "Professional AC maintenance, AC cleaning, repair, gas charging and installation in Dubai. Fast response for villas, apartments and offices.",
     seoSection: {
       title: "AC Maintenance in Dubai's Climate",
       paragraphs: [
         "Dubai's long, hot summers put constant strain on air conditioning systems, and units that go unserviced tend to lose cooling power, run up electricity bills and break down at the worst possible time. Dust and sand carried in the air also clog filters and coils faster than in most climates, which is why we recommend a proper AC service every three to four months for villas and apartments that run their units almost year-round.",
         "AC problems rarely show up on their own — a tripping breaker or a unit that won't start is often linked to the property's electrical supply, which is why we also offer [[Electrical Works|/services/electrical]] from the same team. If you manage a villa or building with several units to keep on top of, a [[maintenance contract|/maintenance-contracts]] gives you scheduled visits and priority response instead of waiting until something fails.",
+        "Regular AC cleaning is the simplest way to keep a system efficient: a proper clean of the filters, coils, drain tray and blower restores airflow, reduces the dust and odours that build up in Dubai's climate, and helps catch small faults before they turn into repairs. We offer AC cleaning on its own or as part of a full service for split, ducted and central units.",
       ],
     },
   },
@@ -1021,6 +1033,16 @@ export const services: Service[] = [
           "Our focus is technical maintenance — AC, electrical, plumbing and general repairs — rather than gardening or pool servicing.",
       },
       {
+        question: "Do you offer home maintenance for villas?",
+        answer:
+          "Yes, home maintenance for villas is our core villa service — AC, electrical, plumbing, painting, carpentry and general repairs handled by one team, as one-off visits or on a regular schedule.",
+      },
+      {
+        question: "Do you maintain luxury villas?",
+        answer:
+          "Yes, we look after villas of every size, including larger, high-specification homes where finish quality matters — with careful workmanship, protected floors and furniture, and a single point of contact.",
+      },
+      {
         question: "Are you a villa maintenance company in Dubai?",
         answer:
           "Yes, Top Tier Technical Services is a Dubai-based villa maintenance company covering AC, electrical, plumbing, painting and general repairs across the city.",
@@ -1028,13 +1050,14 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
     metaDescription:
-      "Villa maintenance company in Dubai — AC, electrical, plumbing, painting and general repairs from one team.",
+      "Villa maintenance company in Dubai — home maintenance for villas covering AC, electrical, plumbing, painting and general repairs from one team.",
     seoSection: {
       title: "Keeping a Dubai Villa Running Smoothly",
       paragraphs: [
         "A villa has more to maintain than an apartment — multiple AC units, a larger electrical load, exterior walls exposed to the weather and more plumbing runs across a bigger floor plan. Left unchecked, small issues in one area tend to compound; a slow AC leak can stain a ceiling, and exterior paint left too long can let moisture into the render underneath.",
         "Because villa maintenance covers several trades at once, our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team is often the starting point for a wider inspection that picks up electrical, plumbing and painting needs in the same visit. A [[maintenance contract|/maintenance-contracts]] is worth considering for villa owners who want scheduled visits rather than reacting to issues as they appear.",
         "Villas typically run more than one [[water heater|/services/water-heater]] across different wings of the property, so checking these units is usually folded into the same villa maintenance visit as AC and electrical work rather than booked as a separate call-out.",
+        "For larger and luxury villas, home maintenance matters even more: bigger floor plans mean more AC units, more plumbing runs and more finishes to protect. We schedule visits around your household, protect floors and furniture throughout, and keep a record of what's been done, so a high-specification villa stays in the condition it was handed over in.",
       ],
     },
   },
@@ -1139,7 +1162,7 @@ export const services: Service[] = [
     description:
       "Technical maintenance for offices, retail units and commercial properties, scheduled to minimise disruption to your business.",
     overview:
-      "Maintenance issues in an office or retail space don't just need fixing — they need fixing without disrupting the business. We provide AC, electrical, plumbing and general maintenance for commercial properties, scheduling work outside business hours where needed and coordinating across multiple units or floors. The goal is a property that keeps running while the work gets done.",
+      "Maintenance issues in an office or retail space don't just need fixing — they need fixing without disrupting the business. We provide commercial property maintenance in Dubai, UAE — AC, electrical, plumbing and general maintenance for offices, shops and commercial properties, scheduling work outside business hours where needed and coordinating across multiple units or floors. The goal is a property that keeps running while the work gets done.",
     icon: Briefcase,
     image: images.services["commercial-maintenance"],
     heroImage: images.services["commercial-maintenance"],
@@ -1207,15 +1230,26 @@ export const services: Service[] = [
         answer:
           "Yes, commercial unit maintenance is available for a single office or retail unit as well as multi-floor buildings — no minimum portfolio size required.",
       },
+      {
+        question: "What does your commercial property maintenance service cover?",
+        answer:
+          "Our commercial property maintenance in Dubai, UAE covers AC, electrical and plumbing upkeep, painting and general repairs for offices, retail units and business premises, either as one-off call-outs or on a scheduled plan.",
+      },
+      {
+        question: "Which commercial properties do you maintain in Dubai?",
+        answer:
+          "We maintain offices, retail units, showrooms and other business premises across Dubai, including towers and mixed-use buildings in areas such as Business Bay, Downtown Dubai and Dubai Marina.",
+      },
     ],
     relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
     metaDescription:
-      "Commercial unit maintenance services in Dubai for offices, retail units and business properties.",
+      "Commercial property maintenance and commercial unit maintenance services in Dubai, UAE for offices, retail units and business properties.",
     seoSection: {
       title: "Technical Maintenance for Dubai Offices and Retail Units",
       paragraphs: [
         "Commercial properties have less tolerance for downtime than a home — a broken AC unit or electrical fault during business hours affects staff and customers, not just comfort. Offices and retail units also tend to have more complex electrical loads and higher footfall wear on fittings, finishes and flooring than residential properties.",
         "We work around business hours where possible to minimise disruption, and our [[Electrical Works|/services/electrical]] team is often the first call for commercial clients dealing with tripping breakers or lighting faults. For businesses that can't afford unplanned downtime, a [[maintenance contract|/maintenance-contracts]] gives priority response times and scheduled checks across AC, electrical and plumbing systems.",
+        "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs: scheduled AC servicing and electrical checks catch faults before opening hours are affected, and a single team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
       ],
     },
   },

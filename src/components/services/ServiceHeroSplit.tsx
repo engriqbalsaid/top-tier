@@ -52,6 +52,7 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
               alt=""
               fill
               priority
+              fetchPriority="high"
               aria-hidden="true"
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"

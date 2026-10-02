@@ -13,6 +13,7 @@ export function ServiceHero({ service }: { service: Service }) {
         alt=""
         fill
         priority
+        fetchPriority="high"
         aria-hidden="true"
         sizes="100vw"
         className="object-cover opacity-80"

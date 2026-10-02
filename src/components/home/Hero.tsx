@@ -14,6 +14,7 @@ export function Hero() {
           alt="Residential tower in Dubai fitted with individual AC condenser units"
           fill
           priority
+          fetchPriority="high"
           sizes="100vw"
           className="object-cover opacity-85"
         />

@@ -7,7 +7,9 @@ function unsplash(id: string, w = 1600, q = 80) {
 }
 
 export const images = {
-  heroHome: unsplash("photo-1512453979798-5ea266f8880c", 1800),
+  // Self-hosted (not proxied through Unsplash) since it's the largest-impact
+  // LCP image on the site's most-visited page.
+  heroHome: "/images/hero/home.jpg",
   aboutVilla: unsplash("photo-1735320859351-61dd67be547e", 1600),
   aboutTools: unsplash("photo-1585569695919-db237e7cc455", 1400),
   maintenanceContracts: unsplash("photo-1637747019989-fec01a8d70fa", 1600),
@@ -18,17 +20,17 @@ export const images = {
   // available share a fitting villa/apartment-style photo with similar areas.
   areas: {
     "downtown-dubai": "/images/dubai/burj-khalifa-fountain.jpg",
-    "dubai-marina": unsplash("photo-1624317938116-5050f2b0965c"),
-    "jumeirah-beach-residence": unsplash("photo-1748373502104-cb28af375638"),
-    "business-bay": unsplash("photo-1721807790086-f1a639b15986"),
-    "jumeirah-village-circle": unsplash("photo-1681752939271-d2fddc8e7aaf"),
-    "arabian-ranches": unsplash("photo-1704986304051-868895e3b7f3"),
-    "dubai-hills-estate": unsplash("photo-1641050075956-82a3f0df6100"),
-    "al-barsha": unsplash("photo-1641050075956-82a3f0df6100"),
-    mirdif: unsplash("photo-1704986304051-868895e3b7f3"),
-    "jumeirah-lake-towers": unsplash("photo-1721291155754-061a1f24a913"),
-    "the-springs-and-the-meadows": unsplash("photo-1704986304051-868895e3b7f3"),
-    "dubai-silicon-oasis": unsplash("photo-1681752939271-d2fddc8e7aaf"),
+    "dubai-marina": "/images/dubai/marina.jpg",
+    "jumeirah-beach-residence": "/images/dubai/jbr.jpg",
+    "business-bay": "/images/dubai/business-bay.jpg",
+    "jumeirah-village-circle": "/images/dubai/apartment-generic.jpg",
+    "arabian-ranches": "/images/dubai/villa-generic.jpg",
+    "dubai-hills-estate": "/images/dubai/villa-golf.jpg",
+    "al-barsha": "/images/dubai/villa-golf.jpg",
+    mirdif: "/images/dubai/villa-generic.jpg",
+    "jumeirah-lake-towers": "/images/dubai/lake-towers.jpg",
+    "the-springs-and-the-meadows": "/images/dubai/villa-generic.jpg",
+    "dubai-silicon-oasis": "/images/dubai/apartment-generic.jpg",
   } as Record<string, string>,
 
   dubaiLandmarks: [
@@ -38,20 +40,22 @@ export const images = {
     { src: "/images/dubai/desert-skyline.jpg", alt: "Dubai desert dunes with the city skyline in the distance" },
   ],
 
+  // Self-hosted — these are the LCP (priority) image on every service page,
+  // so avoiding the Unsplash proxy round-trip matters a lot here.
   services: {
-    "ac-maintenance-repair": unsplash("photo-1741252456359-448849473d01"),
-    electrical: unsplash("photo-1621905251918-48416bd8575a"),
-    plumbing: unsplash("photo-1607472586893-edb57bdc0e39"),
-    painting: unsplash("photo-1652829069862-87874e119527"),
-    carpentry: unsplash("photo-1645651964715-d200ce0939cc"),
+    "ac-maintenance-repair": "/images/services/ac-maintenance-repair.jpg",
+    electrical: "/images/services/electrical.jpg",
+    plumbing: "/images/services/plumbing.jpg",
+    painting: "/images/services/painting.jpg",
+    carpentry: "/images/services/carpentry.jpg",
     "water-heater": "/images/water-heater/hero.jpg",
-    waterproofing: unsplash("photo-1634853982486-c06f0e17940f"),
-    tiling: unsplash("photo-1570881826833-ad7b98b7dffe"),
-    "gypsum-false-ceiling": unsplash("photo-1649083048770-82e8ffd80431"),
-    "renovation-fit-out": unsplash("photo-1674649207083-281c2517ab49"),
-    "villa-maintenance": unsplash("photo-1743819455744-05417bf55cea"),
-    "apartment-maintenance": unsplash("photo-1637747022660-12ce5ce4e420"),
-    "commercial-maintenance": unsplash("photo-1612873649383-edf91f1cf7fe"),
+    waterproofing: "/images/services/waterproofing.jpg",
+    tiling: "/images/services/tiling.jpg",
+    "gypsum-false-ceiling": "/images/services/gypsum-false-ceiling.jpg",
+    "renovation-fit-out": "/images/services/renovation-fit-out.jpg",
+    "villa-maintenance": "/images/services/villa-maintenance.jpg",
+    "apartment-maintenance": "/images/services/apartment-maintenance.jpg",
+    "commercial-maintenance": "/images/services/commercial-maintenance.jpg",
   } as Record<string, string>,
 
   projects: {

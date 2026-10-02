@@ -16,7 +16,7 @@ export function Testimonials() {
               className="flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-card"
             >
               <Quote className="h-6 w-6 text-red-200" aria-hidden="true" />
-              <div className="flex gap-0.5" aria-label={`${testimonial.rating} out of 5 stars`}>
+              <div className="flex gap-0.5" role="img" aria-label={`${testimonial.rating} out of 5 stars`}>
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star
                     key={i}
