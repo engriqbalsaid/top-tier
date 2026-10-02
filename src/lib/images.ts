@@ -13,6 +13,24 @@ export const images = {
   maintenanceContracts: unsplash("photo-1637747019989-fec01a8d70fa", 1600),
   emergencyCta: unsplash("photo-1652707228067-25672fa0b082", 1800),
 
+  // One representative photo per Dubai area, used as the hero background on
+  // every service+area page for that area. Areas without a specific photo
+  // available share a fitting villa/apartment-style photo with similar areas.
+  areas: {
+    "downtown-dubai": "/images/dubai/burj-khalifa-fountain.jpg",
+    "dubai-marina": unsplash("photo-1624317938116-5050f2b0965c"),
+    "jumeirah-beach-residence": unsplash("photo-1748373502104-cb28af375638"),
+    "business-bay": unsplash("photo-1721807790086-f1a639b15986"),
+    "jumeirah-village-circle": unsplash("photo-1681752939271-d2fddc8e7aaf"),
+    "arabian-ranches": unsplash("photo-1704986304051-868895e3b7f3"),
+    "dubai-hills-estate": unsplash("photo-1641050075956-82a3f0df6100"),
+    "al-barsha": unsplash("photo-1641050075956-82a3f0df6100"),
+    mirdif: unsplash("photo-1704986304051-868895e3b7f3"),
+    "jumeirah-lake-towers": unsplash("photo-1721291155754-061a1f24a913"),
+    "the-springs-and-the-meadows": unsplash("photo-1704986304051-868895e3b7f3"),
+    "dubai-silicon-oasis": unsplash("photo-1681752939271-d2fddc8e7aaf"),
+  } as Record<string, string>,
+
   dubaiLandmarks: [
     { src: "/images/dubai/burj-khalifa-fountain.jpg", alt: "Burj Khalifa and the Dubai Fountain at night" },
     { src: "/images/dubai/atlantis-palm.jpg", alt: "Atlantis The Palm and Palm Jumeirah at dusk" },

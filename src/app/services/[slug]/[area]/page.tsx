@@ -7,6 +7,7 @@ import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages
 import { dubaiAreaList, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { getAreaIntroParagraphs } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
+import { images } from "@/lib/images";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
@@ -37,6 +38,7 @@ export async function generateMetadata(
   const title = `${service.title} in ${formatAreaWithCity(area)}`;
   const description = `${service.shortTitle} in ${area.name} — ${service.metaDescription}`;
   const url = `${siteConfig.url}/services/${service.slug}/${area.slug}`;
+  const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
 
   return {
     title,
@@ -46,7 +48,7 @@ export async function generateMetadata(
       title: `${title} | ${siteConfig.name}`,
       description,
       url,
-      images: [{ url: service.heroImage }],
+      images: [{ url: areaHeroImage }],
     },
   };
 }
@@ -60,6 +62,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
   const otherAreas = dubaiAreaList.filter((a) => a.slug !== area.slug);
   const introParagraphs = getAreaIntroParagraphs(service, area);
   const relatedServices = getRelatedServices(service);
+  const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
 
   const schema = {
     "@context": "https://schema.org",
@@ -83,7 +86,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
 
       <section className="relative overflow-hidden bg-ink-950">
         <Image
-          src={service.heroImage}
+          src={areaHeroImage}
           alt=""
           fill
           priority

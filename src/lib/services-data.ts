@@ -484,6 +484,11 @@ export const services: Service[] = [
         answer:
           "Yes, we measure on site and build shelving, partitions and similar pieces to fit your exact space.",
       },
+      {
+        question: "Do you carry out joinery repairs?",
+        answer:
+          "Yes, joinery repair is a core part of our carpentry service — doors, cabinets, shelving and other fitted woodwork.",
+      },
     ],
     relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling"],
     metaDescription:
@@ -578,6 +583,11 @@ export const services: Service[] = [
         question: "Can you handle both water heater repair and installation in one visit?",
         answer:
           "Yes, our water heater repair and installation service covers diagnosis, repair, and full installation or replacement for both electric and gas systems across Dubai.",
+      },
+      {
+        question: "Will a qualified water heater technician handle the job?",
+        answer:
+          "Yes, every visit is carried out by an experienced water heater technician who can diagnose, repair, install or replace both electric and gas units.",
       },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
@@ -920,6 +930,11 @@ export const services: Service[] = [
         answer:
           "For smaller or phased renovations, often yes; for larger projects we'll advise what's practical.",
       },
+      {
+        question: "Do you handle apartment renovations, not just villas?",
+        answer:
+          "Yes, apartment renovation is just as common for us as villa or office work — we coordinate the same trades at apartment scale, including liaising with building management where needed.",
+      },
     ],
     relatedSlugs: ["painting", "tiling", "gypsum-false-ceiling"],
     metaDescription:
@@ -1096,10 +1111,15 @@ export const services: Service[] = [
         answer:
           "Pricing is confirmed as part of your quotation before any work begins.",
       },
+      {
+        question: "Do you offer general home maintenance for apartments?",
+        answer:
+          "Yes, general home maintenance — AC, plumbing, electrical, painting and small repairs — is handled as part of our apartment maintenance service.",
+      },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical"],
     metaDescription:
-      "Apartment maintenance and repair services in Dubai for tenants, owners and property managers.",
+      "Apartment and home maintenance services in Dubai for tenants, owners and property managers.",
     seoSection: {
       title: "Apartment Maintenance for Tenants, Owners and Landlords",
       paragraphs: [
@@ -1182,10 +1202,15 @@ export const services: Service[] = [
         answer:
           "Yes, properties under a maintenance contract typically receive faster response times.",
       },
+      {
+        question: "Do you provide commercial unit maintenance for a single shop or office?",
+        answer:
+          "Yes, commercial unit maintenance is available for a single office or retail unit as well as multi-floor buildings — no minimum portfolio size required.",
+      },
     ],
     relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
     metaDescription:
-      "Commercial maintenance services in Dubai for offices, retail units and business properties.",
+      "Commercial unit maintenance services in Dubai for offices, retail units and business properties.",
     seoSection: {
       title: "Technical Maintenance for Dubai Offices and Retail Units",
       paragraphs: [
