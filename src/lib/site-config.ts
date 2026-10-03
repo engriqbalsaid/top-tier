@@ -38,8 +38,8 @@ export const siteConfig = {
   ],
 
   social: {
-    instagram: "",
-    facebook: "",
+    instagram: "https://www.instagram.com/toptiertechservices",
+    facebook: "https://www.facebook.com/toptiertechservices",
   },
 
   googleTagManagerId: "GTM-PXWKC2WB",
