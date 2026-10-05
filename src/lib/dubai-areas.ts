@@ -7,6 +7,8 @@ export interface DubaiArea {
   character: string;
   // Singular noun for the dominant property type, used in sentence templates.
   propertyType: string;
+  // Common abbreviation people search for (e.g. JLT), shown in area copy.
+  alias?: string;
 }
 
 export const dubaiAreaList: DubaiArea[] = [
@@ -24,6 +26,7 @@ export const dubaiAreaList: DubaiArea[] = [
   },
   {
     name: "Jumeirah Beach Residence",
+    alias: "JBR",
     slug: "jumeirah-beach-residence",
     character: "beachfront apartment blocks along The Walk",
     propertyType: "apartment",
@@ -36,6 +39,7 @@ export const dubaiAreaList: DubaiArea[] = [
   },
   {
     name: "Jumeirah Village Circle",
+    alias: "JVC",
     slug: "jumeirah-village-circle",
     character: "mid-rise apartment buildings and townhouse clusters",
     propertyType: "apartment or townhouse",
@@ -66,6 +70,7 @@ export const dubaiAreaList: DubaiArea[] = [
   },
   {
     name: "Jumeirah Lake Towers",
+    alias: "JLT",
     slug: "jumeirah-lake-towers",
     character: "high-rise apartment and office towers set around the lakes",
     propertyType: "apartment or office",

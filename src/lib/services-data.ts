@@ -1033,6 +1033,16 @@ export const services: Service[] = [
           "Our focus is technical maintenance — AC, electrical, plumbing and general repairs — rather than gardening or pool servicing.",
       },
       {
+        question: "Should I book villa maintenance as a one-off or on a schedule?",
+        answer:
+          "One-off visits suit a specific fault, while scheduled villa maintenance suits owners and landlords who want AC, plumbing, electrical and painting checked regularly so small issues are caught early. Both are available from the same team.",
+      },
+      {
+        question: "Do you offer a handyman for villa repairs?",
+        answer:
+          "Yes, small villa repairs such as fittings, doors, leaks and light fixtures are handled as part of our villa maintenance service, without needing a separate contractor for each job.",
+      },
+      {
         question: "Do you offer home maintenance for villas?",
         answer:
           "Yes, home maintenance for villas is our core villa service — AC, electrical, plumbing, painting, carpentry and general repairs handled by one team, as one-off visits or on a regular schedule.",
@@ -1057,6 +1067,7 @@ export const services: Service[] = [
         "A villa has more to maintain than an apartment — multiple AC units, a larger electrical load, exterior walls exposed to the weather and more plumbing runs across a bigger floor plan. Left unchecked, small issues in one area tend to compound; a slow AC leak can stain a ceiling, and exterior paint left too long can let moisture into the render underneath.",
         "Because villa maintenance covers several trades at once, our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team is often the starting point for a wider inspection that picks up electrical, plumbing and painting needs in the same visit. A [[maintenance contract|/maintenance-contracts]] is worth considering for villa owners who want scheduled visits rather than reacting to issues as they appear.",
         "Villas typically run more than one [[water heater|/services/water-heater]] across different wings of the property, so checking these units is usually folded into the same villa maintenance visit as AC and electrical work rather than booked as a separate call-out.",
+        "Villa maintenance in Dubai usually falls into two patterns: one-off visits to fix a specific fault, and a regular schedule that covers AC, plumbing, electrical and painting so problems are caught before they become repairs. Landlords and owners with several villas tend to prefer a schedule, while single-home owners often start with a one-off visit and add scheduled checks later.",
         "For larger and luxury villas, home maintenance matters even more: bigger floor plans mean more AC units, more plumbing runs and more finishes to protect. We schedule visits around your household, protect floors and furniture throughout, and keep a record of what's been done, so a high-specification villa stays in the condition it was handed over in.",
       ],
     },
@@ -1133,6 +1144,16 @@ export const services: Service[] = [
         question: "Do you charge a call-out fee?",
         answer:
           "Pricing is confirmed as part of your quotation before any work begins.",
+      },
+      {
+        question: "Do you offer a handyman for apartment repairs?",
+        answer:
+          "Yes, small apartment repairs — fixtures, doors, leaks, sockets and similar jobs — are handled as part of our apartment maintenance service, so you don't need a separate handyman for each task.",
+      },
+      {
+        question: "Do you maintain luxury apartments?",
+        answer:
+          "Yes, we look after apartments of every specification, including premium units where finish quality matters, with protected floors and furniture, careful workmanship and coordination with building management.",
       },
       {
         question: "Do you offer general home maintenance for apartments?",
