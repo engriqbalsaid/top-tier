@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/lib/services-data";
-import { dubaiAreaList } from "@/lib/dubai-areas";
+import { getAreasForService } from "@/lib/dubai-areas";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const serviceAreaEntries: MetadataRoute.Sitemap = services.flatMap((service) =>
-    dubaiAreaList.map((area) => ({
+    getAreasForService(service.slug).map((area) => ({
       url: `${siteConfig.url}/services/${service.slug}/${area.slug}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,

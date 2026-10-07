@@ -4,7 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { MapPin, ChevronRight } from "lucide-react";
 import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
-import { dubaiAreaList, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
+import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
+import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getAreaIntroParagraphs } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
@@ -23,7 +24,7 @@ import { QuoteSection } from "@/components/home/QuoteSection";
 
 export function generateStaticParams() {
   return services.flatMap((service) =>
-    dubaiAreaList.map((area) => ({ slug: service.slug, area: area.slug }))
+    getAreasForService(service.slug).map((area) => ({ slug: service.slug, area: area.slug }))
   );
 }
 
@@ -33,7 +34,7 @@ export async function generateMetadata(
   const { slug, area: areaSlug } = await props.params;
   const service = getServiceBySlug(slug);
   const area = getAreaBySlug(areaSlug);
-  if (!service || !area) return {};
+  if (!service || !area || !isServiceOfferedInArea(service.slug, area.slug)) return {};
 
   const title = `${service.seoTitle ?? service.title} in ${formatAreaWithCity(area)}`;
   const description = `${service.shortTitle} in ${area.name} — ${service.metaDescription}`;
@@ -57,11 +58,13 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
   const { slug, area: areaSlug } = await props.params;
   const service = getServiceBySlug(slug);
   const area = getAreaBySlug(areaSlug);
-  if (!service || !area) notFound();
+  if (!service || !area || !isServiceOfferedInArea(service.slug, area.slug)) notFound();
 
-  const otherAreas = dubaiAreaList.filter((a) => a.slug !== area.slug);
+  const otherAreas = getAreasForService(service.slug).filter((a) => a.slug !== area.slug);
   const introParagraphs = getAreaIntroParagraphs(service, area);
-  const relatedServices = getRelatedServices(service);
+  const relatedServices = getRelatedServices(service).filter((related) =>
+    isServiceOfferedInArea(related.slug, area.slug)
+  );
   const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
 
   const schema = {
