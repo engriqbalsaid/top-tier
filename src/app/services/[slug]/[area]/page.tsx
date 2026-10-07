@@ -35,7 +35,7 @@ export async function generateMetadata(
   const area = getAreaBySlug(areaSlug);
   if (!service || !area) return {};
 
-  const title = `${service.title} in ${formatAreaWithCity(area)}`;
+  const title = `${service.seoTitle ?? service.title} in ${formatAreaWithCity(area)}`;
   const description = `${service.shortTitle} in ${area.name} — ${service.metaDescription}`;
   const url = `${siteConfig.url}/services/${service.slug}/${area.slug}`;
   const areaHeroImage = images.areas[area.slug] ?? service.heroImage;

@@ -82,6 +82,12 @@ export const dubaiAreaList: DubaiArea[] = [
     propertyType: "villa",
   },
   {
+    name: "Emirates Hills",
+    slug: "emirates-hills",
+    character: "large luxury mansions and private villas around the Montgomerie golf course",
+    propertyType: "villa",
+  },
+  {
     name: "Dubai Silicon Oasis",
     slug: "dubai-silicon-oasis",
     character: "a mixed-use tech park community of apartments and villas",
@@ -112,6 +118,7 @@ export const dubaiAreas = [
   "Mirdif",
   "Jumeirah Lake Towers (JLT)",
   "The Springs & The Meadows",
+  "Emirates Hills",
   "Dubai Silicon Oasis",
 ];
 

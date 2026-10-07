@@ -16,6 +16,9 @@ export interface Service {
   category: "trade" | "property";
   title: string;
   shortTitle: string;
+  // Search-tuned name for page <title>s when it differs from how people
+  // search (e.g. "Painting Services" rather than "Painting Works").
+  seoTitle?: string;
   tagline: string;
   ctaHeading: string;
   description: string;

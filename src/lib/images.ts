@@ -30,6 +30,7 @@ export const images = {
     mirdif: "/images/dubai/villa-generic.jpg",
     "jumeirah-lake-towers": "/images/dubai/lake-towers.jpg",
     "the-springs-and-the-meadows": "/images/dubai/villa-generic.jpg",
+    "emirates-hills": "/images/dubai/villa-golf.jpg",
     "dubai-silicon-oasis": "/images/dubai/apartment-generic.jpg",
   } as Record<string, string>,
 
