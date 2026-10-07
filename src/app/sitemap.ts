@@ -11,8 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/projects",
     "/maintenance-contracts",
     "/contact",
-    "/privacy-policy",
-    "/terms",
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
