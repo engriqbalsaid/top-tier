@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import path from "path";
+import { excludedServiceAreas } from "./src/lib/service-area-rules";
 
 const nextConfig: NextConfig = {
   turbopack: {
@@ -16,6 +17,14 @@ const nextConfig: NextConfig = {
         destination: "https://www.toptiertechservices.com/:path*",
         permanent: true,
       },
+      // Service + area pages that were removed — send them to the service page.
+      ...Object.entries(excludedServiceAreas).flatMap(([service, areas]) =>
+        areas.map((area) => ({
+          source: `/services/${service}/${area}`,
+          destination: `/services/${service}`,
+          permanent: true,
+        }))
+      ),
     ];
   },
   images: {

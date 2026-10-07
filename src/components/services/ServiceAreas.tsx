@@ -2,7 +2,7 @@ import Link from "next/link";
 import { MapPin } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { dubaiAreaList } from "@/lib/dubai-areas";
+import { getAreasForService } from "@/lib/dubai-areas";
 
 export function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: string }) {
   return (
@@ -14,7 +14,7 @@ export function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: s
           description="Our technicians cover villas, apartments and commercial properties across Dubai, including:"
         />
         <div className="mx-auto flex max-w-3xl flex-wrap justify-center gap-3">
-          {dubaiAreaList.map((area) => (
+          {getAreasForService(slug).map((area) => (
             <Link
               key={area.slug}
               href={`/services/${slug}/${area.slug}`}

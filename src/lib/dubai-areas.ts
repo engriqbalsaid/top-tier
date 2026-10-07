@@ -1,3 +1,5 @@
+import { isServiceOfferedInArea } from "./service-area-rules";
+
 // Dubai neighbourhoods only — do not add areas outside Dubai (e.g. Abu Dhabi, Sharjah).
 export interface DubaiArea {
   name: string;
@@ -97,6 +99,11 @@ export const dubaiAreaList: DubaiArea[] = [
 
 export function getAreaBySlug(slug: string) {
   return dubaiAreaList.find((area) => area.slug === slug);
+}
+
+// Areas that get a /services/[slug]/[area] page for the given service.
+export function getAreasForService(serviceSlug: string) {
+  return dubaiAreaList.filter((area) => isServiceOfferedInArea(serviceSlug, area.slug));
 }
 
 // Appends ", Dubai" for areas like "Arabian Ranches", but avoids duplicating
