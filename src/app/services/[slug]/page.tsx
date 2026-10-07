@@ -30,9 +30,7 @@ export async function generateMetadata(
   if (!service) return {};
 
   const url = `${siteConfig.url}/services/${service.slug}`;
-  // Painting's title is tuned to match how people actually search for it.
-  const pageTitle =
-    service.slug === "painting" ? "Painting Services in Dubai" : `${service.title} in Dubai`;
+  const pageTitle = `${service.seoTitle ?? service.title} in Dubai`;
 
   return {
     title: pageTitle,
