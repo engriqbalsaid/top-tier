@@ -3,6 +3,7 @@ import { CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
+import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 
 export function ServiceHeroSplit({ service }: { service: Service }) {
@@ -49,11 +50,10 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
           <div className="relative min-h-[280px] lg:min-h-full">
             <Image
               src={service.heroImage}
-              alt=""
+              alt={imageAlts[service.heroImage] ?? `${shortLabel} services in Dubai`}
               fill
               priority
               fetchPriority="high"
-              aria-hidden="true"
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"
             />

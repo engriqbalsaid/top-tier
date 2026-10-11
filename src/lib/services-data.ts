@@ -341,7 +341,7 @@ export const services: Service[] = [
       "A fresh coat of paint is one of the most effective ways to refresh a property, but Dubai's heat and humidity make proper preparation essential for a finish that lasts. Our painters prepare surfaces properly — filling, sanding and priming where needed — before applying interior or exterior paint to villas, apartments and offices. We protect furniture and flooring throughout the job and leave the space clean once finished.",
     icon: PaintRoller,
     image: images.services.painting,
-    heroImage: images.services.painting,
+    heroImage: images.paintingHero,
     problems: [
       "Faded, cracked or peeling paintwork",
       "Marks and scuffs on walls after tenant move-out",
@@ -358,6 +358,9 @@ export const services: Service[] = [
       "Decorative and feature-wall finishes",
       "Colour consultation on request",
       "Same-day quotes and move-out painting for tenants and landlords",
+      "Villa boundary wall, door and frame painting",
+      "Crack filling and plaster repair before repainting",
+      "Furniture and floor protection throughout the job",
     ],
     benefits: [
       { title: "Smooth Finish", description: "Careful surface preparation gives a smoother, longer-lasting result.", icon: Paintbrush },
@@ -375,6 +378,10 @@ export const services: Service[] = [
       { title: "Exterior & Villa Painting", description: "Weather-resistant exterior coatings suited to Dubai's climate.", image: images.subServices["painting"][1] },
       { title: "Ceiling & Touch-Up Painting", description: "Spot repairs and full ceiling repaints, including water-stain coverage.", image: images.subServices["painting"][2] },
       { title: "Decorative & Feature Walls", description: "Accent walls and decorative finishes to elevate a room.", image: images.subServices["painting"][3] },
+      { title: "Move-Out & Apartment Painting", description: "Fast repainting for tenants, landlords and owners before handover or a new tenancy.", image: images.subServices["painting"][4] },
+      { title: "Boundary Wall Painting", description: "Durable exterior coatings for villa compound and boundary walls.", image: images.subServices["painting"][5] },
+      { title: "Door & Frame Painting", description: "Clean, sharp-edged finishes on doors, frames and skirting.", image: images.subServices["painting"][6] },
+      { title: "Wall Repair & Crack Filling", description: "Cracks, dents and damaged plaster filled and sanded before any paint goes on.", image: images.subServices["painting"][7] },
     ],
     process: genericProcess("painting"),
     faqs: [
@@ -409,6 +416,36 @@ export const services: Service[] = [
           "For straightforward jobs we can often provide a same-day quote and fast scheduling, including move-out painting for tenants who need a property repainted before handing back the keys.",
       },
       {
+        question: "How much does painting cost in Dubai?",
+        answer:
+          "The cost depends on the size of the property, the condition of the walls, the number of coats and the paint chosen. We provide a clear, itemised quotation after reviewing photos or visiting the property, so you know the price before work starts.",
+      },
+      {
+        question: "How long does it take to paint an apartment or villa?",
+        answer:
+          "A single room can often be finished in a day, while a full apartment typically takes a few days and a villa longer, depending on size, wall condition and drying times between coats. We confirm the timeline in the quotation.",
+      },
+      {
+        question: "What type of paint do you recommend for Dubai?",
+        answer:
+          "For interiors we recommend washable, low-odour emulsions that resist scuffs. For exteriors we use weather-resistant coatings designed to handle UV, heat and humidity. We can advise on the best finish for each surface during the quotation.",
+      },
+      {
+        question: "Can you paint offices and commercial spaces?",
+        answer:
+          "Yes, we paint offices, shops and other commercial units and can schedule the work outside business hours to keep disruption low.",
+      },
+      {
+        question: "Is my furniture protected while you paint?",
+        answer:
+          "Yes, furniture and floors are covered and masked off before painting starts, and the area is cleaned once the job is finished.",
+      },
+      {
+        question: "Do you repair cracks and damaged walls before painting?",
+        answer:
+          "Yes, we fill cracks, patch damaged plaster and sand the surface smooth first, because paint applied over an unprepared wall will not last.",
+      },
+      {
         question: "Are you a local painting contractor in Dubai?",
         answer:
           "Yes, Top Tier Technical Services is a Dubai-based painting contractor working across villas, apartments, flats and offices citywide.",
@@ -416,13 +453,15 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["renovation-fit-out", "carpentry", "villa-maintenance"],
     metaDescription:
-      "Professional house, villa and apartment painting services in Dubai. Interior & exterior wall painting, same-day quotes and trusted local painters.",
+      "Professional painting services in Dubai for villas, apartments and offices. Interior & exterior painting, move-out painting, wall repair, same-day quotes and trusted local painters.",
     seoSection: {
       title: "Choosing the Right Paint for Dubai's Weather",
       paragraphs: [
         "Exterior walls in Dubai take a beating from intense UV exposure, heat and occasional heavy rain, so a standard interior-grade paint applied outside will fade, crack or peel far faster than it would elsewhere. We use weather-resistant exterior coatings suited to the local climate, and always start with proper surface preparation — filling cracks and treating damp patches — since paint applied over an unprepared wall rarely lasts.",
         "Painting is one of the most common finishing touches on larger jobs — you'll see it paired with new partitions and flooring in several of our [[renovation and fit-out projects|/services/renovation-fit-out]], and it's also one of the most requested items on a villa refresh checklist ([[see recent work|/projects]]). Whether it's one accent wall or a full exterior repaint, we protect furniture and flooring throughout.",
         "Whether you're searching for house painting, villa painting or apartment painting services near you, our painting contractors handle everything from a single bathroom touch-up to a full exterior repaint. We offer same-day quotes and fast scheduling, including move-out painting for tenants and landlords who need a flat or villa repainted before handover.",
+        "Dubai's climate creates a specific set of painting problems. Strong UV fades colour, humidity and condensation can cause blistering and mould, sandstorms leave fine dust that spoils a poor finish, and daily heat swings make walls expand and crack. Alkaline plaster and the wrong paint specification make it worse. Our answer is the same each time: repair cracks and damp patches, prime properly, then apply a paint suited to the surface and exposure.",
+        "We carry out painting for apartments, villas, townhouses and offices across Dubai, from Dubai Marina, Downtown and Business Bay to JVC, Arabian Ranches and Dubai Hills. Whether it is a single feature wall, a boundary wall, doors and frames, or a full villa repaint, request a free quote and we will get back to you quickly.",
       ],
     },
   },
