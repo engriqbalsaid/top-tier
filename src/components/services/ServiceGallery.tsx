@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Container } from "@/components/ui/Container";
+import { imageAlts } from "@/lib/images";
 
 const INITIAL_COUNT = 4;
 const LOAD_STEP = 4;
@@ -43,7 +44,7 @@ export function ServiceGallery({
             >
               <Image
                 src={src}
-                alt=""
+                alt={imageAlts[src] ?? `${shortTitle} project in Dubai`}
                 fill
                 sizes="(min-width: 640px) 25vw, 50vw"
                 className="object-cover transition-transform duration-500 hover:scale-105"

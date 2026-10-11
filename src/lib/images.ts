@@ -6,9 +6,46 @@ function unsplash(id: string, w = 1600, q = 80) {
   return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=${q}`;
 }
 
+// Self-hosted painting photography with SEO-friendly filenames. Alt text is
+// looked up by src (see imageAlts) wherever the image is rendered.
+const paintingPhotos = {
+  beforeAfter: "/images/painting/painting-before-after-apartment-dubai.jpg",
+  apartmentWall: "/images/painting/apartment-wall-painting-high-rise-dubai.jpg",
+  moveOut: "/images/painting/move-out-painting-empty-apartment-dubai.jpg",
+  villaExterior: "/images/painting/villa-exterior-painting-dubai.jpg",
+  villaCeiling: "/images/painting/villa-ceiling-painting-double-height-dubai.jpg",
+  exteriorPlastering: "/images/painting/exterior-wall-plastering-painting-dubai.jpg",
+  villaHallway: "/images/painting/villa-hallway-staircase-painting-dubai.jpg",
+  luxuryVilla: "/images/painting/luxury-villa-repainting-dubai.jpg",
+  furnitureProtection: "/images/painting/interior-painting-furniture-protection-dubai.jpg",
+  crackRepair: "/images/painting/wall-crack-repair-before-painting-dubai.jpg",
+  luxuryLivingRoom: "/images/painting/luxury-living-room-painting-dubai.jpg",
+  boundaryWall: "/images/painting/villa-boundary-wall-painting-dubai.jpg",
+  doorFrame: "/images/painting/door-frame-painting-dubai.jpg",
+  wallSanding: "/images/painting/wall-sanding-surface-preparation-dubai.jpg",
+};
+
+export const imageAlts: Record<string, string> = {
+  [paintingPhotos.beforeAfter]: "Apartment living room before and after repainting and flooring refresh in Dubai",
+  [paintingPhotos.apartmentWall]: "Painter rolling white paint on an apartment wall in a high-rise in Dubai",
+  [paintingPhotos.moveOut]: "Freshly painted empty apartment room after move-out painting in Dubai",
+  [paintingPhotos.villaExterior]: "Villa exterior painting in Dubai with a fresh beige and white finish",
+  [paintingPhotos.villaCeiling]: "Painter repainting a double-height villa wall and ceiling in Dubai with furniture covered",
+  [paintingPhotos.exteriorPlastering]: "Painter smoothing and preparing an exterior villa wall before painting in Dubai",
+  [paintingPhotos.villaHallway]: "Freshly painted villa hallway and staircase in Dubai",
+  [paintingPhotos.luxuryVilla]: "Luxury villa in Dubai after exterior repainting",
+  [paintingPhotos.furnitureProtection]: "Dubai painter repainting a living room wall with furniture and floors protected",
+  [paintingPhotos.crackRepair]: "Painter filling and repairing a cracked exterior wall before repainting in Dubai",
+  [paintingPhotos.luxuryLivingRoom]: "Luxury villa living room with a freshly painted finish in Dubai",
+  [paintingPhotos.boundaryWall]: "Painter painting a villa boundary wall in Dubai",
+  [paintingPhotos.doorFrame]: "Painter brushing a door frame with masking tape for a clean edge in Dubai",
+  [paintingPhotos.wallSanding]: "Painter sanding a filled wall for smooth surface preparation before painting",
+};
+
 export const images = {
   // Self-hosted (not proxied through Unsplash) since it's the largest-impact
   // LCP image on the site's most-visited page.
+  paintingHero: paintingPhotos.apartmentWall,
   heroHome: "/images/hero/home.jpg",
   aboutVilla: unsplash("photo-1735320859351-61dd67be547e", 1600),
   aboutTools: unsplash("photo-1585569695919-db237e7cc455", 1400),
@@ -94,10 +131,14 @@ export const images = {
       unsplash("photo-1545193329-4a052e14eb8f"),
     ],
     painting: [
-      unsplash("photo-1693985120993-e9b203ce7631"),
-      unsplash("photo-1704986304051-868895e3b7f3"), // modern white villa exterior, Dubai
-      unsplash("photo-1562259949-e8e7689d7828"),
-      unsplash("photo-1516962080544-eac695c93791"),
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.villaExterior,
+      paintingPhotos.villaCeiling,
+      paintingPhotos.luxuryLivingRoom,
+      paintingPhotos.moveOut,
+      paintingPhotos.boundaryWall,
+      paintingPhotos.doorFrame,
+      paintingPhotos.crackRepair,
     ],
     carpentry: [
       unsplash("photo-1659930087003-2d64e33181f7"),
@@ -160,11 +201,20 @@ export const images = {
   // close-up tool shots used elsewhere on the page.
   galleryOverrides: {
     painting: [
-      unsplash("photo-1641050075956-82a3f0df6100"), // aerial view of a luxury Dubai villa with palm trees
-      unsplash("photo-1628592102751-ba83b0314276"), // modern apartment living room interior
-      unsplash("photo-1704986304051-868895e3b7f3"), // modern white villa exterior, Dubai
-      unsplash("photo-1680416124510-5eae1beca412"), // luxury apartment interior with skyline view
-      unsplash("photo-1757924461488-ef9ad0670978"), // elegant apartment living room interior
+      paintingPhotos.beforeAfter,
+      paintingPhotos.villaExterior,
+      paintingPhotos.apartmentWall,
+      paintingPhotos.villaCeiling,
+      paintingPhotos.luxuryLivingRoom,
+      paintingPhotos.exteriorPlastering,
+      paintingPhotos.villaHallway,
+      paintingPhotos.luxuryVilla,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.crackRepair,
+      paintingPhotos.boundaryWall,
+      paintingPhotos.doorFrame,
+      paintingPhotos.moveOut,
+      paintingPhotos.wallSanding,
     ],
     "water-heater": [
       "/images/water-heater/hero.jpg",
