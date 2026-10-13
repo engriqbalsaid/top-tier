@@ -37,7 +37,7 @@ export async function generateMetadata(
   if (!service || !area || !isServiceOfferedInArea(service.slug, area.slug)) return {};
 
   const title = `${service.seoTitle ?? service.title} in ${formatAreaWithCity(area)}`;
-  const description = `${service.shortTitle} in ${area.name} — ${service.metaDescription}`;
+  const description = `${service.seoTitle ?? service.title} in ${area.name}: ${service.tagline.toLowerCase()}. Licensed technicians, free quotes and fast scheduling.`;
   const url = `${siteConfig.url}/services/${service.slug}/${area.slug}`;
   const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
 
@@ -90,11 +90,10 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
       <section className="relative overflow-hidden bg-ink-950">
         <Image
           src={areaHeroImage}
-          alt=""
+          alt={`${service.title} in ${formatAreaWithCity(area)}`}
           fill
           priority
           fetchPriority="high"
-          aria-hidden="true"
           sizes="100vw"
           className="object-cover opacity-80"
         />

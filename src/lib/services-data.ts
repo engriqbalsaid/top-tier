@@ -453,7 +453,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["renovation-fit-out", "carpentry", "villa-maintenance"],
     metaDescription:
-      "Professional painting services in Dubai for villas, apartments and offices. Interior & exterior painting, move-out painting, wall repair, same-day quotes and trusted local painters.",
+      "Painting services in Dubai for villas, apartments and offices: interior & exterior, move-out painting and wall repair. Same-day quotes.",
     seoSection: {
       title: "Choosing the Right Paint for Dubai's Weather",
       paragraphs: [
