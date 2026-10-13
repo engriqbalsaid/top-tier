@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
 import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
 import { siteConfig } from "@/lib/site-config";
+import { images } from "@/lib/images";
 
 const bodyFont = Lato({
   variable: "--font-body",
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   applicationName: siteConfig.name,
   title: {
     default: `${siteConfig.name} | Property Maintenance & Technical Services in Dubai`,
-    template: `%s | ${siteConfig.name}`,
+    template: `%s | ${siteConfig.shortName}`,
   },
   description: siteConfig.description,
   keywords: [
@@ -52,11 +53,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `${siteConfig.name} | Property Maintenance & Technical Services in Dubai`,
     description: siteConfig.description,
+    images: [{ url: images.heroHome, width: 1920, height: 1280 }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} | Property Maintenance & Technical Services in Dubai`,
     description: siteConfig.description,
+    images: [images.heroHome],
   },
   robots: {
     index: true,

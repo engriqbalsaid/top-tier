@@ -7,9 +7,9 @@ import { EmergencyCTA } from "@/components/home/EmergencyCTA";
 import { tradeServices, propertyServices } from "@/lib/services-data";
 
 export const metadata: Metadata = {
-  title: "Our Technical Services",
+  title: "Maintenance & Technical Services in Dubai",
   description:
-    "Explore all technical maintenance, repair and renovation services offered by Top Tier Technical Services across Dubai — AC, electrical, plumbing, painting, carpentry and more.",
+    "AC, electrical, plumbing, painting, carpentry, waterproofing and renovation services across Dubai — one licensed team for homes and businesses.",
   alternates: { canonical: "/services" },
 };
 

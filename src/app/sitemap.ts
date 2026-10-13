@@ -1,7 +1,18 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
-import { services } from "@/lib/services-data";
+import { services, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService } from "@/lib/dubai-areas";
+import { images } from "@/lib/images";
+import { projects } from "@/lib/projects-data";
+
+// Image sitemap entries for our self-hosted photos (as absolute URLs). External
+// stock URLs are skipped: Next.js writes image URLs into the XML unescaped, and
+// their `&` query strings would make the whole sitemap invalid.
+function uniqueImages(srcs: string[]) {
+  return [...new Set(srcs)]
+    .filter((src) => src.startsWith("/"))
+    .map((src) => `${siteConfig.url}${src}`);
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
@@ -18,6 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: route === "" ? "weekly" : "monthly",
     priority: route === "" ? 1 : 0.7,
+    ...(route === "" && { images: uniqueImages([images.heroHome]) }),
+    ...(route === "/projects" && { images: uniqueImages(projects.map((project) => project.image)) }),
   }));
 
   const serviceEntries: MetadataRoute.Sitemap = services.map((service) => ({
@@ -25,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: "monthly",
     priority: 0.8,
+    images: uniqueImages([service.heroImage, ...getServiceGalleryImages(service)]),
   }));
 
   const serviceAreaEntries: MetadataRoute.Sitemap = services.flatMap((service) =>
@@ -33,6 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.6,
+      images: uniqueImages([images.areas[area.slug] ?? service.heroImage]),
     }))
   );
 
