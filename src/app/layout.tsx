@@ -5,6 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
+import { CallFloatingButton } from "@/components/layout/CallFloatingButton";
 import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
@@ -154,6 +155,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           {children}
         </main>
         <Footer />
+        <CallFloatingButton />
         <WhatsAppFloatingButton />
         <PhoneClickTracker />
       </body>

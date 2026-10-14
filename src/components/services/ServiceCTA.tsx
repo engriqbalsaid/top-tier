@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { Phone } from "lucide-react";
+import { siteConfig } from "@/lib/site-config";
 import type { Service } from "@/types";
 
 export function ServiceCTA({ service }: { service: Service }) {
@@ -26,6 +28,9 @@ export function ServiceCTA({ service }: { service: Service }) {
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button href="#quote" variant="light" size="lg">
             Get a Free Quote
+          </Button>
+          <Button href={siteConfig.phoneHref} variant="outlineLight" size="lg" icon={Phone} iconPosition="left">
+            Call Now
           </Button>
           <Button href="/contact" variant="outlineLight" size="lg">
             Book a Consultation

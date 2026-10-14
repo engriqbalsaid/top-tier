@@ -1,8 +1,9 @@
 import Image from "next/image";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
+import { siteConfig } from "@/lib/site-config";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 
@@ -42,9 +43,14 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
               </ul>
             </div>
 
-            <Button href="#quote" size="lg" className="mt-2 w-fit">
-              Get a Free Quote
-            </Button>
+            <div className="mt-2 flex flex-col gap-3 sm:flex-row">
+              <Button href="#quote" size="lg" className="w-fit">
+                Get a Free Quote
+              </Button>
+              <Button href={siteConfig.phoneHref} variant="outline" size="lg" icon={Phone} iconPosition="left" className="w-fit">
+                Call {siteConfig.phoneDisplay}
+              </Button>
+            </div>
           </div>
 
           <div className="relative min-h-[280px] lg:min-h-full">
