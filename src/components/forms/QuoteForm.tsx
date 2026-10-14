@@ -34,6 +34,13 @@ export function QuoteForm() {
     const service = String(data.get("service") ?? "");
     const description = String(data.get("description") ?? "");
 
+    // The form is noValidate, so check the required fields here. Without this
+    // an empty submit would still fire the lead event and open WhatsApp.
+    if (!name.trim() || !phone.trim() || !service || !description.trim()) {
+      form.reportValidity();
+      return;
+    }
+
     fetch("/api/quote", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -56,6 +63,8 @@ export function QuoteForm() {
     window.dataLayer.push({
       event: "form_submit",
       form_name: "quote_form",
+      service_name: service,
+      page_path: window.location.pathname,
     });
 
     setSubmitted(true);
