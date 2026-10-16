@@ -19,6 +19,9 @@ export interface Service {
   // Search-tuned name for page <title>s when it differs from how people
   // search (e.g. "Painting Services" rather than "Painting Works").
   seoTitle?: string;
+  // Title used only on the main /services/[slug] page (area pages keep seoTitle
+  // so their longer titles stay within search result limits).
+  pageSeoTitle?: string;
   tagline: string;
   ctaHeading: string;
   description: string;
@@ -35,6 +38,13 @@ export interface Service {
   faqs: { question: string; answer: string }[];
   relatedSlugs: string[];
   metaDescription: string;
+  // Optional structured guide rendered after the SEO section (H2 + H3 cards).
+  guide?: {
+    eyebrow: string;
+    title: string;
+    description?: string;
+    items: { title: string; text: string }[];
+  };
   seoSection: {
     title: string;
     // Paragraphs may contain `[[anchor text|/href]]` markers, rendered as

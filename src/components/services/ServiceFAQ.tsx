@@ -3,11 +3,20 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import type { Service } from "@/types";
 
-export function ServiceFAQ({ service, areaName }: { service: Service; areaName?: string }) {
+export function ServiceFAQ({
+  service,
+  areaName,
+  extraFaqs = [],
+}: {
+  service: Service;
+  areaName?: string;
+  extraFaqs?: { question: string; answer: string }[];
+}) {
+  const faqs = [...extraFaqs, ...service.faqs];
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: service.faqs.map((faq) => ({
+    mainEntity: faqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
       acceptedAnswer: {
@@ -30,7 +39,7 @@ export function ServiceFAQ({ service, areaName }: { service: Service; areaName?:
           compact={Boolean(areaName)}
         />
         <div className="mx-auto w-full max-w-3xl">
-          <Accordion items={service.faqs} />
+          <Accordion items={faqs} />
         </div>
       </Container>
     </section>

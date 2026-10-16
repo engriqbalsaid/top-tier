@@ -330,9 +330,9 @@ export const services: Service[] = [
   {
     slug: "painting",
     category: "trade",
-    title: "Painting Works",
+    title: "Painting Services",
     seoTitle: "Painting Services",
-    shortTitle: "Painting Works",
+    shortTitle: "Painting Services",
     tagline: "Beautiful spaces, lasting impressions",
     ctaHeading: "Ready to Transform Your Walls?",
     description:
@@ -605,6 +605,26 @@ export const services: Service[] = [
     process: genericProcess("water heater"),
     faqs: [
       {
+        question: "How much does water heater repair cost in Dubai?",
+        answer:
+          "It depends on the fault — for example a thermostat or heating element compared with a leaking tank — the parts needed and your heater type. We inspect first and give a clear quote before any work starts, so there are no surprises.",
+      },
+      {
+        question: "Should I repair or replace my water heater?",
+        answer:
+          "A newer unit with a single fault, such as a failed thermostat or heating element, is usually worth repairing. An older unit with repeated faults, heavy scale build-up or a leaking tank body is usually better replaced. We will tell you honestly which makes sense after inspecting it.",
+      },
+      {
+        question: "What is the difference between a vertical and a horizontal water heater?",
+        answer:
+          "Both are storage tanks. Vertical heaters stand upright, usually in a bathroom or utility space, while horizontal heaters lie on their side and suit tight spaces such as ceiling voids. The right choice depends on the space available and the connections already in place.",
+      },
+      {
+        question: "How do I know if my water heater element or thermostat has failed?",
+        answer:
+          "Common signs are no hot water, water that never gets hot enough, hot water that runs out quickly, or the breaker tripping when the heater switches on. Switch the heater off and call us rather than resetting the breaker repeatedly.",
+      },
+      {
         question: "Can you install a new water heater?",
         answer:
           "Yes, we supply and install or fit customer-supplied water heaters, including the necessary plumbing and electrical connections.",
@@ -648,6 +668,38 @@ export const services: Service[] = [
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
     metaDescription:
       "Water heater repair, installation and replacement in Dubai for villas, apartments and offices — fast water heater repair from a trusted local team.",
+    guide: {
+      eyebrow: "Troubleshooting",
+      title: "Water Heater Problems: Repair or Replace?",
+      description:
+        "Most water heater faults come down to a few causes. Here is what each symptom usually means and whether repair or replacement is the likelier answer.",
+      items: [
+        {
+          title: "No Hot Water",
+          text: "Often a tripped breaker, a failed thermostat or a burnt-out heating element. These are usually repairable without replacing the unit.",
+        },
+        {
+          title: "Not Hot Enough, or Runs Out Fast",
+          text: "Limescale on the element or a faulty thermostat is the usual cause, and descaling or an element replacement often restores performance. If the tank is simply too small for the household, a larger unit is the real fix.",
+        },
+        {
+          title: "Leaking Water Heater",
+          text: "Leaks from fittings, valves or the pressure relief valve can often be repaired. A leak from the tank body itself generally means the tank has failed and the unit needs replacing.",
+        },
+        {
+          title: "Breaker Keeps Tripping",
+          text: "Usually a faulty heating element or a wiring fault. Switch the heater off and have it diagnosed rather than resetting the breaker repeatedly.",
+        },
+        {
+          title: "Noise, Rust or Discoloured Water",
+          text: "Rumbling or popping noises point to scale build-up, which descaling can fix. Rusty water from an older tank is a sign of internal corrosion and usually means replacement.",
+        },
+        {
+          title: "Choosing a Replacement",
+          text: "Tanks come in vertical and horizontal formats and in different capacities. The right choice depends on the space you have, the connections in place and how much hot water your household uses — we size it during the inspection.",
+        },
+      ],
+    },
     seoSection: {
       title: "Water Heater Care in Dubai Properties",
       paragraphs: [
@@ -998,7 +1050,7 @@ export const services: Service[] = [
       title: "Planning a Renovation or Fit-Out in Dubai",
       paragraphs: [
         "A renovation almost always touches more than one trade — painting, flooring, partitions and electrical work usually need to happen in a specific order, and projects slow down fast when different contractors aren't coordinated. Office fit-outs in particular tend to run against a lease deadline, so sequencing the work correctly matters as much as the quality of any single trade.",
-        "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Works|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
+        "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Services|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
       ],
     },
   },
@@ -1007,6 +1059,7 @@ export const services: Service[] = [
     category: "property",
     title: "Villa Maintenance",
     seoTitle: "Villa Maintenance Company",
+    pageSeoTitle: "Villa Maintenance Company & Contracts",
     shortTitle: "Villa Maintenance",
     tagline: "Complete technical care for your villa",
     ctaHeading: "Ready to Maintain Your Villa?",
@@ -1052,9 +1105,19 @@ export const services: Service[] = [
     process: genericProcess("villa maintenance"),
     faqs: [
       {
-        question: "Do you offer ongoing maintenance contracts for villas?",
+        question: "Do you offer annual maintenance contracts (AMC) for villas?",
         answer:
-          "Yes, see our Maintenance Contracts page for scheduled and on-demand villa maintenance options.",
+          "Yes. A villa maintenance contract covers the trades you choose — AC, plumbing, electrical, painting, carpentry and general repairs — with scheduled visits and a single point of contact. See our Maintenance Contracts page for how it works, or request a free quote for your villa.",
+      },
+      {
+        question: "How much does villa maintenance cost in Dubai?",
+        answer:
+          "It depends on the size of the villa, the number of AC units, which services are included and how often we visit, so we quote each villa individually after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
+      },
+      {
+        question: "What does a villa maintenance contract include?",
+        answer:
+          "You choose the scope: AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs. The visit schedule and what each visit covers are set out in your quotation, and contract holders get faster response times.",
       },
       {
         question: "Can you handle multiple issues in one visit?",
@@ -1104,7 +1167,39 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
     metaDescription:
-      "Villa maintenance company in Dubai — home maintenance for villas covering AC, electrical, plumbing, painting and general repairs from one team.",
+      "Villa maintenance company in Dubai — annual maintenance contracts and one-off visits covering AC, electrical, plumbing, painting and repairs from one team.",
+    guide: {
+      eyebrow: "Contracts",
+      title: "Villa Maintenance Contracts: How They Work",
+      description:
+        "An annual maintenance contract keeps AC, plumbing, electrical and finishes checked on a schedule, so faults are caught early instead of becoming emergency repairs.",
+      items: [
+        {
+          title: "1. Choose What to Cover",
+          text: "Pick the trades you want included — AC, plumbing, electrical, painting, carpentry and general repairs — for one villa or several.",
+        },
+        {
+          title: "2. We Assess the Villa",
+          text: "We look at the property, the number of AC units and any existing issues, then send a free written quote for your villa.",
+        },
+        {
+          title: "3. Scope and Visits Are Agreed",
+          text: "What each visit covers and how often we come are set out in the quotation, so you know what you are getting before you commit.",
+        },
+        {
+          title: "4. One Point of Contact",
+          text: "Contract holders get a single contact for the whole property, faster response times and a record of the work carried out.",
+        },
+        {
+          title: "Why Prices Vary",
+          text: "Villa size, the number of AC units, the trades included and the visit frequency all change the scope, so we quote each villa individually instead of publishing a fixed price.",
+        },
+        {
+          title: "One-Off or Contract?",
+          text: "A one-off visit suits a specific fault. A contract suits owners and landlords who want regular checks. Both are available — see our Maintenance Contracts page.",
+        },
+      ],
+    },
     seoSection: {
       title: "Keeping a Dubai Villa Running Smoothly",
       paragraphs: [
