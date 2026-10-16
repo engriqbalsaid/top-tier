@@ -8,7 +8,7 @@ import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 
 export function ServiceHeroSplit({ service }: { service: Service }) {
-  const shortLabel = service.shortTitle.replace(/ Works$/, "");
+  const shortLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
 
   return (
     <section className="bg-surface pb-16 pt-8 sm:pb-20 sm:pt-10">

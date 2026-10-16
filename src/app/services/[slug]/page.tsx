@@ -10,6 +10,7 @@ import { ServiceSubServicesShowcase } from "@/components/services/ServiceSubServ
 import { ServiceBenefits } from "@/components/services/ServiceBenefits";
 import { ServiceApproach } from "@/components/services/ServiceApproach";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
+import { ServiceGuide } from "@/components/services/ServiceGuide";
 import { ServiceSeoContent } from "@/components/services/ServiceSeoContent";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { RelatedServices } from "@/components/services/RelatedServices";
@@ -30,7 +31,7 @@ export async function generateMetadata(
   if (!service) return {};
 
   const url = `${siteConfig.url}/services/${service.slug}`;
-  const pageTitle = `${service.seoTitle ?? service.title} in Dubai`;
+  const pageTitle = `${service.pageSeoTitle ?? service.seoTitle ?? service.title} in Dubai`;
 
   return {
     title: pageTitle,
@@ -53,7 +54,7 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
   const related = getRelatedServices(service);
   // Painting is piloting a new page style (split hero + showcase sub-services).
   const useSplitStyle = service.slug === "painting";
-  const processLabel = service.shortTitle.replace(/ Works$/, "");
+  const processLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
 
   const schema = {
     "@context": "https://schema.org",
@@ -93,6 +94,7 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
         <ServiceProcess service={service} />
       )}
       <ServiceSeoContent service={service} />
+      {service.guide && <ServiceGuide guide={service.guide} />}
       <RelatedServices services={related} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />

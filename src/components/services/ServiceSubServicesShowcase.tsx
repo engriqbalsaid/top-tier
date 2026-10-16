@@ -14,7 +14,7 @@ export function ServiceSubServicesShowcase({
   shortTitle,
   subServices,
 }: ServiceSubServicesShowcaseProps) {
-  const shortLabel = shortTitle.replace(/ Works$/, "");
+  const shortLabel = shortTitle.replace(/ (Works|Services)$/, "");
 
   return (
     <section className="py-16 sm:py-20">

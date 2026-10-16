@@ -6,7 +6,7 @@ import { MapPin, ChevronRight } from "lucide-react";
 import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
-import { getAreaIntroParagraphs } from "@/lib/area-content";
+import { getAreaGuide, getAreaIntroParagraphs } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 import { Container } from "@/components/ui/Container";
@@ -62,6 +62,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
 
   const otherAreas = getAreasForService(service.slug).filter((a) => a.slug !== area.slug);
   const introParagraphs = getAreaIntroParagraphs(service, area);
+  const areaGuide = getAreaGuide(service.slug, area.slug);
   const relatedServices = getRelatedServices(service).filter((related) =>
     isServiceOfferedInArea(related.slug, area.slug)
   );
@@ -136,10 +137,23 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
         </Container>
       </section>
 
+      {areaGuide && (
+        <section className="bg-surface py-16 sm:py-20">
+          <Container className="mx-auto flex max-w-3xl flex-col gap-6">
+            <SectionHeading align="left" eyebrow="Local Guide" title={areaGuide.title} compact />
+            {areaGuide.paragraphs.map((paragraph, index) => (
+              <p key={index} className="text-base leading-relaxed text-ink-600">
+                {paragraph}
+              </p>
+            ))}
+          </Container>
+        </section>
+      )}
+
       <ServiceOverview service={service} />
       <ServiceBenefits service={service} areaName={area.name} />
       <ServiceProcess service={service} />
-      <ServiceFAQ service={service} areaName={area.name} />
+      <ServiceFAQ service={service} areaName={area.name} extraFaqs={areaGuide?.faqs} />
 
       <section className="py-16 sm:py-20">
         <Container className="flex flex-col gap-8">
