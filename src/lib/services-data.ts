@@ -1318,6 +1318,7 @@ export const services: Service[] = [
     category: "property",
     title: "Commercial Maintenance",
     seoTitle: "Commercial Property Maintenance",
+    pageSeoTitle: "Commercial Property Maintenance Services",
     shortTitle: "Commercial Maintenance",
     tagline: "Keep your business running without interruption",
     ctaHeading: "Ready to Maintain Your Business?",
@@ -1398,6 +1399,11 @@ export const services: Service[] = [
           "Our commercial property maintenance in Dubai, UAE covers AC, electrical and plumbing upkeep, painting and general repairs for offices, retail units and business premises, either as one-off call-outs or on a scheduled plan.",
       },
       {
+        question: "What is planned preventive maintenance (PPM) for commercial properties?",
+        answer:
+          "PPM means servicing AC, electrical and plumbing systems on a fixed schedule instead of waiting for them to fail. For offices and retail units it reduces breakdowns during trading hours and keeps a clear service record for landlords and property managers.",
+      },
+      {
         question: "Which commercial properties do you maintain in Dubai?",
         answer:
           "We maintain offices, retail units, showrooms and other business premises across Dubai, including towers and mixed-use buildings in areas such as Business Bay, Downtown Dubai and Dubai Marina.",
@@ -1406,6 +1412,38 @@ export const services: Service[] = [
     relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
     metaDescription:
       "Commercial property maintenance and commercial unit maintenance services in Dubai, UAE for offices, retail units and business properties.",
+    guide: {
+      eyebrow: "Commercial Maintenance Guide",
+      title: "Commercial Property Maintenance Services in Dubai",
+      description:
+        "What a maintenance arrangement covers for offices, retail units and multi-tenant buildings, and how it keeps your business running.",
+      items: [
+        {
+          title: "Offices & Business Centres",
+          text: "AC, lighting, power and washroom upkeep so workspaces stay comfortable and productive, with AC servicing scheduled before the summer peak rather than during it.",
+        },
+        {
+          title: "Retail Units & Showrooms",
+          text: "Lighting, display power, flooring and finishes kept to a customer-facing standard, with work done before opening or after closing so trading isn't interrupted.",
+        },
+        {
+          title: "Multi-Unit & Multi-Floor Buildings",
+          text: "One team and one maintenance history across every unit or floor, which suits landlords and property managers. Consolidated invoicing can be arranged.",
+        },
+        {
+          title: "Planned Preventive Maintenance",
+          text: "Scheduled AC servicing, electrical checks and plumbing inspections that catch faults early, before they turn into downtime during business hours.",
+        },
+        {
+          title: "Reactive Repairs",
+          text: "Call-outs for breakdowns such as tripping breakers, AC failures and leaks, with priority response for properties on a maintenance contract.",
+        },
+        {
+          title: "Tenant Handover & Refresh Works",
+          text: "Painting, partitions, carpentry and repairs between tenancies or during a refit, coordinated by the same team that maintains the property.",
+        },
+      ],
+    },
     seoSection: {
       title: "Technical Maintenance for Dubai Offices and Retail Units",
       paragraphs: [
