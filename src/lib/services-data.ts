@@ -332,13 +332,14 @@ export const services: Service[] = [
     category: "trade",
     title: "Painting Services",
     seoTitle: "Painting Services",
+    pageSeoTitle: "Home & House Painting Services",
     shortTitle: "Painting Services",
     tagline: "Beautiful spaces, lasting impressions",
     ctaHeading: "Ready to Transform Your Walls?",
     description:
       "Interior and exterior painting, touch-ups, villa painting and decorative finishes carried out with clean, tidy workmanship.",
     overview:
-      "A fresh coat of paint is one of the most effective ways to refresh a property, but Dubai's heat and humidity make proper preparation essential for a finish that lasts. Our painters prepare surfaces properly — filling, sanding and priming where needed — before applying interior or exterior paint to villas, apartments and offices. We protect furniture and flooring throughout the job and leave the space clean once finished.",
+      "Whether it's home painting for a single room, house painting for a whole villa or move out painting before you hand back the keys, a fresh coat of paint is one of the most effective ways to refresh a property, but Dubai's heat and humidity make proper preparation essential for a finish that lasts. Our painters prepare surfaces properly — filling, sanding and priming where needed — before applying interior or exterior paint to villas, apartments and offices. We protect furniture and flooring throughout the job and leave the space clean once finished.",
     icon: PaintRoller,
     image: images.services.painting,
     heroImage: images.paintingHero,
@@ -378,13 +379,18 @@ export const services: Service[] = [
       { title: "Exterior & Villa Painting", description: "Weather-resistant exterior coatings suited to Dubai's climate.", image: images.subServices["painting"][1] },
       { title: "Ceiling & Touch-Up Painting", description: "Spot repairs and full ceiling repaints, including water-stain coverage.", image: images.subServices["painting"][2] },
       { title: "Decorative & Feature Walls", description: "Accent walls and decorative finishes to elevate a room.", image: images.subServices["painting"][3] },
-      { title: "Move-Out & Apartment Painting", description: "Fast repainting for tenants, landlords and owners before handover or a new tenancy.", image: images.subServices["painting"][4] },
+      { title: "Move-Out & Apartment Painting", description: "Fast move out painting for tenants, landlords and owners before handover or a new tenancy.", image: images.subServices["painting"][4] },
       { title: "Boundary Wall Painting", description: "Durable exterior coatings for villa compound and boundary walls.", image: images.subServices["painting"][5] },
       { title: "Door & Frame Painting", description: "Clean, sharp-edged finishes on doors, frames and skirting.", image: images.subServices["painting"][6] },
       { title: "Wall Repair & Crack Filling", description: "Cracks, dents and damaged plaster filled and sanded before any paint goes on.", image: images.subServices["painting"][7] },
     ],
     process: genericProcess("painting"),
     faqs: [
+      {
+        question: "Do you do home painting for houses, villas and apartments?",
+        answer:
+          "Yes. Home painting is our most requested painting service: we repaint single rooms, full apartments and complete houses and villas across Dubai, inside and out, with furniture and floors protected throughout.",
+      },
       {
         question: "Do you paint occupied villas and apartments?",
         answer:
