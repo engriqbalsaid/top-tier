@@ -18,14 +18,15 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
           <div className="flex flex-col gap-6 p-8 sm:p-12">
             <span className="inline-flex w-fit items-center gap-2 text-sm font-bold uppercase tracking-wide text-primary">
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              {shortLabel} Services in Dubai
+              {service.ctaHeading}
             </span>
             <h1 className="max-w-md text-3xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-4xl">
-              {service.ctaHeading}
+              {service.pageSeoTitle ?? service.seoTitle ?? service.title} in Dubai
             </h1>
             <p className="max-w-md text-sm leading-relaxed text-ink-600">
-              Trusted house, villa and apartment painting services across Dubai — interior and
-              exterior wall painting from local painters you can rely on.
+              Trusted home painting, house and villa painting and apartment painting across Dubai —
+              interior and exterior walls, plus move out painting before handover, from local painters
+              you can rely on.
             </p>
 
             <div className="flex flex-col gap-3 border-t border-ink-100 pt-6">
