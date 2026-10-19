@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
-import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { IconBox } from "@/components/ui/IconBox";
+import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import type { Service } from "@/types";
 
 export function ServiceHero({ service }: { service: Service }) {
@@ -32,11 +32,7 @@ export function ServiceHero({ service }: { service: Service }) {
           <p className="max-w-xl text-lg text-ink-200">{service.tagline}</p>
           <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
         </div>
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <Button href="#quote" size="lg">
-            Get a Free Quote
-          </Button>
-        </div>
+        <HeroContactButtons serviceName={`${service.shortTitle} in Dubai`} />
       </Container>
     </section>
   );

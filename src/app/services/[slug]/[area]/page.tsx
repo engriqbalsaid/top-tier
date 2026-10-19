@@ -12,6 +12,7 @@ import { images } from "@/lib/images";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
+import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
@@ -119,11 +120,7 @@ export default async function ServiceAreaPage(props: PageProps<"/services/[slug]
             </p>
             <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
           </div>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Button href="#quote" size="lg">
-              Get a Free Quote
-            </Button>
-          </div>
+          <HeroContactButtons serviceName={`${service.shortTitle} in ${area.name}`} />
         </Container>
       </section>
 
