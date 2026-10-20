@@ -672,6 +672,21 @@ export const services: Service[] = [
         answer:
           "Yes, every visit is carried out by an experienced water heater technician who can diagnose, repair, install or replace both electric and gas units.",
       },
+      {
+        question: "My water heater is leaking from the tank \u2014 can it be repaired?",
+        answer:
+          "Usually not. A leak from the tank body means the inner tank has corroded and needs replacing. Leaks from valves, fittings or the pressure relief valve, on the other hand, are normally a simple repair. We check where the water is coming from before recommending either.",
+      },
+      {
+        question: "What does a yearly water heater service include?",
+        answer:
+          "We check the heating element and thermostat, test the temperature and pressure relief valve, inspect the anode and connections, and descale the tank where Dubai's hard water has left sediment. It keeps the heater efficient and catches faults before the tank fails.",
+      },
+      {
+        question: "Do you offer a hot water repair service when there is no hot water at all?",
+        answer:
+          "Yes. No hot water is usually a failed element, thermostat or tripped safety cut-out. Our water heater technician diagnoses the fault on the first visit and repairs it, or replaces the heater if the tank itself has failed.",
+      },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
     metaDescription:
@@ -1173,6 +1188,16 @@ export const services: Service[] = [
         answer:
           "Yes, Top Tier Technical Services is a Dubai-based villa maintenance company covering AC, electrical, plumbing, painting and general repairs across the city.",
       },
+      {
+        question: "What should a villa maintenance checklist in Dubai include?",
+        answer:
+          "A practical schedule for a Dubai villa: AC servicing every three to four months and a full AC clean before summer; water heater checks and descaling once a year; water pump, plumbing and leak checks twice a year; electrical board and safety checks once a year; and exterior painting and sealant checks every few years, as sun and sand wear surfaces down faster than in milder climates.",
+      },
+      {
+        question: "Do you offer villa maintenance packages?",
+        answer:
+          "Yes. Rather than fixed one-size packages, we build a villa maintenance contract around your property: choose the systems to cover, how many scheduled visits you need each year and whether you want priority emergency response. You get a clear yearly price before signing.",
+      },
     ],
     relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
     metaDescription:
@@ -1225,6 +1250,7 @@ export const services: Service[] = [
     category: "property",
     title: "Apartment Maintenance",
     seoTitle: "Apartment Maintenance Services",
+    pageSeoTitle: "Apartment Maintenance & Repair Services",
     shortTitle: "Apartment Maintenance",
     tagline: "Reliable upkeep for apartments and tenants",
     ctaHeading: "Ready to Maintain Your Apartment?",
@@ -1309,10 +1335,44 @@ export const services: Service[] = [
         answer:
           "Yes, general home maintenance — AC, plumbing, electrical, painting and small repairs — is handled as part of our apartment maintenance service.",
       },
+      {
+        question: "Who pays for apartment repairs in Dubai, the tenant or the landlord?",
+        answer:
+          "It depends on the tenancy contract. Landlords usually cover major repairs such as AC, plumbing, electrical and structural issues, while tenants often handle minor upkeep like light bulbs and small blockages. Check your contract — we can quote the work and send the invoice to whichever party is responsible.",
+      },
+      {
+        question: "How much do apartment repair services cost in Dubai?",
+        answer:
+          "It depends on the job and the parts needed. We confirm the price before any work starts, and several small repairs can be grouped into one visit to keep the cost down.",
+      },
+      {
+        question: "What are the most common apartment maintenance problems in Dubai?",
+        answer:
+          "AC faults are the most common, followed by water leaks and burst pipes, blocked drains, electrical faults and water heater issues. Our apartment maintenance service covers all of them from one team.",
+      },
+      {
+        question: "Can you handle apartment building maintenance as well as individual units?",
+        answer:
+          "We focus on individual apartments for tenants, owners and landlords. For building-wide work and common areas, see our commercial property maintenance service or talk to us about a maintenance contract.",
+      },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical"],
     metaDescription:
-      "Apartment and home maintenance services in Dubai for tenants, owners and property managers.",
+      "Apartment maintenance and repair services in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, including luxury apartments.",
+    guide: {
+      eyebrow: "Apartment Maintenance Guide",
+      title: "Common Apartment Repairs in Dubai",
+      description:
+        "Surveys of Dubai tenants consistently put the same few problems at the top of the list. These are the apartment repairs we are called for most, and how we handle them.",
+      items: [
+        { title: "AC Not Cooling", text: "AC faults are the most common apartment complaint in Dubai. Many towers run on district cooling, so the fix is often the fan coil unit, thermostat, filters or drain line inside the apartment rather than a compressor. We service and repair both split units and fan coil units." },
+        { title: "Leaks & Burst Pipes", text: "Leaking mixers, failed flexible hoses and pipe bursts behind kitchen and bathroom walls can damage the apartment below. We isolate the leak, repair it and check the surrounding area for hidden water damage." },
+        { title: "Blocked Drains & Odours", text: "Slow basins, shower drains and kitchen sinks, plus sewage smells from dried-out traps, are common in older buildings. We clear the blockage properly rather than pushing it further down the line." },
+        { title: "Electrical Faults", text: "Tripping breakers, dead sockets and failed lights are traced back to the cause, whether that is a faulty appliance, a worn breaker or a loose connection at the distribution board." },
+        { title: "Water Heater Problems", text: "No hot water, a leaking geyser or a heater tripping the power are usually an element, thermostat or valve fault. We repair or replace the unit, sized for the apartment." },
+        { title: "Move-In & Move-Out Repairs", text: "Before handover we repaint walls, fix fittings, service the AC and check plumbing and electrics, so tenants get their deposit back and landlords can re-let the unit without delay." },
+      ],
+    },
     seoSection: {
       title: "Apartment Maintenance for Tenants, Owners and Landlords",
       paragraphs: [
