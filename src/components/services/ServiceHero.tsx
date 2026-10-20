@@ -27,7 +27,7 @@ export function ServiceHero({ service }: { service: Service }) {
         <IconBox icon={service.icon} size="lg" tone="light" />
         <div className="flex flex-col gap-4">
           <h1 className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
-            {service.title}
+            {service.pageSeoTitle ?? service.seoTitle ?? service.title} in Dubai
           </h1>
           <p className="max-w-xl text-lg text-ink-200">{service.tagline}</p>
           <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
