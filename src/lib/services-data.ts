@@ -152,6 +152,7 @@ export const services: Service[] = [
         "Dubai's long, hot summers put constant strain on air conditioning systems, and units that go unserviced tend to lose cooling power, run up electricity bills and break down at the worst possible time. Dust and sand carried in the air also clog filters and coils faster than in most climates, which is why we recommend a proper AC service every three to four months for villas and apartments that run their units almost year-round.",
         "AC problems rarely show up on their own — a tripping breaker or a unit that won't start is often linked to the property's electrical supply, which is why we also offer [[Electrical Works|/services/electrical]] from the same team. If you manage a villa or building with several units to keep on top of, a [[maintenance contract|/maintenance-contracts]] gives you scheduled visits and priority response instead of waiting until something fails.",
         "Regular AC cleaning is the simplest way to keep a system efficient: a proper clean of the filters, coils, drain tray and blower restores airflow, reduces the dust and odours that build up in Dubai's climate, and helps catch small faults before they turn into repairs. We offer AC cleaning on its own or as part of a full service for split, ducted and central units.",
+        "For AC-only jobs you can also book our dedicated air conditioning brand, [[AC Experts Dubai|https://acexpertsdubai.com]], run by the same Top Tier team — it focuses purely on AC repair, AC cleaning, gas refills and installation across Dubai.",
       ],
     },
   },
@@ -324,6 +325,7 @@ export const services: Service[] = [
       paragraphs: [
         "Dubai's water is notably hard, which speeds up limescale build-up in pipes, mixer taps and water heaters compared to softer-water cities. In high-rise apartments, water pressure can also vary a lot floor to floor, while villas are more prone to slow, hidden leaks under tiled floors and behind walls that aren't discovered until a damp patch or a high water bill gives it away.",
         "Because a hidden leak can quietly damage flooring and paintwork before it's noticed, plumbing issues are often found alongside other repairs — see some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it in the same visit rather than sending a second technician out.",
+        "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles emergency call-outs, leak repairs, drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
       ],
     },
   },
@@ -712,6 +714,7 @@ export const services: Service[] = [
         "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement.",
         "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
         "If you need water heater repair, installation or replacement across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
+        "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
       ],
     },
   },

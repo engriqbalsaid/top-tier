@@ -6,6 +6,11 @@ import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/site-config";
 import { tradeServices } from "@/lib/services-data";
 
+const sisterBrands = [
+  { label: "AC Experts Dubai", description: "AC repair & servicing", href: "https://acexpertsdubai.com" },
+  { label: "Rapid Plumbers Dubai", description: "Plumbers & water heaters", href: "https://rapidplumbersdubai.com" },
+];
+
 const companyLinks = [
   { label: "About Us", href: "/about" },
   { label: "Our Services", href: "/services" },
@@ -65,6 +70,17 @@ export function Footer() {
                   <Link href={link.href} className="text-sm text-ink-300 hover:text-white">
                     {link.label}
                   </Link>
+                </li>
+              ))}
+            </ul>
+            <h3 className="mb-4 mt-8 text-sm font-bold uppercase tracking-wide text-white">Our Specialist Brands</h3>
+            <ul className="flex flex-col gap-2.5">
+              {sisterBrands.map((brand) => (
+                <li key={brand.href}>
+                  <a href={brand.href} target="_blank" rel="noopener" className="text-sm text-ink-300 hover:text-white">
+                    {brand.label}
+                    <span className="block text-xs text-ink-400">{brand.description}</span>
+                  </a>
                 </li>
               ))}
             </ul>
