@@ -32,6 +32,9 @@ export const siteConfig = {
     countryCode: "AE",
   },
 
+  // Date service content was last reviewed (shown in page bylines).
+  contentUpdated: "2026-10-21",
+
   hours: [
     { days: "Monday – Saturday", time: "8:00 AM – 8:00 PM" },
     { days: "Sunday", time: "Emergency call-outs only" },

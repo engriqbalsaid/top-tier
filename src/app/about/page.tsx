@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteConfig } from "@/lib/site-config";
 import Image from "next/image";
 import Link from "next/link";
 import { Target, HeartHandshake, ShieldCheck, Building2 } from "lucide-react";
@@ -46,7 +47,7 @@ export default function AboutPage() {
       <div className="border-b border-ink-100 bg-surface py-10">
         <Container className="flex flex-col gap-4">
           <Breadcrumbs items={[{ label: "About Us" }]} />
-          <h1 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">About Us</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">About Top Tier Technical Services</h1>
         </Container>
       </div>
 
@@ -153,6 +154,46 @@ export default function AboutPage() {
                 <p className="text-sm leading-relaxed text-ink-600">{value.description}</p>
               </div>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-16 sm:py-20">
+        <Container className="grid grid-cols-1 gap-10 lg:grid-cols-2">
+          <div className="flex flex-col gap-4">
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">Company Details</h2>
+            <dl className="grid grid-cols-1 gap-3 text-sm text-ink-700 sm:grid-cols-[10rem_1fr]">
+              <dt className="font-semibold text-ink-900">Registered name</dt>
+              <dd>{siteConfig.legalName}</dd>
+              <dt className="font-semibold text-ink-900">Based in</dt>
+              <dd>Dubai, United Arab Emirates</dd>
+              <dt className="font-semibold text-ink-900">Phone &amp; WhatsApp</dt>
+              <dd>
+                <a href={siteConfig.phoneHref} className="font-semibold text-primary hover:underline">{siteConfig.phoneDisplay}</a>
+              </dd>
+              <dt className="font-semibold text-ink-900">Email</dt>
+              <dd>
+                <a href={`mailto:${siteConfig.email}`} className="font-semibold text-primary hover:underline">{siteConfig.email}</a>
+              </dd>
+              <dt className="font-semibold text-ink-900">Customer service hours</dt>
+              <dd>{siteConfig.hours.map((h) => `${h.days}: ${h.time}`).join("; ")}</dd>
+            </dl>
+          </div>
+          <div className="flex flex-col gap-4">
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">Our Specialist Brands</h2>
+            <p className="text-base leading-relaxed text-ink-600">
+              {siteConfig.legalName} also runs two specialist brands for customers who need a single trade:
+            </p>
+            <ul className="flex flex-col gap-3 text-base text-ink-700">
+              <li>
+                <a href="https://acexpertsdubai.com" target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">AC Experts Dubai</a>{" "}
+                — AC repair, servicing, cleaning and installation.
+              </li>
+              <li>
+                <a href="https://rapidplumbersdubai.com" target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">Rapid Plumbers Dubai</a>{" "}
+                — emergency plumbing, leak repair and water heaters.
+              </li>
+            </ul>
           </div>
         </Container>
       </section>

@@ -103,7 +103,7 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Contact</h2>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Customer Service</h2>
             <ul className="flex flex-col gap-3 text-sm text-ink-300">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
