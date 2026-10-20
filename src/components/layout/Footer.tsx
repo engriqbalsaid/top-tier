@@ -63,7 +63,7 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h3 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Company</h3>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Company</h2>
             <ul className="flex flex-col gap-2.5">
               {companyLinks.map((link) => (
                 <li key={link.href}>
@@ -73,7 +73,7 @@ export function Footer() {
                 </li>
               ))}
             </ul>
-            <h3 className="mb-4 mt-8 text-sm font-bold uppercase tracking-wide text-white">Our Specialist Brands</h3>
+            <h2 className="mb-4 mt-8 text-sm font-bold uppercase tracking-wide text-white">Our Specialist Brands</h2>
             <ul className="flex flex-col gap-2.5">
               {sisterBrands.map((brand) => (
                 <li key={brand.href}>
@@ -87,7 +87,7 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h3 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Services</h3>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Services</h2>
             <ul className="flex flex-col gap-2.5">
               {tradeServices.slice(0, 6).map((service) => (
                 <li key={service.slug}>
@@ -103,7 +103,7 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h3 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Contact</h3>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Contact</h2>
             <ul className="flex flex-col gap-3 text-sm text-ink-300">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
