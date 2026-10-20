@@ -1358,7 +1358,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical"],
     metaDescription:
-      "Apartment maintenance and repair services in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, including luxury apartments.",
+      "Apartment maintenance and repair services in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, incl. luxury apartments.",
     guide: {
       eyebrow: "Apartment Maintenance Guide",
       title: "Common Apartment Repairs in Dubai",

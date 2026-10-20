@@ -11,6 +11,8 @@ export interface DubaiArea {
   propertyType: string;
   // Common abbreviation people search for (e.g. JLT), shown in area copy.
   alias?: string;
+  // Shorter everyday name used only where space is tight, e.g. page titles.
+  shortName?: string;
 }
 
 export const dubaiAreaList: DubaiArea[] = [
@@ -54,6 +56,7 @@ export const dubaiAreaList: DubaiArea[] = [
   },
   {
     name: "Dubai Hills Estate",
+    shortName: "Dubai Hills",
     slug: "dubai-hills-estate",
     character: "modern villas and townhouses around the golf course",
     propertyType: "villa",
@@ -79,6 +82,7 @@ export const dubaiAreaList: DubaiArea[] = [
   },
   {
     name: "The Springs & The Meadows",
+    shortName: "Springs & Meadows",
     slug: "the-springs-and-the-meadows",
     character: "townhouses and villas set around landscaped lakes",
     propertyType: "villa",
@@ -91,6 +95,7 @@ export const dubaiAreaList: DubaiArea[] = [
   },
   {
     name: "Dubai Silicon Oasis",
+    shortName: "Silicon Oasis",
     slug: "dubai-silicon-oasis",
     character: "a mixed-use tech park community of apartments and villas",
     propertyType: "apartment or villa",

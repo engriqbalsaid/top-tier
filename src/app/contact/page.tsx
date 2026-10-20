@@ -6,7 +6,7 @@ import { QuoteForm } from "@/components/forms/QuoteForm";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
+  title: "Contact Top Tier Technical Services",
   description:
     "Get in touch with Top Tier Technical Services for maintenance, repair and renovation enquiries in Dubai — by phone, WhatsApp or our online quote form.",
   alternates: { canonical: "/contact" },
