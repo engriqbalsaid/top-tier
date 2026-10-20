@@ -37,8 +37,23 @@ export async function generateMetadata(
   const area = getAreaBySlug(areaSlug);
   if (!service || !area || !isServiceOfferedInArea(service.slug, area.slug)) return {};
 
-  const title = `${service.seoTitle ?? service.title} in ${formatAreaWithCity(area)}`;
-  const description = `${service.seoTitle ?? service.title} in ${area.name}: ${service.tagline.toLowerCase()}. Licensed technicians, free quotes and fast scheduling.`;
+  const serviceName = service.seoTitle ?? service.title;
+  // Keep titles within ~60 characters once " | Top Tier" is appended: for long
+  // area names drop ", Dubai" or use the short alias people search for (JBR, JLT, JVC).
+  const shortArea = area.alias ?? area.name;
+  const titleOptions = [
+    `${serviceName} in ${formatAreaWithCity(area)}`,
+    `${serviceName} in ${area.name}`,
+    `${serviceName} in ${shortArea}, Dubai`,
+    `${serviceName} in ${shortArea}`,
+  ];
+  const title = titleOptions.find((option) => option.length <= 49) ?? titleOptions[titleOptions.length - 1];
+  const descriptionBase = `${serviceName} in ${area.name}: ${service.tagline.toLowerCase()}.`;
+  const description = [
+    `${descriptionBase} Licensed technicians, free quotes and fast scheduling.`,
+    `${descriptionBase} Free quotes and fast scheduling.`,
+    descriptionBase,
+  ].find((option) => option.length <= 155) ?? descriptionBase;
   const url = `${siteConfig.url}/services/${service.slug}/${area.slug}`;
   const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
 

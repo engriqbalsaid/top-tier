@@ -11,9 +11,9 @@ import { EmergencyCTA } from "@/components/home/EmergencyCTA";
 import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About Top Tier Technical Services",
   description:
-    "Top Tier Technical Services is a Dubai-based technical maintenance and property services company supporting villas, apartments, offices and commercial properties.",
+    "Top Tier Technical Services is a Dubai maintenance company looking after villas, apartments, offices and commercial properties with one licensed team.",
   alternates: { canonical: "/about" },
 };
 
@@ -57,6 +57,8 @@ export default function AboutPage() {
               src={images.aboutVilla}
               alt="Modern villa in Dubai maintained by Top Tier Technical Services"
               fill
+              loading="eager"
+              fetchPriority="high"
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"
             />
