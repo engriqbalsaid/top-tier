@@ -2,6 +2,8 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { images } from "@/lib/images";
+import { siteConfig } from "@/lib/site-config";
+import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
 
 export function EmergencyCTA() {
   return (
@@ -26,7 +28,11 @@ export function EmergencyCTA() {
           <Button href="/contact" size="lg">
             Get a Free Quote
           </Button>
+          <Button href={siteConfig.phoneHref} variant="outlineLight" size="lg">
+            Call {siteConfig.phoneDisplay}
+          </Button>
         </div>
+        <CustomerServiceLine />
       </Container>
     </section>
   );

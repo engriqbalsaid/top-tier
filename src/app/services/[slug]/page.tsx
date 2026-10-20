@@ -17,6 +17,7 @@ import { RelatedServices } from "@/components/services/RelatedServices";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceAreas } from "@/components/services/ServiceAreas";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
+import { ContentByline } from "@/components/trust/ContentByline";
 import { QuoteSection } from "@/components/home/QuoteSection";
 
 export function generateStaticParams() {
@@ -76,6 +77,7 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       {useSplitStyle ? <ServiceHeroSplit service={service} /> : <ServiceHero service={service} />}
+      <ContentByline />
       <ServiceOverview service={service} />
       {useSplitStyle ? (
         <ServiceSubServicesShowcase shortTitle={service.shortTitle} subServices={service.subServices} />

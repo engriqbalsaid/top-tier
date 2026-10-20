@@ -7,7 +7,7 @@ export function Testimonials() {
   return (
     <section className="bg-surface py-20 sm:py-24">
       <Container className="flex flex-col gap-12">
-        <SectionHeading eyebrow="Testimonials" title="What Our Customers Say" />
+        <SectionHeading eyebrow="Google Reviews" title="What Our Customers Say" description="Reviews our customers have left for us on Google." />
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (
@@ -31,7 +31,7 @@ export function Testimonials() {
               <figcaption className="mt-auto text-sm">
                 <span className="block font-bold text-ink-900">{testimonial.name}</span>
                 <span className="text-ink-500">
-                  {testimonial.propertyType}
+                  Google review · {testimonial.propertyType}
                   {testimonial.location ? ` · ${testimonial.location}` : ""}
                 </span>
               </figcaption>

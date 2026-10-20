@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { Phone } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 import type { Service } from "@/types";
+import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
 
 export function ServiceCTA({ service }: { service: Service }) {
   return (
@@ -36,6 +37,7 @@ export function ServiceCTA({ service }: { service: Service }) {
             Book a Consultation
           </Button>
         </div>
+        <CustomerServiceLine />
       </Container>
     </section>
   );
