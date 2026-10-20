@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 // Parses `[[anchor text|/href]]` markers inside a plain string into inline
 // <Link> elements, so long-form copy in services-data.ts can carry internal
 // links without every consumer needing its own JSX-aware content shape.
+// Absolute http(s) hrefs (our sister brands) open in a new tab.
 const LINK_PATTERN = /\[\[(.+?)\|(.+?)\]\]/g;
 
 export function renderRichText(text: string): ReactNode[] {
@@ -18,10 +19,17 @@ export function renderRichText(text: string): ReactNode[] {
       nodes.push(text.slice(lastIndex, match.index));
     }
     const [, label, href] = match;
+    const className = "font-semibold text-primary hover:underline";
     nodes.push(
-      <Link key={key++} href={href} className="font-semibold text-primary hover:underline">
-        {label}
-      </Link>
+      href.startsWith("http") ? (
+        <a key={key++} href={href} target="_blank" rel="noopener" className={className}>
+          {label}
+        </a>
+      ) : (
+        <Link key={key++} href={href} className={className}>
+          {label}
+        </Link>
+      )
     );
     lastIndex = match.index + match[0].length;
   }
