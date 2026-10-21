@@ -59,6 +59,16 @@ const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Offices that run AC all day benefit from servicing every three months, with filter cleaning in between. Homes can usually go three to four months between services.",
       },
+      {
+        question: "Who fixes the AC in a Business Bay apartment, me or building management?",
+        answer:
+          "The fan coil unit inside your apartment is usually the owner's or tenant's responsibility, while the chilled water supply and plant belong to the building or district cooling provider. We identify which side the fault is on and tell you who needs to act.",
+      },
+      {
+        question: "Do you offer AC cleaning in Business Bay?",
+        answer:
+          "Yes, for apartments and offices. We clean filters, coils, drain trays and blowers, and clear the condensate drain.",
+      },
     ],
   },
   "ac-maintenance-repair:dubai-hills-estate": {
@@ -67,6 +77,7 @@ const areaGuides: Record<string, AreaGuide> = {
       "Villas and townhouses in Dubai Hills Estate typically use split or ducted AC systems, with an outdoor condensing unit for each indoor unit or zone. That means more equipment to maintain than in an apartment, and outdoor units that take the full force of summer heat and dust.",
       "Common calls in Dubai Hills include rooms that cool unevenly, units tripping the breaker, water leaking from indoor units and gas (refrigerant) top-ups. Cleaning both indoor coils and outdoor condensers keeps the system efficient and lowers DEWA bills.",
       "Many Dubai Hills homes are still relatively new, so some systems may be under developer warranty. Check yours first — for anything outside warranty, we can inspect and quote.",
+      "In two-storey villas the upstairs usually runs hotter, because heat rises and the roof takes the sun. If upstairs bedrooms never reach temperature, the cause is often airflow or zoning rather than a failing unit, so we check filters, ducts and thermostats in that zone before suggesting a replacement.",
     ],
     faqs: [
       {
@@ -78,6 +89,16 @@ const areaGuides: Record<string, AreaGuide> = {
         question: "Why does one room in my Dubai Hills villa not cool properly?",
         answer:
           "Uneven cooling is usually a blocked filter or coil, a low refrigerant charge, a faulty thermostat or a duct issue in that zone. We test each one to find the cause rather than simply topping up gas.",
+      },
+      {
+        question: "How much does AC repair cost in Dubai Hills Estate?",
+        answer:
+          "It depends on the fault, the type of system and the parts needed, so we inspect first and give a clear quote before any work starts.",
+      },
+      {
+        question: "Do you offer AC cleaning in Dubai Hills Estate?",
+        answer:
+          "Yes. We clean filters, indoor coils, drain trays and outdoor condensers, and for ducted systems we can also clean the ducts.",
       },
     ],
   },
@@ -119,6 +140,16 @@ const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Yes, for both villas and apartments. A full clean of filters, coils and drain trays restores airflow and reduces dust and odours.",
       },
+      {
+        question: "Can you service several AC units in one visit in Al Barsha?",
+        answer:
+          "Yes. We can service every unit in a villa or several apartments in one visit, which suits landlords and owners with more than one property.",
+      },
+      {
+        question: "How much does AC repair cost in Al Barsha?",
+        answer:
+          "It depends on the fault, the type of unit and any parts needed. We inspect first and give a clear quote before work starts.",
+      },
     ],
   },
   "ac-maintenance-repair:jumeirah-beach-residence": {
@@ -159,6 +190,16 @@ const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Yes. We clean condensers along with indoor coils and filters, which restores airflow and efficiency.",
       },
+      {
+        question: "How often should I service the AC in my Arabian Ranches villa?",
+        answer:
+          "For units that run most of the year we recommend a service every three to four months, and at least twice a year for rooms used occasionally.",
+      },
+      {
+        question: "Can you service every AC unit in my Arabian Ranches villa in one visit?",
+        answer:
+          "Yes. We can service all the units in a villa in one visit, or on a regular schedule through our maintenance contracts.",
+      },
     ],
   },
   "ac-maintenance-repair:jumeirah-lake-towers": {
@@ -178,6 +219,121 @@ const areaGuides: Record<string, AreaGuide> = {
         question: "Do you repair AC in JLT offices?",
         answer:
           "Yes, and we can schedule office visits outside working hours.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:downtown-dubai": {
+    title: "AC Repair and Cleaning in Downtown Dubai Towers",
+    paragraphs: [
+      "Many Downtown towers, including those around Burj Khalifa, Dubai Mall, Old Town and South Ridge, run on district cooling, so the AC in your apartment is usually a fan coil unit (FCU) fed by the building's chilled water rather than a split unit with its own compressor. When a Downtown apartment stops cooling or smells musty, the cause is most often inside the unit: dirty filters and coils, a blocked condensate drain, a faulty thermostat or a weak fan motor.",
+      "Regular AC cleaning makes the biggest difference here. A proper clean of the filters, coils, drain tray and blower restores airflow, cuts dust and odours and reduces the chance of water leaking from the unit. We recommend a clean every three to four months for apartments that run AC most of the year.",
+      "Downtown buildings generally ask contractors to register with building management, book the service lift and work within set hours. Tell us your tower and floor when you book and we will arrange access before the visit.",
+    ],
+    faqs: [
+      {
+        question: "Do you offer AC cleaning in Downtown Dubai?",
+        answer:
+          "Yes. We clean the filters, coils, drain tray and blower of fan coil and split units in Downtown apartments and offices, and clear the condensate drain at the same time.",
+      },
+      {
+        question: "Why is my Downtown apartment AC blowing warm air?",
+        answer:
+          "In district-cooled towers the usual causes are dirty filters or coils, a faulty thermostat or valve, or a weak fan in the fan coil unit. If the problem is the building's chilled water supply, we will say so, so you can raise it with building management.",
+      },
+      {
+        question: "Which Downtown buildings do you cover?",
+        answer:
+          "We cover apartments, serviced residences and offices across Downtown Dubai. Tell us your building when you request a quote and we will confirm access requirements.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:jumeirah-village-circle": {
+    title: "AC Repair in Jumeirah Village Circle (JVC)",
+    paragraphs: [
+      "JVC is mostly mid-rise apartment buildings and townhouse clusters. Many apartments here have split AC units with an outdoor condenser on the balcony or roof, and townhouses may have ducted systems, so the first step on any visit is identifying which type of system you have and where the fault sits.",
+      "The most common AC calls in JVC are units that run but do not cool properly, water dripping from the indoor unit, units that trip the breaker and refrigerant leaks. Many of these come back to dirty filters and coils or a blocked drain, which is why a clean and inspection often fixes the problem without major parts.",
+      "Many JVC apartments are rented, and landlords and property managers often look after several units at once. We can service multiple units in the same visit and give an itemised quote for each.",
+    ],
+    faqs: [
+      {
+        question: "Who pays for AC repair in a rented JVC apartment?",
+        answer:
+          "It depends on your tenancy contract. Routine servicing and major repairs are sometimes split between tenant and landlord, so check yours. Either way we give an itemised quote for the work before we start.",
+      },
+      {
+        question: "Can you service several AC units in one JVC visit?",
+        answer:
+          "Yes. We can service multiple units in the same apartment or across several apartments in one visit, which suits landlords and property managers.",
+      },
+      {
+        question: "Why is water leaking from my JVC apartment AC?",
+        answer:
+          "The usual cause is a blocked condensate drain or a dirty drain tray, and sometimes a frozen coil from low airflow or low refrigerant. We clear the drain and check the coil to find the cause.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:mirdif": {
+    title: "AC Repair and Maintenance for Mirdif Villas",
+    paragraphs: [
+      "Mirdif is a villa community with larger plots, and many homes have several AC units: split units in bedrooms and living areas and sometimes extra units for majlis rooms, extensions or maids' rooms. More units mean more filters, coils and condensers to keep clean, and more places for a fault to start.",
+      "Common AC calls in Mirdif villas are rooms that cool unevenly, gas top-ups, water leaking from indoor units, and outdoor units that run noisily or trip the breaker. We check each unit separately, so one failing unit is not mistaken for a problem with the whole villa.",
+      "For owners and landlords who want to avoid breakdowns in summer, we can service every unit on a schedule and flag ageing parts early. See our maintenance contracts for scheduled visits across the year.",
+    ],
+    faqs: [
+      {
+        question: "Can you service all the AC units in my Mirdif villa in one visit?",
+        answer:
+          "Yes. We can service every unit in a villa in one visit, or spread the work over a few visits if the villa has many units.",
+      },
+      {
+        question: "Why does one room in my Mirdif villa cool less than the others?",
+        answer:
+          "Common causes are a blocked filter or coil in that unit, low refrigerant, a faulty thermostat or a room that has been extended without enough cooling capacity. We test each cause rather than guess.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:the-springs-and-the-meadows": {
+    title: "AC Repair in The Springs and The Meadows",
+    paragraphs: [
+      "The Springs and The Meadows are established townhouse and villa communities built around landscaped lakes. Many homes here have been lived in for years, so some original AC systems are ageing and need more frequent attention: gas top-ups, worn capacitors and fan motors, blocked drains and thorough coil and condenser cleaning.",
+      "Outdoor units in smaller gardens and on rooftops collect dust and leaves, which lowers efficiency in summer. Cleaning the condenser along with the indoor filters and coils is one of the simplest ways to restore cooling.",
+      "If a system keeps failing, we will give you an honest comparison of repairing it against replacing it, so you are not paying for repeated repairs on a unit that is near the end of its life.",
+    ],
+    faqs: [
+      {
+        question: "Do you repair AC in The Springs and The Meadows?",
+        answer:
+          "Yes. We repair and service split and ducted AC in townhouses and villas across The Springs and The Meadows, including gas top-ups, capacitor and fan motor replacement and drain clearing.",
+      },
+      {
+        question: "Do you offer AC cleaning in The Meadows?",
+        answer:
+          "Yes. We clean filters, indoor coils, drain trays and outdoor condensers, which restores airflow and reduces dust and odours.",
+      },
+      {
+        question: "Should I repair or replace an older AC in The Springs?",
+        answer:
+          "If a unit needs a capacitor, fan motor or gas top-up, repair is usually worthwhile. If it needs a compressor or fails repeatedly, replacement is often better value. We advise after inspecting it.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:dubai-silicon-oasis": {
+    title: "AC Repair in Dubai Silicon Oasis",
+    paragraphs: [
+      "Dubai Silicon Oasis is a mixed community of apartment buildings and villas, so the AC systems vary from split units on balconies to ducted systems in villas. We identify the system type first, then diagnose the fault rather than assuming a gas top-up will fix it.",
+      "The most common AC calls are units that run but do not cool, water leaking from the indoor unit, noisy outdoor units and units that trip the breaker. Cleaning filters, coils and drains and checking refrigerant levels fixes many of these.",
+      "Building management in apartment blocks may ask contractors to register and work within set hours. Tell us your building when you book and we will arrange access before the visit.",
+    ],
+    faqs: [
+      {
+        question: "Do you repair AC in Silicon Oasis apartments and villas?",
+        answer:
+          "Yes. We repair and service split and ducted AC in both apartments and villas in Dubai Silicon Oasis.",
+      },
+      {
+        question: "Why is my AC running but not cooling in Silicon Oasis?",
+        answer:
+          "Common causes are dirty filters or coils, low refrigerant, a failing capacitor or fan, or a dirty outdoor condenser. We inspect each one to find the cause.",
       },
     ],
   },
