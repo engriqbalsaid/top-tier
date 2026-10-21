@@ -116,10 +116,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${bodyFont.variable} ${headingFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        {/* Only load GTM on the live site so local dev visits don't pollute GA4. */}
+        {/* Only load GTM on the live site so local dev visits don't pollute GA4.
+            lazyOnload keeps GTM off the critical path (it loads once the page is idle);
+            phone_click / form_submit events pushed earlier wait in dataLayer and are
+            processed when it arrives. */}
         {process.env.NODE_ENV === "production" && (
           <>
-            <Script id="google-tag-manager" strategy="afterInteractive">
+            <Script id="google-tag-manager" strategy="lazyOnload">
               {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
