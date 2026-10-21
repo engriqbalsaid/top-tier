@@ -7,7 +7,7 @@ import { QuoteSection } from "@/components/home/QuoteSection";
 import { projects, projectCategories } from "@/lib/projects-data";
 
 export const metadata: Metadata = {
-  title: "Our Projects: Maintenance & Renovation Work in Dubai",
+  title: "Our Projects: Maintenance Work in Dubai",
   description:
     "Recent maintenance, repair and renovation projects by Top Tier Technical Services across Dubai villas, apartments and commercial properties.",
   alternates: { canonical: "/projects" },

@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
+  title: { absolute: "Privacy Policy | Top Tier Technical Services" },
   description: `Privacy policy for ${siteConfig.name}.`,
   alternates: { canonical: "/privacy-policy" },
   robots: { index: false, follow: true },

@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions",
+  title: { absolute: "Terms & Conditions | Top Tier Technical Services" },
   description: `Terms and conditions for ${siteConfig.name}.`,
   alternates: { canonical: "/terms" },
   robots: { index: false, follow: true },
