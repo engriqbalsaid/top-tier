@@ -40,6 +40,10 @@ export const siteConfig = {
     { days: "Sunday", time: "Emergency call-outs only" },
   ],
 
+  tradeLicenceNumber: "1381823",
+  // Google Business Profile (knowledge panel), used for "read our reviews" links and schema sameAs.
+  googleBusinessProfileUrl: "https://www.google.com/search?kgmid=/g/11ln7mnpcd",
+
   social: {
     instagram: "https://www.instagram.com/toptiertechservices",
     facebook: "https://www.facebook.com/toptiertechservices",

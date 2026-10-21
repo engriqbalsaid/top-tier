@@ -2,6 +2,7 @@ import { Star, Quote } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { testimonials } from "@/lib/testimonials-data";
+import { siteConfig } from "@/lib/site-config";
 
 export function Testimonials() {
   return (
@@ -38,6 +39,11 @@ export function Testimonials() {
             </figure>
           ))}
         </div>
+        <p className="text-center text-sm">
+          <a href={siteConfig.googleBusinessProfileUrl} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">
+            Read all our reviews on Google
+          </a>
+        </p>
         {testimonials.some((testimonial) => testimonial.placeholder) && (
           <p className="text-center text-xs text-ink-400">
             Sample reviews shown for illustration — to be replaced with verified customer feedback.
