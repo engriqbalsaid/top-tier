@@ -10,9 +10,8 @@ export function EmergencyCTA() {
     <section className="relative overflow-hidden bg-ink-950 py-16 sm:py-20">
       <Image
         src={images.emergencyCta}
-        alt=""
+        alt="Dubai skyline at dusk with Burj Khalifa and the Sheikh Zayed Road interchange"
         fill
-        aria-hidden="true"
         sizes="100vw"
         className="object-cover opacity-25"
       />

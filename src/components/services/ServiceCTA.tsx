@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Phone } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
+import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
 
@@ -11,9 +12,8 @@ export function ServiceCTA({ service }: { service: Service }) {
     <section className="relative overflow-hidden bg-ink-950 py-16 sm:py-20">
       <Image
         src={service.heroImage}
-        alt=""
+        alt={imageAlts[service.heroImage] ?? `${service.title} in Dubai`}
         fill
-        aria-hidden="true"
         sizes="100vw"
         className="object-cover opacity-30"
       />
