@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { Service } from "@/types";
@@ -26,13 +25,10 @@ export function ServiceBenefits({ service, areaName }: { service: Service; areaN
                 key={benefit.title}
                 className={`group relative flex flex-col justify-start overflow-hidden rounded-2xl p-6 shadow-card ring-1 ${tone.ring} transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover`}
               >
-                <Image
-                  src={service.image}
-                  alt=""
+                <div
                   aria-hidden="true"
-                  fill
-                  sizes="(min-width: 640px) 33vw, 100vw"
-                  className="object-cover opacity-15 grayscale transition-transform duration-500 group-hover:scale-105"
+                  className="absolute inset-0 bg-cover bg-center opacity-15 grayscale transition-transform duration-500 group-hover:scale-105"
+                  style={{ backgroundImage: `url(${service.image})` }}
                 />
                 <div className={`absolute inset-0 ${tone.wash}`} aria-hidden="true" />
                 <div className="relative flex flex-col gap-3">
