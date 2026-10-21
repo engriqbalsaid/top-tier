@@ -78,7 +78,12 @@ const localBusinessSchema = {
   name: siteConfig.legalName,
   image: `${siteConfig.url}/brand/logo.png`,
   url: siteConfig.url,
-  sameAs: [siteConfig.social.facebook, siteConfig.social.instagram],
+  sameAs: [siteConfig.social.facebook, siteConfig.social.instagram, siteConfig.googleBusinessProfileUrl],
+  identifier: {
+    "@type": "PropertyValue",
+    name: "Trade licence number",
+    value: siteConfig.tradeLicenceNumber,
+  },
   telephone: siteConfig.phoneDisplay,
   email: siteConfig.email,
   address: {

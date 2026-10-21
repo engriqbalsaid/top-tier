@@ -165,6 +165,8 @@ export default function AboutPage() {
             <dl className="grid grid-cols-1 gap-3 text-sm text-ink-700 sm:grid-cols-[10rem_1fr]">
               <dt className="font-semibold text-ink-900">Registered name</dt>
               <dd>{siteConfig.legalName}</dd>
+              <dt className="font-semibold text-ink-900">Trade licence no.</dt>
+              <dd>{siteConfig.tradeLicenceNumber}</dd>
               <dt className="font-semibold text-ink-900">Based in</dt>
               <dd>Dubai, United Arab Emirates</dd>
               <dt className="font-semibold text-ink-900">Phone &amp; WhatsApp</dt>
@@ -177,6 +179,12 @@ export default function AboutPage() {
               </dd>
               <dt className="font-semibold text-ink-900">Customer service hours</dt>
               <dd>{siteConfig.hours.map((h) => `${h.days}: ${h.time}`).join("; ")}</dd>
+              <dt className="font-semibold text-ink-900">Google Business Profile</dt>
+              <dd>
+                <a href={siteConfig.googleBusinessProfileUrl} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">
+                  See our profile and reviews on Google
+                </a>
+              </dd>
             </dl>
           </div>
           <div className="flex flex-col gap-4">
