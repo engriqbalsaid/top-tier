@@ -31,6 +31,9 @@ const nextConfig: NextConfig = {
     deviceSizes: [360, 640, 750, 828, 1080, 1280, 1440, 1920],
     qualities: [60, 75],
     formats: ["image/avif", "image/webp"],
+    // Cache optimised images for 31 days (default is 4 hours). Source images are
+    // not content-hashed, so give a replaced image a new file name to bust the cache.
+    minimumCacheTTL: 2678400,
     remotePatterns: [
       {
         protocol: "https",
