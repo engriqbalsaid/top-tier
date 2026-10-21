@@ -38,6 +38,12 @@ export default function ProjectsPage() {
             <Link href="/services/renovation-fit-out" className="font-semibold text-primary hover:underline">renovation &amp; fit-out</Link>{" "}
             — for what each service includes and the areas we cover.
           </p>
+          <p className="max-w-3xl text-base leading-relaxed text-ink-600">
+            Whatever the size of the job, the approach is the same: we confirm the scope and price before
+            starting, protect floors and furniture while we work, test the repair before we leave and
+            clean up afterwards. Many of these jobs were booked as a single visit; others are part of an
+            ongoing maintenance contract with scheduled visits through the year.
+          </p>
         </Container>
       </div>
 
