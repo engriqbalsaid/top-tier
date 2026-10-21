@@ -42,12 +42,13 @@ export async function generateMetadata(
   // Keep titles within ~60 characters once " | Top Tier" is appended: for long
   // area names drop ", Dubai" or use the short alias people search for (JBR, JLT, JVC).
   const shortArea = area.alias ?? area.shortName ?? area.name;
-  const titleOptions = [
-    `${serviceName} in ${formatAreaWithCity(area)}`,
-    `${serviceName} in ${area.name}`,
-    `${serviceName} in ${shortArea}, Dubai`,
-    `${serviceName} in ${shortArea}`,
-  ];
+  const titleNames = service.areaSeoTitle ? [serviceName, service.areaSeoTitle] : [serviceName];
+  const titleOptions = titleNames.flatMap((name) => [
+    `${name} in ${formatAreaWithCity(area)}`,
+    `${name} in ${area.name}`,
+    `${name} in ${shortArea}, Dubai`,
+    `${name} in ${shortArea}`,
+  ]);
   const title =
     titleOptions.find((option) => option.length <= 49) ??
     titleOptions.reduce((shortest, option) => (option.length < shortest.length ? option : shortest));

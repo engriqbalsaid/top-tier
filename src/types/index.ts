@@ -22,6 +22,8 @@ export interface Service {
   // Title used only on the main /services/[slug] page (area pages keep seoTitle
   // so their longer titles stay within search result limits).
   pageSeoTitle?: string;
+  // Shorter name used in service+area page titles when seoTitle would push them past ~60 characters.
+  areaSeoTitle?: string;
   tagline: string;
   ctaHeading: string;
   description: string;
