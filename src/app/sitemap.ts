@@ -4,7 +4,7 @@ import { services, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService } from "@/lib/dubai-areas";
 import { images } from "@/lib/images";
 import { projects } from "@/lib/projects-data";
-import { blogPosts } from "@/lib/blog-data";
+import { getPublishedPosts } from "@/lib/blog-data";
 
 // Image sitemap entries for our self-hosted photos (as absolute URLs). External
 // stock URLs are skipped: Next.js writes image URLs into the XML unescaped, and
@@ -14,6 +14,9 @@ function uniqueImages(srcs: string[]) {
     .filter((src) => src.startsWith("/"))
     .map((src) => `${siteConfig.url}${src}`);
 }
+
+// Hourly, so scheduled blog articles are added on their publish date.
+export const revalidate = 3600;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
@@ -53,7 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+  const blogEntries: MetadataRoute.Sitemap = getPublishedPosts().map((post) => ({
     url: `${siteConfig.url}/blog/${post.slug}`,
     lastModified: new Date(post.updated),
     changeFrequency: "monthly",

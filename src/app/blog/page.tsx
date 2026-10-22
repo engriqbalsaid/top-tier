@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { QuoteSection } from "@/components/home/QuoteSection";
-import { sortedBlogPosts } from "@/lib/blog-data";
+import { getPublishedPosts } from "@/lib/blog-data";
 
 export const metadata: Metadata = {
   title: "Property Maintenance Guides & Tips for Dubai",
@@ -12,6 +12,9 @@ export const metadata: Metadata = {
     "Practical guides from Top Tier Technical Services on AC, plumbing, water tanks, waterproofing, painting and villa maintenance in Dubai.",
   alternates: { canonical: "/blog" },
 };
+
+// Hourly, so scheduled articles appear on their publish date.
+export const revalidate = 3600;
 
 const dateFormat = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
@@ -35,7 +38,7 @@ export default function BlogPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {sortedBlogPosts.map((post) => (
+            {getPublishedPosts().map((post) => (
               <article
                 key={post.slug}
                 className="flex flex-col overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card"

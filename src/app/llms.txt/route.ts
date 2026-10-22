@@ -1,10 +1,11 @@
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/lib/services-data";
-import { sortedBlogPosts } from "@/lib/blog-data";
+import { getPublishedPosts } from "@/lib/blog-data";
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI assistants
 // and answer engines, listing what we do and where the detail lives.
-export const dynamic = "force-static";
+// Hourly, so scheduled blog articles are listed on their publish date.
+export const revalidate = 3600;
 
 export function GET() {
   const lines = [
@@ -16,7 +17,7 @@ export function GET() {
     ...services.map((service) => `- [${service.title}](${siteConfig.url}/services/${service.slug}): ${service.description}`),
     "",
     "## Guides",
-    ...sortedBlogPosts.map((post) => `- [${post.title}](${siteConfig.url}/blog/${post.slug}): ${post.description}`),
+    ...getPublishedPosts().map((post) => `- [${post.title}](${siteConfig.url}/blog/${post.slug}): ${post.description}`),
     "",
     "## Company",
     `- [About us](${siteConfig.url}/about)`,

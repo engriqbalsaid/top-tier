@@ -7,6 +7,7 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 ## Publishing rhythm
 
 - **Monday to Saturday:** one article a day, published at 9:00 Dubai time. Sunday is for checking results.
+- **Scheduling:** set each article's `published` date to its day. The site only shows an article once that date arrives (Dubai time), and blog pages refresh hourly. So a whole week can be merged in advance and the articles appear one per day.
 - **Each week:** one branch and one pull request containing all six articles (`content/blog-week-N`). After merging, request indexing for the six URLs in Search Console. The daily limit is about 10 requests, so six a day fits.
 - **Who writes:** Claude drafts the articles in `src/lib/blog-data.ts`, and the owner reviews the facts before merging. Ubersuggest Content Studio costs 100 credits per article, and the plan has 250 a month (200 already used in October), so it can only cover about two articles a month. Use it for title ideas only (`article_title_suggestions` is free).
 
@@ -50,7 +51,7 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 |---|---|---|---|---|---|
 | 22 Oct | [Signs Your Water Tank Needs Cleaning and What to Do Next](/blog/signs-your-water-tank-needs-cleaning) | water tank cleaning | 880 | 9 | water-tank-cleaning, plumbing, waterproofing |
 
-## Week 1 — 26 to 31 October: leaks, cooling and move-outs
+## Week 1 — 26 to 31 October: leaks, cooling and move-outs (written; PR open)
 
 | Day | Working title | Target keyword | Vol | SD | Links to |
 |---|---|---|---|---|---|
