@@ -4,6 +4,7 @@ import { services, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService } from "@/lib/dubai-areas";
 import { images } from "@/lib/images";
 import { projects } from "@/lib/projects-data";
+import { blogPosts } from "@/lib/blog-data";
 
 // Image sitemap entries for our self-hosted photos (as absolute URLs). External
 // stock URLs are skipped: Next.js writes image URLs into the XML unescaped, and
@@ -22,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/projects",
     "/maintenance-contracts",
     "/contact",
+    "/blog",
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
@@ -51,5 +53,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  return [...staticEntries, ...serviceEntries, ...serviceAreaEntries];
+  const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: `${siteConfig.url}/blog/${post.slug}`,
+    lastModified: new Date(post.updated),
+    changeFrequency: "monthly",
+    priority: 0.6,
+    images: uniqueImages([post.image.src]),
+  }));
+
+  return [...staticEntries, ...serviceEntries, ...serviceAreaEntries, ...blogEntries];
 }

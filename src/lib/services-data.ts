@@ -1271,7 +1271,7 @@ export const services: Service[] = [
       {
         question: "How often should a water tank be cleaned in Dubai?",
         answer:
-          "At least once a year is a sensible minimum for most villas and buildings, and more often if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
+          "Every six months is ideal, and at least once a year for most villas and buildings, or sooner if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
       },
       {
         question: "How long does water tank cleaning take?",
@@ -1302,12 +1302,22 @@ export const services: Service[] = [
     relatedSlugs: ["plumbing", "water-heater", "villa-maintenance"],
     metaDescription:
       "Water tank cleaning in Dubai for villas, apartments and buildings — draining, sludge removal, scrubbing, disinfection and refilling.",
+    infographic: {
+      eyebrow: "Warning Signs",
+      title: "Is Your Water Tank Hinting for Help?",
+      description:
+        "A foul smell or taste, cloudy or discoloured water, visible dirt or sludge, and low water flow are all signs your tank needs attention. Inspect it regularly, have it drained, scrubbed and rinsed, and book a cleaning every six months.",
+      src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
+      alt: "Infographic: signs your water tank needs cleaning (foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and schedule regular cleaning every 6 months",
+      width: 1536,
+      height: 1024,
+    },
     seoSection: {
       title: "Why Water Tank Cleaning Matters in Dubai",
       paragraphs: [
         "Dust, sand and heat are hard on stored water. Fine sand gets in through loose lids and vents, sediment settles on the floor of the tank, and warm water encourages biofilm on the walls. Over time that sediment reaches your taps, shower heads and appliances, which is why tank cleaning is one of the simplest ways to protect both water quality and fittings.",
         "Sediment from a dirty tank also ends up in water heaters, where it adds to the scale that Dubai's hard water already leaves behind, so tank cleaning pairs naturally with our [[Water Heater Services|/services/water-heater]]. If the cleaning shows up a leaking pipe or a faulty float valve, our [[Plumbing Works|/services/plumbing]] team can fix it on the same visit.",
-        "We clean water tanks for villas, apartment buildings and commercial properties across Dubai. For villas that want it done on a schedule, tank cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] plan so it happens every year without you having to remember.",
+        "We clean water tanks for villas, apartment buildings and commercial properties across Dubai. For villas that want it done on a schedule, tank cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] plan so it happens every year without you having to remember. Not sure if your tank is due? Read our guide to the [[signs your water tank needs cleaning|/blog/signs-your-water-tank-needs-cleaning]].",
       ],
     },
   },

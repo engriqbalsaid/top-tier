@@ -11,6 +11,7 @@ const primaryLinks = [
   { label: "About Us", href: "/about" },
   { label: "Projects", href: "/projects" },
   { label: "Maintenance Contracts", href: "/maintenance-contracts" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "/contact" },
 ];
 

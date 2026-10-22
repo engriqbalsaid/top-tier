@@ -11,6 +11,7 @@ import { ServiceBenefits } from "@/components/services/ServiceBenefits";
 import { ServiceApproach } from "@/components/services/ServiceApproach";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
 import { ServiceGuide } from "@/components/services/ServiceGuide";
+import { ServiceInfographic } from "@/components/services/ServiceInfographic";
 import { ServiceSeoContent } from "@/components/services/ServiceSeoContent";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { RelatedServices } from "@/components/services/RelatedServices";
@@ -97,6 +98,7 @@ export default async function ServicePage(props: PageProps<"/services/[slug]">) 
       )}
       <ServiceSeoContent service={service} />
       {service.guide && <ServiceGuide guide={service.guide} />}
+      {service.infographic && <ServiceInfographic infographic={service.infographic} />}
       <RelatedServices services={related} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />

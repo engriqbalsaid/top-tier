@@ -16,6 +16,7 @@ const companyLinks = [
   { label: "Our Services", href: "/services" },
   { label: "Projects", href: "/projects" },
   { label: "Maintenance Contracts", href: "/maintenance-contracts" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 

@@ -47,6 +47,16 @@ export interface Service {
     description?: string;
     items: { title: string; text: string }[];
   };
+  // Optional full-width infographic rendered after the SEO section.
+  infographic?: {
+    eyebrow: string;
+    title: string;
+    description?: string;
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
+  };
   seoSection: {
     title: string;
     // Paragraphs may contain `[[anchor text|/href]]` markers, rendered as
