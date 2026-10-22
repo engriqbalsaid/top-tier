@@ -318,7 +318,7 @@ export const services: Service[] = [
           "We'll do our best to match existing fittings and finishes, though exact matches depend on what's currently available from suppliers.",
       },
     ],
-    relatedSlugs: ["water-heater", "waterproofing", "tiling"],
+    relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing"],
     metaDescription:
       "Reliable plumbing services in Dubai — leak repairs, drain unblocking, pipe replacement and sanitary fittings for homes and offices.",
     seoSection: {
@@ -478,6 +478,8 @@ export const services: Service[] = [
     slug: "carpentry",
     category: "trade",
     title: "Carpentry Works",
+    seoTitle: "Carpenter & Carpentry Services",
+    areaSeoTitle: "Carpenter",
     shortTitle: "Carpentry Works",
     tagline: "Doors, cabinets and custom woodwork",
     ctaHeading: "Ready to Upgrade Your Woodwork?",
@@ -552,14 +554,62 @@ export const services: Service[] = [
         answer:
           "Yes, joinery repair is a core part of our carpentry service — doors, cabinets, shelving and other fitted woodwork.",
       },
+      {
+        question: "Can I book a carpenter for a small job in Dubai?",
+        answer:
+          "Yes. Many of our carpentry jobs are small ones, such as fixing a single door, adjusting a wardrobe or fitting new handles. Send us photos on WhatsApp and we will quote before we visit.",
+      },
+      {
+        question: "Do you fit wooden doors and door frames?",
+        answer:
+          "Yes, we replace and fit internal doors and frames, including hanging the door, fitting hinges and locks, and adjusting it so it closes properly.",
+      },
+      {
+        question: "Can you assemble flat-pack furniture?",
+        answer:
+          "Yes, we assemble beds, wardrobes, desks and other flat-pack furniture, and fix tall units to the wall where needed for safety.",
+      },
     ],
     relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling"],
     metaDescription:
-      "Carpentry services in Dubai — door repairs, cabinet fixing, custom shelving and woodwork for homes and offices.",
+      "Need a carpenter in Dubai? Door repairs, cabinet and wardrobe fixing, custom shelving, partitions and furniture assembly for homes and offices.",
+    guide: {
+      eyebrow: "What Our Carpenters Do",
+      title: "Carpentry Jobs We Handle Every Week",
+      description:
+        "Most carpentry calls in Dubai homes and offices fall into a few groups. Here is what each involves.",
+      items: [
+        {
+          title: "Doors That Stick or Won't Close",
+          text: "Usually loose or worn hinges, a frame that has moved, or a door that has swollen. We adjust, plane or rehang the door, or replace it if it is beyond repair.",
+        },
+        {
+          title: "Kitchen Cabinet Repairs",
+          text: "Sagging doors, broken hinges and worn drawer runners are the most common faults. Replacing the hardware usually brings the cabinets back to full working order.",
+        },
+        {
+          title: "Wardrobe Repairs",
+          text: "Sliding doors that jump off the track, broken hinges and loose shelves. We realign or replace the tracks and fittings so doors run smoothly again.",
+        },
+        {
+          title: "Custom Shelving & Partitions",
+          text: "Shelving, storage and partitions measured on site and built to fit the space, rather than adapting off-the-shelf units.",
+        },
+        {
+          title: "Locks, Handles & Hinges",
+          text: "Fitting and replacing door locks, handles and hinges, matched to the door and the material it is made of.",
+        },
+        {
+          title: "Furniture Assembly & Wall Fixing",
+          text: "Assembly of beds, wardrobes and desks, and fixing tall furniture and TV units securely to the wall.",
+        },
+      ],
+    },
     seoSection: {
       title: "Common Carpentry Repairs in Dubai Properties",
       paragraphs: [
         "Dubai's heat and air conditioning cycles cause wood and MDF fittings to expand and contract more than they would in milder climates, which is a common reason doors start sticking, sagging or failing to latch a year or two after installation. Cabinet hinges and drawer runners in kitchens and wardrobes wear out the same way, especially in rental properties with frequent turnover.",
+        "If you are looking for a carpenter in Dubai for a single repair, our carpenters can usually visit quickly for door, cabinet and wardrobe fixes. For bigger jobs, such as custom shelving, partitions or a full set of new internal doors, we measure on site and give a written quote before any work starts.",
         "Carpentry repairs are often bundled with a wider refresh — new shelving alongside a repaint, or wardrobe fixes as part of preparing a unit for a new tenant, which is why it pairs well with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. If you're not sure whether a repair or full replacement makes more sense for your fittings, [[get in touch|/contact]] and we'll advise after a quick inspection.",
       ],
     },
@@ -728,7 +778,7 @@ export const services: Service[] = [
     seoSection: {
       title: "Water Heater Care in Dubai Properties",
       paragraphs: [
-        "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement.",
+        "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement. Sediment from a dirty storage tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps too.",
         "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
         "If you need water heater repair, installation or replacement across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
         "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
@@ -1081,6 +1131,192 @@ export const services: Service[] = [
     },
   },
   {
+    slug: "water-tank-cleaning",
+    category: "trade",
+    title: "Water Tank Cleaning",
+    seoTitle: "Water Tank Cleaning & Disinfection",
+    areaSeoTitle: "Water Tank Cleaning",
+    shortTitle: "Water Tank Cleaning",
+    tagline: "Clean, safe water from every tap",
+    ctaHeading: "Ready for a Clean Water Tank?",
+    description:
+      "Water tank cleaning and disinfection for villas, apartments and buildings — draining, sludge removal, scrubbing and refilling.",
+    overview:
+      "Every villa and building in Dubai stores its water in a tank before it reaches the taps, and that tank slowly collects sediment, sludge and biofilm. Our team drains the tank, removes the sediment, scrubs the walls and floor, disinfects the inside and rinses it before refilling. We also check the lid, overflow and inlet so dust and insects can't get back in, and tell you about any cracks or corroded fittings we find.",
+    icon: Droplets,
+    image: images.services["water-tank-cleaning"],
+    heroImage: images.services["water-tank-cleaning"],
+    problems: [
+      "Sediment, sand or particles coming out of the taps",
+      "Water with an unusual smell, taste or colour",
+      "Tank not cleaned for a year or more",
+      "Moving into a villa or apartment and unsure when the tank was last cleaned",
+      "Loose or damaged tank lid letting in dust and insects",
+    ],
+    included: [
+      "Draining the tank and pumping out sludge",
+      "Scrubbing the walls, floor and lid",
+      "Disinfecting the inside of the tank",
+      "Rinsing and refilling",
+      "Checking the lid, overflow, inlet and float valve",
+      "Reporting any cracks, leaks or corroded fittings",
+    ],
+    benefits: [
+      { title: "Cleaner Water", description: "Sediment and sludge are removed from the tank, not just stirred up.", icon: Droplets },
+      { title: "Less Strain on Fittings", description: "Less sediment reaching water heaters, filters, taps and mixers.", icon: ShieldCheck },
+      { title: "Minimal Downtime", description: "Planned with you so the water supply is off for as short a time as possible.", icon: Timer },
+    ],
+    approach: [
+      "We agree the timing with you first, so the supply is off when it suits the household or building.",
+      "Sludge is pumped out and removed rather than flushed into the drains.",
+      "Every surface of the tank is scrubbed, not just rinsed.",
+      "The lid, overflow and inlet are checked so the tank stays clean after we leave.",
+    ],
+    subServices: [
+      { title: "Rooftop Tank Cleaning", description: "Cleaning and disinfection of rooftop water tanks for villas and buildings.", image: images.subServices["water-tank-cleaning"][0] },
+      { title: "Ground & Underground Tanks", description: "Cleaning of ground-level and underground storage tanks.", image: images.subServices["water-tank-cleaning"][1] },
+      { title: "Villa Water Tank Cleaning", description: "Tank cleaning for villas, often combined with a plumbing check.", image: images.subServices["water-tank-cleaning"][2] },
+      { title: "Tank Lid & Fitting Repairs", description: "Repairing lids, float valves, overflows and inlet fittings.", image: images.subServices["water-tank-cleaning"][3] },
+    ],
+    process: genericProcess("water tank cleaning"),
+    faqs: [
+      {
+        question: "How often should a water tank be cleaned in Dubai?",
+        answer:
+          "At least once a year is a sensible minimum for most villas and buildings, and more often if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
+      },
+      {
+        question: "How long does water tank cleaning take?",
+        answer:
+          "It depends on the size of the tank and how much sediment has built up. We give you an estimate when we quote, so you know how long the water supply will be off.",
+      },
+      {
+        question: "Will I have water during the cleaning?",
+        answer:
+          "The supply from the tank is off while it is drained, cleaned and refilled. We agree the timing with you in advance so it causes as little disruption as possible.",
+      },
+      {
+        question: "Do you clean water tanks in apartment buildings?",
+        answer:
+          "Yes, we clean tanks for buildings as well as villas. For apartment buildings the work is usually arranged with the building owner or management, since the tanks serve every unit.",
+      },
+      {
+        question: "What are the signs my water tank needs cleaning?",
+        answer:
+          "Sand or particles in the water, a musty smell, cloudy or discoloured water, or simply not knowing when it was last cleaned are all good reasons to book a cleaning.",
+      },
+      {
+        question: "Can you fix a broken tank lid or float valve at the same time?",
+        answer:
+          "Yes, we check the lid, float valve, overflow and inlet during every cleaning and can repair or replace them on the same visit, with your approval.",
+      },
+    ],
+    relatedSlugs: ["plumbing", "water-heater", "villa-maintenance"],
+    metaDescription:
+      "Water tank cleaning in Dubai for villas, apartments and buildings — draining, sludge removal, scrubbing, disinfection and refilling.",
+    seoSection: {
+      title: "Why Water Tank Cleaning Matters in Dubai",
+      paragraphs: [
+        "Dust, sand and heat are hard on stored water. Fine sand gets in through loose lids and vents, sediment settles on the floor of the tank, and warm water encourages biofilm on the walls. Over time that sediment reaches your taps, shower heads and appliances, which is why tank cleaning is one of the simplest ways to protect both water quality and fittings.",
+        "Sediment from a dirty tank also ends up in water heaters, where it adds to the scale that Dubai's hard water already leaves behind, so tank cleaning pairs naturally with our [[Water Heater Services|/services/water-heater]]. If the cleaning shows up a leaking pipe or a faulty float valve, our [[Plumbing Works|/services/plumbing]] team can fix it on the same visit.",
+        "We clean water tanks for villas, apartment buildings and commercial properties across Dubai. For villas that want it done on a schedule, tank cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] plan so it happens every year without you having to remember.",
+      ],
+    },
+  },
+  {
+    slug: "swimming-pool-maintenance",
+    category: "trade",
+    title: "Swimming Pool Maintenance",
+    seoTitle: "Swimming Pool Maintenance & Cleaning",
+    areaSeoTitle: "Pool Maintenance",
+    shortTitle: "Pool Maintenance",
+    tagline: "Clear water, working equipment",
+    ctaHeading: "Ready for a Cleaner Pool?",
+    description:
+      "Swimming pool cleaning and maintenance for villas and private pools — skimming, vacuuming, water balancing and pump and filter checks.",
+    overview:
+      "Dubai's heat, sun and dust make a private pool hard work to keep clear. Sand blows in, leaves collect, and high temperatures use up chlorine quickly, so water can turn cloudy or green within days if it isn't looked after. Our team cleans the pool, tests and balances the water, and checks the pump and filter so the system keeps circulating properly. We can visit once to sort out a problem pool or on a regular schedule.",
+    icon: Waves,
+    image: images.services["swimming-pool-maintenance"],
+    heroImage: images.services["swimming-pool-maintenance"],
+    problems: [
+      "Cloudy, green or discoloured pool water",
+      "Sand, leaves and debris collecting in the pool",
+      "Pump that is noisy, leaking or not circulating water",
+      "Algae on the walls, floor or tile line",
+      "No time to look after the pool every week",
+    ],
+    included: [
+      "Skimming the surface and emptying baskets",
+      "Brushing walls, floor and steps",
+      "Vacuuming the pool floor",
+      "Testing and balancing the water chemistry",
+      "Pump and filter checks and backwashing",
+      "Tile line cleaning",
+    ],
+    benefits: [
+      { title: "Clear Water", description: "Regular cleaning and balanced chemistry keep the water clear and inviting.", icon: Waves },
+      { title: "Equipment That Lasts", description: "Pumps and filters checked before small faults become breakdowns.", icon: ShieldCheck },
+      { title: "One Team for the Villa", description: "The same team that maintains your AC, plumbing and electrics.", icon: Home },
+    ],
+    approach: [
+      "The water is tested on every visit, so chemicals are added because they're needed, not by habit.",
+      "Walls and the tile line are brushed as well as the floor vacuumed, so algae doesn't get a foothold.",
+      "The pump and filter are checked each time, not only when something goes wrong.",
+      "We tell you about any leaks, cracked tiles or worn equipment we notice before they get worse.",
+    ],
+    subServices: [
+      { title: "Pool Cleaning", description: "Skimming, brushing and vacuuming for a clean pool.", image: images.subServices["swimming-pool-maintenance"][0] },
+      { title: "Water Testing & Balancing", description: "Testing and correcting chlorine and pH levels.", image: images.subServices["swimming-pool-maintenance"][1] },
+      { title: "Pump & Filter Maintenance", description: "Checks, backwashing and repairs for pool pumps and filters.", image: images.subServices["swimming-pool-maintenance"][2] },
+      { title: "Regular Villa Pool Care", description: "Scheduled visits for private villa pools.", image: images.subServices["swimming-pool-maintenance"][3] },
+    ],
+    process: genericProcess("pool maintenance"),
+    faqs: [
+      {
+        question: "How often should a pool be serviced in Dubai?",
+        answer:
+          "Most private pools in Dubai need attention every week, and more often in summer when heat and sun use up chlorine quickly. We will suggest a schedule after seeing your pool and how it is used.",
+      },
+      {
+        question: "Why is my pool water green or cloudy?",
+        answer:
+          "Green water usually means algae, caused by low chlorine or poor circulation. Cloudy water often points to unbalanced chemistry or a filter that needs cleaning or backwashing. We test the water and check the pump and filter to find the cause.",
+      },
+      {
+        question: "Do you repair pool pumps and filters?",
+        answer:
+          "Yes, we check, service and repair pool pumps and filters, and can replace them where repair isn't worth it.",
+      },
+      {
+        question: "Can you clean a pool that hasn't been maintained for a while?",
+        answer:
+          "Yes. A neglected pool needs a deeper first clean and some time to bring the water back into balance, after which regular visits keep it clear.",
+      },
+      {
+        question: "Do you maintain pools in apartment buildings or compounds?",
+        answer:
+          "Our focus is private villa pools. For shared pools in buildings or compounds, contact us with the details and we will let you know what we can take on.",
+      },
+      {
+        question: "Can pool maintenance be added to a villa maintenance plan?",
+        answer:
+          "Yes, pool care can be combined with AC, plumbing and electrical maintenance so one team looks after the whole villa.",
+      },
+    ],
+    relatedSlugs: ["villa-maintenance", "plumbing", "electrical"],
+    metaDescription:
+      "Swimming pool maintenance in Dubai for villas — cleaning, vacuuming, water balancing, and pump and filter checks, one-off or on a schedule.",
+    seoSection: {
+      title: "Keeping a Pool Clear in Dubai's Climate",
+      paragraphs: [
+        "A pool in Dubai works harder than one in a milder climate. Strong sun breaks chlorine down quickly, water temperatures in summer encourage algae, and sand and dust storms leave fine debris that settles on the floor and clogs filters. Regular cleaning, water testing and filter care are what keep the water clear through the hottest months.",
+        "Pool pumps run for hours every day, so they wear like any other piece of equipment. Electrical faults on a pump or its timer are handled by our [[Electrical Works|/services/electrical]] team, and leaks in the pool's pipework by our [[Plumbing Works|/services/plumbing]] team, so you don't need a separate contractor for each problem.",
+        "We look after private pools for villas across Dubai, including communities such as Arabian Ranches, Dubai Hills Estate, Emirates Hills, Mirdif and the Springs and Meadows. Pool care can be combined with a [[villa maintenance|/services/villa-maintenance]] plan so the pool, AC and plumbing are all looked after by one team.",
+      ],
+    },
+  },
+  {
     slug: "villa-maintenance",
     category: "property",
     title: "Villa Maintenance",
@@ -1201,7 +1437,7 @@ export const services: Service[] = [
           "Yes. Rather than fixed one-size packages, we build a villa maintenance contract around your property: choose the systems to cover, how many scheduled visits you need each year and whether you want priority emergency response. You get a clear yearly price before signing.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "painting", "plumbing"],
+    relatedSlugs: ["ac-maintenance-repair", "plumbing", "swimming-pool-maintenance"],
     metaDescription:
       "Villa maintenance company in Dubai — annual maintenance contracts and one-off visits covering AC, electrical, plumbing, painting and repairs from one team.",
     guide: {

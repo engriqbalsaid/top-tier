@@ -94,6 +94,8 @@ export const images = {
     "villa-maintenance": "/images/services/villa-maintenance.jpg",
     "apartment-maintenance": "/images/services/apartment-maintenance.jpg",
     "commercial-maintenance": "/images/services/commercial-maintenance.jpg",
+    "water-tank-cleaning": unsplash("photo-1778178933409-705e5a5c6a48"),
+    "swimming-pool-maintenance": unsplash("photo-1774109556498-652c0458d4af"),
   } as Record<string, string>,
 
   projects: {
@@ -169,6 +171,18 @@ export const images = {
       unsplash("photo-1711107796112-e5b4fe9aa075"),
       unsplash("photo-1660492039236-4e660d5a1a14"),
       unsplash("photo-1705909944158-5325de9bb3a7"),
+    ],
+    "water-tank-cleaning": [
+      unsplash("photo-1783971982815-35b01296818c"),
+      unsplash("photo-1787672358293-7d58b1fc2d6c"),
+      unsplash("photo-1787672357817-0840af8debbf"),
+      unsplash("photo-1780590098621-02afa2e41504"),
+    ],
+    "swimming-pool-maintenance": [
+      unsplash("photo-1600707605368-0eda2534e923"),
+      unsplash("photo-1742353980377-b8e42932c590"),
+      unsplash("photo-1693463735697-73df1f35930d"),
+      unsplash("photo-1784407379809-79d04ed0bfff"),
     ],
     "renovation-fit-out": [
       unsplash("photo-1631193816258-28b44b21e78b"),
