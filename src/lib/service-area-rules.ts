@@ -17,6 +17,7 @@ export const excludedServiceAreas: Record<string, string[]> = {
   "villa-maintenance": APARTMENT_ONLY_AREAS,
   "apartment-maintenance": VILLA_ONLY_AREAS,
   "commercial-maintenance": VILLA_ONLY_AREAS,
+  "swimming-pool-maintenance": APARTMENT_ONLY_AREAS,
 };
 
 export function isServiceOfferedInArea(serviceSlug: string, areaSlug: string): boolean {
