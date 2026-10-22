@@ -1317,7 +1317,7 @@ export const services: Service[] = [
       paragraphs: [
         "Dust, sand and heat are hard on stored water. Fine sand gets in through loose lids and vents, sediment settles on the floor of the tank, and warm water encourages biofilm on the walls. Over time that sediment reaches your taps, shower heads and appliances, which is why tank cleaning is one of the simplest ways to protect both water quality and fittings.",
         "Sediment from a dirty tank also ends up in water heaters, where it adds to the scale that Dubai's hard water already leaves behind, so tank cleaning pairs naturally with our [[Water Heater Services|/services/water-heater]]. If the cleaning shows up a leaking pipe or a faulty float valve, our [[Plumbing Works|/services/plumbing]] team can fix it on the same visit.",
-        "We clean water tanks for villas, apartment buildings and commercial properties across Dubai. For villas that want it done on a schedule, tank cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] plan so it happens every year without you having to remember.",
+        "We clean water tanks for villas, apartment buildings and commercial properties across Dubai. For villas that want it done on a schedule, tank cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] plan so it happens every year without you having to remember. Not sure if your tank is due? Read our guide to the [[signs your water tank needs cleaning|/blog/signs-your-water-tank-needs-cleaning]].",
       ],
     },
   },
