@@ -1271,7 +1271,7 @@ export const services: Service[] = [
       {
         question: "How often should a water tank be cleaned in Dubai?",
         answer:
-          "At least once a year is a sensible minimum for most villas and buildings, and more often if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
+          "Every six months is ideal, and at least once a year for most villas and buildings, or sooner if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
       },
       {
         question: "How long does water tank cleaning take?",
@@ -1302,6 +1302,16 @@ export const services: Service[] = [
     relatedSlugs: ["plumbing", "water-heater", "villa-maintenance"],
     metaDescription:
       "Water tank cleaning in Dubai for villas, apartments and buildings — draining, sludge removal, scrubbing, disinfection and refilling.",
+    infographic: {
+      eyebrow: "Warning Signs",
+      title: "Is Your Water Tank Hinting for Help?",
+      description:
+        "A foul smell or taste, cloudy or discoloured water, visible dirt or sludge, and low water flow are all signs your tank needs attention. Inspect it regularly, have it drained, scrubbed and rinsed, and book a cleaning every six months.",
+      src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
+      alt: "Infographic: signs your water tank needs cleaning (foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and schedule regular cleaning every 6 months",
+      width: 1536,
+      height: 1024,
+    },
     seoSection: {
       title: "Why Water Tank Cleaning Matters in Dubai",
       paragraphs: [
