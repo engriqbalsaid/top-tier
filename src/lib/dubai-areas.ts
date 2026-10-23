@@ -113,8 +113,10 @@ export function getAreasForService(serviceSlug: string) {
 
 // Appends ", Dubai" for areas like "Arabian Ranches", but avoids duplicating
 // it for areas whose name already contains "Dubai" (e.g. "Downtown Dubai").
-export function formatAreaWithCity(area: DubaiArea): string {
-  return area.name.includes("Dubai") ? area.name : `${area.name}, Dubai`;
+// Pass the localised ", Dubai" suffix (e.g. "، دبي") for non-English pages; areas whose
+// localised name already contains the city are left as they are.
+export function formatAreaWithCity(area: DubaiArea, suffix = ", Dubai"): string {
+  return /Dubai|دبي/.test(area.name) ? area.name : `${area.name}${suffix}`;
 }
 
 // Display names with common abbreviations, kept for anywhere the parenthetical form reads better.

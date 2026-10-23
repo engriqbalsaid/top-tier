@@ -1,9 +1,11 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import { ArrowRight } from "lucide-react";
 import type { Service } from "@/types";
 import { IconBox } from "./IconBox";
+import { getT } from "@/i18n/server";
 
-export function ServiceCard({ service }: { service: Service }) {
+export async function ServiceCard({ service }: { service: Service }) {
+  const t = await getT();
   return (
     <Link
       href={`/services/${service.slug}`}
@@ -15,7 +17,7 @@ export function ServiceCard({ service }: { service: Service }) {
         <p className="text-sm leading-relaxed text-ink-600">{service.description}</p>
       </div>
       <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-        Learn more
+        {t("Learn more")}
         <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
       </span>
     </Link>

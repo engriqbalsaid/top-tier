@@ -3,12 +3,29 @@ import type { DubaiArea } from "./dubai-areas";
 
 // Generates area-specific intro paragraphs for /services/[slug]/[area] pages so
 // the area name appears naturally throughout the body copy, not just in headings.
-export function getAreaIntroParagraphs(service: Service, area: DubaiArea): string[] {
+type Translator = (text: string, params?: Record<string, string | number>) => string;
+
+// `t`, `service` and `area` are expected to be already localised for Arabic
+// pages; for English the translator is the identity function.
+export function getAreaIntroParagraphs(
+  service: Service,
+  area: DubaiArea,
+  t: Translator = (text, params) => text.replace(/\{(\w+)\}/g, (m, key) => String(params?.[key] ?? m))
+): string[] {
   const label = area.alias ? `${area.name} (${area.alias})` : area.name;
   return [
-    `${label} is one of Dubai's well-established communities, known for its ${area.character}. Properties in ${area.name} need dependable ${service.shortTitle} just like anywhere else in the city, and our technicians are familiar with the building access rules and layouts common across ${area.name}.`,
-    `"${service.problems[0]}" is one of the most common calls we get from properties in ${area.name}, and it's exactly the kind of issue our ${service.shortTitle} service is built to catch early — before it turns into a bigger repair.`,
-    `If you're based in ${label} and need ${service.shortTitle}, get in touch for a free quote. We can usually schedule a visit within the same week for homes and businesses across ${area.name}.`,
+    t(
+      "{label} is one of Dubai's well-established communities, known for its {character}. Properties in {area} need dependable {service} just like anywhere else in the city, and our technicians are familiar with the building access rules and layouts common across {area}.",
+      { label, character: area.character, area: area.name, service: service.shortTitle }
+    ),
+    t(
+      "\"{problem}\" is one of the most common calls we get from properties in {area}, and it's exactly the kind of issue our {service} service is built to catch early — before it turns into a bigger repair.",
+      { problem: service.problems[0], area: area.name, service: service.shortTitle }
+    ),
+    t(
+      "If you're based in {label} and need {service}, get in touch for a free quote. We can usually schedule a visit within the same week for homes and businesses across {area}.",
+      { label, service: service.shortTitle, area: area.name }
+    ),
   ];
 }
 
@@ -20,7 +37,7 @@ export interface AreaGuide {
 
 // Hand-written, area-specific content for service+area pages that need to be
 // more than the shared template. Add an entry only with facts that are true.
-const areaGuides: Record<string, AreaGuide> = {
+export const areaGuides: Record<string, AreaGuide> = {
   "ac-maintenance-repair:dubai-marina": {
     title: "AC Repair in Dubai Marina: What to Know",
     paragraphs: [

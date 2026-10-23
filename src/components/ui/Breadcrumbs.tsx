@@ -1,6 +1,8 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import { ChevronRight, Home } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
+import { getLocalized } from "@/i18n/server";
+import { localizePath } from "@/i18n/config";
 
 export interface Crumb {
   label: string;
@@ -22,7 +24,7 @@ const toneClasses = {
   },
 } as const;
 
-export function Breadcrumbs({
+export async function Breadcrumbs({
   items,
   tone = "light",
 }: {
@@ -30,25 +32,26 @@ export function Breadcrumbs({
   tone?: keyof typeof toneClasses;
 }) {
   const classes = toneClasses[tone];
+  const { locale, t } = await getLocalized();
 
   const schema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: [{ label: "Home", href: "/" }, ...items].map((item, index) => ({
+    itemListElement: [{ label: t("Home"), href: "/" }, ...items].map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      item: item.href ? `${siteConfig.url}${item.href}` : undefined,
+      item: item.href ? `${siteConfig.url}${localizePath(item.href, locale)}` : undefined,
     })),
   };
 
   return (
-    <nav aria-label="Breadcrumb" className={`flex items-center gap-1.5 text-sm ${classes.base}`}>
+    <nav aria-label={t("Breadcrumb")} className={`flex items-center gap-1.5 text-sm ${classes.base}`}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <Link href="/" className={`flex items-center gap-1 ${classes.link}`} aria-label="Home">
+      <Link href="/" className={`flex items-center gap-1 ${classes.link}`} aria-label={t("Home")}>
         <Home className="h-4 w-4" aria-hidden="true" />
       </Link>
       {items.map((item, index) => (

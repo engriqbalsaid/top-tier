@@ -19,11 +19,13 @@ const nextConfig: NextConfig = {
       },
       // Service + area pages that were removed — send them to the service page.
       ...Object.entries(excludedServiceAreas).flatMap(([service, areas]) =>
-        areas.map((area) => ({
-          source: `/services/${service}/${area}`,
-          destination: `/services/${service}`,
-          permanent: true,
-        }))
+        areas.flatMap((area) =>
+          ["", "/ar"].map((prefix) => ({
+            source: `${prefix}/services/${service}/${area}`,
+            destination: `${prefix}/services/${service}`,
+            permanent: true,
+          }))
+        )
       ),
     ];
   },

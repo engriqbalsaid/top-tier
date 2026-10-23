@@ -1,12 +1,15 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import { ChevronRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
 import { Button } from "@/components/ui/Button";
-import { services, featuredServiceSlugs } from "@/lib/services-data";
+import { services as allServices, featuredServiceSlugs } from "@/lib/services-data";
+import { getLocalized } from "@/i18n/server";
 
-export function ServicesGrid() {
+export async function ServicesGrid() {
+  const { t, localize } = await getLocalized();
+  const services = localize(allServices);
   const featured = featuredServiceSlugs
     .map((slug) => services.find((s) => s.slug === slug))
     .filter((s): s is NonNullable<typeof s> => Boolean(s));
@@ -15,14 +18,14 @@ export function ServicesGrid() {
     <section className="py-20 sm:py-24" id="services">
       <Container className="flex flex-col gap-12">
         <SectionHeading
-          eyebrow="What We Do"
-          title="Our Technical Services"
-          description="From everyday repairs to complete property maintenance, our team provides reliable technical solutions for residential and commercial properties across Dubai."
+          eyebrow={t("What We Do")}
+          title={t("Our Technical Services")}
+          description={t("From everyday repairs to complete property maintenance, our team provides reliable technical solutions for residential and commercial properties across Dubai.")}
         />
 
         <div className="flex flex-wrap justify-center gap-2">
-          <span className="mb-2 w-full text-center text-sm font-semibold text-ink-500 sm:mb-0 sm:w-auto sm:mr-1 sm:self-center">
-            What do you need help with?
+          <span className="mb-2 w-full text-center text-sm font-semibold text-ink-500 sm:mb-0 sm:w-auto sm:me-1 sm:self-center">
+            {t("What do you need help with?")}
           </span>
           {services.map((service) => (
             <Link
@@ -44,7 +47,7 @@ export function ServicesGrid() {
 
         <div className="flex justify-center">
           <Button href="/services" variant="outline" icon={ChevronRight}>
-            View All Services
+            {t("View All Services")}
           </Button>
         </div>
       </Container>

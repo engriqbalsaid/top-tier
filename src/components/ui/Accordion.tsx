@@ -24,7 +24,7 @@ export function Accordion({ items }: { items: FAQItem[] }) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpenIndex(isOpen ? null : index)}
-                className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary sm:px-6"
+                className="flex w-full items-center justify-between gap-4 px-5 py-5 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary sm:px-6"
               >
                 <span className="text-base font-semibold text-ink-900">{item.question}</span>
                 <Caret

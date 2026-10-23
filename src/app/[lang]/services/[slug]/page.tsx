@@ -1,0 +1,118 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
+import { siteConfig } from "@/lib/site-config";
+import { ServiceHero } from "@/components/services/ServiceHero";
+import { ServiceHeroSplit } from "@/components/services/ServiceHeroSplit";
+import { ServiceOverview } from "@/components/services/ServiceOverview";
+import { ServiceSubServices } from "@/components/services/ServiceSubServices";
+import { ServiceSubServicesShowcase } from "@/components/services/ServiceSubServicesShowcase";
+import { ServiceBenefits } from "@/components/services/ServiceBenefits";
+import { ServiceApproach } from "@/components/services/ServiceApproach";
+import { ServiceProcess } from "@/components/services/ServiceProcess";
+import { ServiceGuide } from "@/components/services/ServiceGuide";
+import { ServiceInfographic } from "@/components/services/ServiceInfographic";
+import { ServiceSeoContent } from "@/components/services/ServiceSeoContent";
+import { ServiceGallery } from "@/components/services/ServiceGallery";
+import { RelatedServices } from "@/components/services/RelatedServices";
+import { ServiceFAQ } from "@/components/services/ServiceFAQ";
+import { ServiceAreas } from "@/components/services/ServiceAreas";
+import { ServiceCTA } from "@/components/services/ServiceCTA";
+import { ContentByline } from "@/components/trust/ContentByline";
+import { QuoteSection } from "@/components/home/QuoteSection";
+import { getLocalized } from "@/i18n/server";
+import { isLocale, localizePath } from "@/i18n/config";
+import { buildMetadata } from "@/i18n/metadata";
+import { localize, translate } from "@/i18n/translate";
+
+export function generateStaticParams() {
+  return services.map((service) => ({ slug: service.slug }));
+}
+
+export async function generateMetadata(props: PageProps<"/[lang]/services/[slug]">): Promise<Metadata> {
+  const { lang, slug } = await props.params;
+  if (!isLocale(lang)) return {};
+  const found = getServiceBySlug(slug);
+  if (!found) return {};
+  const service = localize(lang, found);
+
+  const pageTitle = translate(lang, "{service} in Dubai", {
+    service: service.pageSeoTitle ?? service.seoTitle ?? service.title,
+  });
+  const base = buildMetadata({
+    locale: lang,
+    path: `/services/${service.slug}`,
+    title: pageTitle,
+    description: service.metaDescription,
+    image: service.heroImage,
+  });
+  return {
+    ...base,
+    openGraph: { ...base.openGraph, title: `${pageTitle} | ${translate(lang, siteConfig.name)}` },
+  };
+}
+
+export default async function ServicePage(props: PageProps<"/[lang]/services/[slug]">) {
+  const { slug } = await props.params;
+  const { locale, t, localize: loc } = await getLocalized();
+  const found = getServiceBySlug(slug);
+  if (!found) notFound();
+  const service = loc(found);
+
+  const related = getRelatedServices(found).map((item) => loc(item));
+  // Painting is piloting a new page style (split hero + showcase sub-services).
+  const useSplitStyle = service.slug === "painting";
+  const processLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.title,
+    description: service.metaDescription,
+    inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
+    url: `${siteConfig.url}${localizePath(`/services/${service.slug}`, locale)}`,
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: t(siteConfig.legalName),
+      telephone: siteConfig.phoneDisplay,
+    },
+    areaServed: { "@type": "City", name: t("Dubai") },
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      {useSplitStyle ? <ServiceHeroSplit service={service} /> : <ServiceHero service={service} />}
+      <ContentByline />
+      <ServiceOverview service={service} />
+      {useSplitStyle ? (
+        <ServiceSubServicesShowcase shortTitle={service.shortTitle} subServices={service.subServices} />
+      ) : (
+        <ServiceSubServices shortTitle={service.shortTitle} subServices={service.subServices} />
+      )}
+      <ServiceBenefits service={service} />
+      <ServiceApproach service={service} />
+      {useSplitStyle ? (
+        <ServiceProcess
+          service={service}
+          eyebrow={t("Process")}
+          title={t("A Simple, Professional {service} Process", { service: processLabel })}
+        />
+      ) : (
+        <ServiceProcess service={service} />
+      )}
+      <ServiceSeoContent service={service} />
+      {service.guide && <ServiceGuide guide={service.guide} />}
+      {service.infographic && <ServiceInfographic infographic={service.infographic} />}
+      <RelatedServices services={related} />
+      <ServiceFAQ service={service} />
+      <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
+      <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
+      <ServiceCTA service={service} />
+      <QuoteSection />
+    </>
+  );
+}

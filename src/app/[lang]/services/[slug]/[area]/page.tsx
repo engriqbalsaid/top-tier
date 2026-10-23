@@ -1,0 +1,248 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import Image from "next/image";
+import Link from "@/i18n/link";
+import { MapPin, ChevronRight } from "lucide-react";
+import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
+import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
+import { isServiceOfferedInArea } from "@/lib/service-area-rules";
+import { getAreaGuide, getAreaIntroParagraphs } from "@/lib/area-content";
+import { siteConfig } from "@/lib/site-config";
+import { images } from "@/lib/images";
+import { Container } from "@/components/ui/Container";
+import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { Button } from "@/components/ui/Button";
+import { HeroContactButtons } from "@/components/services/HeroContactButtons";
+import { ContentByline } from "@/components/trust/ContentByline";
+import { IconBox } from "@/components/ui/IconBox";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { ServiceOverview } from "@/components/services/ServiceOverview";
+import { ServiceBenefits } from "@/components/services/ServiceBenefits";
+import { ServiceProcess } from "@/components/services/ServiceProcess";
+import { ServiceFAQ } from "@/components/services/ServiceFAQ";
+import { ServiceGallery } from "@/components/services/ServiceGallery";
+import { ServiceCTA } from "@/components/services/ServiceCTA";
+import { QuoteSection } from "@/components/home/QuoteSection";
+import { getLocalized } from "@/i18n/server";
+import { isLocale, localizePath } from "@/i18n/config";
+import { buildMetadata } from "@/i18n/metadata";
+import { localize, translate } from "@/i18n/translate";
+
+export function generateStaticParams() {
+  return services.flatMap((service) =>
+    getAreasForService(service.slug).map((area) => ({ slug: service.slug, area: area.slug }))
+  );
+}
+
+export async function generateMetadata(
+  props: PageProps<"/[lang]/services/[slug]/[area]">
+): Promise<Metadata> {
+  const { lang, slug, area: areaSlug } = await props.params;
+  if (!isLocale(lang)) return {};
+  const foundService = getServiceBySlug(slug);
+  const foundArea = getAreaBySlug(areaSlug);
+  if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) return {};
+  const service = localize(lang, foundService);
+  const area = localize(lang, foundArea);
+  const t = (text: string, params?: Record<string, string | number>) => translate(lang, text, params);
+
+  const serviceName = service.seoTitle ?? service.title;
+  // Keep titles within ~60 characters once " | Top Tier" is appended: for long
+  // area names drop ", Dubai" or use the short alias people search for (JBR, JLT, JVC).
+  const shortArea = area.alias ?? area.shortName ?? area.name;
+  const titleNames = service.areaSeoTitle ? [serviceName, service.areaSeoTitle] : [serviceName];
+  const titleOptions = titleNames.flatMap((name) => [
+    t("{service} in {area}", { service: name, area: formatAreaWithCity(area, t(", Dubai")) }),
+    t("{service} in {area}", { service: name, area: area.name }),
+    t("{service} in {area}", { service: name, area: `${shortArea}${t(", Dubai")}` }),
+    t("{service} in {area}", { service: name, area: shortArea }),
+  ]);
+  const title =
+    titleOptions.find((option) => option.length <= 49) ??
+    titleOptions.reduce((shortest, option) => (option.length < shortest.length ? option : shortest));
+  const descriptionBase = t("{service} in {area}: {tagline}.", {
+    service: serviceName,
+    area: area.name,
+    tagline: lang === "en" ? service.tagline.toLowerCase() : service.tagline,
+  });
+  const description = [
+    `${descriptionBase} ${t("Licensed technicians, free quotes and fast scheduling.")}`,
+    `${descriptionBase} ${t("Free quotes and fast scheduling.")}`,
+    descriptionBase,
+  ].find((option) => option.length <= 155) ?? descriptionBase;
+  const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
+
+  const base = buildMetadata({
+    locale: lang,
+    path: `/services/${service.slug}/${area.slug}`,
+    title,
+    description,
+    image: areaHeroImage,
+  });
+  return { ...base, openGraph: { ...base.openGraph, title: `${title} | ${t(siteConfig.name)}` } };
+}
+
+export default async function ServiceAreaPage(props: PageProps<"/[lang]/services/[slug]/[area]">) {
+  const { slug, area: areaSlug } = await props.params;
+  const { locale, t, localize: loc } = await getLocalized();
+  const foundService = getServiceBySlug(slug);
+  const foundArea = getAreaBySlug(areaSlug);
+  if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) notFound();
+  const service = loc(foundService);
+  const area = loc(foundArea);
+  const cityComma = t(", Dubai");
+  const areaWithCity = formatAreaWithCity(area, cityComma);
+
+  const otherAreas = getAreasForService(foundService.slug)
+    .filter((a) => a.slug !== foundArea.slug)
+    .map((a) => loc(a));
+  const introParagraphs = getAreaIntroParagraphs(service, area, t);
+  const foundGuide = getAreaGuide(foundService.slug, foundArea.slug);
+  const areaGuide = foundGuide ? loc(foundGuide) : undefined;
+  const relatedServices = getRelatedServices(foundService)
+    .filter((related) => isServiceOfferedInArea(related.slug, foundArea.slug))
+    .map((related) => loc(related));
+  const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: t("{service} in {area}", { service: service.title, area: area.name }),
+    description: service.metaDescription,
+    inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
+    url: `${siteConfig.url}${localizePath(`/services/${service.slug}/${area.slug}`, locale)}`,
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: t(siteConfig.legalName),
+      telephone: siteConfig.phoneDisplay,
+    },
+    areaServed: { "@type": "Place", name: areaWithCity },
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+
+      <section className="relative overflow-hidden bg-ink-950">
+        <Image
+          src={areaHeroImage}
+          alt={t("{service} in {area}", { service: service.title, area: areaWithCity })}
+          fill
+          priority
+          fetchPriority="high"
+          sizes="100vw"
+          className="object-cover opacity-80"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink-950/80 via-ink-950/55 to-ink-950/20" />
+
+        <Container className="relative flex flex-col gap-6 py-16 sm:py-20">
+          <Breadcrumbs
+            tone="dark"
+            items={[
+              { label: t("Services"), href: "/services" },
+              { label: service.shortTitle, href: `/services/${service.slug}` },
+              { label: area.name },
+            ]}
+          />
+          <IconBox icon={service.icon} size="lg" tone="light" />
+          <div className="flex flex-col gap-4">
+            <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+              {t("{service} in {area}", { service: service.title, area: areaWithCity })}
+            </h1>
+            <p className="max-w-xl text-lg text-ink-200">
+              {t("{tagline} for villas, apartments and businesses in {area}.", { tagline: service.tagline, area: area.name })}
+            </p>
+            <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
+          </div>
+          <HeroContactButtons serviceName={t("{service} in {area}", { service: service.shortTitle, area: area.name })} />
+        </Container>
+      </section>
+
+      <ContentByline />
+
+      <section className="py-16 sm:py-20">
+        <Container className="mx-auto flex max-w-3xl flex-col gap-6">
+          {introParagraphs.map((paragraph, index) => (
+            <p key={index} className="text-base leading-relaxed text-ink-600">
+              {paragraph}
+            </p>
+          ))}
+        </Container>
+      </section>
+
+      {areaGuide && (
+        <section className="bg-surface py-16 sm:py-20">
+          <Container className="mx-auto flex max-w-3xl flex-col gap-6">
+            <SectionHeading align="left" eyebrow={t("Local Guide")} title={areaGuide.title} compact />
+            {areaGuide.paragraphs.map((paragraph, index) => (
+              <p key={index} className="text-base leading-relaxed text-ink-600">
+                {paragraph}
+              </p>
+            ))}
+          </Container>
+        </section>
+      )}
+
+      <ServiceOverview service={service} />
+      <ServiceBenefits service={service} areaName={area.name} />
+      <ServiceProcess service={service} />
+      <ServiceFAQ service={service} areaName={area.name} extraFaqs={areaGuide?.faqs} />
+
+      <section className="py-16 sm:py-20">
+        <Container className="flex flex-col gap-8">
+          <SectionHeading
+            align="left"
+            eyebrow={t("Coverage")}
+            title={t("Other Dubai Areas We Provide {service} In", { service: service.shortTitle })}
+          />
+          <div className="flex flex-wrap gap-3">
+            {otherAreas.map((a) => (
+              <Link
+                key={a.slug}
+                href={`/services/${service.slug}/${a.slug}`}
+                className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-primary hover:text-primary"
+              >
+                <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />
+                {a.name}
+              </Link>
+            ))}
+          </div>
+          <Button href={`/services/${service.slug}`} variant="outline" icon={ChevronRight} className="w-fit">
+            {t("View Full {service} Details", { service: service.shortTitle })}
+          </Button>
+        </Container>
+      </section>
+
+      {relatedServices.length > 0 && (
+        <section className="bg-surface py-16 sm:py-20">
+          <Container className="flex flex-col gap-8">
+            <SectionHeading
+              align="left"
+              eyebrow={t("Also in This Area")}
+              title={t("Other Services We Provide in {area}", { area: area.name })}
+            />
+            <div className="flex flex-wrap gap-3">
+              {relatedServices.map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/services/${related.slug}/${area.slug}`}
+                  className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-primary hover:text-primary"
+                >
+                  <related.icon className="h-4 w-4 text-primary" aria-hidden="true" />
+                  {t("{service} in {area}", { service: related.shortTitle, area: area.name })}
+                </Link>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
+
+      <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
+      <ServiceCTA service={service} />
+      <QuoteSection />
+    </>
+  );
+}

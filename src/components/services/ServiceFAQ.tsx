@@ -2,8 +2,9 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import type { Service } from "@/types";
+import { getT } from "@/i18n/server";
 
-export function ServiceFAQ({
+export async function ServiceFAQ({
   service,
   areaName,
   extraFaqs = [],
@@ -12,6 +13,7 @@ export function ServiceFAQ({
   areaName?: string;
   extraFaqs?: { question: string; answer: string }[];
 }) {
+  const t = await getT();
   const faqs = [...extraFaqs, ...service.faqs];
   const schema = {
     "@context": "https://schema.org",
@@ -34,8 +36,12 @@ export function ServiceFAQ({
       />
       <Container className="flex flex-col gap-10">
         <SectionHeading
-          eyebrow="FAQ"
-          title={`${service.shortTitle} Questions${areaName ? ` in ${areaName}` : ""}`}
+          eyebrow={t("FAQ")}
+          title={
+            areaName
+              ? t("{service} Questions in {area}", { service: service.shortTitle, area: areaName })
+              : t("{service} Questions", { service: service.shortTitle })
+          }
           compact={Boolean(areaName)}
         />
         <div className="mx-auto w-full max-w-3xl">

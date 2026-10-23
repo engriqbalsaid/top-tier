@@ -17,7 +17,7 @@ export function SectionHeading({
   className = "",
   compact = false,
 }: SectionHeadingProps) {
-  const alignClasses = align === "center" ? "text-center items-center mx-auto" : "text-left items-start";
+  const alignClasses = align === "center" ? "text-center items-center mx-auto" : "text-start items-start";
   const titleSize = compact ? "text-2xl sm:text-3xl leading-snug" : "text-2xl sm:text-3xl leading-tight";
 
   return (

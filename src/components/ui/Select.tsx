@@ -8,10 +8,12 @@ interface SelectProps {
   name: string;
   options: string[];
   placeholder: string;
+  // Optional display labels per option value (the submitted value stays as-is).
+  labels?: Record<string, string>;
   className?: string;
 }
 
-export function Select({ id, name, options, placeholder, className = "" }: SelectProps) {
+export function Select({ id, name, options, placeholder, labels, className = "" }: SelectProps) {
   const listId = useId();
   const [open, setOpen] = useState(false);
   const [value, setValue] = useState("");
@@ -42,9 +44,9 @@ export function Select({ id, name, options, placeholder, className = "" }: Selec
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listId}
-        className={`flex items-center justify-between gap-3 text-left ${className}`}
+        className={`flex items-center justify-between gap-3 text-start ${className}`}
       >
-        <span className={value ? "text-ink-900" : "text-ink-400"}>{value || placeholder}</span>
+        <span className={value ? "text-ink-900" : "text-ink-400"}>{value ? (labels?.[value] ?? value) : placeholder}</span>
         <Caret className={`h-2.5 w-2.5 shrink-0 text-ink-900 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
       </button>
 
@@ -52,7 +54,7 @@ export function Select({ id, name, options, placeholder, className = "" }: Selec
         <ul
           id={listId}
           role="listbox"
-          className="absolute left-0 right-0 top-full z-30 mt-2 max-h-72 overflow-auto rounded-xl border border-ink-100 bg-white py-2 shadow-card-hover"
+          className="absolute start-0 end-0 top-full z-30 mt-2 max-h-72 overflow-auto rounded-xl border border-ink-100 bg-white py-2 shadow-card-hover"
         >
           {options.map((option) => (
             <li key={option} role="option" aria-selected={option === value}>
@@ -66,7 +68,7 @@ export function Select({ id, name, options, placeholder, className = "" }: Selec
                   option === value ? "font-semibold text-primary" : "text-ink-500"
                 }`}
               >
-                {option}
+                {labels?.[option] ?? option}
               </button>
             </li>
           ))}

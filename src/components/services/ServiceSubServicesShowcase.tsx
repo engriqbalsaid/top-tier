@@ -1,19 +1,21 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/i18n/link";
 import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { SubService } from "@/types";
+import { getT } from "@/i18n/server";
 
 interface ServiceSubServicesShowcaseProps {
   shortTitle: string;
   subServices: SubService[];
 }
 
-export function ServiceSubServicesShowcase({
+export async function ServiceSubServicesShowcase({
   shortTitle,
   subServices,
 }: ServiceSubServicesShowcaseProps) {
+  const t = await getT();
   const shortLabel = shortTitle.replace(/ (Works|Services)$/, "");
 
   return (
@@ -21,19 +23,18 @@ export function ServiceSubServicesShowcase({
       <Container className="flex flex-col gap-8">
         <SectionHeading
           align="left"
-          eyebrow="Explore More"
-          title={`${shortLabel} Services We Provide`}
+          eyebrow={t("Explore More")}
+          title={t("{service} Services We Provide", { service: shortLabel })}
         />
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <p className="max-w-xl text-base leading-relaxed text-ink-600">
-            From interiors to exteriors, we provide professional {shortLabel.toLowerCase()}{" "}
-            services designed to make your home and office shine.
+            {t("From interiors to exteriors, we provide professional {service} services designed to make your home and office shine.", { service: shortLabel.toLowerCase() })}
           </p>
           <Link
             href="/projects"
             className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-ink-900 underline underline-offset-4 hover:text-primary"
           >
-            View All
+            {t("View All")}
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
@@ -65,14 +66,14 @@ export function ServiceSubServicesShowcase({
                       isDark ? "text-white" : "text-ink-900"
                     }`}
                   >
-                    Read More
+                    {t("Read More")}
                     <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                   </Link>
                 </div>
                 <div className="relative h-44 w-40 shrink-0 overflow-hidden rounded-2xl sm:h-52 sm:w-48">
                   <Image
                     src={sub.image}
-                    alt={`${sub.title} — ${shortTitle} service in Dubai`}
+                    alt={t("{title} — {service} service in Dubai", { title: sub.title, service: shortTitle })}
                     fill
                     sizes="220px"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"

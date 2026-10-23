@@ -1,28 +1,48 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { MobileMenu } from "./MobileMenu";
 import { DesktopServicesMenu } from "./DesktopServicesMenu";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { siteConfig } from "@/lib/site-config";
+import { services } from "@/lib/services-data";
+import { getLocalized } from "@/i18n/server";
 
-const primaryLinks = [
-  { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-  { label: "Projects", href: "/projects" },
-  { label: "Maintenance Contracts", href: "/maintenance-contracts" },
-  { label: "Blog", href: "/blog" },
-  { label: "Contact Us", href: "/contact" },
-];
+export async function Header() {
+  const { locale, t } = await getLocalized();
 
-export function Header() {
+  const primaryLinks = [
+    { label: t("Home"), href: "/" },
+    { label: t("About Us"), href: "/about" },
+    { label: t("Projects"), href: "/projects" },
+    { label: t("Maintenance Contracts"), href: "/maintenance-contracts" },
+    { label: t("Blog"), href: "/blog" },
+    { label: t("Contact Us"), href: "/contact" },
+  ];
+
+  // Localised service names for the (client) menus, keyed by slug.
+  const serviceLabels = Object.fromEntries(services.map((s) => [s.slug, t(s.shortTitle)]));
+  const menuText = {
+    services: t("Services"),
+    tradeServices: t("Trade Services"),
+    propertyMaintenance: t("Property Maintenance"),
+    viewAll: t("View all services"),
+    menu: t("Menu"),
+    openMenu: t("Open menu"),
+    closeMenu: t("Close menu"),
+    quote: t("Get a Free Quote"),
+    mobileNav: t("Mobile"),
+  };
+  const switchLabel = locale === "ar" ? "Switch to English" : "التبديل إلى العربية";
+
   return (
     <header className="sticky top-0 z-50 border-b border-ink-100 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
       <Container className="flex h-20 items-center justify-between gap-4">
-        <Link href="/" className="flex shrink-0 items-center gap-2 py-2" aria-label={`${siteConfig.name} home`}>
+        <Link href="/" className="flex shrink-0 items-center gap-2 py-2" aria-label={t("{name} home", { name: t(siteConfig.name) })}>
           <Image
             src="/brand/logo.png"
-            alt={siteConfig.name}
+            alt={t(siteConfig.name)}
             width={166}
             height={121}
             priority
@@ -30,15 +50,15 @@ export function Header() {
           />
         </Link>
 
-        <nav className="hidden lg:flex lg:items-center lg:gap-0.5" aria-label="Primary">
+        <nav className="hidden lg:flex lg:items-center lg:gap-0.5" aria-label={t("Primary")}>
           <Link
             href="/"
             className="rounded-md px-2.5 py-2 text-sm font-semibold text-ink-700 hover:text-primary whitespace-nowrap"
           >
-            Home
+            {primaryLinks[0].label}
           </Link>
 
-          <DesktopServicesMenu />
+          <DesktopServicesMenu labels={serviceLabels} text={menuText} />
 
           {primaryLinks.slice(1).map((link) => (
             <Link
@@ -52,12 +72,16 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
+          <LanguageSwitcher ariaLabel={switchLabel} />
           <Button href="/contact" size="sm">
-            Get a Free Quote
+            {t("Get a Free Quote")}
           </Button>
         </div>
 
-        <MobileMenu primaryLinks={primaryLinks} />
+        <div className="flex items-center gap-1 lg:hidden">
+          <LanguageSwitcher ariaLabel={switchLabel} />
+          <MobileMenu primaryLinks={primaryLinks} labels={serviceLabels} text={menuText} />
+        </div>
       </Container>
     </header>
   );
