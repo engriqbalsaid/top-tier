@@ -13,7 +13,6 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
-import { ContentByline } from "@/components/trust/ContentByline";
 import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
@@ -161,7 +160,6 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
         </Container>
       </section>
 
-      <ContentByline />
 
       <section className="py-16 sm:py-20">
         <Container className="mx-auto flex max-w-3xl flex-col gap-6">
