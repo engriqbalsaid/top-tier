@@ -707,6 +707,7 @@ export const services: Service[] = [
     category: "trade",
     title: "Water Heater Services",
     seoTitle: "Water Heater Repair & Installation",
+    pageSeoTitle: "Water Heater Repair",
     areaSeoTitle: "Water Heater Repair",
     shortTitle: "Water Heater",
     tagline: "Hot water, whenever you need it",
