@@ -963,6 +963,7 @@ export const services: Service[] = [
     slug: "tiling",
     category: "trade",
     title: "Tiling Works",
+    pageSeoTitle: "Tiling Contractors",
     shortTitle: "Tiling Works",
     tagline: "Flooring and tiling done right",
     ctaHeading: "Ready to Upgrade Your Floors?",
@@ -1133,6 +1134,7 @@ export const services: Service[] = [
     slug: "renovation-fit-out",
     category: "trade",
     title: "Renovation & Fit-Out",
+    pageSeoTitle: "Interior Fit-Out Company",
     shortTitle: "Renovation & Fit-Out",
     tagline: "Upgrade your property, start to finish",
     ctaHeading: "Ready to Reimagine Your Space?",
@@ -1856,6 +1858,226 @@ export const services: Service[] = [
         "Commercial properties have less tolerance for downtime than a home — a broken AC unit or electrical fault during business hours affects staff and customers, not just comfort. Offices and retail units also tend to have more complex electrical loads and higher footfall wear on fittings, finishes and flooring than residential properties.",
         "We work around business hours where possible to minimise disruption, and our [[Electrical Works|/services/electrical]] team is often the first call for commercial clients dealing with tripping breakers or lighting faults. For businesses that can't afford unplanned downtime, a [[maintenance contract|/maintenance-contracts]] gives priority response times and scheduled checks across AC, electrical and plumbing systems.",
         "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs: scheduled AC servicing and electrical checks catch faults before opening hours are affected, and a single team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
+      ],
+    },
+  },
+  {
+    slug: "handyman",
+    category: "trade",
+    title: "Handyman Services",
+    shortTitle: "Handyman Services",
+    seoTitle: "Handyman Services",
+    tagline: "One reliable handyman for every small job at home",
+    ctaHeading: "Need a Handyman Today?",
+    description:
+      "Handyman services for homes and offices: fixing doors, sockets, leaks, shelves and fittings, assembling furniture and touching up paint.",
+    overview:
+      "A handyman is a skilled all-round technician who takes care of the small repair and fixing jobs around a home or office, so you don't have to book a separate specialist for each one. Our handyman service in Dubai covers door and handle repairs, shelf and TV mounting, furniture assembly, dripping taps and mixers, sockets and light fittings, sealing and paint touch-ups. If a job turns out to need a specialist trade, the same team can take it on, so you keep one point of contact. Send us a photo on WhatsApp and we will tell you what is involved and quote before we visit.",
+    icon: Hammer,
+    image: images.services["carpentry"],
+    heroImage: images.services["carpentry"],
+    problems: [
+      "A list of small jobs that never get done",
+      "Doors, handles or hinges that are loose or broken",
+      "Shelves, mirrors or a TV that need fixing to the wall",
+      "Flat-pack furniture that needs assembling",
+      "A dripping tap, a loose socket or a flickering light",
+    ],
+    included: [
+      "Door, handle, lock and hinge repairs",
+      "Shelf, mirror and TV mounting on the wall",
+      "Furniture assembly (beds, wardrobes, desks, flat-pack units)",
+      "Tap, mixer and toilet fitting repairs",
+      "Socket, switch and light fitting replacement",
+      "Sealing, wall hole filling and paint touch-ups",
+    ],
+    benefits: [
+      { title: "One Visit, Many Jobs", description: "A list of small jobs can usually be completed in a single visit.", icon: CheckCircle2 },
+      { title: "Skilled Technicians", description: "Experienced hands for carpentry, plumbing and electrical basics.", icon: Users },
+      { title: "Clear Quotes", description: "We confirm the scope and price before any work starts.", icon: FileText },
+    ],
+    approach: [
+      "We ask for photos first, so we arrive with the right tools and parts.",
+      "Small jobs are grouped into one visit instead of several call-outs.",
+      "Floors and furniture are protected, and we clean up when we finish.",
+      "If a job needs a specialist, the same team handles it so you don't start again.",
+    ],
+    subServices: [
+      { title: "Door & Fittings Repair", description: "Hinges, locks, handles and doors that stick or won't close.", image: images.subServices["carpentry"][0] },
+      { title: "Furniture Assembly", description: "Beds, wardrobes and desks assembled and fixed to the wall where needed.", image: images.subServices["carpentry"][1] },
+      { title: "Small Plumbing Fixes", description: "Dripping taps, loose mixers and toilet fittings repaired.", image: images.subServices["plumbing"][0] },
+      { title: "Sockets & Lights", description: "Worn sockets, switches and light fittings replaced safely.", image: images.subServices["electrical"][0] },
+    ],
+    process: genericProcess("handyman"),
+    faqs: [
+      {
+        question: "What does a handyman do in Dubai?",
+        answer:
+          "A handyman handles the small repair and fixing jobs around a property: doors and handles, shelves and wall mounting, furniture assembly, minor plumbing and electrical fixes, sealing and paint touch-ups. Larger or specialist work, such as rewiring or a full repaint, is handled by the relevant trade.",
+      },
+      {
+        question: "Can I book a handyman for a single small job?",
+        answer:
+          "Yes. Single jobs are fine, and it usually saves you time to send a short list so we can complete several in one visit. Send photos on WhatsApp and we will quote before we visit.",
+      },
+      {
+        question: "Can your handyman fix plumbing and electrical problems?",
+        answer:
+          "For basic jobs such as a dripping tap, a loose mixer, a worn socket or a light fitting, yes. For anything larger, such as burst pipes, rewiring or a distribution board, the job goes to our plumbing or electrical team under the same booking.",
+      },
+      {
+        question: "Do you assemble furniture and mount TVs and shelves?",
+        answer:
+          "Yes. We assemble beds, wardrobes, desks and other flat-pack furniture, and fix shelves, mirrors, TVs and tall units securely to the wall.",
+      },
+      {
+        question: "How much does a handyman cost in Dubai?",
+        answer:
+          "It depends on the job, the number of tasks and any parts needed. We confirm the price before any work starts, and grouping small jobs into one visit helps keep the cost down.",
+      },
+      {
+        question: "Do you offer a handyman for apartments, villas and offices?",
+        answer:
+          "Yes. We work in apartments, villas and offices across Dubai, and we can coordinate access with building management where it is needed.",
+      },
+      {
+        question: "Can you do regular handyman visits for a property I rent out?",
+        answer:
+          "Yes. Landlords and property managers can book regular visits or add small repairs to a maintenance contract. See our Maintenance Contracts page for details.",
+      },
+    ],
+    relatedSlugs: ["carpentry", "plumbing", "electrical"],
+    metaDescription:
+      "Handyman services in Dubai for homes and offices: door and fitting repairs, furniture assembly, wall mounting, small plumbing and electrical fixes. Free quotes.",
+    guide: {
+      eyebrow: "Handyman Guide",
+      title: "What a Handyman Can Fix in Your Dubai Home or Office",
+      description: "The jobs a handyman can take care of in one visit, and when a specialist is the better choice.",
+      items: [
+        {
+          title: "Doors, Handles & Hinges",
+          text: "Doors that stick, sag or won't latch are usually down to loose or worn hinges, a frame that has moved or a door that has swollen. A handyman can adjust, plane or rehang them and replace handles and locks.",
+        },
+        {
+          title: "Shelves, Mirrors & TVs",
+          text: "Anything heavy needs the right fixings for the wall type. We fix shelves, mirrors, TVs and tall furniture securely so they don't come loose.",
+        },
+        {
+          title: "Furniture Assembly",
+          text: "Beds, wardrobes, desks and other flat-pack furniture assembled properly, with tall units fixed to the wall where needed for safety.",
+        },
+        {
+          title: "Taps, Mixers & Toilets",
+          text: "A dripping tap or a loose mixer is often a quick repair. Bigger leaks and burst pipes are passed to our plumbing team under the same booking.",
+        },
+        {
+          title: "Sockets, Switches & Lights",
+          text: "Worn, loose or non-working sockets, switches and light fittings can be replaced safely. Anything involving the distribution board or rewiring goes to our electricians.",
+        },
+        {
+          title: "Sealing & Touch-Ups",
+          text: "Filling small holes, resealing around sinks and baths and touching up paint after other work, so the finished job looks tidy.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "A Handyman for Homes and Offices in Dubai",
+      paragraphs: [
+        "Most homes have a list of small jobs that are not worth calling a specialist for, but add up if left. A handyman visit lets you clear that list in one go: a door that won't close, a shelf waiting to go up, a leaking tap and a flat-pack wardrobe still in its box.",
+        "Because we are a full maintenance company, the handyman is backed by specialist trades. If a small fix turns out to be bigger, our [[Plumbing Works|/services/plumbing]], [[Electrical Works|/services/electrical]] or [[Carpentry Works|/services/carpentry]] teams can take it on without you starting again with a new contractor.",
+        "Landlords and property managers can also add regular handyman visits to a [[maintenance contract|/maintenance-contracts]], or look at our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services for ongoing cover.",
+      ],
+    },
+  },
+  {
+    slug: "property-maintenance",
+    category: "property",
+    title: "Property Maintenance",
+    shortTitle: "Property Maintenance",
+    seoTitle: "Property Maintenance Services",
+    tagline: "One team for every maintenance need across your property",
+    ctaHeading: "Ready to Maintain Your Property?",
+    description:
+      "Property maintenance in Dubai for villas, apartments and commercial units: AC, plumbing, electrical, painting and repairs from one team.",
+    overview:
+      "Property maintenance means keeping a building's systems and finishes in working order so small faults are fixed before they become expensive. In Dubai that mostly means AC, plumbing, electrics, water heaters, paintwork and general repairs. We look after villas, apartments, offices and commercial properties with one licensed team, either as one-off visits or on a planned schedule, so owners, landlords and tenants have a single point of contact for whatever comes up.",
+    icon: Building2,
+    image: images.services["villa-maintenance"],
+    heroImage: images.services["villa-maintenance"],
+    problems: [
+      "Maintenance handled by several different contractors",
+      "Faults fixed only after they have caused damage",
+      "AC, plumbing or electrical issues across a larger property",
+      "Landlords managing several units without one provider",
+      "No record of what has been serviced or repaired",
+    ],
+    included: [
+      "AC servicing and repair",
+      "Plumbing, leak and water heater checks",
+      "Electrical checks and repairs",
+      "Painting touch-ups and repainting",
+      "Carpentry and general repairs",
+      "Scheduled visits or one-off call-outs",
+    ],
+    benefits: [
+      { title: "One Provider", description: "AC, plumbing, electrical and finishing work from a single team.", icon: Users },
+      { title: "Fewer Breakdowns", description: "Preventive servicing catches small issues before they become costly repairs.", icon: ShieldCheck },
+      { title: "Clear Records", description: "We keep a record of what has been done so recurring problems are easy to spot.", icon: FileText },
+    ],
+    approach: [
+      "We agree the scope and pricing before any work starts.",
+      "Preventive visits are planned around your property and your schedule.",
+      "Recurring issues are flagged so you can decide on a longer-term fix.",
+      "You deal with one point of contact, not separate contractors.",
+    ],
+    subServices: [
+      { title: "Villa Maintenance", description: "AC, plumbing, electrical and painting care for villas of every size.", image: images.subServices["villa-maintenance"][0] },
+      { title: "Apartment Maintenance", description: "Reliable upkeep for apartments, tenants and landlords.", image: images.subServices["apartment-maintenance"][0] },
+      { title: "Commercial Maintenance", description: "Planned maintenance for offices, shops and commercial units.", image: images.subServices["commercial-maintenance"][0] },
+      { title: "Maintenance Contracts", description: "Scheduled visits with priority response for contract holders.", image: images.subServices["villa-maintenance"][1] },
+    ],
+    process: genericProcess("property maintenance"),
+    faqs: [
+      {
+        question: "What is property maintenance?",
+        answer:
+          "Property maintenance is the regular upkeep and repair of a building's systems and finishes, such as AC, plumbing, electrics, water heaters and paintwork, so faults are caught early and the property stays in good condition.",
+      },
+      {
+        question: "What does a property maintenance company in Dubai cover?",
+        answer:
+          "Typically AC servicing and repair, plumbing and leak repairs, electrical checks, water heater servicing, painting, carpentry and general repairs for villas, apartments and commercial units. We cover all of these with one team.",
+      },
+      {
+        question: "Do you offer property maintenance for landlords with several units?",
+        answer:
+          "Yes. We work with landlords, property managers and real estate companies, coordinate visits across several units and keep a record of the work carried out.",
+      },
+      {
+        question: "Is it better to book one-off visits or a maintenance contract?",
+        answer:
+          "A one-off visit fixes a specific fault. A contract suits owners and landlords who want regular checks so small issues are caught early, and contract holders typically get faster response times.",
+      },
+      {
+        question: "How often should a villa or apartment be maintained in Dubai?",
+        answer:
+          "AC servicing is best every three to four months for units running most of the year, with plumbing, water heater and electrical checks once or twice a year. We can suggest a schedule after seeing the property.",
+      },
+      {
+        question: "How much does property maintenance cost in Dubai?",
+        answer:
+          "It depends on the size of the property, the number of AC units, the services included and how often we visit, so we quote each property individually and confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["villa-maintenance", "apartment-maintenance", "commercial-maintenance"],
+    metaDescription:
+      "Property maintenance in Dubai for villas, apartments and commercial units: AC, plumbing, electrical, painting and repairs from one licensed team.",
+    seoSection: {
+      title: "Property Maintenance for Dubai Villas, Apartments and Offices",
+      paragraphs: [
+        "Dubai's heat, dust and humidity are hard on buildings: AC units work almost all year, hard water scales plumbing and water heaters, and sun and sand wear exterior paint. Regular maintenance is the cheapest way to avoid emergency repairs.",
+        "Choose the service that fits your property: [[villa maintenance|/services/villa-maintenance]], [[apartment maintenance|/services/apartment-maintenance]] or [[commercial property maintenance|/services/commercial-maintenance]]. For one-off jobs, our [[handyman service|/services/handyman]] covers small repairs and fittings.",
+        "If you want visits on a plan, an [[annual maintenance contract|/maintenance-contracts]] puts AC, plumbing and electrical checks on a schedule, with priority response if something fails.",
       ],
     },
   },
