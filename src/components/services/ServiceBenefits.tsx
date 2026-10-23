@@ -1,6 +1,7 @@
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { Service } from "@/types";
+import { getT } from "@/i18n/server";
 
 const cardTones = [
   { badge: "bg-primary text-white", wash: "bg-red-50/85", ring: "ring-red-100" },
@@ -8,13 +9,18 @@ const cardTones = [
   { badge: "bg-red-100 text-primary", wash: "bg-white/85", ring: "ring-red-100" },
 ];
 
-export function ServiceBenefits({ service, areaName }: { service: Service; areaName?: string }) {
+export async function ServiceBenefits({ service, areaName }: { service: Service; areaName?: string }) {
+  const t = await getT();
   return (
     <section className="bg-surface py-16 sm:py-20">
       <Container className="flex flex-col gap-10">
         <SectionHeading
-          eyebrow="Benefits"
-          title={`Why Choose Top Tier for ${service.shortTitle}${areaName ? ` in ${areaName}` : ""}`}
+          eyebrow={t("Benefits")}
+          title={
+            areaName
+              ? t("Why Choose Top Tier for {service} in {area}", { service: service.shortTitle, area: areaName })
+              : t("Why Choose Top Tier for {service}", { service: service.shortTitle })
+          }
           compact={Boolean(areaName)}
         />
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">

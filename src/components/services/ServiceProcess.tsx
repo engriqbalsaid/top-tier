@@ -2,6 +2,7 @@ import { MessageSquareText, ClipboardCheck, CalendarCheck, HardHat } from "lucid
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { Service } from "@/types";
+import { getT } from "@/i18n/server";
 
 const stepIcons = [MessageSquareText, ClipboardCheck, CalendarCheck, HardHat];
 
@@ -11,15 +12,12 @@ interface ServiceProcessProps {
   title?: string;
 }
 
-export function ServiceProcess({
-  service,
-  eyebrow = "Our Process",
-  title = "How It Works",
-}: ServiceProcessProps) {
+export async function ServiceProcess({ service, eyebrow, title }: ServiceProcessProps) {
+  const t = await getT();
   return (
     <section className="py-16 sm:py-20">
       <Container className="flex flex-col gap-10">
-        <SectionHeading eyebrow={eyebrow} title={title} />
+        <SectionHeading eyebrow={eyebrow ?? t("Our Process")} title={title ?? t("How It Works")} />
         <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {service.process.map((step, index) => {
             const Icon = stepIcons[index % stepIcons.length];

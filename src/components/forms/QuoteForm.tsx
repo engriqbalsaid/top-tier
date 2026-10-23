@@ -5,6 +5,7 @@ import { Send, CheckCircle2 } from "lucide-react";
 import { Select } from "@/components/ui/Select";
 import { services } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
+import { useLocale } from "@/i18n/context";
 
 const inputClasses =
   "w-full rounded-md border border-ink-200 bg-white px-4 h-12 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
@@ -20,7 +21,27 @@ declare global {
   }
 }
 
-export function QuoteForm() {
+export interface QuoteFormText {
+  fullName: string;
+  namePlaceholder: string;
+  phone: string;
+  phonePlaceholder: string;
+  service: string;
+  servicePlaceholder: string;
+  notSure: string;
+  details: string;
+  detailsPlaceholder: string;
+  submit: string;
+  hint: string;
+  sentTitle: string;
+  sentBody: string;
+  another: string;
+  // Display names for each service title and the "not sure" option, keyed by the English value.
+  serviceLabels: Record<string, string>;
+}
+
+export function QuoteForm({ text }: { text: QuoteFormText }) {
+  const locale = useLocale();
   const formId = useId();
   const [submitted, setSubmitted] = useState(false);
 
@@ -55,6 +76,7 @@ export function QuoteForm() {
       `Phone: ${phone}`,
       `Service needed: ${service}`,
       `Details: ${description}`,
+      ...(locale === "ar" ? ["Language: Arabic (submitted from the Arabic site)"] : []),
     ];
 
     window.open(siteConfig.whatsappHref(lines.join("\n")), "_blank", "noopener,noreferrer");
@@ -75,17 +97,16 @@ export function QuoteForm() {
     return (
       <div className="flex flex-col items-center gap-3 rounded-2xl border border-ink-100 bg-white p-10 text-center shadow-card">
         <CheckCircle2 className="h-12 w-12 text-primary" aria-hidden="true" />
-        <h3 className="text-xl font-bold text-ink-900">Request sent</h3>
+        <h3 className="text-xl font-bold text-ink-900">{text.sentTitle}</h3>
         <p className="max-w-sm text-sm text-ink-600">
-          Thanks — we&apos;ve opened WhatsApp with your details so you can send your request
-          straight to our team.
+          {text.sentBody}
         </p>
         <button
           type="button"
           onClick={() => setSubmitted(false)}
           className="text-sm font-semibold text-primary hover:underline"
         >
-          Submit another request
+          {text.another}
         </button>
       </div>
     );
@@ -101,7 +122,7 @@ export function QuoteForm() {
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor={`${formId}-name`} className={labelClasses}>
-            Full name <span className="text-primary">*</span>
+            {text.fullName} <span className="text-primary">*</span>
           </label>
           <input
             id={`${formId}-name`}
@@ -109,13 +130,13 @@ export function QuoteForm() {
             type="text"
             required
             autoComplete="name"
-            placeholder="e.g. Ahmed Khan"
+            placeholder={text.namePlaceholder}
             className={inputClasses}
           />
         </div>
         <div>
           <label htmlFor={`${formId}-phone`} className={labelClasses}>
-            Phone number <span className="text-primary">*</span>
+            {text.phone} <span className="text-primary">*</span>
           </label>
           <input
             id={`${formId}-phone`}
@@ -123,20 +144,22 @@ export function QuoteForm() {
             type="tel"
             required
             autoComplete="tel"
-            placeholder="+971 5X XXX XXXX"
-            className={inputClasses}
+            placeholder={text.phonePlaceholder}
+            dir="ltr"
+            className={`${inputClasses} ${locale === "ar" ? "text-end" : ""}`}
           />
         </div>
       </div>
 
       <div>
         <label htmlFor={`${formId}-service`} className={labelClasses}>
-          Required service <span className="text-primary">*</span>
+          {text.service} <span className="text-primary">*</span>
         </label>
         <Select
           id={`${formId}-service`}
           name="service"
-          placeholder="Select a service"
+          placeholder={text.servicePlaceholder}
+          labels={text.serviceLabels}
           options={[...services.map((service) => service.title), "Not sure / Multiple services"]}
           className={inputClasses}
         />
@@ -144,14 +167,14 @@ export function QuoteForm() {
 
       <div>
         <label htmlFor={`${formId}-description`} className={labelClasses}>
-          Tell us what needs to be done <span className="text-primary">*</span>
+          {text.details} <span className="text-primary">*</span>
         </label>
         <textarea
           id={`${formId}-description`}
           name="description"
           required
           rows={4}
-          placeholder="Briefly describe the issue or work required"
+          placeholder={text.detailsPlaceholder}
           className={`${textareaClasses} resize-none`}
         />
       </div>
@@ -160,11 +183,11 @@ export function QuoteForm() {
         type="submit"
         className="mt-2 inline-flex h-12 items-center justify-center gap-2 rounded-md bg-primary px-6 text-base font-semibold text-white transition-colors hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-[0.98]"
       >
-        Request a Free Quote
+        {text.submit}
         <Send className="h-4 w-4" aria-hidden="true" />
       </button>
       <p className="text-center text-xs text-ink-400">
-        Submitting opens WhatsApp with your details pre-filled, ready to send to our team.
+        {text.hint}
       </p>
     </form>
   );

@@ -6,14 +6,16 @@ import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/site-config";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
+import { getT } from "@/i18n/server";
 
-export function ServiceHeroSplit({ service }: { service: Service }) {
+export async function ServiceHeroSplit({ service }: { service: Service }) {
+  const t = await getT();
   const shortLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
 
   return (
     <section className="bg-surface pb-16 pt-8 sm:pb-20 sm:pt-10">
       <Container>
-        <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: service.shortTitle }]} />
+        <Breadcrumbs items={[{ label: t("Services"), href: "/services" }, { label: service.shortTitle }]} />
         <div className="mt-6 grid grid-cols-1 overflow-hidden rounded-[2rem] bg-white shadow-card lg:grid-cols-2">
           <div className="flex flex-col gap-6 p-8 sm:p-12">
             <span className="inline-flex w-fit items-center gap-2 text-sm font-bold uppercase tracking-wide text-primary">
@@ -21,16 +23,14 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
               {service.ctaHeading}
             </span>
             <h1 className="max-w-md text-3xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-4xl">
-              {service.pageSeoTitle ?? service.seoTitle ?? service.title} in Dubai
+              {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
             </h1>
             <p className="max-w-md text-sm leading-relaxed text-ink-600">
-              Trusted home painting, house and villa painting and apartment painting across Dubai —
-              interior and exterior walls, plus move out painting before handover, from local painters
-              you can rely on.
+              {t("Trusted home painting, house and villa painting and apartment painting across Dubai — interior and exterior walls, plus move out painting before handover, from local painters you can rely on.")}
             </p>
 
             <div className="flex flex-col gap-3 border-t border-ink-100 pt-6">
-              <h2 className="text-sm font-bold uppercase tracking-wide text-ink-900">Why Choose Us</h2>
+              <h2 className="text-sm font-bold uppercase tracking-wide text-ink-900">{t("Why Choose Us")}</h2>
               <ul className="flex flex-col gap-2.5">
                 {service.benefits.map((benefit) => (
                   <li key={benefit.title} className="flex items-start gap-2.5 text-sm text-ink-600">
@@ -46,10 +46,10 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
 
             <div className="mt-2 flex flex-col gap-3 sm:flex-row">
               <Button href="#quote" size="lg" className="w-fit">
-                Get a Free Quote
+                {t("Get a Free Quote")}
               </Button>
               <Button href={siteConfig.phoneHref} variant="outline" size="lg" icon={Phone} iconPosition="left" className="w-fit">
-                Call {siteConfig.phoneDisplay}
+                {t("Call")} <span dir="ltr">{siteConfig.phoneDisplay}</span>
               </Button>
             </div>
           </div>
@@ -57,7 +57,7 @@ export function ServiceHeroSplit({ service }: { service: Service }) {
           <div className="relative min-h-[280px] lg:min-h-full">
             <Image
               src={service.heroImage}
-              alt={imageAlts[service.heroImage] ?? `${shortLabel} services in Dubai`}
+              alt={imageAlts[service.heroImage] ? t(imageAlts[service.heroImage]) : t("{service} services in Dubai", { service: shortLabel })}
               fill
               priority
               fetchPriority="high"

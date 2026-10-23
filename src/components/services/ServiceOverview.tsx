@@ -2,8 +2,10 @@ import { AlertTriangle, CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { getIconForText } from "@/lib/icon-matcher";
 import type { Service } from "@/types";
+import { getT } from "@/i18n/server";
 
-export function ServiceOverview({ service }: { service: Service }) {
+export async function ServiceOverview({ service }: { service: Service }) {
+  const t = await getT();
   return (
     <section className="py-16 sm:py-20">
       <Container className="flex flex-col gap-12">
@@ -15,7 +17,7 @@ export function ServiceOverview({ service }: { service: Service }) {
           <div>
             <h2 className="mb-5 flex items-center gap-2.5 text-2xl font-extrabold text-ink-900">
               <AlertTriangle className="h-6 w-6 text-primary" aria-hidden="true" />
-              Problems We Solve
+              {t("Problems We Solve")}
             </h2>
             <ul className="flex flex-col gap-3">
               {service.problems.map((problem) => {
@@ -37,7 +39,7 @@ export function ServiceOverview({ service }: { service: Service }) {
           <div>
             <h2 className="mb-5 flex items-center gap-2.5 text-2xl font-extrabold text-ink-900">
               <CheckCircle2 className="h-6 w-6 text-primary" aria-hidden="true" />
-              What&apos;s Included
+              {t("What's Included")}
             </h2>
             <ul className="flex flex-col gap-3">
               {service.included.map((item) => {

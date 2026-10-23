@@ -4,13 +4,15 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { IconBox } from "@/components/ui/IconBox";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import type { Service } from "@/types";
+import { getT } from "@/i18n/server";
 
-export function ServiceHero({ service }: { service: Service }) {
+export async function ServiceHero({ service }: { service: Service }) {
+  const t = await getT();
   return (
     <section className="relative overflow-hidden bg-ink-950">
       <Image
         src={service.heroImage}
-        alt={`${service.title} in Dubai`}
+        alt={t("{service} in Dubai", { service: service.title })}
         fill
         priority
         fetchPriority="high"
@@ -22,17 +24,17 @@ export function ServiceHero({ service }: { service: Service }) {
       <Container className="relative flex flex-col gap-6 py-16 sm:py-20">
         <Breadcrumbs
           tone="dark"
-          items={[{ label: "Services", href: "/services" }, { label: service.shortTitle }]}
+          items={[{ label: t("Services"), href: "/services" }, { label: service.shortTitle }]}
         />
         <IconBox icon={service.icon} size="lg" tone="light" />
         <div className="flex flex-col gap-4">
           <h1 className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
-            {service.pageSeoTitle ?? service.seoTitle ?? service.title} in Dubai
+            {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
           </h1>
           <p className="max-w-xl text-lg text-ink-200">{service.tagline}</p>
           <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
         </div>
-        <HeroContactButtons serviceName={`${service.shortTitle} in Dubai`} />
+        <HeroContactButtons serviceName={t("{service} in Dubai", { service: service.shortTitle })} />
       </Container>
     </section>
   );

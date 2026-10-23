@@ -1,0 +1,190 @@
+/**
+ * Arabic translation tooling.
+ *
+ *   npm run i18n:extract   Rebuild src/i18n/source.json (every English string the site renders).
+ *   npm run i18n:check     List English strings that have no Arabic yet (exit 1 if any, for CI).
+ *   npm run i18n:todo      Write the untranslated strings to scripts/i18n/todo/*.json in chunks.
+ *   npm run i18n:merge -- <file.json...>   Merge {hash: arabic} files into src/i18n/ar.json.
+ *
+ * Strings come from two places: English data files (services, areas, blog, FAQs...)
+ * walked with the same rules the site uses at runtime (collectStrings), and literal
+ * t("...") / tx("...") / translate(lang, "...") calls found in the source.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { hashText } from "../src/i18n/hash";
+import { collectStrings } from "../src/i18n/translate";
+import { arabicSegments } from "../src/i18n/slugs";
+
+const root = path.resolve(import.meta.dirname, "..");
+const srcDir = path.join(root, "src");
+const sourcePath = path.join(srcDir, "i18n/source.json");
+const arPath = path.join(srcDir, "i18n/ar.json");
+const todoDir = path.join(root, "scripts/i18n/todo");
+
+const readJson = (file: string): Record<string, string> =>
+  fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+const writeJson = (file: string, data: unknown) =>
+  fs.writeFileSync(file, JSON.stringify(data, null, 1) + "\n");
+
+function walk(dir: string, out: string[] = []): string[] {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full, out);
+    else if (/\.(tsx?|mts)$/.test(entry.name)) out.push(full);
+  }
+  return out;
+}
+
+const STRING = String.raw`("(?:[^"\\]|\\.)*"|` + "`(?:[^`\\\\$]|\\\\.)*`)";
+const CALLS = [
+  new RegExp(String.raw`(?<![\w.])t\(\s*` + STRING, "g"),
+  new RegExp(String.raw`(?<![\w.])tx\(\s*` + STRING, "g"),
+  new RegExp(String.raw`(?<![\w.])translate\(\s*[\w.]+,\s*` + STRING, "g"),
+];
+
+function decode(literal: string): string {
+  if (literal.startsWith("`")) return literal.slice(1, -1).replace(/\\`/g, "`");
+  return JSON.parse(literal);
+}
+
+async function extract() {
+  const strings = new Set<string>();
+
+  // 1. Literal calls in the source.
+  for (const file of walk(srcDir)) {
+    if (file.includes("/i18n/")) continue;
+    const code = fs.readFileSync(file, "utf8");
+    for (const pattern of CALLS) {
+      pattern.lastIndex = 0;
+      let match: RegExpExecArray | null;
+      while ((match = pattern.exec(code))) strings.add(decode(match[1]));
+    }
+  }
+
+  // 2. Data files, walked exactly like localize() does at runtime.
+  const { services } = await import("../src/lib/services-data");
+  const { dubaiAreaList } = await import("../src/lib/dubai-areas");
+  const { areaGuides, getAreaIntroParagraphs } = await import("../src/lib/area-content");
+  const { generalFaqs } = await import("../src/lib/faq-data");
+  const { projects, projectCategories } = await import("../src/lib/projects-data");
+  const { testimonials } = await import("../src/lib/testimonials-data");
+  const { blogPosts } = await import("../src/lib/blog-data");
+  const { siteConfig } = await import("../src/lib/site-config");
+  const { images, imageAlts } = await import("../src/lib/images");
+
+  const data = [
+    services,
+    dubaiAreaList,
+    Object.values(areaGuides),
+    generalFaqs,
+    projects,
+    projectCategories,
+    testimonials,
+    blogPosts,
+    [siteConfig.description, siteConfig.name, siteConfig.legalName, siteConfig.whatsappDefaultMessage],
+    siteConfig.hours,
+    Object.values(imageAlts),
+    images.dubaiLandmarks.map((landmark: { alt: string }) => landmark.alt),
+  ];
+  for (const item of data) collectStrings(item, strings);
+
+  // Area intro paragraphs are templates, already covered by their t() call; the
+  // service/area values that fill them are covered by the data above.
+  void getAreaIntroParagraphs;
+
+  // Every page slug needs an Arabic URL segment (src/i18n/slugs.ts).
+  const slugs = [
+    ...services.map((x: { slug: string }) => x.slug),
+    ...dubaiAreaList.map((x: { slug: string }) => x.slug),
+    ...blogPosts.map((x: { slug: string }) => x.slug),
+  ];
+  const noSlug = slugs.filter((slug) => !(slug in arabicSegments));
+  if (noSlug.length) {
+    console.log(`Missing Arabic URL slug in src/i18n/slugs.ts: ${noSlug.join(", ")}`);
+    process.exitCode = 1;
+  }
+
+  const source: Record<string, string> = {};
+  for (const text of [...strings].sort()) source[hashText(text)] = text;
+  writeJson(sourcePath, source);
+  console.log(`Extracted ${Object.keys(source).length} strings -> src/i18n/source.json`);
+  return source;
+}
+
+function missing(source: Record<string, string>) {
+  const ar = readJson(arPath);
+  return Object.entries(source).filter(([hash]) => !(hash in ar));
+}
+
+async function main() {
+  const [command, ...args] = process.argv.slice(2);
+
+  if (command === "extract") {
+    await extract();
+  } else if (command === "check") {
+    const source = await extract();
+    const todo = missing(source);
+    const total = Object.keys(source).length;
+    console.log(`Arabic coverage: ${total - todo.length}/${total}`);
+    if (todo.length) {
+      for (const [, text] of todo.slice(0, 15)) console.log(`  missing: ${text.slice(0, 90)}`);
+      if (todo.length > 15) console.log(`  ...and ${todo.length - 15} more (run npm run i18n:todo)`);
+      process.exit(1);
+    }
+  } else if (command === "todo") {
+    const source = await extract();
+    const todo = missing(source);
+    fs.rmSync(todoDir, { recursive: true, force: true });
+    fs.mkdirSync(todoDir, { recursive: true });
+    // Chunk by character budget so each file is a comfortable translation job.
+    const BUDGET = 14000;
+    let chunk: Record<string, string> = {};
+    let size = 0;
+    let index = 1;
+    const flush = () => {
+      if (!Object.keys(chunk).length) return;
+      writeJson(path.join(todoDir, `todo-${String(index++).padStart(3, "0")}.json`), chunk);
+      chunk = {};
+      size = 0;
+    };
+    for (const [hash, text] of todo) {
+      if (size + text.length > BUDGET) flush();
+      chunk[hash] = text;
+      size += text.length;
+    }
+    flush();
+    console.log(`${todo.length} untranslated strings -> ${index - 1} chunk file(s) in scripts/i18n/todo/`);
+  } else if (command === "merge") {
+    const ar = readJson(arPath);
+    const source = readJson(sourcePath);
+    let added = 0;
+    for (const file of args) {
+      const part = readJson(path.resolve(file));
+      for (const [hash, text] of Object.entries(part)) {
+        if (!text || typeof text !== "string") continue;
+        if (!(hash in source)) console.warn(`  note: ${hash} is not in source.json (stale?)`);
+        // Placeholders and link markers must survive translation untouched.
+        const src = source[hash];
+        if (src) {
+          const tokens = (value: string) => (value.match(/\{\w+\}|\[\[.+?\|.+?\]\]/g) ?? []).map((m) => m.replace(/^\[\[.+?\|/, "[[|")).sort().join();
+          const hrefs = (value: string) => (value.match(/\|(\/[^\]]*|https?:[^\]]*)\]\]/g) ?? []).sort().join();
+          if (tokens(src) !== tokens(text) || hrefs(src) !== hrefs(text)) {
+            console.warn(`  SKIPPED (placeholder/link mismatch): ${src.slice(0, 70)}`);
+            continue;
+          }
+        }
+        ar[hash] = text;
+        added++;
+      }
+    }
+    const sorted = Object.fromEntries(Object.entries(ar).sort(([a], [b]) => a.localeCompare(b)));
+    writeJson(arPath, sorted);
+    console.log(`Merged ${added} translations (total ${Object.keys(sorted).length}).`);
+  } else {
+    console.log("Usage: tsx scripts/i18n.ts <extract|check|todo|merge>");
+    process.exit(2);
+  }
+}
+
+main();

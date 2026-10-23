@@ -25,7 +25,7 @@ export function BlogBlocks({ blocks }: { blocks: BlogBlock[] }) {
             return (
               <List
                 key={index}
-                className={`flex flex-col gap-2 pl-6 text-base leading-relaxed text-ink-700 sm:text-lg ${
+                className={`flex flex-col gap-2 ps-6 text-base leading-relaxed text-ink-700 sm:text-lg ${
                   block.type === "ul" ? "list-disc" : "list-decimal"
                 }`}
               >

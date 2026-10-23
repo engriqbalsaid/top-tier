@@ -1,0 +1,94 @@
+// Arabic URL segments. Arabic pages live at /ar/<arabic-path>; internally the
+// app still routes by the English slugs, and src/proxy.ts rewrites between the
+// two. Anything without an entry here keeps its English slug (so a new page
+// still works), but `npm run i18n:check` reports it so an Arabic slug gets added.
+export const arabicSegments: Record<string, string> = {
+  // Sections
+  services: "خدمات",
+  about: "من-نحن",
+  projects: "مشاريعنا",
+  "maintenance-contracts": "عقود-الصيانة",
+  contact: "اتصل-بنا",
+  blog: "المدونة",
+  "privacy-policy": "سياسة-الخصوصية",
+  terms: "الشروط-والاحكام",
+
+  // Services
+  "ac-maintenance-repair": "صيانة-واصلاح-المكيفات",
+  "ac-duct-cleaning": "تنظيف-مجاري-المكيفات",
+  electrical: "اعمال-الكهرباء",
+  plumbing: "اعمال-السباكة",
+  painting: "خدمات-الدهانات",
+  carpentry: "اعمال-النجارة",
+  "water-heater": "سخانات-المياه",
+  waterproofing: "العزل-المائي",
+  tiling: "اعمال-البلاط",
+  "gypsum-false-ceiling": "الجبس-والاسقف-المعلقة",
+  "renovation-fit-out": "التجديد-والتجهيز",
+  "water-tank-cleaning": "تنظيف-خزانات-المياه",
+  "swimming-pool-maintenance": "صيانة-المسابح",
+  "villa-maintenance": "صيانة-الفلل",
+  "apartment-maintenance": "صيانة-الشقق",
+  "commercial-maintenance": "الصيانة-التجارية",
+
+  // Areas
+  "downtown-dubai": "وسط-مدينة-دبي",
+  "dubai-marina": "دبي-مارينا",
+  "jumeirah-beach-residence": "جميرا-بيتش-ريزيدنس",
+  "business-bay": "الخليج-التجاري",
+  "jumeirah-village-circle": "قرية-جميرا-الدائرية",
+  "arabian-ranches": "اربيان-رانشز",
+  "dubai-hills-estate": "دبي-هيلز-استيت",
+  "al-barsha": "البرشاء",
+  mirdif: "مردف",
+  "jumeirah-lake-towers": "ابراج-بحيرات-جميرا",
+  "the-springs-and-the-meadows": "السبرينغز-والميدوز",
+  "emirates-hills": "ايمرتس-هيلز",
+  "dubai-silicon-oasis": "واحة-دبي-للسيليكون",
+
+  // Blog posts
+  "signs-your-water-tank-needs-cleaning": "علامات-حاجة-خزان-المياه-الى-التنظيف",
+  "why-is-my-ac-not-cooling": "لماذا-لا-يبرد-المكيف",
+  "split-ac-leaking-water-indoor-unit": "تسرب-الماء-من-المكيف-السبليت",
+  "ceiling-water-leak-dubai-apartment": "تسرب-المياه-من-السقف-في-شقة-بدبي",
+  "move-out-painting-dubai": "دهان-ما-قبل-الانتقال-في-دبي",
+  "water-heater-leaking-from-bottom": "سخان-المياه-يتسرب-من-الاسفل",
+  "split-ac-not-cooling-fan-running": "المكيف-السبليت-لا-يبرد-والمروحة-تعمل",
+};
+
+const englishFromArabic: Record<string, string> = Object.fromEntries(
+  Object.entries(arabicSegments).map(([english, arabic]) => [arabic, english])
+);
+
+const SERVICES_AR = arabicSegments.services;
+
+function decode(segment: string) {
+  try {
+    return decodeURIComponent(segment);
+  } catch {
+    return segment;
+  }
+}
+
+// "/services/painting" -> "/خدمات-الدهانات/خدمات" and
+// "/services/painting/dubai-marina" -> "/خدمات-الدهانات/دبي-مارينا/خدمات"
+// (service pages put the "services" word last in Arabic URLs).
+// Other paths map segment by segment; unmapped segments stay as they are.
+export function toArabicPath(path: string): string {
+  const parts = path.split("/").filter(Boolean);
+  const mapped = parts.map((segment) => arabicSegments[segment] ?? segment);
+  if (parts[0] === "services" && parts.length > 1) {
+    return `/${[...mapped.slice(1), SERVICES_AR].join("/")}`;
+  }
+  return path.endsWith("/") && path !== "/" ? `/${mapped.join("/")}/` : `/${mapped.join("/")}`;
+}
+
+// Reverse of toArabicPath; accepts raw or percent-encoded Arabic.
+export function toEnglishPath(path: string): string {
+  const parts = path.split("/").filter(Boolean).map(decode);
+  if (parts.length > 1 && parts[parts.length - 1] === SERVICES_AR) {
+    return `/${["services", ...parts.slice(0, -1).map((p) => englishFromArabic[p] ?? p)].join("/")}`;
+  }
+  const mapped = parts.map((p) => englishFromArabic[p] ?? p);
+  return path.endsWith("/") && path !== "/" ? `/${mapped.join("/")}/` : `/${mapped.join("/")}`;
+}

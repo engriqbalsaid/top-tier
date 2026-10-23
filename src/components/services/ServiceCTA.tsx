@@ -6,13 +6,15 @@ import { siteConfig } from "@/lib/site-config";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
+import { getT } from "@/i18n/server";
 
-export function ServiceCTA({ service }: { service: Service }) {
+export async function ServiceCTA({ service }: { service: Service }) {
+  const t = await getT();
   return (
     <section className="relative overflow-hidden bg-ink-950 py-16 sm:py-20">
       <Image
         src={service.heroImage}
-        alt={imageAlts[service.heroImage] ?? `${service.title} in Dubai`}
+        alt={imageAlts[service.heroImage] ? t(imageAlts[service.heroImage]) : t("{service} in Dubai", { service: service.title })}
         fill
         sizes="100vw"
         className="object-cover opacity-30"
@@ -23,18 +25,17 @@ export function ServiceCTA({ service }: { service: Service }) {
           {service.ctaHeading}
         </h2>
         <p className="max-w-lg text-base leading-relaxed text-ink-200 sm:text-lg">
-          Get a free quote today and let our expert technicians bring reliable{" "}
-          {service.shortTitle.toLowerCase()} to your Dubai property.
+          {t("Get a free quote today and let our expert technicians bring reliable {service} to your Dubai property.", { service: service.shortTitle.toLowerCase() })}
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button href="#quote" variant="light" size="lg">
-            Get a Free Quote
+            {t("Get a Free Quote")}
           </Button>
           <Button href={siteConfig.phoneHref} variant="outlineLight" size="lg" icon={Phone} iconPosition="left">
-            Call Now
+            {t("Call Now")}
           </Button>
           <Button href="/contact" variant="outlineLight" size="lg">
-            Book a Consultation
+            {t("Book a Consultation")}
           </Button>
         </div>
         <CustomerServiceLine />

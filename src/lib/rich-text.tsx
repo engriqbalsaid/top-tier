@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import type { ReactNode } from "react";
 
 // Parses `[[anchor text|/href]]` markers inside a plain string into inline

@@ -1,17 +1,20 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import { MapPin } from "lucide-react";
+import { renderRichText } from "@/lib/rich-text";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { getAreasForService } from "@/lib/dubai-areas";
+import { getT } from "@/i18n/server";
 
-export function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: string }) {
+export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: string }) {
+  const t = await getT();
   return (
     <section className="bg-surface py-16 sm:py-20">
       <Container className="flex flex-col gap-8">
         <SectionHeading
-          eyebrow="Coverage"
-          title={`Where We Provide ${shortTitle} in Dubai`}
-          description="Our technicians cover villas, apartments and commercial properties across Dubai, including:"
+          eyebrow={t("Coverage")}
+          title={t("Where We Provide {service} in Dubai", { service: shortTitle })}
+          description={t("Our technicians cover villas, apartments and commercial properties across Dubai, including:")}
         />
         <div className="mx-auto flex max-w-3xl flex-wrap justify-center gap-3">
           {getAreasForService(slug).map((area) => (
@@ -21,16 +24,12 @@ export function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: s
               className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-primary hover:text-primary"
             >
               <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />
-              {shortTitle} in {area.name}
+              {t("{service} in {area}", { service: shortTitle, area: t(area.name) })}
             </Link>
           ))}
         </div>
         <p className="mx-auto max-w-2xl text-center text-sm text-ink-500">
-          Don&apos;t see your area listed?{" "}
-          <Link href="/contact" className="font-semibold text-primary hover:underline">
-            Contact us
-          </Link>{" "}
-          to confirm coverage for your location.
+          {renderRichText(t("Don't see your area listed? [[Contact us|/contact]] to confirm coverage for your location."))}
         </p>
       </Container>
     </section>

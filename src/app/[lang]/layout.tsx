@@ -1,0 +1,215 @@
+import type { Metadata, Viewport } from "next";
+import { Lato, Cairo } from "next/font/google";
+import { notFound } from "next/navigation";
+import Script from "next/script";
+import "../globals.css";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
+import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
+import { CallFloatingButton } from "@/components/layout/CallFloatingButton";
+import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
+import { siteConfig } from "@/lib/site-config";
+import { images } from "@/lib/images";
+import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
+import { translate } from "@/i18n/translate";
+import { LocaleProvider } from "@/i18n/context";
+
+const bodyFont = Lato({
+  variable: "--font-body",
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  display: "swap",
+});
+
+const headingFont = Lato({
+  variable: "--font-heading",
+  subsets: ["latin"],
+  weight: ["700"],
+  display: "swap",
+});
+
+// Arabic typeface. Not preloaded, so English pages pay nothing for it.
+const arabicFont = Cairo({
+  variable: "--font-arabic",
+  subsets: ["arabic", "latin"],
+  weight: ["400", "700", "800"],
+  display: "swap",
+  preload: false,
+});
+
+export function generateStaticParams() {
+  return locales.map((lang) => ({ lang }));
+}
+
+export const dynamicParams = false;
+
+export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<Metadata> {
+  const { lang } = await props.params;
+  if (!isLocale(lang)) return {};
+  const t = (text: string) => translate(lang, text);
+  const brand = t(siteConfig.name);
+  const shortBrand = t(siteConfig.shortName);
+  const description = t(siteConfig.description);
+  const ogTitle = `${brand} | ${t("Property Maintenance & Technical Services in Dubai")}`;
+
+  return {
+    metadataBase: new URL(siteConfig.url),
+    applicationName: brand,
+    title: {
+      default: `${t("Property Maintenance & Technical Services Dubai")} | ${shortBrand}`,
+      template: `%s | ${shortBrand}`,
+    },
+    description,
+    keywords: [
+      "technical services Dubai",
+      "maintenance company Dubai",
+      "villa maintenance Dubai",
+      "apartment maintenance Dubai",
+      "AC maintenance Dubai",
+      "plumbing services Dubai",
+      "electrical services Dubai",
+      "painting services Dubai",
+      "property maintenance Dubai",
+      "handyman services Dubai",
+    ].map((keyword) => t(keyword)),
+    alternates: {
+      canonical: localizePath("/", lang),
+      languages: languageAlternates("/", siteConfig.url),
+    },
+    openGraph: {
+      type: "website",
+      locale: localeMeta[lang].ogLocale,
+      alternateLocale: lang === "en" ? [localeMeta.ar.ogLocale] : [localeMeta.en.ogLocale],
+      url: `${siteConfig.url}${localizePath("/", lang)}`,
+      siteName: brand,
+      title: ogTitle,
+      description,
+      images: [{ url: images.heroHome, width: 1920, height: 1280 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: ogTitle,
+      description,
+      images: [images.heroHome],
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+  };
+}
+
+export const viewport: Viewport = {
+  colorScheme: "light",
+};
+
+export default async function RootLayout({ children, params }: LayoutProps<"/[lang]">) {
+  const { lang } = await params;
+  if (!isLocale(lang)) notFound();
+  const t = (text: string) => translate(lang, text);
+  const { dir, htmlLang } = localeMeta[lang];
+
+  const localBusinessSchema = {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    name: t(siteConfig.legalName),
+    alternateName: lang === "ar" ? [siteConfig.legalName] : [t(siteConfig.legalName)],
+    image: `${siteConfig.url}/brand/logo.png`,
+    url: `${siteConfig.url}${localizePath("/", lang)}`,
+    inLanguage: htmlLang,
+    sameAs: [siteConfig.social.facebook, siteConfig.social.instagram, siteConfig.googleBusinessProfileUrl],
+    identifier: {
+      "@type": "PropertyValue",
+      name: "Trade licence number",
+      value: siteConfig.tradeLicenceNumber,
+    },
+    telephone: siteConfig.phoneDisplay,
+    email: siteConfig.email,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: t(siteConfig.address.locality),
+      addressRegion: t(siteConfig.address.region),
+      addressCountry: siteConfig.address.countryCode,
+    },
+    areaServed: {
+      "@type": "City",
+      name: t("Dubai"),
+    },
+    availableLanguage: ["English", "Arabic"],
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "08:00",
+        closes: "18:00",
+      },
+    ],
+  };
+
+  const webSiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: t(siteConfig.name),
+    alternateName: [t("Top Tier"), t("Top Tier Technical Services Dubai")],
+    url: `${siteConfig.url}/`,
+    inLanguage: ["en-AE", "ar-AE"],
+  };
+
+  return (
+    <html
+      lang={htmlLang}
+      dir={dir}
+      className={`${bodyFont.variable} ${headingFont.variable} ${arabicFont.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col bg-background text-foreground">
+        <LocaleProvider locale={lang}>
+          {/* Only load GTM on the live site so local dev visits don't pollute GA4.
+            lazyOnload keeps GTM off the critical path (it loads once the page is idle);
+            phone_click / form_submit events pushed earlier wait in dataLayer and are
+            processed when it arrives. */}
+          {process.env.NODE_ENV === "production" && (
+            <>
+              <Script id="google-tag-manager" strategy="lazyOnload">
+                {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','${siteConfig.googleTagManagerId}');`}
+              </Script>
+              <noscript>
+                <iframe
+                  src={`https://www.googletagmanager.com/ns.html?id=${siteConfig.googleTagManagerId}`}
+                  height="0"
+                  width="0"
+                  style={{ display: "none", visibility: "hidden" }}
+                />
+              </noscript>
+            </>
+          )}
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+          />
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[100] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-white"
+          >
+            {t("Skip to content")}
+          </a>
+          <Header />
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+          <CallFloatingButton />
+          <WhatsAppFloatingButton />
+          <PhoneClickTracker />
+        </LocaleProvider>
+      </body>
+    </html>
+  );
+}

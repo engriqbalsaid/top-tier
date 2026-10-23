@@ -1,46 +1,49 @@
-import Link from "next/link";
+import Link from "@/i18n/link";
 import Image from "next/image";
 import { Phone, MessageCircle, Mail, MapPin, Clock } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/site-config";
 import { tradeServices } from "@/lib/services-data";
+import { getT } from "@/i18n/server";
+import { tx } from "@/i18n/translate";
 
 const sisterBrands = [
-  { label: "AC Experts Dubai", description: "AC repair & servicing", href: "https://acexpertsdubai.com" },
-  { label: "Rapid Plumbers Dubai", description: "Plumbers & water heaters", href: "https://rapidplumbersdubai.com" },
+  { label: tx("AC Experts Dubai"), description: tx("AC repair & servicing"), href: "https://acexpertsdubai.com" },
+  { label: tx("Rapid Plumbers Dubai"), description: tx("Plumbers & water heaters"), href: "https://rapidplumbersdubai.com" },
 ];
 
 const companyLinks = [
-  { label: "About Us", href: "/about" },
-  { label: "Our Services", href: "/services" },
-  { label: "Projects", href: "/projects" },
-  { label: "Maintenance Contracts", href: "/maintenance-contracts" },
-  { label: "Blog", href: "/blog" },
-  { label: "Contact", href: "/contact" },
+  { label: tx("About Us"), href: "/about" },
+  { label: tx("Our Services"), href: "/services" },
+  { label: tx("Projects"), href: "/projects" },
+  { label: tx("Maintenance Contracts"), href: "/maintenance-contracts" },
+  { label: tx("Blog"), href: "/blog" },
+  { label: tx("Contact"), href: "/contact" },
 ];
 
-export function Footer() {
+export async function Footer() {
+  const t = await getT();
   return (
     <footer className="bg-ink-900 text-ink-200">
       <Container className="py-14 sm:py-16">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="flex min-w-0 flex-col gap-4 lg:col-span-2">
             <div className="inline-flex w-fit rounded-xl bg-white p-3">
-              <Image src="/brand/logo.png" alt={siteConfig.name} width={140} height={102} className="h-14 w-auto" />
+              <Image src="/brand/logo.png" alt={t(siteConfig.name)} width={140} height={102} className="h-14 w-auto" />
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-ink-300">
-              {siteConfig.description}
+              {t(siteConfig.description)}
             </p>
             <Button href="/contact" size="sm" className="w-fit">
-              Get a Free Quote
+              {t("Get a Free Quote")}
             </Button>
             <div className="flex items-center gap-3">
               <a
                 href={siteConfig.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Top Tier Technical Services on Facebook"
+                aria-label={t("Top Tier Technical Services on Facebook")}
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-primary"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5" aria-hidden="true">
@@ -51,7 +54,7 @@ export function Footer() {
                 href={siteConfig.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Top Tier Technical Services on Instagram"
+                aria-label={t("Top Tier Technical Services on Instagram")}
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-primary"
               >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5" aria-hidden="true">
@@ -64,23 +67,23 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Company</h2>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">{t("Company")}</h2>
             <ul className="flex flex-col gap-2.5">
               {companyLinks.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-sm text-ink-300 hover:text-white">
-                    {link.label}
+                    {t(link.label)}
                   </Link>
                 </li>
               ))}
             </ul>
-            <h2 className="mb-4 mt-8 text-sm font-bold uppercase tracking-wide text-white">Our Specialist Brands</h2>
+            <h2 className="mb-4 mt-8 text-sm font-bold uppercase tracking-wide text-white">{t("Our Specialist Brands")}</h2>
             <ul className="flex flex-col gap-2.5">
               {sisterBrands.map((brand) => (
                 <li key={brand.href}>
                   <a href={brand.href} target="_blank" rel="noopener" className="text-sm text-ink-300 hover:text-white">
-                    {brand.label}
-                    <span className="block text-xs text-ink-400">{brand.description}</span>
+                    {t(brand.label)}
+                    <span className="block text-xs text-ink-400">{t(brand.description)}</span>
                   </a>
                 </li>
               ))}
@@ -88,7 +91,7 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Services</h2>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">{t("Services")}</h2>
             <ul className="flex flex-col gap-2.5">
               {tradeServices.slice(0, 6).map((service) => (
                 <li key={service.slug}>
@@ -96,7 +99,7 @@ export function Footer() {
                     href={`/services/${service.slug}`}
                     className="text-sm text-ink-300 hover:text-white"
                   >
-                    {service.shortTitle}
+                    {t(service.shortTitle)}
                   </Link>
                 </li>
               ))}
@@ -104,16 +107,16 @@ export function Footer() {
           </div>
 
           <div className="min-w-0">
-            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">Customer Service</h2>
+            <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">{t("Customer Service")}</h2>
             <ul className="flex flex-col gap-3 text-sm text-ink-300">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                Dubai, United Arab Emirates
+                {t("Dubai, United Arab Emirates")}
               </li>
               <li>
                 <a href={siteConfig.phoneHref} className="flex items-center gap-2.5 hover:text-white">
                   <Phone className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                  {siteConfig.phoneDisplay}
+                  <span dir="ltr">{siteConfig.phoneDisplay}</span>
                 </a>
               </li>
               <li>
@@ -124,13 +127,13 @@ export function Footer() {
                   className="flex items-center gap-2.5 hover:text-white"
                 >
                   <MessageCircle className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                  WhatsApp Us
+                  {t("WhatsApp Us")}
                 </a>
               </li>
               <li>
                 <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-2.5 hover:text-white break-all">
                   <Mail className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                  {siteConfig.email}
+                  <span dir="ltr">{siteConfig.email}</span>
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
@@ -138,7 +141,7 @@ export function Footer() {
                 <span className="flex flex-col gap-0.5">
                   {siteConfig.hours.map((h) => (
                     <span key={h.days}>
-                      {h.days}: {h.time}
+                      {t(h.days)}: {t(h.time)}
                     </span>
                   ))}
                 </span>
@@ -149,17 +152,17 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-ink-800 pt-6 text-xs text-ink-400 sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()} {siteConfig.legalName} · Trade licence no. {siteConfig.tradeLicenceNumber}. All rights reserved.
+            {t("© {year} {name} · Trade licence no. {licence}. All rights reserved.", { year: new Date().getFullYear(), name: t(siteConfig.legalName), licence: siteConfig.tradeLicenceNumber })}
           </p>
           <div className="flex items-center gap-5">
             <Link href="/privacy-policy" className="hover:text-white">
-              Privacy Policy
+              {t("Privacy Policy")}
             </Link>
             <Link href="/terms" className="hover:text-white">
-              Terms &amp; Conditions
+              {t("Terms & Conditions")}
             </Link>
             <a href="/sitemap.xml" className="hover:text-white">
-              Sitemap
+              {t("Sitemap")}
             </a>
           </div>
         </div>

@@ -7,7 +7,12 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "generate-image": "node --env-file=.env.local scripts/generate-image.mjs"
+    "generate-image": "node --env-file=.env.local scripts/generate-image.mjs",
+    "i18n:extract": "tsx scripts/i18n.ts extract",
+    "i18n:check": "tsx scripts/i18n.ts check",
+    "i18n:todo": "tsx scripts/i18n.ts todo",
+    "i18n:merge": "tsx scripts/i18n.ts merge",
+    "i18n:translate": "tsx scripts/i18n-translate.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.117.2",
@@ -26,6 +31,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.3.8",
     "tailwindcss": "^4",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }
