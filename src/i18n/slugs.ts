@@ -30,6 +30,8 @@ export const arabicSegments: Record<string, string> = {
   "villa-maintenance": "صيانة-الفلل",
   "apartment-maintenance": "صيانة-الشقق",
   "commercial-maintenance": "الصيانة-التجارية",
+  handyman: "عامل-صيانة-عامة",
+  "property-maintenance": "صيانة-العقارات",
 
   // Areas
   "downtown-dubai": "وسط-مدينة-دبي",

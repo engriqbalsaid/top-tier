@@ -13,7 +13,21 @@ const APARTMENT_ONLY_AREAS = [
 
 const VILLA_ONLY_AREAS = ["arabian-ranches", "the-springs-and-the-meadows", "emirates-hills"];
 
+const ALL_AREAS = [
+  ...new Set([
+    ...APARTMENT_ONLY_AREAS,
+    ...VILLA_ONLY_AREAS,
+    "jumeirah-village-circle",
+    "dubai-hills-estate",
+    "al-barsha",
+    "mirdif",
+    "dubai-silicon-oasis",
+  ]),
+];
+
 export const excludedServiceAreas: Record<string, string[]> = {
+  // Umbrella page: the villa / apartment / commercial pages carry the area-level detail.
+  "property-maintenance": ALL_AREAS,
   "villa-maintenance": APARTMENT_ONLY_AREAS,
   "apartment-maintenance": VILLA_ONLY_AREAS,
   "commercial-maintenance": VILLA_ONLY_AREAS,
