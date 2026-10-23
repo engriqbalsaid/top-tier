@@ -13,6 +13,7 @@ import { images } from "@/lib/images";
 import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
 import { translate } from "@/i18n/translate";
 import { LocaleProvider } from "@/i18n/context";
+import { services } from "@/lib/services-data";
 
 const bodyFont = Lato({
   variable: "--font-body",
@@ -155,6 +156,28 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     inLanguage: ["en-AE", "ar-AE"],
   };
 
+  // Names and URLs of the main pages. Google picks sitelinks itself, but a clear
+  // navigation list like this helps it understand which pages matter most.
+  const navPaths: { name: string; path: string }[] = [
+    { name: t("About Us"), path: "/about" },
+    { name: t("Our Services"), path: "/services" },
+    ...services.slice(0, 8).map((service) => ({ name: t(service.shortTitle), path: `/services/${service.slug}` })),
+    { name: t("Projects"), path: "/projects" },
+    { name: t("Maintenance Contracts"), path: "/maintenance-contracts" },
+    { name: t("Blog"), path: "/blog" },
+    { name: t("Contact Us"), path: "/contact" },
+  ];
+  const siteNavigationSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: navPaths.map((item, index) => ({
+      "@type": "SiteNavigationElement",
+      position: index + 1,
+      name: item.name,
+      url: `${siteConfig.url}${localizePath(item.path, lang)}`,
+    })),
+  };
+
   return (
     <html
       lang={htmlLang}
@@ -193,6 +216,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }}
           />
           <a
             href="#main-content"
