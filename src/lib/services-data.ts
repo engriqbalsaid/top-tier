@@ -34,28 +34,7 @@ import {
 } from "lucide-react";
 import type { Service } from "@/types";
 import { images } from "./images";
-
-const genericProcess = (verb: string) => [
-  {
-    title: "Tell Us What You Need",
-    description: `Send your ${verb} request through WhatsApp, phone or our online quote form with a few details and photos if you have them.`,
-  },
-  {
-    title: "Inspection & Quotation",
-    description:
-      "Our team reviews the requirement — by phone, photos, or an on-site visit for larger jobs — and provides a clear, itemized quotation.",
-  },
-  {
-    title: "Schedule the Work",
-    description:
-      "We agree on a date and time that suits you, including flexible slots for occupied villas, apartments and offices.",
-  },
-  {
-    title: "We Complete the Work",
-    description:
-      "Our technicians carry out the agreed scope professionally, clean up after themselves, and confirm the job is done to your satisfaction.",
-  },
-];
+import { serviceProcess } from "./service-process";
 
 export const services: Service[] = [
   {
@@ -105,7 +84,7 @@ export const services: Service[] = [
       { title: "Split AC Installation", description: "Professional supply and installation of new split AC units.", image: images.subServices["ac-maintenance-repair"][2] },
       { title: "Central AC System Repair", description: "Diagnosis and repair of ducted and central cooling systems.", image: images.subServices["ac-maintenance-repair"][3] },
     ],
-    process: genericProcess("AC maintenance"),
+    process: serviceProcess["ac-maintenance-repair"],
     faqs: [
       {
         question: "Do you service both split and central AC units?",
@@ -204,7 +183,7 @@ export const services: Service[] = [
       { title: "Ducted & Central AC Systems", description: "Duct cleaning for ducted splits and central AC in villas and offices.", image: images.subServices["ac-duct-cleaning"][2] },
       { title: "AC Filter & Drain Check", description: "Checking and cleaning the AC filters and condensate drain on the same visit.", image: images.subServices["ac-duct-cleaning"][3] },
     ],
-    process: genericProcess("AC duct cleaning"),
+    process: serviceProcess["ac-duct-cleaning"],
     faqs: [
       {
         question: "How often should AC ducts be cleaned in Dubai?",
@@ -292,7 +271,7 @@ export const services: Service[] = [
       { title: "Panel Wiring & Circuit Repair", description: "Fault-finding and repair of wiring inside distribution panels.", image: images.subServices["electrical"][2] },
       { title: "Home Rewiring", description: "Partial or full rewiring for older properties and renovations.", image: images.subServices["electrical"][3] },
     ],
-    process: genericProcess("electrical"),
+    process: serviceProcess["electrical"],
     faqs: [
       {
         question: "Can you fix a distribution board that keeps tripping?",
@@ -378,7 +357,7 @@ export const services: Service[] = [
       { title: "Bathroom Fittings Installation", description: "Fitting toilets, mixers, basins and other sanitary ware.", image: images.subServices["plumbing"][2] },
       { title: "Water Pressure Correction", description: "Diagnosing and resolving low or inconsistent water pressure.", image: images.subServices["plumbing"][3] },
     ],
-    process: genericProcess("plumbing"),
+    process: serviceProcess["plumbing"],
     faqs: [
       {
         question: "Can you find a hidden leak inside a wall or floor?",
@@ -475,7 +454,7 @@ export const services: Service[] = [
       { title: "Door & Frame Painting", description: "Clean, sharp-edged finishes on doors, frames and skirting.", image: images.subServices["painting"][6] },
       { title: "Wall Repair & Crack Filling", description: "Cracks, dents and damaged plaster filled and sanded before any paint goes on.", image: images.subServices["painting"][7] },
     ],
-    process: genericProcess("painting"),
+    process: serviceProcess["painting"],
     faqs: [
       {
         question: "Do you do home painting for houses, villas and apartments?",
@@ -610,7 +589,7 @@ export const services: Service[] = [
       { title: "Custom Shelving & Partitions", description: "Built-to-fit shelving and partitions for any space.", image: images.subServices["carpentry"][2] },
       { title: "Furniture Assembly", description: "Assembly and fixing of flat-pack and fitted furniture.", image: images.subServices["carpentry"][3] },
     ],
-    process: genericProcess("carpentry"),
+    process: serviceProcess["carpentry"],
     faqs: [
       {
         question: "Can you fix a door that won't close properly?",
@@ -751,7 +730,7 @@ export const services: Service[] = [
       { title: "Thermostat & Element Replacement", description: "Replacing faulty thermostats and heating elements.", image: images.subServices["water-heater"][2] },
       { title: "Descaling & Maintenance", description: "Routine descaling to extend the life of your water heater.", image: images.subServices["water-heater"][3] },
     ],
-    process: genericProcess("water heater"),
+    process: serviceProcess["water-heater"],
     faqs: [
       {
         question: "How much does water heater repair cost in Dubai?",
@@ -931,7 +910,7 @@ export const services: Service[] = [
       { title: "Balcony & Terrace Waterproofing", description: "Protecting balconies and terraces from water pooling and seepage.", image: images.subServices["waterproofing"][2] },
       { title: "Crack Repair & Sealing", description: "Sealing cracks that let water into walls and roofs.", image: images.subServices["waterproofing"][3] },
     ],
-    process: genericProcess("waterproofing"),
+    process: serviceProcess["waterproofing"],
     faqs: [
       {
         question: "Can you find the source of a roof leak?",
@@ -1017,7 +996,7 @@ export const services: Service[] = [
       { title: "Grouting & Re-Grouting", description: "Refreshing discoloured or damaged grout lines.", image: images.subServices["tiling"][2] },
       { title: "Tile Replacement & Repair", description: "Replacing cracked or loose tiles to match existing flooring.", image: images.subServices["tiling"][3] },
     ],
-    process: genericProcess("tiling"),
+    process: serviceProcess["tiling"],
     faqs: [
       {
         question: "Can you replace a few cracked tiles without redoing the whole floor?",
@@ -1102,7 +1081,7 @@ export const services: Service[] = [
       { title: "Cove & Recessed Lighting", description: "Lighting details built into new or existing ceiling designs.", image: images.subServices["gypsum-false-ceiling"][2] },
       { title: "Ceiling Repair After Leaks", description: "Repairing gypsum ceilings damaged by water leaks.", image: images.subServices["gypsum-false-ceiling"][3] },
     ],
-    process: genericProcess("gypsum ceiling"),
+    process: serviceProcess["gypsum-false-ceiling"],
     faqs: [
       {
         question: "Can you repair a water-damaged section of ceiling?",
@@ -1188,7 +1167,7 @@ export const services: Service[] = [
       { title: "Flooring & Finishing", description: "Flooring, painting and finishing to complete a renovation.", image: images.subServices["renovation-fit-out"][2] },
       { title: "Reception & Lounge Areas", description: "Upgrading reception areas and common spaces to a professional standard.", image: images.subServices["renovation-fit-out"][3] },
     ],
-    process: genericProcess("renovation"),
+    process: serviceProcess["renovation-fit-out"],
     faqs: [
       {
         question: "Can Top Tier manage a multi-trade renovation project?",
@@ -1280,7 +1259,7 @@ export const services: Service[] = [
       { title: "Villa Water Tank Cleaning", description: "Tank cleaning for villas, often combined with a plumbing check.", image: images.subServices["water-tank-cleaning"][2] },
       { title: "Tank Lid & Fitting Repairs", description: "Repairing lids, float valves, overflows and inlet fittings.", image: images.subServices["water-tank-cleaning"][3] },
     ],
-    process: genericProcess("water tank cleaning"),
+    process: serviceProcess["water-tank-cleaning"],
     faqs: [
       {
         question: "How often should a water tank be cleaned in Dubai?",
@@ -1383,7 +1362,7 @@ export const services: Service[] = [
       { title: "Pump & Filter Maintenance", description: "Checks, backwashing and repairs for pool pumps and filters.", image: images.subServices["swimming-pool-maintenance"][2] },
       { title: "Regular Villa Pool Care", description: "Scheduled visits for private villa pools.", image: images.subServices["swimming-pool-maintenance"][3] },
     ],
-    process: genericProcess("pool maintenance"),
+    process: serviceProcess["swimming-pool-maintenance"],
     faqs: [
       {
         question: "How often should a pool be serviced in Dubai?",
@@ -1476,7 +1455,7 @@ export const services: Service[] = [
       { title: "Villa Painting & Touch-Ups", description: "Interior and exterior painting scheduled around your villa.", image: images.subServices["villa-maintenance"][2] },
       { title: "Move-In / Move-Out Villa Checks", description: "Condition checks and repairs between tenancies.", image: images.subServices["villa-maintenance"][3] },
     ],
-    process: genericProcess("villa maintenance"),
+    process: serviceProcess["villa-maintenance"],
     faqs: [
       {
         question: "Do you offer annual maintenance contracts (AMC) for villas?",
@@ -1643,7 +1622,7 @@ export const services: Service[] = [
       { title: "Tenant Handover Checks", description: "Condition checks and repairs before a new tenant moves in.", image: images.subServices["apartment-maintenance"][2] },
       { title: "Remote Owner Coordination", description: "Inspections and updates for owners managing property from abroad.", image: images.subServices["apartment-maintenance"][3] },
     ],
-    process: genericProcess("apartment maintenance"),
+    process: serviceProcess["apartment-maintenance"],
     faqs: [
       {
         question: "Can you coordinate access with my building's management?",
@@ -1780,7 +1759,7 @@ export const services: Service[] = [
       { title: "Out-of-Hours Scheduled Work", description: "Work scheduled outside business hours to avoid disruption.", image: images.subServices["commercial-maintenance"][2] },
       { title: "Multi-Floor Coordination", description: "Coordinated maintenance across multiple floors or units.", image: images.subServices["commercial-maintenance"][3] },
     ],
-    process: genericProcess("commercial maintenance"),
+    process: serviceProcess["commercial-maintenance"],
     faqs: [
       {
         question: "Can maintenance be scheduled outside business hours?",
@@ -1919,7 +1898,7 @@ export const services: Service[] = [
       { title: "Small Plumbing Fixes", description: "Dripping taps, loose mixers and toilet fittings repaired.", image: images.subServices["plumbing"][0] },
       { title: "Sockets & Lights", description: "Worn sockets, switches and light fittings replaced safely.", image: images.subServices["electrical"][0] },
     ],
-    process: genericProcess("handyman"),
+    process: serviceProcess["handyman"],
     faqs: [
       {
         question: "What does a handyman do in Dubai?",
@@ -2047,7 +2026,7 @@ export const services: Service[] = [
       { title: "Commercial Maintenance", description: "Planned maintenance for offices, shops and commercial units.", image: images.subServices["commercial-maintenance"][0] },
       { title: "Maintenance Contracts", description: "Scheduled visits with priority response for contract holders.", image: images.subServices["villa-maintenance"][1] },
     ],
-    process: genericProcess("property maintenance"),
+    process: serviceProcess["property-maintenance"],
     faqs: [
       {
         question: "What is property maintenance?",
@@ -2140,7 +2119,7 @@ export const services: Service[] = [
       { title: "Ducted & Central AC Cleaning", description: "Units and grilles of ducted and central systems cleaned.", image: images.subServices["ac-cleaning"][2] },
       { title: "Drain Line Clearing", description: "Condensate drain flushed to stop leaks and overflow.", image: images.subServices["ac-cleaning"][3] },
     ],
-    process: genericProcess("AC cleaning"),
+    process: serviceProcess["ac-cleaning"],
     faqs: [
       {
         question: "What is included in AC cleaning?",
@@ -2261,7 +2240,7 @@ export const services: Service[] = [
       { title: "Outdoor Unit Mounting", description: "Condenser mounted securely with correct clearance.", image: images.subServices["ac-installation"][2] },
       { title: "Pipework & Electrical", description: "Pipes, drain and power connected and tested.", image: images.subServices["ac-installation"][3] },
     ],
-    process: genericProcess("AC installation"),
+    process: serviceProcess["ac-installation"],
     faqs: [
       {
         question: "Do you supply and install new AC units in Dubai?",
@@ -2354,7 +2333,7 @@ export const services: Service[] = [
       { title: "Roof & Balcony Leaks", description: "Seepage through roofs, terraces and balconies investigated.", image: images.subServices["leak-detection"][2] },
       { title: "Ceiling Leak Tracing", description: "Finding the source of water stains on ceilings.", image: images.subServices["leak-detection"][3] },
     ],
-    process: genericProcess("leak detection"),
+    process: serviceProcess["leak-detection"],
     faqs: [
       {
         question: "How do you find a hidden leak in a wall or floor?",
@@ -2469,7 +2448,7 @@ export const services: Service[] = [
       { title: "Floor Drain Cleaning", description: "Balcony, laundry and bathroom floor drains cleaned.", image: images.subServices["drain-cleaning"][2] },
       { title: "Drain Pipe Repairs", description: "Damaged or badly sloped drain pipes repaired.", image: images.subServices["drain-cleaning"][3] },
     ],
-    process: genericProcess("drain cleaning"),
+    process: serviceProcess["drain-cleaning"],
     faqs: [
       {
         question: "Do you unblock kitchen and bathroom drains in Dubai?",
@@ -2561,7 +2540,7 @@ export const services: Service[] = [
       { title: "Shelving & TV Units", description: "Shelves and TV units assembled and fixed securely.", image: images.subServices["furniture-assembly"][2] },
       { title: "Wall Fixing", description: "Tall furniture fixed to the wall for safety.", image: images.subServices["furniture-assembly"][3] },
     ],
-    process: genericProcess("furniture assembly"),
+    process: serviceProcess["furniture-assembly"],
     faqs: [
       {
         question: "Do you assemble flat-pack furniture in Dubai?",
@@ -2653,7 +2632,7 @@ export const services: Service[] = [
       { title: "AC & Plumbing Checks", description: "Systems checked and serviced before handover.", image: images.subServices["move-in-move-out-maintenance"][2] },
       { title: "Fittings & Small Repairs", description: "Doors, handles, sockets and fittings fixed.", image: images.subServices["move-in-move-out-maintenance"][3] },
     ],
-    process: genericProcess("move-in and move-out maintenance"),
+    process: serviceProcess["move-in-move-out-maintenance"],
     faqs: [
       {
         question: "What maintenance should I do before moving out in Dubai?",
@@ -2745,7 +2724,7 @@ export const services: Service[] = [
       { title: "Owner Inspections", description: "Inspections with photo updates for owners abroad.", image: images.subServices["holiday-home-maintenance"][2] },
       { title: "Villa & Apartment Care", description: "Ongoing upkeep for villas and apartments used as rentals.", image: images.subServices["holiday-home-maintenance"][3] },
     ],
-    process: genericProcess("holiday home maintenance"),
+    process: serviceProcess["holiday-home-maintenance"],
     faqs: [
       {
         question: "Do you maintain holiday homes and short-term rentals in Dubai?",
@@ -2838,7 +2817,7 @@ export const services: Service[] = [
       { title: "AC Breakdowns", description: "AC failures diagnosed and repaired.", image: images.subServices["emergency-maintenance"][2] },
       { title: "Urgent Repairs", description: "Other urgent faults assessed and made safe.", image: images.subServices["emergency-maintenance"][3] },
     ],
-    process: genericProcess("emergency maintenance"),
+    process: serviceProcess["emergency-maintenance"],
     faqs: [
       {
         question: "What counts as a maintenance emergency?",
@@ -2930,7 +2909,7 @@ export const services: Service[] = [
       { title: "Rodent Control", description: "Signs of rodents traced and entry points identified.", image: images.subServices["pest-control"][2] },
       { title: "Office & Commercial Pest Control", description: "Treatment planned around your working hours.", image: images.subServices["pest-control"][3] },
     ],
-    process: genericProcess("pest control"),
+    process: serviceProcess["pest-control"],
     faqs: [
       {
         question: "What pests do you treat in Dubai?",
@@ -3045,7 +3024,7 @@ export const services: Service[] = [
       { title: "Move-In / Move-Out Cleaning", description: "A full clean before or after a tenancy.", image: images.subServices["deep-cleaning"][2] },
       { title: "Post-Renovation Cleaning", description: "Dust and debris cleared after building or painting work.", image: images.subServices["deep-cleaning"][3] },
     ],
-    process: genericProcess("deep cleaning"),
+    process: serviceProcess["deep-cleaning"],
     faqs: [
       {
         question: "What is deep cleaning?",
@@ -3137,7 +3116,7 @@ export const services: Service[] = [
       { title: "Mattress Cleaning", description: "Mattresses cleaned and freshened.", image: images.subServices["sofa-carpet-cleaning"][2] },
       { title: "Stain & Odour Treatment", description: "Targeted treatment for stubborn marks and smells.", image: images.subServices["sofa-carpet-cleaning"][3] },
     ],
-    process: genericProcess("sofa and carpet cleaning"),
+    process: serviceProcess["sofa-carpet-cleaning"],
     faqs: [
       {
         question: "Do you clean sofas and carpets in Dubai?",
@@ -3229,7 +3208,7 @@ export const services: Service[] = [
       { title: "Lock Change After Moving In", description: "Locks changed for peace of mind in a new home.", image: images.subServices["locksmith"][2] },
       { title: "Handles, Latches & Hinges", description: "Handles, latches and hinges fitted and adjusted.", image: images.subServices["locksmith"][3] },
     ],
-    process: genericProcess("locksmith"),
+    process: serviceProcess["locksmith"],
     faqs: [
       {
         question: "Do you repair and replace door locks in Dubai?",
@@ -3339,7 +3318,7 @@ export const services: Service[] = [
       { title: "Fridge & Freezer Repair", description: "Cooling problems traced and repaired.", image: images.subServices["appliance-repair"][2] },
       { title: "Oven & Cooker Repair", description: "Heating and control faults repaired.", image: images.subServices["appliance-repair"][3] },
     ],
-    process: genericProcess("appliance repair"),
+    process: serviceProcess["appliance-repair"],
     faqs: [
       {
         question: "What appliances do you repair in Dubai?",
@@ -3426,7 +3405,7 @@ export const services: Service[] = [
       { title: "Curtain Hanging", description: "Curtains hung neatly at the right height.", image: images.subServices["curtains-blinds"][2] },
       { title: "Remove & Refit", description: "Curtains and blinds removed and refitted around other works.", image: images.subServices["curtains-blinds"][3] },
     ],
-    process: genericProcess("curtains and blinds"),
+    process: serviceProcess["curtains-blinds"],
     faqs: [
       {
         question: "Do you install curtains and blinds in Dubai?",
@@ -3513,7 +3492,7 @@ export const services: Service[] = [
       { title: "Cabling & Power", description: "Neat wiring and safe power connection.", image: images.subServices["cctv-installation"][2] },
       { title: "CCTV Repairs", description: "Faulty cameras and connections repaired.", image: images.subServices["cctv-installation"][3] },
     ],
-    process: genericProcess("CCTV installation"),
+    process: serviceProcess["cctv-installation"],
     faqs: [
       {
         question: "Do you install CCTV cameras in Dubai?",
@@ -3600,7 +3579,7 @@ export const services: Service[] = [
       { title: "Shower Screens & Mirrors", description: "Screens and mirrors measured and fitted.", image: images.subServices["aluminium-glass"][2] },
       { title: "Glass Partitions", description: "Glass partitions fitted for offices and rooms.", image: images.subServices["aluminium-glass"][3] },
     ],
-    process: genericProcess("aluminium and glass"),
+    process: serviceProcess["aluminium-glass"],
     faqs: [
       {
         question: "Do you repair aluminium windows and sliding doors in Dubai?",
