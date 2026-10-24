@@ -40,8 +40,11 @@ export function DesktopServicesMenu({ labels, groupTitles, text }: DesktopServic
   const groups = groupServices(services);
 
   return (
+    // Full header height, so the pointer never leaves the hover area on its way
+    // from the "Services" label down to the panel.
     <div
       ref={containerRef}
+      className="flex h-20 items-center"
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => setOpen(false)}
       onBlur={(event) => {
