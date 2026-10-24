@@ -6,7 +6,7 @@ import { MapPin, ChevronRight } from "lucide-react";
 import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
-import { getAreaGuide, getAreaIntroParagraphs } from "@/lib/area-content";
+import { getAreaGuide, getAreaIntroParagraphs, pickForArea } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 import { Container } from "@/components/ui/Container";
@@ -15,9 +15,7 @@ import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { ServiceOverview } from "@/components/services/ServiceOverview";
-import { ServiceBenefits } from "@/components/services/ServiceBenefits";
-import { ServiceProcess } from "@/components/services/ServiceProcess";
+import { AreaServiceFocus } from "@/components/services/AreaServiceFocus";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
@@ -184,10 +182,12 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
         </section>
       )}
 
-      <ServiceOverview service={service} />
-      <ServiceBenefits service={service} areaName={area.name} />
-      <ServiceProcess service={service} />
-      <ServiceFAQ service={service} areaName={area.name} extraFaqs={areaGuide?.faqs} />
+      <AreaServiceFocus service={service} area={area} />
+      <ServiceFAQ
+        service={{ ...service, faqs: pickForArea(service.faqs, 4, service, area) }}
+        areaName={area.name}
+        extraFaqs={areaGuide?.faqs}
+      />
 
       <section className="py-16 sm:py-20">
         <Container className="flex flex-col gap-8">

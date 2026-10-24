@@ -1,5 +1,18 @@
 import type { Service } from "@/types";
-import type { DubaiArea } from "./dubai-areas";
+import { dubaiAreaList, type DubaiArea } from "./dubai-areas";
+import { services } from "./services-data";
+
+// Picks `count` items starting at an offset that depends on the area and the
+// service, so each service+area page foregrounds a different part of the
+// service's real content instead of repeating the same list everywhere.
+export function pickForArea<T>(items: T[], count: number, service: Service, area: DubaiArea, step = 1): T[] {
+  if (items.length === 0) return [];
+  const areaIndex = Math.max(0, dubaiAreaList.findIndex((a) => a.slug === area.slug));
+  const serviceIndex = Math.max(0, services.findIndex((s) => s.slug === service.slug));
+  const start = (areaIndex * step + serviceIndex) % items.length;
+  const size = Math.min(count, items.length);
+  return Array.from({ length: size }, (_, i) => items[(start + i) % items.length]);
+}
 
 // Generates area-specific intro paragraphs for /services/[slug]/[area] pages so
 // the area name appears naturally throughout the body copy, not just in headings.
@@ -20,7 +33,16 @@ export function getAreaIntroParagraphs(
     ),
     t(
       "\"{problem}\" is one of the most common calls we get from properties in {area}, and it's exactly the kind of issue our {service} service is built to catch early — before it turns into a bigger repair.",
-      { problem: service.problems[0], area: area.name, service: service.shortTitle }
+      { problem: pickForArea(service.problems, 1, service, area)[0], area: area.name, service: service.shortTitle }
+    ),
+    t(
+      "For {propertyType} occupants in {area}, a typical {service} job covers \"{item}\" — and our technicians check the surrounding work at the same visit.",
+      {
+        propertyType: area.propertyType,
+        area: area.name,
+        service: service.shortTitle,
+        item: pickForArea(service.included, 1, service, area, 2)[0],
+      }
     ),
     t(
       "If you're based in {label} and need {service}, get in touch for a free quote. We can usually schedule a visit within the same week for homes and businesses across {area}.",
