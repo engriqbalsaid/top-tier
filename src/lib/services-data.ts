@@ -143,7 +143,7 @@ export const services: Service[] = [
           "For units running most of the year, a thorough AC cleaning every three to four months is a sensible schedule, since dust and sand clog filters and coils faster here than in most climates.",
       },
     ],
-    relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning"],
+    relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning", "water-heater"],
     metaDescription:
       "Professional AC maintenance, AC cleaning, repair, gas charging and installation in Dubai. Fast response for villas, apartments and offices.",
     seoSection: {
@@ -707,7 +707,7 @@ export const services: Service[] = [
     category: "trade",
     title: "Water Heater Services",
     seoTitle: "Water Heater Repair & Installation",
-    pageSeoTitle: "Water Heater Repair",
+    pageSeoTitle: "Water Heater Repair, Installation & Replacement",
     areaSeoTitle: "Water Heater Repair",
     shortTitle: "Water Heater",
     tagline: "Hot water, whenever you need it",
@@ -814,6 +814,16 @@ export const services: Service[] = [
           "Yes, every visit is carried out by an experienced water heater technician who can diagnose, repair, install or replace both electric and gas units.",
       },
       {
+        question: "Do you offer emergency water heater replacement?",
+        answer:
+          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out, including on Sundays when we only take emergency jobs. Switch the heater off at the isolator and close its isolation valve while you wait.",
+      },
+      {
+        question: "Do you repair and replace geysers, including Ariston?",
+        answer:
+          "Yes. A geyser is simply a storage water heater, and we repair, service and replace electric and gas geysers of the common brands used in Dubai, including Ariston.",
+      },
+      {
         question: "My water heater is leaking from the tank \u2014 can it be repaired?",
         answer:
           "Usually not. A leak from the tank body means the inner tank has corroded and needs replacing. Leaks from valves, fittings or the pressure relief valve, on the other hand, are normally a simple repair. We check where the water is coming from before recommending either.",
@@ -831,7 +841,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
     metaDescription:
-      "Water heater repair, installation and replacement in Dubai for villas, apartments and offices — fast water heater repair from a trusted local team.",
+      "Water heater repair, installation and replacement in Dubai for villas, apartments and offices, including emergency call-outs for failed or leaking geysers.",
     guide: {
       eyebrow: "Troubleshooting",
       title: "Water Heater Problems: Repair or Replace?",
@@ -868,6 +878,7 @@ export const services: Service[] = [
       title: "Water Heater Care in Dubai Properties",
       paragraphs: [
         "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement. Sediment from a dirty storage tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps too.",
+        "A failed or leaking water heater can leave a household without hot water and risk water damage, so we handle emergency water heater replacement as a priority call-out. Whether it is a geyser in a villa bathroom or a unit serving an office kitchen, we diagnose first, tell you honestly whether repair or replacement makes sense, and fit the new unit in the same visit where we can.",
         "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
         "If you need water heater repair, installation or replacement across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
         "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
@@ -1538,7 +1549,7 @@ export const services: Service[] = [
           "Yes. Rather than fixed one-size packages, we build a villa maintenance contract around your property: choose the systems to cover, how many scheduled visits you need each year and whether you want priority emergency response. You get a clear yearly price before signing.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "plumbing", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
+    relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
     metaDescription:
       "Villa maintenance company in Dubai — annual maintenance contracts and one-off visits covering AC, electrical, plumbing, painting and repairs from one team.",
     guide: {
@@ -1695,7 +1706,7 @@ export const services: Service[] = [
           "We focus on individual apartments for tenants, owners and landlords. For building-wide work and common areas, see our commercial property maintenance service or talk to us about a maintenance contract.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical", "holiday-home-maintenance"],
+    relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "electrical", "holiday-home-maintenance"],
     metaDescription:
       "Apartment maintenance and repair services in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, incl. luxury apartments.",
     guide: {
