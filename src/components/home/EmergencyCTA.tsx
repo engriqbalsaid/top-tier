@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { images } from "@/lib/images";
-import { siteConfig } from "@/lib/site-config";
 import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
 import { getT } from "@/i18n/server";
 
@@ -28,9 +27,6 @@ export async function EmergencyCTA() {
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button href="/contact" size="lg">
             {t("Get a Free Quote")}
-          </Button>
-          <Button href={siteConfig.phoneHref} variant="outlineLight" size="lg">
-            {t("Call")} <span dir="ltr">{siteConfig.phoneDisplay}</span>
           </Button>
         </div>
         <CustomerServiceLine />
