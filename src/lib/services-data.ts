@@ -143,7 +143,7 @@ export const services: Service[] = [
           "For units running most of the year, a thorough AC cleaning every three to four months is a sensible schedule, since dust and sand clog filters and coils faster here than in most climates.",
       },
     ],
-    relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance"],
+    relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning"],
     metaDescription:
       "Professional AC maintenance, AC cleaning, repair, gas charging and installation in Dubai. Fast response for villas, apartments and offices.",
     seoSection: {
@@ -232,7 +232,7 @@ export const services: Service[] = [
           "Usually not. We work room by room and cover floors and furniture. The AC needs to be off while we work, so we agree the timing with you in advance.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "villa-maintenance", "apartment-maintenance"],
+    relatedSlugs: ["ac-maintenance-repair", "villa-maintenance", "apartment-maintenance", "ac-cleaning"],
     metaDescription:
       "AC duct cleaning in Dubai for villas, apartments and offices — ducts, vents, grilles and diffusers cleaned for cleaner air and better airflow.",
     seoSection: {
@@ -406,7 +406,7 @@ export const services: Service[] = [
           "We'll do our best to match existing fittings and finishes, though exact matches depend on what's currently available from suppliers.",
       },
     ],
-    relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing"],
+    relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection"],
     metaDescription:
       "Reliable plumbing services in Dubai — leak repairs, drain unblocking, pipe replacement and sanitary fittings for homes and offices.",
     seoSection: {
@@ -658,7 +658,7 @@ export const services: Service[] = [
           "Yes, we assemble beds, wardrobes, desks and other flat-pack furniture, and fix tall units to the wall where needed for safety.",
       },
     ],
-    relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling"],
+    relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling", "furniture-assembly"],
     metaDescription:
       "Need a carpenter in Dubai? Door repairs, cabinet and wardrobe fixing, custom shelving, partitions and furniture assembly for homes and offices.",
     guide: {
@@ -948,7 +948,7 @@ export const services: Service[] = [
           "Yes, in most cases, though some areas may need to stay dry and undisturbed for a period during curing.",
       },
     ],
-    relatedSlugs: ["plumbing", "tiling", "renovation-fit-out"],
+    relatedSlugs: ["plumbing", "tiling", "renovation-fit-out", "leak-detection"],
     metaDescription:
       "Roof, terrace and bathroom waterproofing services in Dubai to stop leaks and protect your property.",
     seoSection: {
@@ -1538,7 +1538,7 @@ export const services: Service[] = [
           "Yes. Rather than fixed one-size packages, we build a villa maintenance contract around your property: choose the systems to cover, how many scheduled visits you need each year and whether you want priority emergency response. You get a clear yearly price before signing.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "plumbing", "swimming-pool-maintenance"],
+    relatedSlugs: ["ac-maintenance-repair", "plumbing", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
     metaDescription:
       "Villa maintenance company in Dubai — annual maintenance contracts and one-off visits covering AC, electrical, plumbing, painting and repairs from one team.",
     guide: {
@@ -1695,7 +1695,7 @@ export const services: Service[] = [
           "We focus on individual apartments for tenants, owners and landlords. For building-wide work and common areas, see our commercial property maintenance service or talk to us about a maintenance contract.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical"],
+    relatedSlugs: ["ac-maintenance-repair", "plumbing", "electrical", "holiday-home-maintenance"],
     metaDescription:
       "Apartment maintenance and repair services in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, incl. luxury apartments.",
     guide: {
@@ -2078,6 +2078,797 @@ export const services: Service[] = [
         "Dubai's heat, dust and humidity are hard on buildings: AC units work almost all year, hard water scales plumbing and water heaters, and sun and sand wear exterior paint. Regular maintenance is the cheapest way to avoid emergency repairs.",
         "Choose the service that fits your property: [[villa maintenance|/services/villa-maintenance]], [[apartment maintenance|/services/apartment-maintenance]] or [[commercial property maintenance|/services/commercial-maintenance]]. For one-off jobs, our [[handyman service|/services/handyman]] covers small repairs and fittings.",
         "If you want visits on a plan, an [[annual maintenance contract|/maintenance-contracts]] puts AC, plumbing and electrical checks on a schedule, with priority response if something fails.",
+      ],
+    },
+  },
+  {
+    slug: "ac-cleaning",
+    category: "trade",
+    title: "AC Cleaning Services",
+    shortTitle: "AC Cleaning",
+    seoTitle: "AC Cleaning Services",
+    areaSeoTitle: "AC Cleaning",
+    tagline: "Cleaner air and stronger cooling from every AC unit",
+    ctaHeading: "Ready for Cleaner Cooling?",
+    description:
+      "AC cleaning for split, ducted and central units in villas, apartments and offices: filters, coils, drain tray and blower cleaned and the drain cleared.",
+    overview:
+      "AC cleaning is a deep clean of the parts that collect dust inside an air conditioner: the filters, the indoor and outdoor coils, the drain tray and the blower. In Dubai, where units run for most of the year and sand and dust are constant, a proper clean every three to four months restores airflow, reduces odours and helps stop water leaking from the indoor unit. We clean split, ducted and central units in villas, apartments and offices, and clear the condensate drain on the same visit. Send us a photo of the unit on WhatsApp and we will confirm what is involved before we visit.",
+    icon: Wind,
+    image: images.services["ac-cleaning"],
+    heroImage: images.services["ac-cleaning"],
+    problems: [
+      "Musty or stale smell when the AC switches on",
+      "Weak airflow or cooling that is slower than it used to be",
+      "Dust blowing out of the vents",
+      "Water leaking from the indoor unit",
+      "A unit that has not been cleaned for a year or more",
+    ],
+    included: [
+      "Cleaning of indoor filters, coils, blower and drain tray",
+      "Cleaning of the outdoor condenser coil",
+      "Clearing the condensate drain line",
+      "Checks of airflow and cooling performance",
+      "Cleaning of split, ducted and central units",
+      "Multi-unit cleaning in a single visit",
+    ],
+    benefits: [
+      { title: "Better Airflow", description: "Clean filters and coils let the unit move air properly again.", icon: Wind },
+      { title: "Fewer Leaks", description: "A clear drain line and tray reduce water leaking from the indoor unit.", icon: Droplets },
+      { title: "Fresher Air", description: "Less dust and fewer musty smells every time the AC runs.", icon: Sparkles },
+    ],
+    approach: [
+      "We clean the whole unit, not just the filter you can see.",
+      "The drain line is cleared on the same visit, since a blocked drain causes most leaks.",
+      "Floors and furniture are covered before we start, and we clean up afterwards.",
+      "We tell you about any worn parts or low cooling we notice, before it gets worse.",
+    ],
+    subServices: [
+      { title: "Split AC Cleaning", description: "Filters, coil, blower and drain tray of wall-mounted units.", image: images.subServices["ac-cleaning"][0] },
+      { title: "Outdoor Unit Cleaning", description: "Condenser coil cleaned of sand, dust and leaves.", image: images.subServices["ac-cleaning"][1] },
+      { title: "Ducted & Central AC Cleaning", description: "Units and grilles of ducted and central systems cleaned.", image: images.subServices["ac-cleaning"][2] },
+      { title: "Drain Line Clearing", description: "Condensate drain flushed to stop leaks and overflow.", image: images.subServices["ac-cleaning"][3] },
+    ],
+    process: genericProcess("AC cleaning"),
+    faqs: [
+      {
+        question: "What is included in AC cleaning?",
+        answer:
+          "AC cleaning covers the filters, indoor and outdoor coils, drain tray and blower, and clearing the condensate drain. For ducted systems we can also clean the grilles and, with our AC duct cleaning service, the ducts themselves.",
+      },
+      {
+        question: "How often should I clean my AC in Dubai?",
+        answer:
+          "For units that run most of the year, a thorough clean every three to four months is a sensible schedule, because dust and sand clog filters and coils faster than in milder climates. Washable filters can be rinsed more often in summer.",
+      },
+      {
+        question: "Is AC cleaning the same as an AC service?",
+        answer:
+          "Cleaning is part of a service. A service also checks refrigerant levels, electrical parts and cooling performance, and fixes faults. If your AC cools poorly, see our AC maintenance and repair service.",
+      },
+      {
+        question: "Is AC cleaning the same as duct cleaning?",
+        answer:
+          "No. AC cleaning covers the unit itself. Duct cleaning covers the ductwork, grilles and diffusers that carry air to each room. Ducted systems usually need both.",
+      },
+      {
+        question: "Can you clean several AC units in one visit?",
+        answer:
+          "Yes. We can clean every unit in a villa or several apartments in one visit, which suits landlords and owners with more than one property.",
+      },
+      {
+        question: "Why does my AC smell musty or leak water?",
+        answer:
+          "A musty smell usually comes from dust and moisture on the coil and drain tray. Leaks are most often caused by a blocked condensate drain. A proper clean and drain flush usually fixes both.",
+      },
+      {
+        question: "How much does AC cleaning cost in Dubai?",
+        answer:
+          "It depends on the number and type of units and how long they have gone without cleaning. We confirm the price before any work starts, and cleaning several units in one visit helps keep the cost down.",
+      },
+    ],
+    relatedSlugs: ["ac-maintenance-repair", "ac-duct-cleaning", "ac-installation"],
+    metaDescription:
+      "AC cleaning in Dubai for villas, apartments and offices: filters, coils, drain tray and blower cleaned and the drain cleared. Free quotes.",
+    guide: {
+      eyebrow: "AC Cleaning Guide",
+      title: "What AC Cleaning Involves and When You Need It",
+      description: "The signs your AC needs a clean, and what we do on a visit.",
+      items: [
+        {
+          title: "Signs Your AC Needs Cleaning",
+          text: "A musty smell when the AC starts, dust from the vents, weak airflow, longer cooling times and water dripping from the indoor unit are the most common signs.",
+        },
+        {
+          title: "Filters and Coils",
+          text: "Dust collects on the filter and then on the cooling coil, which cuts airflow and cooling. Cleaning both is the quickest way to restore performance.",
+        },
+        {
+          title: "Drain Tray and Drain Line",
+          text: "Moisture and dust form a slime that can block the drain. We clean the tray and flush the line so water drains away instead of overflowing.",
+        },
+        {
+          title: "Outdoor Unit",
+          text: "Sand and leaves on the outdoor coil stop it releasing heat. Cleaning the condenser helps the unit cool without working as hard.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "AC Cleaning for Dubai Homes and Offices",
+      paragraphs: [
+        "Dubai's dust and sand get into AC units quickly, so even a unit that still cools can be running dirty. A regular clean keeps the filters, coils and drain clear, which helps the AC cool properly and keeps the air fresher.",
+        "If cleaning does not fix poor cooling, our [[AC maintenance & repair|/services/ac-maintenance-repair]] team can diagnose the fault, and ducted systems can also have their [[ducts cleaned|/services/ac-duct-cleaning]]. New or replacement units are covered by our [[AC installation|/services/ac-installation]] service.",
+        "Landlords and property managers can add AC cleaning to a [[maintenance contract|/maintenance-contracts]], so every unit is cleaned on a schedule before the summer peak.",
+      ],
+    },
+  },
+  {
+    slug: "ac-installation",
+    category: "trade",
+    title: "AC Installation Services",
+    shortTitle: "AC Installation",
+    seoTitle: "AC Installation & Replacement",
+    pageSeoTitle: "AC Installation & Replacement",
+    tagline: "New and replacement AC units fitted properly",
+    ctaHeading: "Ready for a New AC?",
+    description:
+      "Supply and installation of new split AC units, and replacement of old units, with the old unit removed and disposed of responsibly.",
+    overview:
+      "AC installation is the supply and fitting of a new air conditioner, or the replacement of an old one. For a split unit this means mounting the indoor and outdoor units, running the pipework and drain, connecting power and testing the cooling. We install and replace split AC units in villas, apartments and offices across Dubai and remove the old unit and dispose of it responsibly. We confirm the position, pipe route and electrical needs before we quote, so the price reflects the actual job.",
+    icon: Wind,
+    image: images.services["ac-installation"],
+    heroImage: images.services["ac-installation"],
+    problems: [
+      "An old unit that keeps breaking down or is too weak for the room",
+      "A new room or extension with no cooling",
+      "A unit that is not worth repairing again",
+      "Noisy or inefficient AC that raises electricity bills",
+      "Unsure which AC size suits the room",
+    ],
+    included: [
+      "Supply and installation of new split AC units",
+      "Replacement of old units, including removal and disposal",
+      "Pipework, drain and electrical connection",
+      "Mounting of indoor and outdoor units",
+      "Cooling test after installation",
+      "Advice on unit size and position",
+    ],
+    benefits: [
+      { title: "Correct Sizing", description: "Units matched to the room so they cool without wasting power.", icon: Ruler },
+      { title: "Tidy Installation", description: "Neat pipework and a proper drain, with the area cleaned afterwards.", icon: Sparkles },
+      { title: "Old Unit Removed", description: "The old AC is taken away and disposed of responsibly.", icon: Recycle },
+    ],
+    approach: [
+      "We confirm the position, pipe route and electrical needs before quoting.",
+      "Only correct refrigerant types and manufacturer-recommended parts are used.",
+      "The unit is tested for cooling before we consider the job complete.",
+      "If your old unit can be repaired economically, we will say so.",
+    ],
+    subServices: [
+      { title: "New Split AC Installation", description: "Supply and fitting of new wall-mounted split units.", image: images.subServices["ac-installation"][0] },
+      { title: "AC Replacement", description: "Old unit removed and a new one fitted in its place.", image: images.subServices["ac-installation"][1] },
+      { title: "Outdoor Unit Mounting", description: "Condenser mounted securely with correct clearance.", image: images.subServices["ac-installation"][2] },
+      { title: "Pipework & Electrical", description: "Pipes, drain and power connected and tested.", image: images.subServices["ac-installation"][3] },
+    ],
+    process: genericProcess("AC installation"),
+    faqs: [
+      {
+        question: "Do you supply and install new AC units in Dubai?",
+        answer:
+          "Yes. We supply and install new split AC units and replace old units in villas, apartments and offices. We can also fit a unit you have bought yourself.",
+      },
+      {
+        question: "How long does AC installation take?",
+        answer:
+          "A straightforward replacement usually takes a few hours. New installations may take longer depending on the pipework and electrical work required.",
+      },
+      {
+        question: "Do you remove the old AC unit?",
+        answer:
+          "Yes. We remove the old unit and dispose of it responsibly as part of an installation or replacement.",
+      },
+      {
+        question: "Should I repair or replace an old AC?",
+        answer:
+          "If the fault is a capacitor, fan motor or gas issue, repair is usually worthwhile. If the unit needs a compressor or fails repeatedly, replacement is often better value. We advise after inspecting it.",
+      },
+      {
+        question: "How do I choose the right AC size?",
+        answer:
+          "The right size depends on the room size, sun exposure and how the room is used. We recommend a suitable unit during the quotation, so the AC cools well without wasting power.",
+      },
+      {
+        question: "Can you install an AC in a rented apartment?",
+        answer:
+          "Yes, with the landlord's permission. We can coordinate access and any building management requirements with you.",
+      },
+    ],
+    relatedSlugs: ["ac-maintenance-repair", "ac-cleaning", "electrical"],
+    metaDescription:
+      "AC installation and replacement in Dubai: new split units supplied and fitted, old units removed. Free quotes for villas, apartments and offices.",
+    seoSection: {
+      title: "AC Installation and Replacement in Dubai",
+      paragraphs: [
+        "A well-installed AC cools better, runs more quietly and is less likely to leak. That depends on the right unit size, a clean pipe route, a proper drain and a correct electrical connection, which is why installation is worth doing carefully.",
+        "After installation, keep the unit working well with regular [[AC cleaning|/services/ac-cleaning]], and call our [[AC maintenance & repair|/services/ac-maintenance-repair]] team if it ever stops cooling. If new points are needed, our [[electrical team|/services/electrical]] can add them.",
+        "Renovating? AC installation can be coordinated with our [[renovation & fit-out|/services/renovation-fit-out]] work so the units go in at the right stage.",
+      ],
+    },
+  },
+  {
+    slug: "leak-detection",
+    category: "trade",
+    title: "Leak Detection & Repair",
+    shortTitle: "Leak Detection",
+    seoTitle: "Water Leak Detection & Repair",
+    areaSeoTitle: "Leak Detection",
+    tagline: "Find the source of a leak before it damages your property",
+    ctaHeading: "Need to Find a Leak?",
+    description:
+      "Water leak detection and repair for walls, floors, ceilings and pipework in villas and apartments, finding the source before any treatment.",
+    overview:
+      "Leak detection is finding exactly where water is escaping from before any repair starts. A hidden leak can quietly damage walls, floors and ceilings and often shows up first as a damp patch, peeling paint, a stain on the ceiling below or a higher water bill. We trace leaks to their source before opening up walls or floors, repair the pipe, fitting or drain responsible, and flag any other damage we find. We work in villas and apartments across Dubai, including coordinating with building management when a leak affects a neighbour.",
+    icon: Droplets,
+    image: images.services["leak-detection"],
+    heroImage: images.services["leak-detection"],
+    problems: [
+      "Damp patches or peeling paint on a wall or ceiling",
+      "A stain on the ceiling from the apartment above",
+      "A water bill that has risen with no clear reason",
+      "Water pooling around a bathroom or kitchen floor",
+      "A leak that appears only when the AC or a shower is used",
+    ],
+    included: [
+      "Inspection to trace the source of the leak",
+      "Repair of leaking pipes, fittings, valves and drains",
+      "Bathroom and wet-area leak investigation",
+      "AC drain and condensate leak checks",
+      "Advice on any waterproofing or ceiling repair needed",
+      "Clear report of what was found and fixed",
+    ],
+    benefits: [
+      { title: "Source First", description: "We find the actual source of a leak before applying any treatment.", icon: ShieldCheck },
+      { title: "Less Damage", description: "Treating leaks early protects walls, ceilings and structural elements.", icon: Droplets },
+      { title: "One Team", description: "Plumbing, waterproofing and repairs coordinated under one provider.", icon: Users },
+    ],
+    approach: [
+      "We trace leaks to their source before opening up walls or floors.",
+      "The fix is tested and confirmed to hold before we call the job done.",
+      "We explain what caused the leak, not just how we fixed it.",
+      "Recurring issues are flagged so you can decide on a longer-term fix.",
+    ],
+    subServices: [
+      { title: "Hidden Pipe Leaks", description: "Leaks inside walls and floors traced and repaired.", image: images.subServices["leak-detection"][0] },
+      { title: "Bathroom Leak Investigation", description: "Showers, floors and drains checked as a source of leaks.", image: images.subServices["leak-detection"][1] },
+      { title: "Roof & Balcony Leaks", description: "Seepage through roofs, terraces and balconies investigated.", image: images.subServices["leak-detection"][2] },
+      { title: "Ceiling Leak Tracing", description: "Finding the source of water stains on ceilings.", image: images.subServices["leak-detection"][3] },
+    ],
+    process: genericProcess("leak detection"),
+    faqs: [
+      {
+        question: "How do you find a hidden leak in a wall or floor?",
+        answer:
+          "We inspect the pipework, fittings, drains and likely sources around the affected area and trace the leak back to where the water is actually coming from before opening up any wall or floor.",
+      },
+      {
+        question: "What are the signs of a hidden water leak?",
+        answer:
+          "Damp patches, peeling or bubbling paint, a musty smell, a stain on the ceiling, water pooling near a bathroom or kitchen, and a water bill that rises for no clear reason are the most common signs.",
+      },
+      {
+        question: "Where do ceiling leaks in Dubai apartments usually come from?",
+        answer:
+          "Common sources are the bathroom or pipes in the unit above, AC drains in the ceiling void, and roofs or terraces on top floors.",
+      },
+      {
+        question: "Can you find a leak without breaking the wall?",
+        answer:
+          "We trace the source first and only open up the area where it is needed. We will explain what needs to be opened and why before we start.",
+      },
+      {
+        question: "Who pays for a leak from the apartment above?",
+        answer:
+          "Tenancy contracts and Dubai's tenancy law decide this, and responsibility is usually settled between the landlords and building management involved. We can give you a report of the cause to support your case.",
+      },
+      {
+        question: "What should I do if a pipe is leaking right now?",
+        answer:
+          "Shut off the water supply at the nearest valve if possible, switch off electricity to the affected area if water is near sockets or lights, then contact us. We prioritise active leaks.",
+      },
+    ],
+    relatedSlugs: ["plumbing", "waterproofing", "drain-cleaning"],
+    metaDescription:
+      "Water leak detection and repair in Dubai: we trace hidden leaks in walls, floors, ceilings and pipework to the source, then repair them.",
+    guide: {
+      eyebrow: "Leak Guide",
+      title: "Common Water Leaks in Dubai Homes and What Causes Them",
+      description: "Where leaks usually start, and what to do first.",
+      items: [
+        {
+          title: "Bathrooms and Wet Areas",
+          text: "Failed seals, cracked tiles or a leaking mixer or drain can send water into the floor or ceiling below. Leaks that appear when a neighbour showers point strongly to their bathroom.",
+        },
+        {
+          title: "AC Drains",
+          text: "A blocked condensate drain makes water overflow, often through the ceiling near an AC grille. Leaks that appear when the AC is running point to this.",
+        },
+        {
+          title: "Pipes in Walls and Floors",
+          text: "A leaking joint on a water supply pipe drips all the time. A leak on a drainage pipe only drips when water is being used upstairs.",
+        },
+        {
+          title: "Roofs, Terraces and Balconies",
+          text: "On top floors and under terraces, failed waterproofing is the usual cause. These leaks often appear or get worse after rain.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Water Leak Detection in Dubai Villas and Apartments",
+      paragraphs: [
+        "Water finds the smallest gap, so the damp patch you see is often some distance from the real source. Finding that source first is what stops a repair from being done twice.",
+        "Once the leak is found, our [[plumbing team|/services/plumbing]] repairs pipes and fittings, and failed roofs, terraces or bathroom floors are treated by our [[waterproofing service|/services/waterproofing]]. Read our guide on [[what to do about a ceiling leak|/blog/ceiling-water-leak-dubai-apartment]].",
+        "Landlords and property managers can add regular checks to a [[maintenance contract|/maintenance-contracts]].",
+      ],
+    },
+  },
+  {
+    slug: "drain-cleaning",
+    category: "trade",
+    title: "Drain Cleaning & Unblocking",
+    shortTitle: "Drain Cleaning",
+    seoTitle: "Drain Cleaning & Unblocking",
+    tagline: "Blocked drains cleared properly, not pushed further down the line",
+    ctaHeading: "Blocked Drain? We Can Clear It",
+    description:
+      "Drain unblocking and cleaning for kitchen sinks, bathrooms, showers and floor drains in villas, apartments and offices.",
+    overview:
+      "A blocked drain shows up as water that drains slowly, gurgling sounds, standing water in a shower or sink, or a bad smell coming from a floor drain. Slow basins, shower drains and kitchen sinks, plus sewage smells from dried-out traps, are common in older buildings. We clear the blockage properly rather than pushing it further down the line, find the cause and tell you how to prevent it coming back. We work in villas, apartments and offices across Dubai.",
+    icon: Wrench,
+    image: images.services["drain-cleaning"],
+    heroImage: images.services["drain-cleaning"],
+    problems: [
+      "Water draining slowly from a sink, shower or basin",
+      "Standing water in a shower or floor drain",
+      "Bad smells coming from a drain",
+      "Gurgling sounds from pipes",
+      "A kitchen sink that keeps blocking with grease",
+    ],
+    included: [
+      "Unblocking of kitchen sinks and bathroom basins",
+      "Shower and floor drain clearing",
+      "Cleaning of blocked drain lines",
+      "Checks of traps and drain pipe falls",
+      "Advice on preventing repeat blockages",
+      "Repair of damaged drain fittings",
+    ],
+    benefits: [
+      { title: "Properly Cleared", description: "The blockage is cleared, not just pushed further down the line.", icon: CheckCircle2 },
+      { title: "Cause Explained", description: "We tell you what caused the blockage and how to avoid it.", icon: FileText },
+      { title: "Clean Work", description: "Floors are protected and the area is left tidy.", icon: Sparkles },
+    ],
+    approach: [
+      "We find where the blockage is before choosing how to clear it.",
+      "Drain pipes are checked for falls and fittings that could cause repeat blocks.",
+      "We protect floors and tidy up after the work.",
+      "If a pipe is damaged, we repair it on the same visit where possible.",
+    ],
+    subServices: [
+      { title: "Kitchen Sink Unblocking", description: "Grease and food blockages cleared from kitchen drains.", image: images.subServices["drain-cleaning"][0] },
+      { title: "Bathroom & Shower Drains", description: "Hair and soap blockages cleared from basins and showers.", image: images.subServices["drain-cleaning"][1] },
+      { title: "Floor Drain Cleaning", description: "Balcony, laundry and bathroom floor drains cleaned.", image: images.subServices["drain-cleaning"][2] },
+      { title: "Drain Pipe Repairs", description: "Damaged or badly sloped drain pipes repaired.", image: images.subServices["drain-cleaning"][3] },
+    ],
+    process: genericProcess("drain cleaning"),
+    faqs: [
+      {
+        question: "Do you unblock kitchen and bathroom drains in Dubai?",
+        answer:
+          "Yes. Drain unblocking and clearing for kitchens, bathrooms and floor drains is part of our plumbing service.",
+      },
+      {
+        question: "Why does my drain smell bad?",
+        answer:
+          "Common causes are food or grease build-up, a dried-out trap that lets sewer smells rise, or a partly blocked drain pipe. We find the cause and clear or repair it.",
+      },
+      {
+        question: "Why does my sink keep blocking?",
+        answer:
+          "In kitchens it is usually grease and food waste building up in the pipe. In bathrooms it is hair and soap. A blockage that keeps returning can also point to a pipe that sags or has come loose.",
+      },
+      {
+        question: "Can I use chemical drain cleaners?",
+        answer:
+          "We recommend against relying on them. They often fail on solid blockages and can damage pipes and fittings. Clearing the blockage properly is more reliable.",
+      },
+      {
+        question: "How long does drain unblocking take?",
+        answer:
+          "Simple blockages are often cleared in a single visit. We confirm the price before starting.",
+      },
+      {
+        question: "Can you handle blocked drains in apartment buildings?",
+        answer:
+          "Yes, for drains inside your unit. If the blockage is in the building's shared drains, we will tell you so you can raise it with building management.",
+      },
+    ],
+    relatedSlugs: ["plumbing", "leak-detection", "water-heater"],
+    metaDescription:
+      "Drain cleaning and unblocking in Dubai: kitchen sinks, bathrooms, showers and floor drains cleared properly. Free quotes.",
+    seoSection: {
+      title: "Drain Cleaning and Unblocking for Dubai Properties",
+      paragraphs: [
+        "Most blocked drains build up slowly: grease in kitchens, hair and soap in bathrooms, and dust and debris in floor drains. Clearing them properly and fixing any fault that caused the blockage stops it coming back.",
+        "If a blocked drain has caused a leak, our [[leak detection|/services/leak-detection]] service traces the damage, and our wider [[plumbing team|/services/plumbing]] handles pipe and fitting repairs.",
+        "Landlords can add drain checks to a [[maintenance contract|/maintenance-contracts]] or to our [[villa maintenance|/services/villa-maintenance]] and [[apartment maintenance|/services/apartment-maintenance]] cover.",
+      ],
+    },
+  },
+  {
+    slug: "furniture-assembly",
+    category: "trade",
+    title: "Furniture Assembly",
+    shortTitle: "Furniture Assembly",
+    seoTitle: "Furniture Assembly Services",
+    tagline: "Flat-pack furniture assembled properly and fixed safely",
+    ctaHeading: "Need Furniture Assembled?",
+    description:
+      "Assembly of beds, wardrobes, desks and other flat-pack furniture in homes and offices, with tall units fixed to the wall for safety.",
+    overview:
+      "Furniture assembly means putting together flat-pack and ready-to-assemble furniture so it is stable, square and safe. We assemble beds, wardrobes, desks, shelving, TV units and office furniture in homes and offices across Dubai, and fix tall units to the wall where needed so they cannot tip. Moving into a new home, setting up an office or refreshing a room are the most common reasons to book. Send a photo or the product name on WhatsApp and we will confirm what is involved before we visit.",
+    icon: Hammer,
+    image: images.services["furniture-assembly"],
+    heroImage: images.services["furniture-assembly"],
+    problems: [
+      "Flat-pack furniture still in its boxes after a move",
+      "Wardrobes or tall units that are not fixed to the wall",
+      "Office furniture to assemble for a new team",
+      "Furniture that wobbles or has come apart",
+      "Not having the right tools or time to assemble it",
+    ],
+    included: [
+      "Assembly of beds, wardrobes and chests of drawers",
+      "Assembly of desks, shelving and TV units",
+      "Fixing tall furniture to the wall for safety",
+      "Office furniture and workstation assembly",
+      "Repair and re-tightening of wobbly furniture",
+      "Disposal of packaging on request",
+    ],
+    benefits: [
+      { title: "Done Right", description: "Furniture assembled square and stable, following the maker's instructions.", icon: CheckCircle2 },
+      { title: "Safe Fixing", description: "Tall units fixed to the wall so they can't tip.", icon: ShieldCheck },
+      { title: "Time Saved", description: "Several items assembled in one visit, with the mess cleared away.", icon: Clock3 },
+    ],
+    approach: [
+      "We follow the manufacturer's instructions and check the parts before starting.",
+      "Tall units are fixed to the wall with fixings suited to the wall type.",
+      "Floors are protected and packaging is cleared on request.",
+      "Several items can be assembled in a single visit.",
+    ],
+    subServices: [
+      { title: "Beds & Wardrobes", description: "Beds, wardrobes and drawers assembled and levelled.", image: images.subServices["furniture-assembly"][0] },
+      { title: "Desks & Office Furniture", description: "Workstations and office furniture set up quickly.", image: images.subServices["furniture-assembly"][1] },
+      { title: "Shelving & TV Units", description: "Shelves and TV units assembled and fixed securely.", image: images.subServices["furniture-assembly"][2] },
+      { title: "Wall Fixing", description: "Tall furniture fixed to the wall for safety.", image: images.subServices["furniture-assembly"][3] },
+    ],
+    process: genericProcess("furniture assembly"),
+    faqs: [
+      {
+        question: "Do you assemble flat-pack furniture in Dubai?",
+        answer:
+          "Yes. We assemble beds, wardrobes, desks and other flat-pack furniture, and fix tall units to the wall where needed for safety.",
+      },
+      {
+        question: "Can you assemble furniture from any store?",
+        answer:
+          "Yes. We assemble furniture from any brand or store, as long as the parts and instructions are available.",
+      },
+      {
+        question: "Do you fix furniture to the wall?",
+        answer:
+          "Yes. We fix wardrobes, tall shelves and TV units securely to the wall using fixings suited to the wall type.",
+      },
+      {
+        question: "How long does furniture assembly take?",
+        answer:
+          "It depends on the item. A small desk may take under an hour, while a large wardrobe takes longer. We estimate the time when we quote.",
+      },
+      {
+        question: "Can you assemble office furniture?",
+        answer:
+          "Yes. We assemble desks, workstations and shelving for offices, and can work outside business hours.",
+      },
+      {
+        question: "How much does furniture assembly cost?",
+        answer:
+          "It depends on the items and how many there are. We confirm the price before starting, and assembling several items in one visit keeps the cost down.",
+      },
+    ],
+    relatedSlugs: ["handyman", "carpentry", "move-in-move-out-maintenance"],
+    metaDescription:
+      "Furniture assembly in Dubai: beds, wardrobes, desks and flat-pack furniture assembled and fixed safely for homes and offices.",
+    seoSection: {
+      title: "Furniture Assembly for Homes and Offices in Dubai",
+      paragraphs: [
+        "Flat-pack furniture is only as good as its assembly: a wardrobe that is out of square or not fixed to the wall can wobble, jam or even tip. Careful assembly makes furniture last longer and keeps children and pets safe.",
+        "If something needs adjusting, our [[handyman service|/services/handyman]] covers doors, shelves and fittings, and our [[carpentry team|/services/carpentry]] handles repairs and custom pieces.",
+        "Moving in? Combine assembly with our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] so everything is ready in one visit.",
+      ],
+    },
+  },
+  {
+    slug: "move-in-move-out-maintenance",
+    category: "property",
+    title: "Move-In & Move-Out Maintenance",
+    shortTitle: "Move-In / Move-Out",
+    seoTitle: "Move-In & Move-Out Maintenance",
+    tagline: "Get a property ready to hand over or move into",
+    ctaHeading: "Moving In or Out?",
+    description:
+      "Handover repairs and touch-ups for tenants and landlords: painting, AC service, plumbing, electrical and fixes done before the keys change hands.",
+    overview:
+      "Move-in and move-out maintenance is the set of repairs and touch-ups done between tenancies so a property can be handed back or taken over in good condition. For tenants it means fixing holes, marks and faults before the handover inspection. For landlords it means refreshing the unit so it can be let again without delay. We repaint walls, fix fittings, service the AC and check plumbing and electrics in one coordinated visit, and we can liaise with owners or tenants and send photo updates.",
+    icon: Home,
+    image: images.services["move-in-move-out-maintenance"],
+    heroImage: images.services["move-in-move-out-maintenance"],
+    problems: [
+      "Marks, holes and scuffs on walls after a tenancy",
+      "A handover inspection coming up",
+      "A unit that needs refreshing before it can be re-let",
+      "AC, plumbing or electrical faults found at move-in",
+      "Not enough time to arrange several different trades",
+    ],
+    included: [
+      "Move-out painting and wall repairs",
+      "AC servicing and cleaning",
+      "Plumbing and electrical checks and repairs",
+      "Door, handle and fitting repairs",
+      "Tile and silicone touch-ups",
+      "Photo updates for owners and landlords",
+    ],
+    benefits: [
+      { title: "One Visit, Many Trades", description: "Painting, AC, plumbing and repairs coordinated by one team.", icon: Users },
+      { title: "Handover Ready", description: "Walls and fittings brought back to a clean, tidy condition.", icon: CheckCircle2 },
+      { title: "Clear Updates", description: "Photos and a summary after the work for owners and landlords.", icon: FileText },
+    ],
+    approach: [
+      "We walk through the unit and list what needs doing before quoting.",
+      "Work is planned around your handover or move-in date.",
+      "Floors and fittings are protected, and the unit is left clean.",
+      "We tell you what is wear and tear and what usually needs fixing.",
+    ],
+    subServices: [
+      { title: "Move-Out Painting", description: "Walls repainted and repaired before the handover.", image: images.subServices["move-in-move-out-maintenance"][0] },
+      { title: "Refresh & Touch-Ups", description: "Marks, holes and scuffs repaired and repainted.", image: images.subServices["move-in-move-out-maintenance"][1] },
+      { title: "AC & Plumbing Checks", description: "Systems checked and serviced before handover.", image: images.subServices["move-in-move-out-maintenance"][2] },
+      { title: "Fittings & Small Repairs", description: "Doors, handles, sockets and fittings fixed.", image: images.subServices["move-in-move-out-maintenance"][3] },
+    ],
+    process: genericProcess("move-in and move-out maintenance"),
+    faqs: [
+      {
+        question: "What maintenance should I do before moving out in Dubai?",
+        answer:
+          "Fill and repair holes, clean or touch up marks, check that AC, plumbing and electrics work, and fix damaged fittings. Under Dubai's tenancy law the property should be returned in the condition you received it, apart from ordinary wear and tear.",
+      },
+      {
+        question: "Do I have to repaint when I move out in Dubai?",
+        answer:
+          "Not necessarily. The legal test is whether the walls are back in the condition you received them, apart from ordinary wear and tear. Your tenancy contract may also have specific terms.",
+      },
+      {
+        question: "Can you coordinate everything for a landlord?",
+        answer:
+          "Yes. We can coordinate painting, AC, plumbing, electrical and repairs, liaise with tenants and send photo updates after the work.",
+      },
+      {
+        question: "How early should I book move-out work?",
+        answer:
+          "As soon as you know your move-out date, especially near the end of the month, which is the busiest time for handovers.",
+      },
+      {
+        question: "Can you work on a vacant unit while the owner is abroad?",
+        answer:
+          "Yes. We regularly support owners abroad by inspecting, quoting and completing work with photo updates.",
+      },
+      {
+        question: "Do you offer move-in checks for new tenants or owners?",
+        answer:
+          "Yes. We can check AC, plumbing and electrics in a new home and fix faults found at move-in.",
+      },
+    ],
+    relatedSlugs: ["painting", "apartment-maintenance", "villa-maintenance"],
+    metaDescription:
+      "Move-in and move-out maintenance in Dubai: handover painting, AC, plumbing, electrical and repairs for tenants and landlords.",
+    seoSection: {
+      title: "Move-In and Move-Out Maintenance for Tenants and Landlords",
+      paragraphs: [
+        "Handovers have a deadline, and the work needed rarely falls under one trade. Planning the painting, repairs, AC and plumbing together saves time and avoids several separate visits.",
+        "For wall work, see our [[painting services|/services/painting]] and our guide to [[move-out painting in Dubai|/blog/move-out-painting-dubai]]. Landlords managing several units can look at [[apartment maintenance|/services/apartment-maintenance]] or [[villa maintenance|/services/villa-maintenance]] cover.",
+        "If you also need furniture put together in the new home, our [[furniture assembly|/services/furniture-assembly]] service can be added to the same visit.",
+      ],
+    },
+  },
+  {
+    slug: "holiday-home-maintenance",
+    category: "property",
+    title: "Holiday Home Maintenance",
+    shortTitle: "Holiday Home Maintenance",
+    seoTitle: "Holiday Home Maintenance",
+    tagline: "Keep your Dubai holiday home guest-ready, even from abroad",
+    ctaHeading: "Need Your Holiday Home Looked After?",
+    description:
+      "Maintenance for holiday homes and short-term rentals in Dubai: AC, plumbing, electrical and repairs between guests, with photo updates for owners abroad.",
+    overview:
+      "Holiday home maintenance means keeping a short-term rental or second home in good working order so it is ready for the next guest. Units that are empty for long stretches or turned over often tend to develop AC, plumbing and wear problems that are noticed only when a guest complains. We handle AC servicing, plumbing, electrical work, painting touch-ups and small repairs for holiday homes and rentals across Dubai, coordinate access with owners, managers and building management, and send photo updates after each visit.",
+    icon: Building2,
+    image: images.services["holiday-home-maintenance"],
+    heroImage: images.services["holiday-home-maintenance"],
+    problems: [
+      "A unit that sits empty and develops problems unnoticed",
+      "Guest complaints about AC, hot water or leaks",
+      "Fast turnarounds between bookings",
+      "Owners abroad who can't inspect the property",
+      "Wear and tear from frequent guests",
+    ],
+    included: [
+      "AC servicing and cleaning between seasons",
+      "Plumbing, water heater and leak checks",
+      "Electrical checks and small repairs",
+      "Painting touch-ups and fittings repair",
+      "Inspections with photo updates for owners",
+      "Coordination with property managers and building management",
+    ],
+    benefits: [
+      { title: "Guest Ready", description: "Faults fixed quickly so the unit is ready for the next booking.", icon: CheckCircle2 },
+      { title: "Remote Owner Support", description: "Inspections, quotes and photo updates for owners abroad.", icon: Globe },
+      { title: "One Contact", description: "A single team for AC, plumbing, electrical and repairs.", icon: Headphones },
+    ],
+    approach: [
+      "We coordinate access with owners, managers or building management.",
+      "Photos are sent before and after the work so owners can approve with confidence.",
+      "Small jobs are grouped into one visit to limit disruption between guests.",
+      "Recurring faults are flagged so owners can plan a longer-term fix.",
+    ],
+    subServices: [
+      { title: "Between-Guest Repairs", description: "Quick repairs and touch-ups between bookings.", image: images.subServices["holiday-home-maintenance"][0] },
+      { title: "AC Care for Rentals", description: "AC units serviced and cleaned to stay reliable.", image: images.subServices["holiday-home-maintenance"][1] },
+      { title: "Owner Inspections", description: "Inspections with photo updates for owners abroad.", image: images.subServices["holiday-home-maintenance"][2] },
+      { title: "Villa & Apartment Care", description: "Ongoing upkeep for villas and apartments used as rentals.", image: images.subServices["holiday-home-maintenance"][3] },
+    ],
+    process: genericProcess("holiday home maintenance"),
+    faqs: [
+      {
+        question: "Do you maintain holiday homes and short-term rentals in Dubai?",
+        answer:
+          "Yes. We service AC, plumbing and electrics, repair fittings and touch up paint for holiday homes and rentals, and coordinate access with owners, managers and building management.",
+      },
+      {
+        question: "I live outside the UAE. Can you manage repairs on my behalf?",
+        answer:
+          "Yes. We regularly support owners abroad by inspecting, quoting and completing work with photo updates.",
+      },
+      {
+        question: "Can you do repairs between guest bookings?",
+        answer:
+          "Yes. Tell us your gaps between bookings and we will schedule around them, grouping small jobs into one visit.",
+      },
+      {
+        question: "Do you service AC in holiday homes in JBR and the Marina?",
+        answer:
+          "Yes. We service AC in apartments across Dubai, including JBR and the Marina, where sea air and humidity make regular cleaning especially useful.",
+      },
+      {
+        question: "Can you do regular inspections of an empty unit?",
+        answer:
+          "Yes. Regular inspections catch leaks, AC faults and other problems before a guest does, and we send photos after each visit.",
+      },
+      {
+        question: "Can holiday home maintenance be part of a contract?",
+        answer:
+          "Yes. See our Maintenance Contracts page for scheduled visits, or contact us to discuss a plan for your unit or portfolio.",
+      },
+    ],
+    relatedSlugs: ["apartment-maintenance", "villa-maintenance", "ac-cleaning"],
+    metaDescription:
+      "Holiday home maintenance in Dubai: AC, plumbing, electrical and repairs between guests, with photo updates for owners abroad.",
+    seoSection: {
+      title: "Looking After Holiday Homes and Rentals in Dubai",
+      paragraphs: [
+        "A holiday home earns only when it is ready for guests. Regular servicing and quick repairs protect both your income and your reviews, and photo updates mean you can stay in control from anywhere.",
+        "We also look after long-term rentals through our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services. For handovers between tenants, see [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]].",
+        "For several units, a [[maintenance contract|/maintenance-contracts]] keeps visits scheduled across your portfolio, and [[AC cleaning|/services/ac-cleaning]] before peak season keeps guests comfortable.",
+      ],
+    },
+  },
+  {
+    slug: "emergency-maintenance",
+    category: "property",
+    title: "Emergency Maintenance",
+    shortTitle: "Emergency Maintenance",
+    seoTitle: "Emergency Maintenance",
+    pageSeoTitle: "Emergency Maintenance Services",
+    tagline: "Fast help when something urgent goes wrong at your property",
+    ctaHeading: "Urgent Problem? Call Us Now",
+    description:
+      "Emergency maintenance for leaks, burst pipes, electrical faults, AC failures and no hot water, with call-outs by phone or WhatsApp.",
+    overview:
+      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a water heater that is leaking. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai. On Sundays we handle emergency call-outs only; other enquiries are answered on the next working day.",
+    icon: ShieldAlert,
+    image: images.services["emergency-maintenance"],
+    heroImage: images.services["emergency-maintenance"],
+    problems: [
+      "A burst pipe or a major water leak",
+      "An electrical fault, burning smell or a breaker that keeps tripping",
+      "An AC that has stopped cooling in the summer heat",
+      "A leaking or failed water heater",
+      "A blocked drain or overflowing water",
+    ],
+    included: [
+      "Emergency plumbing and leak repairs",
+      "Electrical fault finding and repairs",
+      "AC breakdown call-outs",
+      "Water heater leaks and failures",
+      "Blocked drains and overflows",
+      "Priority response for contract holders",
+    ],
+    benefits: [
+      { title: "Fast Response", description: "We respond to urgent calls as quickly as possible.", icon: Timer },
+      { title: "Every Trade", description: "Plumbing, electrical, AC and water heaters from one team.", icon: Users },
+      { title: "Priority for Contract Holders", description: "Properties on a maintenance contract get faster response times.", icon: PhoneCall },
+    ],
+    approach: [
+      "Call or WhatsApp us and tell us what is happening, with a photo if you can.",
+      "We tell you what to switch off or isolate while we make our way.",
+      "The immediate danger is made safe first, then the cause is fixed.",
+      "We explain what caused it and what, if anything, still needs doing.",
+    ],
+    subServices: [
+      { title: "Burst Pipes & Leaks", description: "Active leaks stopped and repaired.", image: images.subServices["emergency-maintenance"][1] },
+      { title: "Electrical Faults", description: "Tripping breakers and dead sockets traced and fixed.", image: images.subServices["emergency-maintenance"][0] },
+      { title: "AC Breakdowns", description: "AC failures diagnosed and repaired.", image: images.subServices["emergency-maintenance"][2] },
+      { title: "Urgent Repairs", description: "Other urgent faults assessed and made safe.", image: images.subServices["emergency-maintenance"][3] },
+    ],
+    process: genericProcess("emergency maintenance"),
+    faqs: [
+      {
+        question: "What counts as a maintenance emergency?",
+        answer:
+          "A burst pipe or major leak, an electrical fault with a burning smell or repeated tripping, an AC that has stopped in extreme heat, a leaking water heater and overflowing drains are typical emergencies.",
+      },
+      {
+        question: "How do I contact you in an emergency?",
+        answer:
+          "Call or WhatsApp us rather than using the form, and we will respond as quickly as possible. Tell us what is happening and send a photo if you can.",
+      },
+      {
+        question: "Do you work on Sundays?",
+        answer:
+          "On Sundays we handle emergency call-outs only. Other enquiries are answered on the next working day.",
+      },
+      {
+        question: "What should I do while I wait for a technician?",
+        answer:
+          "Switch off the water at the nearest valve for a leak, switch off the electricity to the affected area if water is near electrics, and move furniture and electronics away. Do not touch exposed wiring.",
+      },
+      {
+        question: "Do contract customers get priority?",
+        answer:
+          "Yes. Properties on a maintenance contract typically receive faster response times.",
+      },
+      {
+        question: "Is the emergency visit price different?",
+        answer:
+          "We confirm the price before work starts, so there are no surprises. Ask us when you call.",
+      },
+    ],
+    relatedSlugs: ["plumbing", "electrical", "ac-maintenance-repair"],
+    metaDescription:
+      "Emergency maintenance in Dubai: burst pipes, leaks, electrical faults, AC breakdowns and water heater problems. Call or WhatsApp for fast help.",
+    seoSection: {
+      title: "Emergency Maintenance for Dubai Homes and Businesses",
+      paragraphs: [
+        "In an emergency the priority is to make the situation safe, then fix the cause. Knowing where your main water valve and breaker board are before something goes wrong makes a real difference.",
+        "Depending on the problem, our [[plumbing team|/services/plumbing]], [[electricians|/services/electrical]], [[AC technicians|/services/ac-maintenance-repair]] or [[water heater team|/services/water-heater]] will attend. Hidden or recurring leaks are traced by our [[leak detection|/services/leak-detection]] service.",
+        "If you would rather avoid emergencies, a [[maintenance contract|/maintenance-contracts]] puts regular checks on a schedule and gives priority response if something fails.",
       ],
     },
   },
