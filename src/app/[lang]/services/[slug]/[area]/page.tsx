@@ -156,7 +156,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
             </p>
             <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
           </div>
-          <HeroContactButtons serviceName={t("{service} in {area}", { service: service.shortTitle, area: area.name })} />
+          <HeroContactButtons />
         </Container>
       </section>
 

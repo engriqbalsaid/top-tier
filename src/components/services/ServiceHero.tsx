@@ -34,7 +34,7 @@ export async function ServiceHero({ service }: { service: Service }) {
           <p className="max-w-xl text-lg text-ink-200">{service.tagline}</p>
           <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
         </div>
-        <HeroContactButtons serviceName={t("{service} in Dubai", { service: service.shortTitle })} />
+        <HeroContactButtons />
       </Container>
     </section>
   );
