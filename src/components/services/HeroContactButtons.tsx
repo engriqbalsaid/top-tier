@@ -10,7 +10,7 @@ export async function HeroContactButtons({ serviceName }: { serviceName: string 
   const message = t("Hi Top Tier Technical Services, I'd like a quote for {service}.", { service: serviceName });
 
   return (
-    <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+    <div className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
       <Button href="#quote" size="lg">
         {t("Get a Free Quote")}
       </Button>
