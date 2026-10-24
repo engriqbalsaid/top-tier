@@ -38,7 +38,7 @@ export async function Hero() {
             {t("Professional maintenance, repair and renovation services for villas, apartments, offices and commercial properties — delivered by a team you can rely on.")}
           </p>
 
-          <div className="flex flex-col gap-3 sm:flex-row">
+          <div className="flex flex-col items-start gap-3 sm:flex-row">
             <Button href="/contact" size="lg">
               {t("Get a Free Quote")}
             </Button>
