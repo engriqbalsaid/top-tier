@@ -7,15 +7,17 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Caret } from "@/components/ui/Caret";
 import { Button } from "@/components/ui/Button";
-import { tradeServices, propertyServices } from "@/lib/services-data";
+import { services } from "@/lib/services-data";
+import { groupServices } from "@/lib/service-groups";
 
 interface MobileMenuProps {
   primaryLinks: { label: string; href: string }[];
   labels: Record<string, string>;
+  groupTitles: string[];
   text: { services: string; viewAll: string; menu: string; openMenu: string; closeMenu: string; quote: string; mobileNav: string };
 }
 
-export function MobileMenu({ primaryLinks, labels, text }: MobileMenuProps) {
+export function MobileMenu({ primaryLinks, labels, groupTitles, text }: MobileMenuProps) {
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const pathname = usePathname();
@@ -91,14 +93,21 @@ export function MobileMenu({ primaryLinks, labels, text }: MobileMenuProps) {
                 </button>
                 {servicesOpen && (
                   <div className="ms-2 flex flex-col gap-0.5 border-s-2 border-red-100 ps-3">
-                    {[...tradeServices, ...propertyServices].map((service) => (
-                      <Link
-                        key={service.slug}
-                        href={`/services/${service.slug}`}
-                        className="min-h-[44px] rounded-lg px-3 py-2.5 text-sm font-medium text-ink-600 hover:bg-ink-50 hover:text-primary flex items-center"
-                      >
-                        {labels[service.slug] ?? service.shortTitle}
-                      </Link>
+                    {groupServices(services).map((group, index) => (
+                      <div key={group.title} className="flex flex-col gap-0.5">
+                        <p className="px-3 pb-1 pt-3 text-xs font-bold uppercase tracking-wide text-primary">
+                          {groupTitles[index] ?? group.title}
+                        </p>
+                        {group.items.map((service) => (
+                          <Link
+                            key={service.slug}
+                            href={`/services/${service.slug}`}
+                            className="min-h-[44px] rounded-lg px-3 py-2.5 text-sm font-medium text-ink-600 hover:bg-ink-50 hover:text-primary flex items-center"
+                          >
+                            {labels[service.slug] ?? service.shortTitle}
+                          </Link>
+                        ))}
+                      </div>
                     ))}
                     <Link
                       href="/services"

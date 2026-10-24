@@ -8,6 +8,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/lib/services-data";
 import { getLocalized } from "@/i18n/server";
+import { serviceGroups } from "@/lib/service-groups";
 
 export async function Header() {
   const { locale, t } = await getLocalized();
@@ -23,6 +24,7 @@ export async function Header() {
 
   // Localised service names for the (client) menus, keyed by slug.
   const serviceLabels = Object.fromEntries(services.map((s) => [s.slug, t(s.shortTitle)]));
+  const groupTitles = serviceGroups.map((group) => t(group.title));
   const menuText = {
     services: t("Services"),
     tradeServices: t("Trade Services"),
@@ -58,7 +60,7 @@ export async function Header() {
             {primaryLinks[0].label}
           </Link>
 
-          <DesktopServicesMenu labels={serviceLabels} text={menuText} />
+          <DesktopServicesMenu labels={serviceLabels} groupTitles={groupTitles} text={menuText} />
 
           {primaryLinks.slice(1).map((link) => (
             <Link
@@ -80,7 +82,7 @@ export async function Header() {
 
         <div className="flex items-center gap-1 lg:hidden">
           <LanguageSwitcher ariaLabel={switchLabel} />
-          <MobileMenu primaryLinks={primaryLinks} labels={serviceLabels} text={menuText} />
+          <MobileMenu primaryLinks={primaryLinks} labels={serviceLabels} groupTitles={groupTitles} text={menuText} />
         </div>
       </Container>
     </header>
