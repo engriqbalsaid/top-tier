@@ -9,9 +9,12 @@ const APARTMENT_ONLY_AREAS = [
   "jumeirah-beach-residence",
   "business-bay",
   "jumeirah-lake-towers",
+  "international-city",
+  "deira",
+  "bur-dubai",
 ];
 
-const VILLA_ONLY_AREAS = ["arabian-ranches", "the-springs-and-the-meadows", "emirates-hills"];
+const VILLA_ONLY_AREAS = ["arabian-ranches", "the-springs-and-the-meadows", "emirates-hills", "al-barari"];
 
 const ALL_AREAS = [
   ...new Set([
@@ -22,6 +25,10 @@ const ALL_AREAS = [
     "al-barsha",
     "mirdif",
     "dubai-silicon-oasis",
+    "palm-jumeirah",
+    "motor-city",
+    "damac-hills",
+    "jumeirah",
   ]),
 ];
 
@@ -35,6 +42,14 @@ export const excludedServiceAreas: Record<string, string[]> = {
   "move-in-move-out-maintenance": ALL_AREAS,
   "holiday-home-maintenance": ALL_AREAS,
   "emergency-maintenance": ALL_AREAS,
+  "pest-control": ALL_AREAS,
+  "deep-cleaning": ALL_AREAS,
+  "sofa-carpet-cleaning": ALL_AREAS,
+  locksmith: ALL_AREAS,
+  "appliance-repair": ALL_AREAS,
+  "curtains-blinds": ALL_AREAS,
+  "cctv-installation": ALL_AREAS,
+  "aluminium-glass": ALL_AREAS,
   "villa-maintenance": APARTMENT_ONLY_AREAS,
   "apartment-maintenance": VILLA_ONLY_AREAS,
   "commercial-maintenance": VILLA_ONLY_AREAS,

@@ -100,6 +100,54 @@ export const dubaiAreaList: DubaiArea[] = [
     character: "a mixed-use tech park community of apartments and villas",
     propertyType: "apartment or villa",
   },
+  {
+    name: "Palm Jumeirah",
+    slug: "palm-jumeirah",
+    character: "beachfront villas and apartment buildings on the palm-shaped island",
+    propertyType: "villa or apartment",
+  },
+  {
+    name: "Al Barari",
+    slug: "al-barari",
+    character: "low-density gated villas set among landscaped gardens",
+    propertyType: "villa",
+  },
+  {
+    name: "Motor City",
+    slug: "motor-city",
+    character: "apartment buildings and townhouses around the Dubai Autodrome",
+    propertyType: "apartment or townhouse",
+  },
+  {
+    name: "Damac Hills",
+    slug: "damac-hills",
+    character: "villas, townhouses and apartments around a golf course",
+    propertyType: "villa or apartment",
+  },
+  {
+    name: "International City",
+    slug: "international-city",
+    character: "low-rise apartment clusters arranged in themed districts",
+    propertyType: "apartment",
+  },
+  {
+    name: "Jumeirah",
+    slug: "jumeirah",
+    character: "standalone villas and low-rise apartment buildings along the coast",
+    propertyType: "villa or apartment",
+  },
+  {
+    name: "Deira",
+    slug: "deira",
+    character: "apartment buildings and commercial blocks near Dubai Creek",
+    propertyType: "apartment or office",
+  },
+  {
+    name: "Bur Dubai",
+    slug: "bur-dubai",
+    character: "apartment buildings and commercial blocks along Dubai Creek",
+    propertyType: "apartment or office",
+  },
 ];
 
 export function getAreaBySlug(slug: string) {
@@ -134,6 +182,14 @@ export const dubaiAreas = [
   "The Springs & The Meadows",
   "Emirates Hills",
   "Dubai Silicon Oasis",
+  "Palm Jumeirah",
+  "Al Barari",
+  "Motor City",
+  "Damac Hills",
+  "International City",
+  "Jumeirah",
+  "Deira",
+  "Bur Dubai",
 ];
 
 // Short forms (no parenthetical abbreviation) for use in keyword-style link
