@@ -2872,6 +2872,763 @@ export const services: Service[] = [
       ],
     },
   },
+  {
+    slug: "pest-control",
+    category: "property",
+    title: "Pest Control Services",
+    shortTitle: "Pest Control",
+    seoTitle: "Pest Control Services",
+    tagline: "Get rid of household pests and keep them from coming back",
+    ctaHeading: "Pests at Home? Let's Deal With Them",
+    description:
+      "Pest control for villas, apartments and offices in Dubai: inspection, treatment of common household pests and advice on preventing them returning.",
+    overview:
+      "Pest control is the inspection and treatment of a property for unwanted insects and rodents, together with advice on stopping them coming back. In Dubai's warm climate, common household pests such as cockroaches, ants, bed bugs, flies, mosquitoes and rodents can appear in villas, apartments, kitchens and offices at any time of year. We inspect the property to find the source and the entry points, treat the affected areas and explain how to prevent a repeat problem. Send us a photo of the pest or the affected area on WhatsApp and we will confirm what is involved and quote before we visit.",
+    icon: ShieldCheck,
+    image: images.services["pest-control"],
+    heroImage: images.services["pest-control"],
+    problems: [
+      "Cockroaches or ants in the kitchen or bathrooms",
+      "Bed bugs or other pests found in bedrooms",
+      "Flies, mosquitoes or other flying insects indoors",
+      "Signs of rodents such as droppings or chewed items",
+      "Pests coming back after a previous treatment",
+    ],
+    included: [
+      "Property inspection to find the source and entry points",
+      "Treatment of common household pests",
+      "Treatment of kitchens, bathrooms and drains where pests collect",
+      "Advice on cleaning and sealing to prevent repeat problems",
+      "Treatments for villas, apartments and offices",
+      "Follow-up visits where needed",
+    ],
+    benefits: [
+      { title: "Source Found", description: "We look for where the pests are coming from, not just where you see them.", icon: ShieldCheck },
+      { title: "Clear Advice", description: "Practical steps to keep your home or office pest-free afterwards.", icon: FileText },
+      { title: "Homes & Offices", description: "Treatments planned around your household or business hours.", icon: Users },
+    ],
+    approach: [
+      "We inspect first, so the treatment matches the pest and the property.",
+      "We tell you how to prepare the property and what to expect afterwards.",
+      "Entry points, drains and damp areas that attract pests are flagged.",
+      "Follow-up is agreed with you when a pest needs more than one visit.",
+    ],
+    subServices: [
+      { title: "Cockroach & Ant Control", description: "Kitchens, bathrooms and drains treated where pests collect.", image: images.subServices["pest-control"][0] },
+      { title: "Bed Bug Treatment", description: "Bedrooms and furniture inspected and treated.", image: images.subServices["pest-control"][1] },
+      { title: "Rodent Control", description: "Signs of rodents traced and entry points identified.", image: images.subServices["pest-control"][2] },
+      { title: "Office & Commercial Pest Control", description: "Treatment planned around your working hours.", image: images.subServices["pest-control"][3] },
+    ],
+    process: genericProcess("pest control"),
+    faqs: [
+      {
+        question: "What pests do you treat in Dubai?",
+        answer:
+          "We treat common household pests such as cockroaches, ants, bed bugs, flies, mosquitoes and rodents in villas, apartments and offices. Send a photo on WhatsApp if you are not sure what you have.",
+      },
+      {
+        question: "How do I know if I have a pest problem?",
+        answer:
+          "Sightings of live pests, droppings, chewed packaging, a musty smell, bites and small dark spots on mattresses or furniture are common signs. Pests often hide near kitchens, bathrooms, drains and damp areas.",
+      },
+      {
+        question: "How long does pest control take?",
+        answer:
+          "It depends on the pest and the size of the property. Simple treatments can be finished in a single visit, while some pests need follow-up. We explain what to expect when we quote.",
+      },
+      {
+        question: "Do I need to leave the property during treatment?",
+        answer:
+          "We tell you before the visit how to prepare the property and whether people or pets should stay out for a period afterwards, because it depends on the treatment used.",
+      },
+      {
+        question: "How can I stop pests coming back?",
+        answer:
+          "Keep food stored and surfaces clean, fix leaks and damp areas, seal gaps around pipes and doors, and keep drains clear. We point out the specific weak spots we find in your property.",
+      },
+      {
+        question: "How much does pest control cost in Dubai?",
+        answer:
+          "It depends on the pest, the size of the property and whether follow-up visits are needed. We confirm the price before any work starts.",
+      },
+    ],
+    relatedSlugs: ["deep-cleaning", "drain-cleaning", "villa-maintenance"],
+    metaDescription:
+      "Pest control in Dubai for villas, apartments and offices: cockroaches, ants, bed bugs and rodents inspected and treated. Free quotes.",
+    guide: {
+      eyebrow: "Pest Control Guide",
+      title: "Common Household Pests in Dubai and What Attracts Them",
+      description: "What to look for and how to make your property less attractive to pests.",
+      items: [
+        {
+          title: "Cockroaches and Ants",
+          text: "Crumbs, standing water and leaking pipes attract them, usually in kitchens, bathrooms and around drains. Clean surfaces, sealed food and fixed leaks make a big difference.",
+        },
+        {
+          title: "Bed Bugs",
+          text: "Bed bugs hide in mattresses, bed frames and furniture seams, and often arrive in luggage or second-hand furniture. Bites and small dark spots on bedding are typical signs.",
+        },
+        {
+          title: "Flies and Mosquitoes",
+          text: "Standing water, uncovered bins and damp areas attract them. Drains, planters and balconies are common breeding spots.",
+        },
+        {
+          title: "Rodents",
+          text: "Droppings, gnawed items and scratching sounds suggest rodents. They enter through small gaps around pipes and doors, so sealing entry points is part of the fix.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Pest Control for Dubai Homes and Offices",
+      paragraphs: [
+        "Pest problems are rarely just about the pests: leaks, blocked drains, gaps around pipes and poor storage make a property easier to infest. Treating the pests and fixing the cause together is what stops them returning.",
+        "Our team can help with the underlying causes through [[drain cleaning|/services/drain-cleaning]], [[leak detection|/services/leak-detection]] and a thorough [[deep cleaning|/services/deep-cleaning]] after treatment.",
+        "Landlords and property managers can add pest control to a [[maintenance contract|/maintenance-contracts]] or to our [[property maintenance|/services/property-maintenance]] cover.",
+      ],
+    },
+  },
+  {
+    slug: "deep-cleaning",
+    category: "property",
+    title: "Deep Cleaning Services",
+    shortTitle: "Deep Cleaning",
+    seoTitle: "Deep Cleaning Services",
+    tagline: "A thorough, top-to-bottom clean for your home or office",
+    ctaHeading: "Ready for a Fresh, Clean Space?",
+    description:
+      "Deep cleaning for villas, apartments and offices in Dubai: kitchens, bathrooms, floors and every room cleaned thoroughly, including move-in and move-out cleans.",
+    overview:
+      "Deep cleaning is a thorough, top-to-bottom clean that goes well beyond a regular tidy: kitchens, bathrooms, floors, windows, cupboards and the places that routine cleaning misses. It is most often booked before moving in, after moving out, after renovation or painting, or as a seasonal reset for villas, apartments and offices across Dubai. We agree the scope with you first, protect your belongings, and leave the property clean and ready to use. Send us a few photos on WhatsApp and we will confirm what is involved and quote before we visit.",
+    icon: Sparkles,
+    image: images.services["deep-cleaning"],
+    heroImage: images.services["deep-cleaning"],
+    problems: [
+      "A property to clean before moving in or after moving out",
+      "Dust and mess left after renovation or painting",
+      "Kitchens and bathrooms with built-up grease or limescale",
+      "A seasonal reset for a villa or apartment",
+      "An office or shop that needs a thorough clean",
+    ],
+    included: [
+      "Kitchen deep cleaning, including cabinets, appliances and surfaces",
+      "Bathroom cleaning and limescale removal",
+      "Floors, skirting boards and doors",
+      "Windows, frames and balcony areas",
+      "Cleaning after renovation or painting",
+      "Move-in and move-out cleaning",
+    ],
+    benefits: [
+      { title: "Thorough Clean", description: "Every room cleaned properly, including the places routine cleaning misses.", icon: Sparkles },
+      { title: "Handover Ready", description: "Properties left clean for new tenants, buyers or your own return.", icon: CheckCircle2 },
+      { title: "Scope Agreed First", description: "We confirm what is included and the price before we start.", icon: FileText },
+    ],
+    approach: [
+      "We agree the scope room by room before we quote.",
+      "Your belongings and floors are protected while we work.",
+      "We work through each room in a set order, so nothing is missed.",
+      "A final walkthrough confirms everything in the scope was completed.",
+    ],
+    subServices: [
+      { title: "Kitchen Deep Cleaning", description: "Cabinets, appliances and surfaces cleaned of grease and grime.", image: images.subServices["deep-cleaning"][0] },
+      { title: "Bathroom Deep Cleaning", description: "Tiles, fittings and showers cleaned and descaled.", image: images.subServices["deep-cleaning"][1] },
+      { title: "Move-In / Move-Out Cleaning", description: "A full clean before or after a tenancy.", image: images.subServices["deep-cleaning"][2] },
+      { title: "Post-Renovation Cleaning", description: "Dust and debris cleared after building or painting work.", image: images.subServices["deep-cleaning"][3] },
+    ],
+    process: genericProcess("deep cleaning"),
+    faqs: [
+      {
+        question: "What is deep cleaning?",
+        answer:
+          "Deep cleaning is a thorough, top-to-bottom clean of a property, covering kitchens, bathrooms, floors, doors and other areas that routine cleaning does not reach. It is different from a regular weekly clean.",
+      },
+      {
+        question: "When should I book a deep clean?",
+        answer:
+          "Common times are before moving in, after moving out, after renovation or painting, and as a seasonal reset. Book early before a handover, since the end of the month is the busiest time.",
+      },
+      {
+        question: "Do you offer move-in and move-out cleaning in Dubai?",
+        answer:
+          "Yes. We clean properties before you move in or after you move out, and can combine it with painting and repairs through our move-in and move-out maintenance service.",
+      },
+      {
+        question: "How long does a deep clean take?",
+        answer:
+          "It depends on the size of the property and its condition. We estimate the time when we quote.",
+      },
+      {
+        question: "Can you clean after renovation or painting?",
+        answer:
+          "Yes. We clear dust and debris left after building or painting work so the property is ready to use.",
+      },
+      {
+        question: "How much does deep cleaning cost in Dubai?",
+        answer:
+          "It depends on the size of the property, the number of rooms and its condition. We confirm the scope and price before any work starts.",
+      },
+    ],
+    relatedSlugs: ["move-in-move-out-maintenance", "sofa-carpet-cleaning", "pest-control"],
+    metaDescription:
+      "Deep cleaning in Dubai for villas, apartments and offices, including move-in, move-out and post-renovation cleaning. Free quotes.",
+    seoSection: {
+      title: "Deep Cleaning for Dubai Villas, Apartments and Offices",
+      paragraphs: [
+        "A deep clean resets a property: grease and limescale are removed, floors and fittings are cleaned properly and the whole space feels fresh. It is most useful at a handover or after building work.",
+        "Combine it with repairs through our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]], and refresh walls with our [[painting services|/services/painting]]. Soft furnishings can be cleaned with our [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]].",
+        "Landlords and property managers can add cleaning between tenancies to a [[maintenance contract|/maintenance-contracts]].",
+      ],
+    },
+  },
+  {
+    slug: "sofa-carpet-cleaning",
+    category: "property",
+    title: "Sofa & Carpet Cleaning",
+    shortTitle: "Sofa & Carpet Cleaning",
+    seoTitle: "Sofa & Carpet Cleaning",
+    tagline: "Fresh sofas, carpets and mattresses without replacing them",
+    ctaHeading: "Ready for Fresher Furniture?",
+    description:
+      "Sofa, carpet, rug and mattress cleaning for homes and offices in Dubai, removing dirt, stains and odours from soft furnishings.",
+    overview:
+      "Sofa and carpet cleaning is the deep cleaning of soft furnishings such as sofas, carpets, rugs, mattresses and curtains to remove dust, stains and odours that normal vacuuming leaves behind. In Dubai, where dust and sand settle into fabric, a periodic deep clean makes furniture look and smell fresher and helps it last longer. We clean soft furnishings in homes and offices across Dubai and tell you beforehand what can be cleaned and what to expect. Send a photo of the item and the stain on WhatsApp and we will quote before we visit.",
+    icon: Sofa,
+    image: images.services["sofa-carpet-cleaning"],
+    heroImage: images.services["sofa-carpet-cleaning"],
+    problems: [
+      "Stains on sofas, carpets or rugs",
+      "Odours in soft furnishings",
+      "Dust and sand worked into fabric",
+      "Mattresses that need a refresh",
+      "Furniture to clean before a move or handover",
+    ],
+    included: [
+      "Sofa and upholstery cleaning",
+      "Carpet and rug cleaning",
+      "Mattress cleaning",
+      "Stain and odour treatment",
+      "Curtain cleaning where suitable",
+      "Cleaning for homes and offices",
+    ],
+    benefits: [
+      { title: "Fresher Fabric", description: "Dust, stains and odours lifted from soft furnishings.", icon: Sparkles },
+      { title: "Longer Life", description: "Regular cleaning helps sofas and carpets last longer.", icon: Clock3 },
+      { title: "Homes & Offices", description: "Work planned around your household or business hours.", icon: Users },
+    ],
+    approach: [
+      "We check the fabric and the stain before choosing how to clean it.",
+      "We tell you what can and cannot be removed before we start.",
+      "Furniture and floors around the work area are protected.",
+      "We explain drying time so you know when it is ready to use.",
+    ],
+    subServices: [
+      { title: "Sofa Cleaning", description: "Upholstery cleaned of dust, stains and odours.", image: images.subServices["sofa-carpet-cleaning"][0] },
+      { title: "Carpet & Rug Cleaning", description: "Carpets and rugs cleaned and refreshed.", image: images.subServices["sofa-carpet-cleaning"][1] },
+      { title: "Mattress Cleaning", description: "Mattresses cleaned and freshened.", image: images.subServices["sofa-carpet-cleaning"][2] },
+      { title: "Stain & Odour Treatment", description: "Targeted treatment for stubborn marks and smells.", image: images.subServices["sofa-carpet-cleaning"][3] },
+    ],
+    process: genericProcess("sofa and carpet cleaning"),
+    faqs: [
+      {
+        question: "Do you clean sofas and carpets in Dubai?",
+        answer:
+          "Yes. We clean sofas, carpets, rugs and mattresses in homes and offices across Dubai.",
+      },
+      {
+        question: "Can all stains be removed?",
+        answer:
+          "Many can, but it depends on the fabric, the type of stain and how long it has been there. We tell you what to expect before we start.",
+      },
+      {
+        question: "How long does it take to dry?",
+        answer:
+          "Drying time depends on the fabric and the method used. We explain it before we start so you know when the item is ready to use.",
+      },
+      {
+        question: "How often should I clean my sofa or carpet?",
+        answer:
+          "In Dubai's dusty conditions, a deep clean once or twice a year is a sensible guide for sofas and carpets, and more often with children, pets or heavy use.",
+      },
+      {
+        question: "Can you clean carpets and sofas in an office?",
+        answer:
+          "Yes. We can clean outside business hours to avoid disrupting staff.",
+      },
+      {
+        question: "How much does sofa and carpet cleaning cost?",
+        answer:
+          "It depends on the items, their size and their condition. We confirm the price before any work starts.",
+      },
+    ],
+    relatedSlugs: ["deep-cleaning", "move-in-move-out-maintenance", "curtains-blinds"],
+    metaDescription:
+      "Sofa, carpet, rug and mattress cleaning in Dubai for homes and offices: stains, dust and odours removed. Free quotes.",
+    seoSection: {
+      title: "Sofa and Carpet Cleaning for Dubai Homes and Offices",
+      paragraphs: [
+        "Sofas, rugs and mattresses hold dust, sand and odours long after the rest of a room looks clean. A deep clean refreshes them and is cheaper than replacing furniture.",
+        "For whole-property cleaning, see our [[deep cleaning|/services/deep-cleaning]] service, and for handovers our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]].",
+        "Curtains can be cleaned or replaced through our [[curtains and blinds|/services/curtains-blinds]] service.",
+      ],
+    },
+  },
+  {
+    slug: "locksmith",
+    category: "trade",
+    title: "Locksmith Services",
+    shortTitle: "Locksmith",
+    seoTitle: "Locksmith Services",
+    tagline: "Door locks repaired, replaced and fitted properly",
+    ctaHeading: "Need a Lock Fixed or Changed?",
+    description:
+      "Locksmith services in Dubai: door lock repair, replacement, new lock fitting and lock changes for homes and offices.",
+    overview:
+      "A locksmith repairs, replaces and fits locks so your doors are secure and work smoothly. Common jobs are a lock that sticks or won't turn, a broken handle or latch, changing locks after moving in or losing keys, and fitting new locks on doors, cupboards and gates. We work in villas, apartments and offices across Dubai and match the new lock to your door and its material. Send a photo of the door and lock on WhatsApp and we will tell you what is involved and quote before we visit.",
+    icon: ShieldCheck,
+    image: images.services["locksmith"],
+    heroImage: images.services["locksmith"],
+    problems: [
+      "A lock that sticks, jams or won't turn",
+      "A broken or loose handle, latch or deadbolt",
+      "Locks that should be changed after moving in or losing keys",
+      "A door that won't lock or latch properly",
+      "New locks needed on doors, gates or cupboards",
+    ],
+    included: [
+      "Door lock repair and adjustment",
+      "Lock replacement and lock changes",
+      "Fitting of new door locks, handles and latches",
+      "Cupboard and gate lock fitting",
+      "Lock and door alignment",
+      "Advice on suitable locks for your door",
+    ],
+    benefits: [
+      { title: "Right Lock, Right Door", description: "Locks matched to the door and the material it is made of.", icon: CheckCircle2 },
+      { title: "Secure Fitting", description: "Fitted and tested so the door locks and opens smoothly.", icon: ShieldCheck },
+      { title: "Door Repairs Too", description: "The same team can repair or rehang the door if it is the cause.", icon: Hammer },
+    ],
+    approach: [
+      "We check whether the problem is the lock, the latch or the door itself.",
+      "Hardware is matched to the door so the repair lasts.",
+      "The lock is tested several times before we leave.",
+      "We tell you honestly whether repairing or replacing makes more sense.",
+    ],
+    subServices: [
+      { title: "Lock Repair", description: "Sticking, loose or jammed locks repaired.", image: images.subServices["locksmith"][0] },
+      { title: "Lock Replacement", description: "Old or damaged locks replaced with new ones.", image: images.subServices["locksmith"][1] },
+      { title: "Lock Change After Moving In", description: "Locks changed for peace of mind in a new home.", image: images.subServices["locksmith"][2] },
+      { title: "Handles, Latches & Hinges", description: "Handles, latches and hinges fitted and adjusted.", image: images.subServices["locksmith"][3] },
+    ],
+    process: genericProcess("locksmith"),
+    faqs: [
+      {
+        question: "Do you repair and replace door locks in Dubai?",
+        answer:
+          "Yes. We repair, adjust and replace door locks and handles in villas, apartments and offices, and fit new locks on doors, gates and cupboards.",
+      },
+      {
+        question: "Should I change the locks when I move into a new home?",
+        answer:
+          "It is a sensible precaution, because you cannot know how many keys exist for the old lock. We can change or re-key locks so only your keys work.",
+      },
+      {
+        question: "My door won't lock properly. Is it the lock or the door?",
+        answer:
+          "It can be either. A swollen or misaligned door, loose hinges or a worn latch are common causes. We check which and fix it, adjusting or rehanging the door if needed.",
+      },
+      {
+        question: "Can you fit a lock on a rented property?",
+        answer:
+          "Yes, with the landlord's permission. Keep your tenancy contract in mind, since it may say who is responsible for lock changes.",
+      },
+      {
+        question: "How much does a locksmith cost in Dubai?",
+        answer:
+          "It depends on the job and the lock. We confirm the price before work starts.",
+      },
+    ],
+    relatedSlugs: ["handyman", "carpentry", "emergency-maintenance"],
+    metaDescription:
+      "Locksmith services in Dubai: door lock repair, replacement and lock changes for homes and offices. Free quotes.",
+    guide: {
+      eyebrow: "Lock Guide",
+      title: "Common Lock and Door Problems and What Causes Them",
+      description: "Why locks fail, and when it is the door rather than the lock.",
+      items: [
+        {
+          title: "Stiff or Sticking Locks",
+          text: "Dust, wear or a misaligned latch make a key hard to turn. A clean and adjustment often fixes it, but a badly worn lock is better replaced.",
+        },
+        {
+          title: "Doors That Won't Latch",
+          text: "A door that has swollen, sagged or moved on its hinges stops the latch lining up with the strike plate. Adjusting the door fixes it.",
+        },
+        {
+          title: "Broken Handles and Latches",
+          text: "Loose or broken hardware is cheap to replace. Matching the new hardware to the door keeps it secure.",
+        },
+        {
+          title: "New Home Lock Changes",
+          text: "Changing the locks when you move in means only the keys you hold will work.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Locksmith Services for Dubai Homes and Offices",
+      paragraphs: [
+        "A lock is only as good as the door it is fitted to. If the door has dropped or swollen, the lock will struggle however new it is, so we look at both together.",
+        "Door repairs and rehanging are handled by our [[carpentry team|/services/carpentry]], and small fixes and fittings by our [[handyman service|/services/handyman]]. For urgent problems, see our [[emergency maintenance|/services/emergency-maintenance]] page.",
+        "Landlords can include lock checks between tenancies in a [[maintenance contract|/maintenance-contracts]].",
+      ],
+    },
+  },
+  {
+    slug: "appliance-repair",
+    category: "trade",
+    title: "Appliance Repair Services",
+    shortTitle: "Appliance Repair",
+    seoTitle: "Appliance Repair Services",
+    tagline: "Home appliances diagnosed and repaired by an experienced technician",
+    ctaHeading: "Appliance Not Working?",
+    description:
+      "Appliance repair in Dubai for washing machines, dishwashers, fridges, ovens and other home appliances: faults diagnosed and repaired.",
+    overview:
+      "Appliance repair is the diagnosis and repair of household appliances such as washing machines, dishwashers, refrigerators, ovens and cookers. A washer that won't drain, a dishwasher with standing water, a fridge that isn't cooling or an oven that won't heat usually has a specific fault that can be found and fixed, often cheaper than replacing the appliance. We diagnose the fault first, tell you whether repair or replacement makes more sense, and quote before starting. Send a photo of the appliance, its model label and the problem on WhatsApp so we can bring the right parts.",
+    icon: Wrench,
+    image: images.services["appliance-repair"],
+    heroImage: images.services["appliance-repair"],
+    problems: [
+      "A washing machine that won't drain or spin",
+      "A dishwasher with standing water or that won't clean",
+      "A fridge or freezer that isn't cooling",
+      "An oven or cooker that won't heat",
+      "Strange noises, leaks or error codes",
+    ],
+    included: [
+      "Fault diagnosis for home appliances",
+      "Washing machine and dishwasher repair",
+      "Fridge and freezer repair",
+      "Oven and cooker repair",
+      "Replacement of worn parts",
+      "Advice on repair versus replacement",
+    ],
+    benefits: [
+      { title: "Diagnosed First", description: "We find the fault before quoting so the price matches the job.", icon: CheckCircle2 },
+      { title: "Repair or Replace", description: "We tell you honestly which makes more sense for your appliance.", icon: Recycle },
+      { title: "Plumbing & Electrical Too", description: "Connections are checked by the same team that repairs the appliance.", icon: Users },
+    ],
+    approach: [
+      "We ask for the model and photos first, so we bring the right parts.",
+      "We check the plumbing and electrical connections as part of every job.",
+      "The appliance is tested before we consider the job complete.",
+      "If repair is not worthwhile, we will say so.",
+    ],
+    subServices: [
+      { title: "Washing Machine Repair", description: "Drainage, spin and leak faults diagnosed and repaired.", image: images.subServices["appliance-repair"][0] },
+      { title: "Dishwasher Repair", description: "Standing water and cleaning faults fixed.", image: images.subServices["appliance-repair"][1] },
+      { title: "Fridge & Freezer Repair", description: "Cooling problems traced and repaired.", image: images.subServices["appliance-repair"][2] },
+      { title: "Oven & Cooker Repair", description: "Heating and control faults repaired.", image: images.subServices["appliance-repair"][3] },
+    ],
+    process: genericProcess("appliance repair"),
+    faqs: [
+      {
+        question: "What appliances do you repair in Dubai?",
+        answer:
+          "We repair common home appliances such as washing machines, dishwashers, refrigerators, freezers, ovens and cookers. Send the model and a photo on WhatsApp to confirm.",
+      },
+      {
+        question: "Is it better to repair or replace an appliance?",
+        answer:
+          "If the fault is a single part and the appliance is otherwise in good condition, repair is usually worthwhile. If the appliance is old or has repeated faults, replacement may be better value. We advise after diagnosing it.",
+      },
+      {
+        question: "Why is my washing machine not draining?",
+        answer:
+          "Common causes are a blocked drain hose or filter, a faulty pump, or a blocked household drain. We diagnose which it is before repairing.",
+      },
+      {
+        question: "Why is my fridge not cooling?",
+        answer:
+          "Possible causes include a faulty thermostat, a fan or compressor problem, blocked airflow or a door seal that isn't closing. We test each to find the cause.",
+      },
+      {
+        question: "How much does appliance repair cost?",
+        answer:
+          "It depends on the appliance, the fault and the parts needed. We diagnose first and confirm the price before starting.",
+      },
+    ],
+    relatedSlugs: ["electrical", "plumbing", "handyman"],
+    metaDescription:
+      "Appliance repair in Dubai: washing machines, dishwashers, fridges and ovens diagnosed and repaired. Free quotes.",
+    seoSection: {
+      title: "Appliance Repair for Dubai Homes",
+      paragraphs: [
+        "A faulty appliance is often a small part rather than a dead machine. Diagnosing the fault first means you pay for the repair that is needed, not a replacement you may not need.",
+        "Appliance problems often involve water or power, so our [[plumbing|/services/plumbing]] and [[electrical|/services/electrical]] teams are on hand if the cause is a leak, a blocked drain or a socket. Small fixes are covered by our [[handyman service|/services/handyman]].",
+        "Landlords can include appliance checks in a [[maintenance contract|/maintenance-contracts]] or our [[apartment maintenance|/services/apartment-maintenance]] cover.",
+      ],
+    },
+  },
+  {
+    slug: "curtains-blinds",
+    category: "trade",
+    title: "Curtains & Blinds Installation",
+    shortTitle: "Curtains & Blinds",
+    seoTitle: "Curtains & Blinds Installation",
+    tagline: "Curtains and blinds measured, supplied and fitted neatly",
+    ctaHeading: "Ready for New Curtains or Blinds?",
+    description:
+      "Installation and fitting of curtains, curtain tracks and blinds in villas, apartments and offices in Dubai.",
+    overview:
+      "Curtains and blinds installation covers measuring the window, fitting the track, rod or bracket and hanging the curtains or blinds so they run smoothly and look neat. In Dubai, where sunlight and heat are strong, good window coverings help keep rooms cooler and protect furniture and floors from fading. We install curtains, curtain tracks and blinds in homes and offices, and can remove and refit existing ones during painting or renovation. Send a photo of the windows on WhatsApp and we will confirm what is involved and quote before we visit.",
+    icon: Home,
+    image: images.services["curtains-blinds"],
+    heroImage: images.services["curtains-blinds"],
+    problems: [
+      "Curtains or blinds that need hanging in a new home",
+      "Tracks, rods or brackets that are loose or broken",
+      "Strong sun heating rooms and fading furniture",
+      "Old curtains to remove and refit after painting",
+      "Blinds that won't open, close or stay level",
+    ],
+    included: [
+      "Measuring and fitting of curtain tracks and rods",
+      "Installation of curtains and blinds",
+      "Repair and adjustment of tracks and brackets",
+      "Removal and refitting during painting or renovation",
+      "Installation in homes and offices",
+      "Advice on suitable fittings for the wall type",
+    ],
+    benefits: [
+      { title: "Neat Fitting", description: "Tracks and rods fitted level, secure and tidy.", icon: Ruler },
+      { title: "Sun Control", description: "Window coverings help keep rooms cooler and protect furniture.", icon: Sparkles },
+      { title: "Works With Other Trades", description: "We refit curtains and blinds around painting and renovation.", icon: Users },
+    ],
+    approach: [
+      "We measure the windows and check the wall type before fitting.",
+      "Fixings are chosen to suit the wall so the track stays secure.",
+      "Floors and furniture are protected, and we clean up afterwards.",
+      "Everything is tested to run smoothly before we leave.",
+    ],
+    subServices: [
+      { title: "Curtain Track & Rod Fitting", description: "Tracks and rods fitted level and secure.", image: images.subServices["curtains-blinds"][0] },
+      { title: "Blinds Installation", description: "Blinds fitted and adjusted to run smoothly.", image: images.subServices["curtains-blinds"][1] },
+      { title: "Curtain Hanging", description: "Curtains hung neatly at the right height.", image: images.subServices["curtains-blinds"][2] },
+      { title: "Remove & Refit", description: "Curtains and blinds removed and refitted around other works.", image: images.subServices["curtains-blinds"][3] },
+    ],
+    process: genericProcess("curtains and blinds"),
+    faqs: [
+      {
+        question: "Do you install curtains and blinds in Dubai?",
+        answer:
+          "Yes. We fit curtain tracks, rods, curtains and blinds in villas, apartments and offices, and repair or adjust existing ones.",
+      },
+      {
+        question: "Can you fit curtains I bought myself?",
+        answer:
+          "Yes. We can hang curtains and fit tracks, rods or blinds that you have bought, or advise on suitable fittings.",
+      },
+      {
+        question: "Can you remove and refit curtains during painting?",
+        answer:
+          "Yes. We can take curtains and blinds down before painting or renovation and refit them afterwards.",
+      },
+      {
+        question: "What walls can curtain tracks be fixed to?",
+        answer:
+          "Most wall types can take a track or rod with the right fixings. We check the wall and choose fixings to suit it.",
+      },
+      {
+        question: "How much does curtain and blind installation cost?",
+        answer:
+          "It depends on the number of windows and the type of fittings. We confirm the price before any work starts.",
+      },
+    ],
+    relatedSlugs: ["handyman", "painting", "sofa-carpet-cleaning"],
+    metaDescription:
+      "Curtains and blinds installation in Dubai: tracks, rods, curtains and blinds measured and fitted for homes and offices. Free quotes.",
+    seoSection: {
+      title: "Curtains and Blinds Installation for Dubai Homes and Offices",
+      paragraphs: [
+        "Curtains and blinds only work well if the track or bracket is level and securely fixed, so careful fitting matters as much as the fabric.",
+        "If you are repainting, we can take curtains down and refit them as part of our [[painting services|/services/painting]]. Other small fittings are handled by our [[handyman service|/services/handyman]].",
+        "Moving in? Combine fitting with [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] so everything is ready in one visit.",
+      ],
+    },
+  },
+  {
+    slug: "cctv-installation",
+    category: "trade",
+    title: "CCTV Installation",
+    shortTitle: "CCTV Installation",
+    seoTitle: "CCTV Installation Services",
+    tagline: "Security cameras fitted neatly and set up properly",
+    ctaHeading: "Want Your Property Watched Over?",
+    description:
+      "CCTV camera installation for villas, apartments, shops and offices in Dubai: cameras fitted, cabled and set up, and faulty systems repaired.",
+    overview:
+      "CCTV installation is the supply and fitting of security cameras and recorders so a property can be monitored and footage reviewed. We install and set up cameras for villas, apartments, shops and offices across Dubai, run the cabling neatly, position cameras to cover entrances and key areas, and check that the system records and can be viewed as expected. We can also repair or reconnect faulty systems. Send a photo of the areas you want covered on WhatsApp and we will confirm what is involved and quote before we visit.",
+    icon: Zap,
+    image: images.services["cctv-installation"],
+    heroImage: images.services["cctv-installation"],
+    problems: [
+      "No camera cover at the entrance or key areas",
+      "An old or faulty CCTV system",
+      "Cameras that are not recording or can't be viewed",
+      "Messy or exposed cabling",
+      "A shop or office that needs monitoring",
+    ],
+    included: [
+      "Installation of CCTV cameras and recorders",
+      "Neat cabling and power connection",
+      "Camera positioning to cover entrances and key areas",
+      "Set-up and testing of recording and viewing",
+      "Repair of faulty cameras and connections",
+      "Installation for homes, shops and offices",
+    ],
+    benefits: [
+      { title: "Good Coverage", description: "Cameras positioned to cover entrances and the areas that matter.", icon: ShieldCheck },
+      { title: "Neat Cabling", description: "Cables run tidily, with power connected safely.", icon: Zap },
+      { title: "Tested Set-Up", description: "We confirm the system records and can be viewed before we finish.", icon: CheckCircle2 },
+    ],
+    approach: [
+      "We walk the property with you to agree camera positions.",
+      "Cabling and power are planned to minimise visible wiring.",
+      "Power is isolated before any electrical connection is made.",
+      "We test recording and viewing before we consider the job complete.",
+    ],
+    subServices: [
+      { title: "Home CCTV", description: "Cameras for entrances, gardens and garages.", image: images.subServices["cctv-installation"][0] },
+      { title: "Shop & Office CCTV", description: "Cameras for entrances, tills and key areas.", image: images.subServices["cctv-installation"][1] },
+      { title: "Cabling & Power", description: "Neat wiring and safe power connection.", image: images.subServices["cctv-installation"][2] },
+      { title: "CCTV Repairs", description: "Faulty cameras and connections repaired.", image: images.subServices["cctv-installation"][3] },
+    ],
+    process: genericProcess("CCTV installation"),
+    faqs: [
+      {
+        question: "Do you install CCTV cameras in Dubai?",
+        answer:
+          "Yes. We install CCTV cameras and recorders for villas, apartments, shops and offices, and repair faulty systems.",
+      },
+      {
+        question: "How many cameras do I need?",
+        answer:
+          "It depends on the property and what you want covered. We recommend the number and positions when we visit or review your photos.",
+      },
+      {
+        question: "Can I view the cameras on my phone?",
+        answer:
+          "Many systems allow remote viewing. We tell you what is possible with the system you choose and set it up where it is supported.",
+      },
+      {
+        question: "Do I need permission to install CCTV?",
+        answer:
+          "In rented properties, check with your landlord, and in buildings with shared areas follow the building management's rules. Cameras should not be pointed at neighbours' private spaces.",
+      },
+      {
+        question: "How much does CCTV installation cost?",
+        answer:
+          "It depends on the number of cameras, the recorder and the cabling needed. We confirm the price before any work starts.",
+      },
+    ],
+    relatedSlugs: ["electrical", "locksmith", "commercial-maintenance"],
+    metaDescription:
+      "CCTV installation in Dubai: security cameras fitted, cabled and set up for villas, apartments, shops and offices. Free quotes.",
+    seoSection: {
+      title: "CCTV Installation for Dubai Homes and Businesses",
+      paragraphs: [
+        "A CCTV system only helps if the cameras cover the right places and record reliably. Careful positioning, tidy cabling and testing are what make a system dependable.",
+        "Cabling and power are handled by our [[electrical team|/services/electrical]], and door security by our [[locksmith service|/services/locksmith]]. Shops and offices can pair installation with [[commercial property maintenance|/services/commercial-maintenance]].",
+        "Landlords and property managers can add system checks to a [[maintenance contract|/maintenance-contracts]].",
+      ],
+    },
+  },
+  {
+    slug: "aluminium-glass",
+    category: "trade",
+    title: "Aluminium & Glass Works",
+    shortTitle: "Aluminium & Glass",
+    seoTitle: "Aluminium & Glass Works",
+    tagline: "Windows, doors, partitions and glass repaired and fitted",
+    ctaHeading: "Need Glass or Aluminium Work?",
+    description:
+      "Aluminium and glass works in Dubai: windows, sliding doors, glass partitions, shower screens and mirrors fitted, repaired and replaced.",
+    overview:
+      "Aluminium and glass works cover fitting, repairing and replacing aluminium windows and sliding doors, glass partitions, shower screens, mirrors and glass panels. Common jobs are a sliding door that jams or has come off its track, a cracked glass pane, worn rollers and seals, a new shower screen or a glass partition for an office. We work in villas, apartments and offices across Dubai, measure on site and fit the work neatly. Send a photo of the window, door or glass on WhatsApp and we will confirm what is involved and quote before we visit.",
+    icon: PanelsTopLeft,
+    image: images.services["aluminium-glass"],
+    heroImage: images.services["aluminium-glass"],
+    problems: [
+      "A sliding door or window that jams or comes off its track",
+      "Cracked or broken glass",
+      "Worn rollers, locks or seals",
+      "A shower screen, mirror or glass panel to fit",
+      "A glass partition for an office or room",
+    ],
+    included: [
+      "Repair and adjustment of aluminium windows and sliding doors",
+      "Replacement of rollers, locks and seals",
+      "Glass replacement and glazing",
+      "Shower screens and mirrors",
+      "Glass partitions for homes and offices",
+      "Measuring and fitting on site",
+    ],
+    benefits: [
+      { title: "Measured On Site", description: "Glass and frames are measured at the property, not guessed.", icon: Ruler },
+      { title: "Smooth Operation", description: "Sliding doors and windows adjusted to run and lock properly.", icon: CheckCircle2 },
+      { title: "Homes & Offices", description: "Fitted neatly with the area protected and cleaned.", icon: Users },
+    ],
+    approach: [
+      "We measure on site and agree the specification before ordering.",
+      "Worn parts such as rollers and seals are replaced, not just adjusted.",
+      "Glazing is fitted securely, and the area is protected while we work.",
+      "We clean up and test every door and window before we leave.",
+    ],
+    subServices: [
+      { title: "Sliding Door & Window Repair", description: "Jammed, loose or derailed doors and windows repaired.", image: images.subServices["aluminium-glass"][0] },
+      { title: "Glass Replacement", description: "Cracked or broken glass replaced.", image: images.subServices["aluminium-glass"][1] },
+      { title: "Shower Screens & Mirrors", description: "Screens and mirrors measured and fitted.", image: images.subServices["aluminium-glass"][2] },
+      { title: "Glass Partitions", description: "Glass partitions fitted for offices and rooms.", image: images.subServices["aluminium-glass"][3] },
+    ],
+    process: genericProcess("aluminium and glass"),
+    faqs: [
+      {
+        question: "Do you repair aluminium windows and sliding doors in Dubai?",
+        answer:
+          "Yes. We repair, adjust and replace parts of aluminium windows and sliding doors, including rollers, locks and seals.",
+      },
+      {
+        question: "Can you replace cracked glass?",
+        answer:
+          "Yes. We measure and replace cracked or broken glass, and can advise on the right type of glass for the location.",
+      },
+      {
+        question: "Do you fit shower screens and mirrors?",
+        answer:
+          "Yes. We measure on site and fit shower screens, mirrors and glass panels.",
+      },
+      {
+        question: "Can you install glass partitions in an office?",
+        answer:
+          "Yes. We fit glass partitions for offices and rooms, and can coordinate with our fit-out team for wider works.",
+      },
+      {
+        question: "How much do aluminium and glass works cost?",
+        answer:
+          "It depends on the size, type of glass and work involved. We measure on site and confirm the price before starting.",
+      },
+    ],
+    relatedSlugs: ["renovation-fit-out", "handyman", "gypsum-false-ceiling"],
+    metaDescription:
+      "Aluminium and glass works in Dubai: windows, sliding doors, partitions, shower screens and mirrors fitted and repaired. Free quotes.",
+    seoSection: {
+      title: "Aluminium and Glass Works for Dubai Properties",
+      paragraphs: [
+        "Dubai's heat, dust and humidity wear sliding door rollers, seals and locks faster than many people expect, so a door that has started to stick is usually a sign it needs servicing, not replacing.",
+        "For wider building work, our [[renovation and fit-out|/services/renovation-fit-out]] team coordinates glass partitions with ceilings, flooring and painting, and our [[handyman service|/services/handyman]] covers small adjustments.",
+        "Landlords can include window and door checks in a [[maintenance contract|/maintenance-contracts]].",
+      ],
+    },
+  },
 ];
 
 export function getServiceBySlug(slug: string) {

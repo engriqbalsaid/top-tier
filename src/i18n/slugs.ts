@@ -40,6 +40,14 @@ export const arabicSegments: Record<string, string> = {
   "move-in-move-out-maintenance": "صيانة-الانتقال-والتسليم",
   "holiday-home-maintenance": "صيانة-البيوت-السياحية",
   "emergency-maintenance": "الصيانة-الطارئة",
+  "pest-control": "مكافحة-الحشرات",
+  "deep-cleaning": "التنظيف-العميق",
+  "sofa-carpet-cleaning": "تنظيف-الكنب-والسجاد",
+  locksmith: "تركيب-واصلاح-الاقفال",
+  "appliance-repair": "اصلاح-الاجهزة-المنزلية",
+  "curtains-blinds": "تركيب-الستائر-والبرادي",
+  "cctv-installation": "تركيب-كاميرات-المراقبة",
+  "aluminium-glass": "اعمال-الالمنيوم-والزجاج",
 
   // Areas
   "downtown-dubai": "وسط-مدينة-دبي",
@@ -55,6 +63,14 @@ export const arabicSegments: Record<string, string> = {
   "the-springs-and-the-meadows": "السبرينغز-والميدوز",
   "emirates-hills": "ايمرتس-هيلز",
   "dubai-silicon-oasis": "واحة-دبي-للسيليكون",
+  "palm-jumeirah": "نخلة-جميرا",
+  "al-barari": "البراري",
+  "motor-city": "مدينة-السيارات",
+  "damac-hills": "داماك-هيلز",
+  "international-city": "المدينة-العالمية",
+  jumeirah: "جميرا",
+  deira: "ديرة",
+  "bur-dubai": "بر-دبي",
 
   // Blog posts
   "signs-your-water-tank-needs-cleaning": "علامات-حاجة-خزان-المياه-الى-التنظيف",

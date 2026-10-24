@@ -181,8 +181,21 @@ async function main() {
     const sorted = Object.fromEntries(Object.entries(ar).sort(([a], [b]) => a.localeCompare(b)));
     writeJson(arPath, sorted);
     console.log(`Merged ${added} translations (total ${Object.keys(sorted).length}).`);
+  } else if (command === "merge-idx") {
+    // merge-idx <todo.json> <translations.json>: translations keyed by 1-based position in the todo file.
+    const todo = Object.keys(readJson(path.resolve(args[0])));
+    const part = readJson(path.resolve(args[1]));
+    const byHash: Record<string, string> = {};
+    for (const [index, text] of Object.entries(part)) {
+      const hash = todo[Number(index) - 1];
+      if (hash && text) byHash[hash] = text;
+    }
+    const tmp = path.resolve(args[1]).replace(/\.json$/, ".resolved.json");
+    writeJson(tmp, byHash);
+    process.argv = [...process.argv.slice(0, 2), "merge", tmp];
+    await main();
   } else {
-    console.log("Usage: tsx scripts/i18n.ts <extract|check|todo|merge>");
+    console.log("Usage: tsx scripts/i18n.ts <extract|check|todo|merge|merge-idx>");
     process.exit(2);
   }
 }
