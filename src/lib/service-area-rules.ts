@@ -28,6 +28,13 @@ const ALL_AREAS = [
 export const excludedServiceAreas: Record<string, string[]> = {
   // Umbrella page: the villa / apartment / commercial pages carry the area-level detail.
   "property-maintenance": ALL_AREAS,
+  // Topic pages without area variants: the area-level detail lives on the core service pages.
+  "ac-installation": ALL_AREAS,
+  "drain-cleaning": ALL_AREAS,
+  "furniture-assembly": ALL_AREAS,
+  "move-in-move-out-maintenance": ALL_AREAS,
+  "holiday-home-maintenance": ALL_AREAS,
+  "emergency-maintenance": ALL_AREAS,
   "villa-maintenance": APARTMENT_ONLY_AREAS,
   "apartment-maintenance": VILLA_ONLY_AREAS,
   "commercial-maintenance": VILLA_ONLY_AREAS,
