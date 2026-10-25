@@ -299,7 +299,7 @@ export const services: Service[] = [
           "Yes, we can assess an older fuse box and upgrade it to a modern distribution board where needed.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "gypsum-false-ceiling", "renovation-fit-out"],
+    relatedSlugs: ["ac-maintenance-repair", "gypsum-false-ceiling", "renovation-fit-out", "villa-maintenance"],
     metaDescription:
       "Licensed electrical repair and maintenance services in Dubai — sockets, lighting, DB works and fault-finding for homes and offices.",
     seoSection: {
@@ -385,7 +385,7 @@ export const services: Service[] = [
           "We'll do our best to match existing fittings and finishes, though exact matches depend on what's currently available from suppliers.",
       },
     ],
-    relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection"],
+    relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection", "villa-maintenance"],
     metaDescription:
       "Reliable plumbing services in Dubai — leak repairs, drain unblocking, pipe replacement and sanitary fittings for homes and offices.",
     seoSection: {
@@ -637,7 +637,7 @@ export const services: Service[] = [
           "Yes, we assemble beds, wardrobes, desks and other flat-pack furniture, and fix tall units to the wall where needed for safety.",
       },
     ],
-    relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling", "furniture-assembly"],
+    relatedSlugs: ["painting", "renovation-fit-out", "gypsum-false-ceiling", "furniture-assembly", "villa-maintenance"],
     metaDescription:
       "Need a carpenter in Dubai? Door repairs, cabinet and wardrobe fixing, custom shelving, partitions and furniture assembly for homes and offices.",
     guide: {
@@ -938,7 +938,7 @@ export const services: Service[] = [
           "Yes, in most cases, though some areas may need to stay dry and undisturbed for a period during curing.",
       },
     ],
-    relatedSlugs: ["plumbing", "tiling", "renovation-fit-out", "leak-detection"],
+    relatedSlugs: ["plumbing", "tiling", "renovation-fit-out", "leak-detection", "villa-maintenance"],
     metaDescription:
       "Roof, terrace and bathroom waterproofing services in Dubai to stop leaks and protect your property.",
     seoSection: {
@@ -1530,7 +1530,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
     metaDescription:
-      "Villa maintenance company in Dubai — annual maintenance contracts and one-off visits covering AC, electrical, plumbing, painting and repairs from one team.",
+      "Villa maintenance company in Dubai for family and luxury villas. Annual contracts or one-off visits for AC, electrical, plumbing and painting. Free quote.",
     guide: {
       eyebrow: "Contracts",
       title: "Villa Maintenance Contracts: How They Work",
@@ -2157,7 +2157,7 @@ export const services: Service[] = [
           "It depends on the number and type of units and how long they have gone without cleaning. We confirm the price before any work starts, and cleaning several units in one visit helps keep the cost down.",
       },
     ],
-    relatedSlugs: ["ac-maintenance-repair", "ac-duct-cleaning", "ac-installation"],
+    relatedSlugs: ["ac-maintenance-repair", "ac-duct-cleaning", "ac-installation", "villa-maintenance"],
     metaDescription:
       "AC cleaning in Dubai for villas, apartments and offices: filters, coils, drain tray and blower cleaned and the drain cleared. Free quotes.",
     guide: {
