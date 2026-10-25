@@ -28,7 +28,10 @@ const paintingPhotos = {
   villaRoom: "/images/painting/villa-painting-living-room-dubai.jpg",
   doorWhite: "/images/painting/door-painting-white-door-frame-dubai.jpg",
   moveOutRoom: "/images/painting/move-out-painting-empty-room-dubai.jpg",
-  commercialSpace: "/images/painting/commercial-painting-office-space-dubai.jpg",
+  paintingTools: "/images/painting/painting-tools-drop-cloth-dubai.jpg",
+  studioApartment: "/images/painting/studio-painting-apartment-dubai.jpg",
+  officeOpenPlan: "/images/painting/office-painting-open-plan-dubai.jpg",
+  commercialShowroom: "/images/painting/commercial-painting-showroom-dubai.jpg",
 };
 
 export const imageAlts: Record<string, string> = {
@@ -50,13 +53,16 @@ export const imageAlts: Record<string, string> = {
   [paintingPhotos.villaRoom]: "Spacious villa living room in Dubai prepared for painting, with covered furniture and a ladder",
   [paintingPhotos.doorWhite]: "Freshly painted white interior door and frame with a paint can on a drop cloth",
   [paintingPhotos.moveOutRoom]: "Empty, freshly painted apartment room ready for handover after move-out painting",
-  [paintingPhotos.commercialSpace]: "Large commercial space prepared for painting, with covered floors, a scaffold tower and roller poles",
+  [paintingPhotos.paintingTools]: "Roller with a red handle, paint tin, tape and brush laid out on a drop cloth ready for painting",
+  [paintingPhotos.studioApartment]: "Compact studio apartment with a dark feature wall, a red armchair and a paint tray on a drop cloth",
+  [paintingPhotos.officeOpenPlan]: "Open-plan office with desks covered and a red feature wall being painted with a roller",
+  [paintingPhotos.commercialShowroom]: "Large commercial showroom with a red painted accent band, a scaffold tower and covered floors",
 };
 
 export const images = {
   // Self-hosted (not proxied through Unsplash) since it's the largest-impact
   // LCP image on the site's most-visited page.
-  paintingHero: paintingPhotos.apartmentWall,
+  paintingHero: paintingPhotos.paintingTools,
   heroHome: "/images/hero/home.jpg",
   aboutVilla: unsplash("photo-1735320859351-61dd67be547e", 1600),
   aboutTools: unsplash("photo-1585569695919-db237e7cc455", 1400),
@@ -132,9 +138,9 @@ export const images = {
     "curtains-blinds": unsplash("photo-1600210491369-e753d80a41f3"),
     "cctv-installation": unsplash("photo-1758101755915-462eddc23f57"),
     "aluminium-glass": unsplash("photo-1631193816258-28b44b21e78b"),
-    "studio-painting": paintingPhotos.beforeAfter,
-    "office-painting": paintingPhotos.villaHallway,
-    "commercial-painting": paintingPhotos.commercialSpace,
+    "studio-painting": paintingPhotos.studioApartment,
+    "office-painting": paintingPhotos.officeOpenPlan,
+    "commercial-painting": paintingPhotos.commercialShowroom,
     "spray-painting": paintingPhotos.boundaryWall,
     "industrial-painting": paintingPhotos.crackRepair,
     "exterior-painting": paintingPhotos.villaExterior,
