@@ -71,7 +71,7 @@ export function DesktopServicesMenu({ labels, groupTitles, text }: DesktopServic
         <div className="absolute inset-x-0 top-full z-20 pt-0">
           <div className="max-h-[calc(100vh-6rem)] overflow-y-auto border-y border-ink-100 bg-white shadow-card-hover">
             <Container className="py-8">
-              <div className="grid grid-cols-3 gap-x-8 gap-y-8 xl:grid-cols-6">
+              <div className="grid grid-cols-2 gap-x-8 gap-y-8 lg:grid-cols-4">
                 {groups.map((group, index) => (
                   <div key={group.title}>
                     <p className="mb-3 border-b border-ink-100 pb-2 text-xs font-bold uppercase tracking-wide text-primary">
