@@ -396,6 +396,86 @@ export const areaGuides: Record<string, AreaGuide> = {
       },
     ],
   },
+  "villa-maintenance:arabian-ranches": {
+    title: "Villa Maintenance in Arabian Ranches",
+    paragraphs: [
+      "Arabian Ranches is one of Dubai's older villa communities, so many homes now have ageing AC units, water heaters and pumps that fail one after another. A single inspection across the whole villa shows which of these need attention first, instead of finding out one breakdown at a time.",
+      "Gardens and outdoor units collect sand and leaves, and exterior paint and sealants take the full force of the sun. Arabian Ranches villa maintenance therefore leans on outdoor AC condensers, exterior walls and plumbing runs as much as on the rooms inside.",
+      "For owners and landlords we can cover AC, plumbing, electrical, painting and general repairs in one visit, or set up a regular schedule through a maintenance contract.",
+    ],
+    faqs: [
+      {
+        question: "Do you offer villa maintenance contracts in Arabian Ranches?",
+        answer:
+          "Yes. Arabian Ranches villa owners and landlords can choose the trades to cover, with scheduled visits through the year and a single point of contact.",
+      },
+      {
+        question: "Can you check an older Arabian Ranches villa from top to bottom?",
+        answer:
+          "Yes. We walk the villa room by room and outside, list what needs repair now and what can wait, and quote it together so you can plan the work.",
+      },
+    ],
+  },
+  "villa-maintenance:dubai-hills-estate": {
+    title: "Villa Maintenance in Dubai Hills Estate",
+    paragraphs: [
+      "Many Dubai Hills Estate villas and townhouses are still relatively new, so some systems may be under developer warranty. Check your warranty first; for anything outside it, or for routine upkeep between warranty visits, our team can inspect and quote.",
+      "Two-storey homes here usually run hotter upstairs, so villa maintenance in Dubai Hills often starts with the AC: filters, ducts, thermostats and condensers, checked alongside electrical and plumbing in the same visit.",
+      "Newer villas still benefit from regular checks. Water heaters, drainage and exterior seals are easier and cheaper to look after before small faults appear.",
+    ],
+    faqs: [
+      {
+        question: "Should I use my developer warranty or a maintenance company in Dubai Hills?",
+        answer:
+          "Use the warranty for anything it covers. For faults outside it, routine servicing or work you want done on your schedule, we can inspect and give a written quote.",
+      },
+      {
+        question: "Do you maintain townhouses as well as villas in Dubai Hills Estate?",
+        answer:
+          "Yes. We maintain villas and townhouses across Dubai Hills Estate, either as one-off visits or on a regular schedule.",
+      },
+    ],
+  },
+  "villa-maintenance:emirates-hills": {
+    title: "Villa Maintenance in Emirates Hills",
+    paragraphs: [
+      "Emirates Hills mansions are large, multi-storey homes that often run several ducted AC systems, each with its own outdoor unit, plus multiple water heaters and long plumbing runs. At that scale a planned maintenance schedule matters more than reacting to faults.",
+      "We look after AC, plumbing, electrical, painting and joinery together, flag ageing components before they fail in summer, and keep a record of work done so the next visit starts from the facts.",
+      "Visits are arranged around the household and any estate access rules, and floors, furniture and finishes are protected throughout.",
+    ],
+    faqs: [
+      {
+        question: "Do you maintain large and luxury villas in Emirates Hills?",
+        answer:
+          "Yes. We look after larger, high-specification homes with careful workmanship, protected floors and furniture, and one point of contact for every trade.",
+      },
+      {
+        question: "Can I get a yearly maintenance contract for an Emirates Hills villa?",
+        answer:
+          "Yes. For large villas we recommend a contract with scheduled visits through the year and priority response if something fails; the scope and price are set out before you sign.",
+      },
+    ],
+  },
+  "villa-maintenance:the-springs-and-the-meadows": {
+    title: "Villa Maintenance in The Springs and The Meadows",
+    paragraphs: [
+      "The Springs and The Meadows are established townhouse and villa communities built around landscaped lakes. Many homes have been lived in for years, so original AC units, water heaters, pumps and paintwork are reaching the point where repeated repairs cost more than planned upkeep.",
+      "Smaller gardens and rooftops put outdoor AC units close to dust and leaves, and exterior paint and sealants wear with the sun. A seasonal check of these keeps small faults from becoming larger repairs.",
+      "We cover AC, plumbing, electrical, painting and general repairs for owners, tenants and landlords, and give an honest view on when repairing is better value than replacing.",
+    ],
+    faqs: [
+      {
+        question: "Do you maintain townhouses in The Springs and The Meadows?",
+        answer:
+          "Yes. We maintain townhouses and villas across The Springs and The Meadows, with one-off visits or regular scheduled checks.",
+      },
+      {
+        question: "Can you prepare a villa in The Springs for new tenants?",
+        answer:
+          "Yes. We carry out move-in and move-out checks, repairs and touch-up painting so the villa is ready before the tenancy starts.",
+      },
+    ],
+  },
   "painting:dubai-marina": {
     title: "Painting a Dubai Marina Apartment: What to Know",
     paragraphs: [
