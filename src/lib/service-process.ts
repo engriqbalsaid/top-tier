@@ -252,4 +252,28 @@ export const serviceProcess: Record<string, ServiceProcessStep[]> = {
     ["Plan Drying Time", "Doors are scheduled so each room is usable while paint dries."],
     ["Sand, Prime, Paint and Check", "Doors are prepared, painted and checked for a clean, even finish."]
   ),
+  "apartment-painting": steps(
+    ["Tell Us About the Apartment", "Share the building, the number of rooms and photos of the walls."],
+    ["Check Building Rules", "We confirm access hours, permits and any lift or parking arrangements."],
+    ["Schedule Room by Room", "The work is sequenced so you can keep using the flat."],
+    ["Prepare, Paint and Walk Through", "Walls are prepared and painted, then checked with you room by room."]
+  ),
+  "villa-painting": steps(
+    ["Tell Us About the Villa", "Share the size, the number of rooms and whether you want interior, exterior or both."],
+    ["Walk the Property", "We check high walls, staircases, exterior and access, then quote the whole job."],
+    ["Agree the Room Order", "Rooms are sequenced so the household can keep using the villa."],
+    ["Prepare, Paint and Inspect", "Surfaces are prepared and painted, then inspected with you room by room."]
+  ),
+  "wall-painting": steps(
+    ["Send a Photo of the Wall", "Share a photo of the wall, its size and the colour you have in mind."],
+    ["Check Condition and Colour", "We look at cracks, marks and how well the colour needs to match."],
+    ["Pick a Time", "A visit is booked, with the room arranged so furniture is protected."],
+    ["Fill, Prime and Paint", "The wall is repaired, primed and painted, then checked with you."]
+  ),
+  "move-out-painting": steps(
+    ["Tell Us Your Handover Date", "Share the property, the date you hand back the keys and what the contract says about painting."],
+    ["Inspect the Walls", "We check marks, damage and colour, and quote the repaint you actually need."],
+    ["Plan Backwards From the Date", "Work is scheduled to finish ahead of the handover."],
+    ["Repaint, Clean and Check", "Walls are repaired and painted, and the property is left ready for inspection."]
+  ),
 };

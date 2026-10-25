@@ -128,6 +128,10 @@ export const images = {
     "industrial-painting": paintingPhotos.crackRepair,
     "exterior-painting": paintingPhotos.villaExterior,
     "door-painting": paintingPhotos.doorFrame,
+    "apartment-painting": paintingPhotos.apartmentWall,
+    "villa-painting": paintingPhotos.luxuryLivingRoom,
+    "wall-painting": paintingPhotos.wallSanding,
+    "move-out-painting": paintingPhotos.moveOut,
   } as Record<string, string>,
 
   projects: {
@@ -383,6 +387,30 @@ export const images = {
       paintingPhotos.furnitureProtection,
       paintingPhotos.luxuryLivingRoom,
       paintingPhotos.villaHallway,
+    ],
+    "apartment-painting": [
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.wallSanding,
+      paintingPhotos.luxuryLivingRoom,
+      paintingPhotos.moveOut,
+    ],
+    "villa-painting": [
+      paintingPhotos.villaHallway,
+      paintingPhotos.villaCeiling,
+      paintingPhotos.villaExterior,
+      paintingPhotos.boundaryWall,
+    ],
+    "wall-painting": [
+      paintingPhotos.crackRepair,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.luxuryLivingRoom,
+      paintingPhotos.villaHallway,
+    ],
+    "move-out-painting": [
+      paintingPhotos.wallSanding,
+      paintingPhotos.apartmentWall,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.beforeAfter,
     ],
   } as Record<string, string[]>,
 

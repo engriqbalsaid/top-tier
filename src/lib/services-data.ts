@@ -527,7 +527,7 @@ export const services: Service[] = [
           "Yes, Top Tier Technical Services is a Dubai-based painting contractor working across villas, apartments, flats and offices citywide.",
       },
     ],
-    relatedSlugs: ["exterior-painting", "door-painting", "office-painting", "renovation-fit-out", "villa-maintenance"],
+    relatedSlugs: ["apartment-painting", "villa-painting", "wall-painting", "move-out-painting", "exterior-painting", "door-painting"],
     metaDescription:
       "Painting services in Dubai for villas, apartments and offices: interior & exterior, move-out painting and wall repair. Same-day quotes.",
     seoSection: {
@@ -4386,6 +4386,446 @@ export const services: Service[] = [
         "Repainting doors and frames is a quick way to refresh a room, especially when the walls are being painted at the same time.",
         "Our [[painting team|/services/painting]] often does doors alongside wall repainting, and [[spray painting|/services/spray-painting]] suits doors and cabinets where a very smooth finish is wanted. Damaged doors can be repaired by our [[carpentry team|/services/carpentry]].",
         "If the lock or hinge is the real problem, see our [[locksmith service|/services/locksmith]].",
+      ],
+    },
+  },
+  {
+    slug: "apartment-painting",
+    category: "trade",
+    title: "Apartment Painting Services",
+    shortTitle: "Apartment Painting",
+    seoTitle: "Apartment Painting Services",
+    tagline: "Whole-apartment repaints handled start to finish",
+    ctaHeading: "Ready to Repaint Your Apartment?",
+    description:
+      "Apartment painting in Dubai: full-flat and single-room repaints with preparation, protection of furniture and floors, and a tidy finish.",
+    overview:
+      "Apartment painting covers everything from one bedroom to a full flat: walls, ceilings, doors and trims. In towers there are extra things to plan, such as building access rules, contractor permits and lift booking. We check these before the visit, protect furniture and floors, prepare the walls and finish room by room so the apartment stays usable. Send photos and the number of rooms on WhatsApp for a free quote.",
+    icon: Building2,
+    image: images.services["apartment-painting"],
+    heroImage: images.services["apartment-painting"],
+    problems: [
+      "Scuffed, stained or yellowing walls after years of use",
+      "A flat that needs repainting before a new tenant moves in",
+      "Marks left by furniture, pictures or previous tenants",
+      "Ceiling stains from an upstairs leak that has been fixed",
+      "Building rules that make arranging a painter complicated",
+    ],
+    included: [
+      "Whole-apartment and single-room repainting",
+      "Wall and ceiling painting",
+      "Door, frame and skirting painting",
+      "Preparation, filling and sanding",
+      "Furniture and floor protection",
+      "Building access and permit arrangements",
+    ],
+    benefits: [
+      { title: "Tower Rules Handled", description: "We confirm building access, permits and lift booking before the visit.", icon: Building2 },
+      { title: "Room-by-Room Plan", description: "Rooms are painted in turn so you can keep using the flat.", icon: Clock3 },
+      { title: "Neat Finish", description: "Masked edges, protected floors and a clean-up at the end.", icon: Sparkles },
+    ],
+    approach: [
+      "We ask about the building's contractor rules before we quote.",
+      "Rooms are sequenced so beds and living areas stay usable.",
+      "Walls are filled, sanded and primed before painting.",
+      "We walk each room with you before we leave.",
+    ],
+    subServices: [
+      { title: "Full Apartment Repaint", description: "Every room painted in one planned job.", image: images.subServices["apartment-painting"][0] },
+      { title: "Single Room & Feature Walls", description: "One room or one wall refreshed without a full repaint.", image: images.subServices["apartment-painting"][1] },
+      { title: "Ceiling & Stain Repainting", description: "Ceilings repainted after leaks have been repaired.", image: images.subServices["apartment-painting"][2] },
+      { title: "Pre-Tenancy Apartment Repaint", description: "A flat repainted ready for a new tenant.", image: images.subServices["apartment-painting"][3] },
+    ],
+    process: serviceProcess["apartment-painting"],
+    faqs: [
+      {
+        question: "How long does it take to paint an apartment?",
+        answer:
+          "It depends on the size and the amount of preparation. We give an expected duration in the quotation once we know the number of rooms and the wall condition.",
+      },
+      {
+        question: "Do you need a permit to paint in an apartment building?",
+        answer:
+          "Many towers ask contractors to register and work within set hours. We confirm the building's rules before we come.",
+      },
+      {
+        question: "Can you paint while I live in the apartment?",
+        answer:
+          "Yes. We paint room by room and protect furniture and floors so you can keep using the rest of the flat.",
+      },
+      {
+        question: "Can you repaint only the rooms that need it?",
+        answer:
+          "Yes. We can repaint a single room, a feature wall or the whole apartment.",
+      },
+      {
+        question: "How do I get a quote for apartment painting?",
+        answer:
+          "Send photos and the number of rooms on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "studio-painting", "apartment-maintenance"],
+    metaDescription:
+      "Apartment painting in Dubai: full-flat and single-room repaints with furniture protection and a free quote.",
+    guide: {
+      eyebrow: "Apartment Guide",
+      title: "Planning an Apartment Repaint in a Dubai Tower",
+      description: "A few checks before the painters arrive save time on the day.",
+      items: [
+        {
+          title: "Ask Building Management",
+          text: "Confirm contractor registration, permitted hours and any deposit.",
+        },
+        {
+          title: "Book the Lift",
+          text: "Paint and ladders need lift access, which towers often schedule.",
+        },
+        {
+          title: "Decide the Order",
+          text: "Painting the bedroom or living area first depends on how you live in the flat.",
+        },
+        {
+          title: "Check Your Tenancy",
+          text: "Rented flats may need landlord approval for colour changes.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Apartment Painting in Dubai",
+      paragraphs: [
+        "An apartment repaint is mostly planning: building rules, access and the order of rooms. The painting itself follows once those are settled.",
+        "Our [[painting team|/services/painting]] covers the full range of interior and exterior work, and [[apartment maintenance|/services/apartment-maintenance]] bundles painting with other upkeep. Smaller flats are covered by [[studio painting|/services/studio-painting]].",
+        "If you are handing back the keys, see [[move-out painting|/services/move-out-painting]].",
+      ],
+    },
+  },
+  {
+    slug: "villa-painting",
+    category: "trade",
+    title: "Villa Painting Services",
+    shortTitle: "Villa Painting",
+    seoTitle: "Villa Painting Services",
+    tagline: "Interior and exterior painting for the whole villa",
+    ctaHeading: "Ready to Repaint Your Villa?",
+    description:
+      "Villa painting in Dubai: interior, exterior, double-height walls, staircases and boundary walls, planned room by room.",
+    overview:
+      "A villa has more to paint than an apartment: double-height walls, staircases, several bedrooms, an exterior and a boundary wall. Villa painting is planned as a project, with the order of rooms, access to high walls and protection of furniture and floors agreed up front. We cover inside and out, and can combine interior and exterior work in one visit schedule. Send photos on WhatsApp for a free quote.",
+    icon: Home,
+    image: images.services["villa-painting"],
+    heroImage: images.services["villa-painting"],
+    problems: [
+      "Faded interior walls across many rooms",
+      "High walls and double-height ceilings that are hard to reach",
+      "Staircases and landings with marks and wear",
+      "Exterior walls and boundary walls weathered by sun and sand",
+      "A villa that needs repainting before selling or renting",
+    ],
+    included: [
+      "Full villa interior repainting",
+      "Double-height wall and ceiling painting",
+      "Staircase, hallway and landing painting",
+      "Exterior and boundary wall painting",
+      "Door, frame and skirting painting",
+      "Furniture and floor protection throughout",
+    ],
+    benefits: [
+      { title: "Planned as a Project", description: "Rooms, access and timing are agreed before work starts.", icon: Clock3 },
+      { title: "High Walls Covered", description: "Double-height walls and staircases are planned for properly.", icon: Home },
+      { title: "Inside and Out", description: "Interior and exterior work can share one schedule.", icon: CheckCircle2 },
+    ],
+    approach: [
+      "We walk the villa to note high walls, staircases and exterior areas.",
+      "The order of rooms is agreed so the household can keep living there.",
+      "Walls are repaired, sanded and primed before painting.",
+      "We inspect the finish room by room with you.",
+    ],
+    subServices: [
+      { title: "Villa Interior Repaint", description: "Every room painted in one planned job.", image: images.subServices["villa-painting"][0] },
+      { title: "Double-Height & Staircase Painting", description: "High walls, stairwells and landings painted with proper access.", image: images.subServices["villa-painting"][1] },
+      { title: "Exterior Villa Painting", description: "Exterior walls repainted after cleaning and repair.", image: images.subServices["villa-painting"][2] },
+      { title: "Boundary Wall Painting", description: "Compound walls repainted.", image: images.subServices["villa-painting"][3] },
+    ],
+    process: serviceProcess["villa-painting"],
+    faqs: [
+      {
+        question: "Do you paint both inside and outside the villa?",
+        answer:
+          "Yes. We paint villa interiors, exteriors and boundary walls, and can plan them in one schedule.",
+      },
+      {
+        question: "Can you paint double-height walls and staircases?",
+        answer:
+          "Yes. We plan access for high walls and stairwells before work starts.",
+      },
+      {
+        question: "Can you paint while we are living in the villa?",
+        answer:
+          "Yes. Rooms are painted in turn, with furniture and floors protected.",
+      },
+      {
+        question: "How long does a villa repaint take?",
+        answer:
+          "It depends on the size, the amount of preparation and whether the exterior is included. We confirm an expected duration in the quotation.",
+      },
+      {
+        question: "How do I get a quote for villa painting?",
+        answer:
+          "Send photos on WhatsApp, or ask for a visit. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "exterior-painting", "villa-maintenance"],
+    metaDescription:
+      "Villa painting in Dubai: interior, exterior, double-height walls and boundary walls. Free quote.",
+    guide: {
+      eyebrow: "Villa Guide",
+      title: "What to Plan for When Painting a Villa",
+      description: "Villas bring more rooms, more height and an exterior.",
+      items: [
+        {
+          title: "Access to High Walls",
+          text: "Double-height walls and stairwells need proper access equipment.",
+        },
+        {
+          title: "Room Order",
+          text: "Plan which rooms to do first so the household can keep living there.",
+        },
+        {
+          title: "Inside and Out Together",
+          text: "Combining interior and exterior can save visits.",
+        },
+        {
+          title: "Preparation First",
+          text: "Repairing cracks and marks before painting is what makes it last.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Villa Painting in Dubai",
+      paragraphs: [
+        "A villa repaint is a project, not a single job. The order of rooms, the access to high walls and the exterior all need planning before the first coat.",
+        "Our [[painting service|/services/painting]] covers interior and exterior work, [[exterior painting|/services/exterior-painting]] has the detail on outside walls and boundary walls, and [[villa maintenance|/services/villa-maintenance]] can include painting in a regular schedule.",
+        "For moving between tenants, see [[move-out painting|/services/move-out-painting]].",
+      ],
+    },
+  },
+  {
+    slug: "wall-painting",
+    category: "trade",
+    title: "Wall Painting Services",
+    shortTitle: "Wall Painting",
+    seoTitle: "Wall Painting Services",
+    tagline: "Single walls and whole rooms painted cleanly",
+    ctaHeading: "Need a Wall Repainted?",
+    description:
+      "Wall painting in Dubai for single walls, feature walls and whole rooms, with crack filling, priming and clean edges.",
+    overview:
+      "Not every job needs a full repaint. Wall painting covers a single wall, a feature wall or a room, with the preparation that makes the new paint look even: filling cracks and dents, sanding, priming and masking clean edges. We match the existing colour where you want the wall to blend in, or help you choose a new one. Send a photo of the wall on WhatsApp for a free quote.",
+    icon: PaintRoller,
+    image: images.services["wall-painting"],
+    heroImage: images.services["wall-painting"],
+    problems: [
+      "One wall that is stained, marked or damaged",
+      "A feature wall you want in a new colour",
+      "Cracks and dents that show through the paint",
+      "A patch repair that does not match the surrounding wall",
+      "Walls that look uneven after a quick touch-up",
+    ],
+    included: [
+      "Single wall and feature wall painting",
+      "Full room wall painting",
+      "Crack filling and dent repair",
+      "Sanding and priming",
+      "Colour matching on request",
+      "Masked edges and clean finishes",
+    ],
+    benefits: [
+      { title: "Only What You Need", description: "Paint one wall or one room without repainting the whole home.", icon: Paintbrush },
+      { title: "Even Finish", description: "Preparation and priming avoid patchy, uneven results.", icon: CheckCircle2 },
+      { title: "Colour Matching", description: "We match existing colours so repairs blend in.", icon: Sparkles },
+    ],
+    approach: [
+      "We look at the wall in daylight to judge marks and unevenness.",
+      "Cracks and dents are filled and sanded before painting.",
+      "We match the colour, or help you choose a new one.",
+      "The edges are masked so lines at ceilings and corners stay clean.",
+    ],
+    subServices: [
+      { title: "Feature Wall Painting", description: "An accent wall in a new colour.", image: images.subServices["wall-painting"][0] },
+      { title: "Single Wall Repaint", description: "A damaged or stained wall repainted.", image: images.subServices["wall-painting"][1] },
+      { title: "Room Wall Painting", description: "All walls in one room painted.", image: images.subServices["wall-painting"][2] },
+      { title: "Crack & Patch Repair", description: "Cracks and patches repaired before painting.", image: images.subServices["wall-painting"][3] },
+    ],
+    process: serviceProcess["wall-painting"],
+    faqs: [
+      {
+        question: "Can you paint just one wall?",
+        answer:
+          "Yes. We paint single walls and feature walls, and match the colour to the rest of the room when you want it to blend in.",
+      },
+      {
+        question: "Will a patch repair match the rest of the wall?",
+        answer:
+          "We match the colour and finish as closely as possible, and may paint the whole wall so the result is even.",
+      },
+      {
+        question: "Do you fix cracks before painting?",
+        answer:
+          "Yes. Cracks and dents are filled and sanded first, because they show through new paint.",
+      },
+      {
+        question: "Can you help me choose a colour?",
+        answer:
+          "Yes. Tell us the room and the look you want and we can advise during the quotation.",
+      },
+      {
+        question: "How do I get a quote for wall painting?",
+        answer:
+          "Send a photo of the wall on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "door-painting", "apartment-painting"],
+    metaDescription:
+      "Wall painting in Dubai for single walls, feature walls and whole rooms. Crack filling, priming and a free quote.",
+    guide: {
+      eyebrow: "Wall Guide",
+      title: "Getting an Even Finish on a Painted Wall",
+      description: "The difference between a neat wall and a patchy one is mostly preparation.",
+      items: [
+        {
+          title: "Fill Before Painting",
+          text: "Cracks and dents show through paint, so repair them first.",
+        },
+        {
+          title: "Prime Repaired Patches",
+          text: "Primer stops repaired areas absorbing paint differently.",
+        },
+        {
+          title: "Match the Sheen",
+          text: "A different sheen shows even if the colour is right.",
+        },
+        {
+          title: "Paint to a Corner",
+          text: "Painting a whole wall avoids visible patch lines.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Wall Painting in Dubai",
+      paragraphs: [
+        "Painting a single wall is often simple, but making it look right is not. Preparation and colour matching decide whether the result blends in.",
+        "If several rooms need attention, our [[painting service|/services/painting]] covers full interior repaints, and [[door painting|/services/door-painting]] handles doors and trims to match.",
+        "Water-stained walls should have the source fixed first by our [[leak detection team|/services/leak-detection]].",
+      ],
+    },
+  },
+  {
+    slug: "move-out-painting",
+    category: "trade",
+    title: "Move-Out Painting Services",
+    shortTitle: "Move-Out Painting",
+    seoTitle: "Move-Out Painting Services",
+    tagline: "Return the property in handover-ready condition",
+    ctaHeading: "Moving Out Soon?",
+    description:
+      "Move-out painting in Dubai for tenants and landlords: walls repainted and marks repaired so the property is ready for handover.",
+    overview:
+      "Move-out painting repaints a rented apartment or villa so it can be handed back, or re-let, in clean condition. It matters because wall marks, scuffs and damage are a common reason for deposit disputes. We repaint the walls and ceilings that need it, repair small marks, and work to your handover date. Whether the contract requires repainting depends on your tenancy agreement, so check it first. Send photos and the handover date on WhatsApp for a free quote.",
+    icon: Home,
+    image: images.services["move-out-painting"],
+    heroImage: images.services["move-out-painting"],
+    problems: [
+      "Marks and scuffs on walls after a tenancy",
+      "A handover date that is close",
+      "Concern about a deposit deduction for wall condition",
+      "Landlords re-letting a property between tenants",
+      "Walls repainted in a colour the landlord does not want",
+    ],
+    included: [
+      "Full or partial repaint for handover",
+      "Wall and ceiling painting",
+      "Mark, crack and dent repair",
+      "Door, frame and skirting touch-ups",
+      "Scheduling to your handover date",
+      "Colour matching to the landlord's original paint where possible",
+    ],
+    benefits: [
+      { title: "Built Around Your Date", description: "Work is planned backwards from the handover date.", icon: Clock3 },
+      { title: "Handover Ready", description: "Walls are left clean and even for inspection.", icon: CheckCircle2 },
+      { title: "For Tenants and Landlords", description: "Useful whether you are leaving or re-letting.", icon: Users },
+    ],
+    approach: [
+      "We ask for the handover date and what your tenancy contract requires.",
+      "Marks and damage are repaired before painting.",
+      "The colour is matched to the original where possible.",
+      "The property is left clean for the inspection.",
+    ],
+    subServices: [
+      { title: "Full Move-Out Repaint", description: "Every wall and ceiling repainted for handover.", image: images.subServices["move-out-painting"][0] },
+      { title: "Marks & Scuff Touch-Ups", description: "Targeted repaint of marked areas.", image: images.subServices["move-out-painting"][1] },
+      { title: "Between-Tenancy Repaint", description: "Properties repainted ready for a new tenant.", image: images.subServices["move-out-painting"][2] },
+      { title: "Handover Inspection Prep", description: "Final checks before the landlord inspects.", image: images.subServices["move-out-painting"][3] },
+    ],
+    process: serviceProcess["move-out-painting"],
+    faqs: [
+      {
+        question: "Do I have to repaint when I move out in Dubai?",
+        answer:
+          "It depends on your tenancy contract and the condition of the walls. Check the agreement and the landlord's requirements first. Normal wear is treated differently from damage.",
+      },
+      {
+        question: "Can you repaint in time for my handover date?",
+        answer:
+          "Often yes. Give us the date and photos and we will tell you what is realistic.",
+      },
+      {
+        question: "Do you match the landlord's colour?",
+        answer:
+          "We match the existing colour as closely as we can, or you can confirm the colour with the landlord first.",
+      },
+      {
+        question: "Can landlords use you between tenants?",
+        answer:
+          "Yes. We repaint properties between tenancies for landlords and agents.",
+      },
+      {
+        question: "How do I get a quote for move-out painting?",
+        answer:
+          "Send photos and the handover date on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "move-in-move-out-maintenance", "apartment-painting"],
+    metaDescription:
+      "Move-out painting in Dubai for tenants and landlords. Walls repaired and repainted for handover. Free quote.",
+    guide: {
+      eyebrow: "Move-Out Guide",
+      title: "Before You Repaint for Handover",
+      description: "A few checks avoid paying for work you do not need.",
+      items: [
+        {
+          title: "Read the Contract",
+          text: "Your tenancy agreement says who is responsible for repainting.",
+        },
+        {
+          title: "Separate Wear From Damage",
+          text: "Normal wear is treated differently from marks and damage.",
+        },
+        {
+          title: "Check the Colour",
+          text: "Ask what colour the landlord expects the walls to be.",
+        },
+        {
+          title: "Allow Time",
+          text: "Preparation and drying need days, not hours, before inspection.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Move-Out Painting in Dubai",
+      paragraphs: [
+        "The aim of move-out painting is a property that passes inspection, not a redecoration. We repaint what needs it and repair what is damaged.",
+        "Our [[painting team|/services/painting]] handles the work, and [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] adds repairs and checks around it. For flats, see [[apartment painting|/services/apartment-painting]].",
+        "Check your tenancy contract first, since it determines what you are responsible for.",
       ],
     },
   },

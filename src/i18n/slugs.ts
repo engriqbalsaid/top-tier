@@ -55,6 +55,10 @@ export const arabicSegments: Record<string, string> = {
   "industrial-painting": "دهان-المنشآت-الصناعية",
   "exterior-painting": "دهان-الواجهات-الخارجية",
   "door-painting": "دهان-الابواب",
+  "apartment-painting": "دهان-الشقق",
+  "villa-painting": "دهان-الفلل",
+  "wall-painting": "دهان-الجدران",
+  "move-out-painting": "دهان-الاخلاء-والتسليم",
 
   // Areas
   "downtown-dubai": "وسط-مدينة-دبي",
