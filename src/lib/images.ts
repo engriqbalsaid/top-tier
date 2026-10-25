@@ -121,6 +121,13 @@ export const images = {
     "curtains-blinds": unsplash("photo-1600210491369-e753d80a41f3"),
     "cctv-installation": unsplash("photo-1758101755915-462eddc23f57"),
     "aluminium-glass": unsplash("photo-1631193816258-28b44b21e78b"),
+    "studio-painting": paintingPhotos.beforeAfter,
+    "office-painting": paintingPhotos.villaHallway,
+    "commercial-painting": paintingPhotos.villaCeiling,
+    "spray-painting": paintingPhotos.boundaryWall,
+    "industrial-painting": paintingPhotos.crackRepair,
+    "exterior-painting": paintingPhotos.villaExterior,
+    "door-painting": paintingPhotos.doorFrame,
   } as Record<string, string>,
 
   projects: {
@@ -334,6 +341,48 @@ export const images = {
       unsplash("photo-1718220216044-006f43e3a9b1"),
       unsplash("photo-1577412647305-991150c7d163"),
       unsplash("photo-1595846265893-f433f6cca81d"),
+    ],
+    "studio-painting": [
+      paintingPhotos.moveOut,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.wallSanding,
+      paintingPhotos.luxuryLivingRoom,
+    ],
+    "office-painting": [
+      paintingPhotos.apartmentWall,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.wallSanding,
+      paintingPhotos.doorFrame,
+    ],
+    "commercial-painting": [
+      paintingPhotos.apartmentWall,
+      paintingPhotos.exteriorPlastering,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.boundaryWall,
+    ],
+    "spray-painting": [
+      paintingPhotos.exteriorPlastering,
+      paintingPhotos.doorFrame,
+      paintingPhotos.luxuryLivingRoom,
+      paintingPhotos.wallSanding,
+    ],
+    "industrial-painting": [
+      paintingPhotos.exteriorPlastering,
+      paintingPhotos.boundaryWall,
+      paintingPhotos.wallSanding,
+      paintingPhotos.apartmentWall,
+    ],
+    "exterior-painting": [
+      paintingPhotos.luxuryVilla,
+      paintingPhotos.exteriorPlastering,
+      paintingPhotos.boundaryWall,
+      paintingPhotos.crackRepair,
+    ],
+    "door-painting": [
+      paintingPhotos.wallSanding,
+      paintingPhotos.furnitureProtection,
+      paintingPhotos.luxuryLivingRoom,
+      paintingPhotos.villaHallway,
     ],
   } as Record<string, string[]>,
 

@@ -210,4 +210,46 @@ export const serviceProcess: Record<string, ServiceProcessStep[]> = {
     ["Confirm Fabrication and Fitting", "A fabrication and fitting date is agreed in the quotation."],
     ["Fit, Seal and Check Operation", "Frames and glass are fitted and sealed, then doors and windows are checked for smooth, secure operation."]
   ),
+  "studio-painting": steps(
+    ["Send Photos of the Studio", "Share photos or a short video of the walls, the size of the studio and when you need it done."],
+    ["Check the Surfaces", "We review marks, cracks and any damp, and quote the preparation and coats needed."],
+    ["Plan Around the Space", "The work is sequenced so furniture can stay put and you always have somewhere to be."],
+    ["Paint, Clean and Review", "Walls are painted, the space is cleaned and we check the finish with you."]
+  ),
+  "office-painting": steps(
+    ["Share Floor Plan and Hours", "Send photos or a floor plan, the area to be painted and your working hours."],
+    ["Survey the Office", "We check the walls and fittings and quote the work, noting areas that need special care."],
+    ["Agree a Phased Schedule", "Sections and timings are agreed so staff can keep working."],
+    ["Paint, Clear and Hand Back", "Each section is painted, cleaned and handed back before the next begins."]
+  ),
+  "commercial-painting": steps(
+    ["Share the Premises and Timings", "Send photos, the size of the premises and the trading hours you need to work around."],
+    ["Survey and Quote", "We visit larger premises, check surfaces, access and heights, and quote in writing."],
+    ["Agree the Programme", "A schedule is agreed so closure is kept as short as possible."],
+    ["Paint, Clean and Reopen", "The work is carried out and the premises are cleaned and checked before reopening."]
+  ),
+  "spray-painting": steps(
+    ["Send Photos of the Surface", "Share photos of what needs spraying, its size and the current finish."],
+    ["Assess Surface and Surroundings", "We check the material and what must be protected, and decide whether spraying suits the job."],
+    ["Mask, Prepare and Schedule", "Surroundings are masked, surfaces prepared and a time agreed that avoids disruption."],
+    ["Spray, Dry and Inspect", "Coats are applied and left to dry, then we check the finish with you."]
+  ),
+  "industrial-painting": steps(
+    ["Share the Unit Details", "Send photos, the size of the unit and what needs painting."],
+    ["Survey the Site", "We check surfaces, heights, access and any rust or damage, and quote in writing."],
+    ["Agree the Programme", "Work is phased around operations and any restricted areas."],
+    ["Prepare, Paint and Clear Up", "Surfaces are prepared and painted, and the area is cleared at the end."]
+  ),
+  "exterior-painting": steps(
+    ["Send Photos of the Property", "Share photos of the exterior, its size and any cracks or stains you can see."],
+    ["Inspect the Walls", "We check the render, cracks and paint condition and quote the preparation and coats needed."],
+    ["Plan for the Weather", "Work is scheduled with access, heat and drying times in mind."],
+    ["Clean, Repair and Paint", "Walls are cleaned, repaired, primed and painted, then inspected with you."]
+  ),
+  "door-painting": steps(
+    ["Send Photos of the Doors", "Share photos, how many doors there are and the finish you want."],
+    ["Check Material and Condition", "We check what the doors are made of and how much preparation they need, then quote."],
+    ["Plan Drying Time", "Doors are scheduled so each room is usable while paint dries."],
+    ["Sand, Prime, Paint and Check", "Doors are prepared, painted and checked for a clean, even finish."]
+  ),
 };

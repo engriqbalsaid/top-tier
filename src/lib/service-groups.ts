@@ -27,6 +27,13 @@ export const serviceGroups = [
     title: tx("Building & Finishing"),
     slugs: [
       "painting",
+      "studio-painting",
+      "office-painting",
+      "commercial-painting",
+      "spray-painting",
+      "industrial-painting",
+      "exterior-painting",
+      "door-painting",
       "carpentry",
       "tiling",
       "gypsum-false-ceiling",

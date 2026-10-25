@@ -527,7 +527,7 @@ export const services: Service[] = [
           "Yes, Top Tier Technical Services is a Dubai-based painting contractor working across villas, apartments, flats and offices citywide.",
       },
     ],
-    relatedSlugs: ["renovation-fit-out", "carpentry", "villa-maintenance"],
+    relatedSlugs: ["exterior-painting", "door-painting", "office-painting", "renovation-fit-out", "villa-maintenance"],
     metaDescription:
       "Painting services in Dubai for villas, apartments and offices: interior & exterior, move-out painting and wall repair. Same-day quotes.",
     seoSection: {
@@ -3616,6 +3616,776 @@ export const services: Service[] = [
         "Dubai's heat, dust and humidity wear sliding door rollers, seals and locks faster than many people expect, so a door that has started to stick is usually a sign it needs servicing, not replacing.",
         "For wider building work, our [[renovation and fit-out|/services/renovation-fit-out]] team coordinates glass partitions with ceilings, flooring and painting, and our [[handyman service|/services/handyman]] covers small adjustments.",
         "Landlords can include window and door checks in a [[maintenance contract|/maintenance-contracts]].",
+      ],
+    },
+  },
+  {
+    slug: "studio-painting",
+    category: "trade",
+    title: "Studio Painting Services",
+    shortTitle: "Studio Painting",
+    seoTitle: "Studio Painting Services",
+    tagline: "Fresh, even walls for compact studio spaces",
+    ctaHeading: "Want Your Studio Repainted?",
+    description:
+      "Studio painting in Dubai for studio apartments and studio spaces: walls, ceilings and doors repainted with clean, tidy workmanship.",
+    overview:
+      "In a studio, one room does everything, so the walls are always on show and any scuff, stain or uneven patch is hard to ignore. Studio painting covers studio apartments as well as studio spaces such as art, photo, yoga or music rooms. Because there is no spare room to move into, we plan the work around where you will be, protect furniture and floors, and finish the space in sections so it stays usable. Send photos of the walls on WhatsApp and we will advise on preparation and quote before we visit.",
+    icon: Home,
+    image: images.services["studio-painting"],
+    heroImage: images.services["studio-painting"],
+    problems: [
+      "Scuffed, marked or yellowing walls in a small space",
+      "A studio that needs repainting between tenants",
+      "Uneven patches left by earlier touch-ups",
+      "Nowhere to move furniture while the walls are painted",
+      "A studio space that needs a clean, neutral backdrop",
+    ],
+    included: [
+      "Wall and ceiling painting for the whole studio",
+      "Preparation, filling and sanding of marks and dents",
+      "Door, frame and skirting painting",
+      "Neutral or colour-matched finishes",
+      "Furniture and floor protection throughout",
+      "Final walkthrough and clean-up",
+    ],
+    benefits: [
+      { title: "Works Around You", description: "The studio is painted in sections so you can keep using the space.", icon: Clock3 },
+      { title: "Clean Edges", description: "Careful masking gives sharp lines at ceilings, doors and trims.", icon: Paintbrush },
+      { title: "Furniture Protected", description: "Floors and furniture are covered and cleaned up after.", icon: Sofa },
+    ],
+    approach: [
+      "We check the walls and note marks, cracks and damp before quoting.",
+      "The studio is sequenced so furniture can stay in the room.",
+      "Surfaces are filled, sanded and primed before paint goes on.",
+      "We walk the finished studio with you before we leave.",
+    ],
+    subServices: [
+      { title: "Studio Apartment Repaint", description: "A full repaint of walls and ceiling for a studio apartment.", image: images.subServices["studio-painting"][0] },
+      { title: "Between-Tenancy Touch-Ups", description: "Marks and scuffs covered ahead of a new tenant.", image: images.subServices["studio-painting"][1] },
+      { title: "Art, Photo & Yoga Studio Walls", description: "Clean, even backdrop walls for creative and fitness studios.", image: images.subServices["studio-painting"][2] },
+      { title: "Feature Wall in a Studio", description: "One accent wall to give a single-room space a focal point.", image: images.subServices["studio-painting"][3] },
+    ],
+    process: serviceProcess["studio-painting"],
+    faqs: [
+      {
+        question: "What does studio painting include?",
+        answer:
+          "It covers repainting the walls and ceiling of a studio apartment or studio space, with preparation, door and trim painting, furniture protection and clean-up.",
+      },
+      {
+        question: "Can you paint a studio while I am still living in it?",
+        answer:
+          "Yes. We paint in sections and protect furniture and floors so you can keep using part of the studio while the work goes on.",
+      },
+      {
+        question: "Do you paint art, photo or yoga studios?",
+        answer:
+          "Yes. We repaint studio spaces with a clean, even finish suited to the way the room is used. Tell us the use and any colour preference.",
+      },
+      {
+        question: "Can you repaint a studio before a new tenant moves in?",
+        answer:
+          "Yes. Repainting between tenancies is a common job. See our move-out painting guidance on the main painting page for what is usually covered.",
+      },
+      {
+        question: "How do I get a quote for studio painting?",
+        answer:
+          "Send photos or a short video on WhatsApp with the studio size. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "apartment-maintenance", "move-in-move-out-maintenance"],
+    metaDescription:
+      "Studio painting in Dubai for studio apartments and studio spaces. Clean walls, tidy workmanship and a free quote.",
+    guide: {
+      eyebrow: "Studio Guide",
+      title: "Painting a Studio: What to Plan For",
+      description: "Small spaces show every flaw. A few decisions up front keep the repaint smooth.",
+      items: [
+        {
+          title: "Light Colours Open It Up",
+          text: "Pale, neutral walls make a compact studio feel larger and brighter.",
+        },
+        {
+          title: "One Accent Wall",
+          text: "A single feature wall adds character without crowding a small room.",
+        },
+        {
+          title: "Preparation Shows",
+          text: "Filling and sanding marks before painting is what makes the finish look even.",
+        },
+        {
+          title: "Plan Furniture First",
+          text: "Deciding where furniture sits during the work avoids delays and keeps the room usable.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Studio Painting in Dubai",
+      paragraphs: [
+        "A studio has one room doing the work of several, so the walls take more wear than in a larger home. Repainting resets the whole space at once.",
+        "Our [[painting team|/services/painting]] handles studios as part of the wider painting service, and [[move-out painting|/services/move-in-move-out-maintenance]] is often combined with a studio repaint before a new tenancy.",
+        "For studios in rented apartments, check your tenancy contract before changing the wall colour.",
+      ],
+    },
+  },
+  {
+    slug: "office-painting",
+    category: "trade",
+    title: "Office Painting Services",
+    shortTitle: "Office Painting",
+    seoTitle: "Office Painting Services",
+    tagline: "Offices repainted with minimal disruption to your team",
+    ctaHeading: "Need Your Office Repainted?",
+    description:
+      "Office painting in Dubai: walls, ceilings, doors and trims repainted around your working hours, with desks and equipment protected.",
+    overview:
+      "An office repaint has to fit around people who are working. Office painting covers meeting rooms, open-plan floors, reception areas, corridors and private offices, scheduled so your team keeps working. We cover desks, equipment and flooring, work in sections and clear the area at the end of each session. Send photos and the floor size on WhatsApp, and tell us your working hours so we can plan around them.",
+    icon: Briefcase,
+    image: images.services["office-painting"],
+    heroImage: images.services["office-painting"],
+    problems: [
+      "Scuffed walls and dull paint in meeting rooms and reception",
+      "A repaint that cannot disrupt staff during working hours",
+      "Marks left after moving desks, partitions or fittings",
+      "Offices that need repainting before handover or a new lease",
+      "Corridors and shared areas that show heavy wear",
+    ],
+    included: [
+      "Wall and ceiling painting for offices and reception areas",
+      "Preparation, filling and sanding",
+      "Door, frame and trim painting",
+      "Painting out of hours or in sections",
+      "Protection for desks, equipment and flooring",
+      "Clean-up at the end of each session",
+    ],
+    benefits: [
+      { title: "Out-of-Hours Option", description: "Work can be planned for evenings, weekends or quiet periods.", icon: Clock3 },
+      { title: "Equipment Protected", description: "Desks, screens and flooring are covered and kept clear of paint.", icon: ShieldCheck },
+      { title: "Tidy Handover", description: "Each section is cleaned before your team returns to it.", icon: Sparkles },
+    ],
+    approach: [
+      "We ask about working hours and sensitive areas before quoting.",
+      "Work is split into sections so teams can move rather than stop.",
+      "Desks, equipment and floors are covered before any paint is opened.",
+      "Each area is cleaned and checked before it is handed back.",
+    ],
+    subServices: [
+      { title: "Reception & Meeting Rooms", description: "Client-facing rooms repainted to a clean, professional finish.", image: images.subServices["office-painting"][0] },
+      { title: "Open-Plan Floors", description: "Large floors painted in sections to limit disruption.", image: images.subServices["office-painting"][1] },
+      { title: "Private Offices & Corridors", description: "Individual rooms and shared walkways refreshed.", image: images.subServices["office-painting"][2] },
+      { title: "Pre-Handover Repaint", description: "Offices repainted ahead of a handover or a new lease.", image: images.subServices["office-painting"][3] },
+    ],
+    process: serviceProcess["office-painting"],
+    faqs: [
+      {
+        question: "Can you paint our office outside working hours?",
+        answer:
+          "Yes. We can plan painting for evenings, weekends or quiet periods, or work in sections during the day. Tell us what suits your business.",
+      },
+      {
+        question: "Do you protect desks and equipment?",
+        answer:
+          "Yes. Desks, equipment and flooring are covered and kept clear of paint, and we clean each area before handing it back.",
+      },
+      {
+        question: "Do you paint offices in towers and shared buildings?",
+        answer:
+          "Yes. We confirm the building's contractor rules and permits before the visit, so access is arranged in advance.",
+      },
+      {
+        question: "Can you repaint an office before handover?",
+        answer:
+          "Yes. We repaint to a clean finish ahead of a handover or new lease, working to your date.",
+      },
+      {
+        question: "How do I get a quote for office painting?",
+        answer:
+          "Send photos, the area and your working hours on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["commercial-maintenance", "painting", "gypsum-false-ceiling"],
+    metaDescription:
+      "Office painting in Dubai: walls, ceilings and doors repainted around your working hours. Free quote.",
+    guide: {
+      eyebrow: "Office Guide",
+      title: "Planning an Office Repaint Around Your Team",
+      description: "A little planning keeps an office repaint from slowing the working day.",
+      items: [
+        {
+          title: "Phase the Work",
+          text: "Painting one section at a time lets teams move instead of stopping.",
+        },
+        {
+          title: "Out-of-Hours Options",
+          text: "Evening and weekend sessions suit offices that cannot lose working time.",
+        },
+        {
+          title: "Protect Equipment",
+          text: "Covering desks, screens and cabling prevents damage and delays.",
+        },
+        {
+          title: "Plan Shared Areas",
+          text: "Reception and meeting rooms are best done when they are least used.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Office Painting in Dubai",
+      paragraphs: [
+        "Office paint takes daily wear from people, furniture and equipment, and it is the first thing a visitor sees. Repainting between leases or as part of a refresh keeps the space presentable.",
+        "Our [[commercial maintenance|/services/commercial-maintenance]] team can combine painting with other upkeep, and larger changes such as partitions and ceilings sit with our [[fit-out service|/services/renovation-fit-out]].",
+        "For repeat work across several offices, a [[maintenance contract|/maintenance-contracts]] keeps visits scheduled.",
+      ],
+    },
+  },
+  {
+    slug: "commercial-painting",
+    category: "trade",
+    title: "Commercial Painting Services",
+    shortTitle: "Commercial Painting",
+    seoTitle: "Commercial Painting Services",
+    tagline: "Painting for shops, offices and commercial units",
+    ctaHeading: "Planning a Commercial Paint Job?",
+    description:
+      "Commercial painting in Dubai for shops, showrooms, restaurants, offices and commercial units, planned around trading hours.",
+    overview:
+      "Commercial painting covers shops, showrooms, restaurants, clinics, offices and other business premises. The difference from home painting is scale and timing: larger surfaces, higher ceilings and a business that cannot stay closed for long. We survey the premises, agree a schedule around your trading hours, and coordinate the work so the space reopens as soon as possible. Send photos and the size of the premises on WhatsApp for a free quote.",
+    icon: Building2,
+    image: images.services["commercial-painting"],
+    heroImage: images.services["commercial-painting"],
+    problems: [
+      "Worn, stained or dated paint in a shop or showroom",
+      "A fit-out that needs painting before opening",
+      "Large walls and high ceilings that are hard to reach",
+      "Premises that cannot close for long",
+      "Exterior frontage that needs refreshing",
+    ],
+    included: [
+      "Interior wall and ceiling painting for business premises",
+      "Frontage and exterior wall painting",
+      "Preparation, filling and sanding",
+      "Door, frame and shutter painting",
+      "Phased or out-of-hours scheduling",
+      "Protection of stock, fittings and flooring",
+    ],
+    benefits: [
+      { title: "Planned Around Trading", description: "Work is scheduled to keep the business open or reopen quickly.", icon: Clock3 },
+      { title: "Suited to Large Areas", description: "Larger walls and higher ceilings are planned and quoted properly.", icon: Building2 },
+      { title: "One Team", description: "Painting can be coordinated with other fit-out work.", icon: Users },
+    ],
+    approach: [
+      "We survey the premises and note access, height and trading hours.",
+      "The schedule is agreed so closure time is as short as possible.",
+      "Stock, fittings and flooring are protected before painting starts.",
+      "We inspect the finish with you before the space reopens.",
+    ],
+    subServices: [
+      { title: "Shop & Showroom Painting", description: "Retail interiors repainted to a clean, consistent finish.", image: images.subServices["commercial-painting"][0] },
+      { title: "Restaurant & Cafe Painting", description: "Dining areas painted around service hours.", image: images.subServices["commercial-painting"][1] },
+      { title: "Clinic & Office Painting", description: "Quiet, clean finishes for professional spaces.", image: images.subServices["commercial-painting"][2] },
+      { title: "Frontage & Exterior Walls", description: "Exterior walls and shopfronts refreshed.", image: images.subServices["commercial-painting"][3] },
+    ],
+    process: serviceProcess["commercial-painting"],
+    faqs: [
+      {
+        question: "What commercial premises do you paint?",
+        answer:
+          "We paint shops, showrooms, restaurants, clinics, offices and other commercial units across Dubai.",
+      },
+      {
+        question: "Can you paint without closing our business?",
+        answer:
+          "Often yes, by working out of hours or in sections. Larger jobs may need a short closure, which we plan with you.",
+      },
+      {
+        question: "Can you paint the exterior and frontage?",
+        answer:
+          "Yes. Exterior walls and frontage are included, subject to building permissions.",
+      },
+      {
+        question: "Do you handle painting as part of a fit-out?",
+        answer:
+          "Yes. We can coordinate painting with partitions, ceilings and other trades under one team.",
+      },
+      {
+        question: "How do I get a commercial painting quote?",
+        answer:
+          "Send photos, the size of the premises and your trading hours on WhatsApp. We survey larger premises before quoting.",
+      },
+    ],
+    relatedSlugs: ["office-painting", "commercial-maintenance", "renovation-fit-out"],
+    metaDescription:
+      "Commercial painting in Dubai for shops, showrooms, restaurants and offices. Planned around trading hours. Free quote.",
+    guide: {
+      eyebrow: "Commercial Guide",
+      title: "What Affects a Commercial Painting Job",
+      description: "Larger premises bring a few extra things to plan.",
+      items: [
+        {
+          title: "Surface Area and Height",
+          text: "Large walls and high ceilings change the access and time needed.",
+        },
+        {
+          title: "Trading Hours",
+          text: "The less time you can close, the more the work has to be phased.",
+        },
+        {
+          title: "Building Permissions",
+          text: "Exterior and shared areas may need landlord or building approval.",
+        },
+        {
+          title: "Finish for the Use",
+          text: "Heavily used walls may need a harder-wearing paint than a quiet office.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Commercial Painting in Dubai",
+      paragraphs: [
+        "Paint is part of how a business looks, so commercial painting is as much about timing as finish. The aim is a clean result and a short closure.",
+        "We pair painting with our [[office painting|/services/office-painting]] service for offices and with the [[fit-out team|/services/renovation-fit-out]] when new partitions or ceilings are going in.",
+        "Exterior and shared areas usually need approval from the landlord or building management, which we can help you plan for.",
+      ],
+    },
+  },
+  {
+    slug: "spray-painting",
+    category: "trade",
+    title: "Spray Painting Services",
+    shortTitle: "Spray Painting",
+    seoTitle: "Spray Painting Services",
+    tagline: "Smooth, even coats on large and detailed surfaces",
+    ctaHeading: "Need Something Spray Painted?",
+    description:
+      "Spray painting in Dubai for walls, doors, cabinets, railings and metalwork, with masking and preparation for an even finish.",
+    overview:
+      "Spray painting applies paint as a fine mist, which can give a smooth, even coat on large flat walls and on detailed surfaces such as doors, cabinets, railings and metalwork. It needs careful masking and preparation, because overspray travels. We assess the surface and the surroundings, mask everything that should stay clean and recommend spraying only where it suits the job. Send photos on WhatsApp and we will tell you whether spraying, brushing or rolling is the better choice.",
+    icon: PaintRoller,
+    image: images.services["spray-painting"],
+    heroImage: images.services["spray-painting"],
+    problems: [
+      "Brush marks on doors, cabinets or panelling",
+      "Large walls that take long to roll",
+      "Metal railings, gates or frames that need repainting",
+      "Detailed or ridged surfaces that are hard to brush",
+      "Wanting a smoother finish than a roller gives",
+    ],
+    included: [
+      "Spray painting of walls and ceilings",
+      "Door, cabinet and joinery spraying",
+      "Railings, gates and metalwork",
+      "Surface preparation, sanding and priming",
+      "Masking and protection of surroundings",
+      "Advice on spray, brush or roller",
+    ],
+    benefits: [
+      { title: "Smooth Finish", description: "Spraying avoids brush and roller marks on suitable surfaces.", icon: Paintbrush },
+      { title: "Good for Detail", description: "Reaches grooves and edges that are hard to brush evenly.", icon: CheckCircle2 },
+      { title: "Honest Advice", description: "We tell you when brushing or rolling is the better option.", icon: ShieldCheck },
+    ],
+    approach: [
+      "We check whether the surface and surroundings suit spraying.",
+      "Everything that should stay clean is masked before spraying.",
+      "Surfaces are sanded and primed so the coat bonds well.",
+      "We inspect the finish in good light before we call it done.",
+    ],
+    subServices: [
+      { title: "Door & Cabinet Spraying", description: "Smooth, even coats on doors, frames and cabinet fronts.", image: images.subServices["spray-painting"][0] },
+      { title: "Wall & Ceiling Spraying", description: "Large interior surfaces coated evenly.", image: images.subServices["spray-painting"][1] },
+      { title: "Railing & Metalwork Spraying", description: "Gates, railings and metal frames repainted.", image: images.subServices["spray-painting"][2] },
+      { title: "Furniture & Joinery Spraying", description: "Built-in and loose joinery given a refreshed finish.", image: images.subServices["spray-painting"][3] },
+    ],
+    process: serviceProcess["spray-painting"],
+    faqs: [
+      {
+        question: "What can be spray painted?",
+        answer:
+          "Walls, ceilings, doors, cabinets, railings, gates and many metal or wooden items. We check the surface first to confirm spraying suits it.",
+      },
+      {
+        question: "Is spray painting better than brushing or rolling?",
+        answer:
+          "For large flat surfaces and detailed pieces it can give a smoother finish. For small areas or tight spaces, brushing or rolling is often better, and we will say so.",
+      },
+      {
+        question: "Do you protect my furniture and floors?",
+        answer:
+          "Yes. Overspray travels, so we mask and cover everything that should stay clean before spraying.",
+      },
+      {
+        question: "Can you spray paint kitchen cabinets or doors?",
+        answer:
+          "Yes. We prepare, prime and spray doors and cabinet fronts, and can advise on a colour.",
+      },
+      {
+        question: "How do I get a quote for spray painting?",
+        answer:
+          "Send photos and sizes on WhatsApp. We confirm the method, scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "door-painting", "carpentry"],
+    metaDescription:
+      "Spray painting in Dubai for walls, doors, cabinets and metalwork. Smooth finish, careful masking. Free quote.",
+    guide: {
+      eyebrow: "Spray Guide",
+      title: "Spray, Brush or Roller: Choosing the Method",
+      description: "The right method depends on the surface, the room and the finish you want.",
+      items: [
+        {
+          title: "Large Flat Walls",
+          text: "Spraying and rolling both suit big walls; spraying needs more masking.",
+        },
+        {
+          title: "Doors and Cabinets",
+          text: "Spraying avoids brush marks on flat panels and mouldings.",
+        },
+        {
+          title: "Metal and Railings",
+          text: "Spray reaches bars and corners that are hard to brush.",
+        },
+        {
+          title: "Small or Tight Areas",
+          text: "Brushing and rolling are usually better where overspray is a risk.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Spray Painting in Dubai",
+      paragraphs: [
+        "Spraying is a method, not a different kind of paint job. It suits some surfaces very well and others poorly, so the first step is deciding whether it is the right choice.",
+        "For standard wall and ceiling work our [[painting service|/services/painting]] uses brushes and rollers, and our [[door painting|/services/door-painting]] page covers doors, frames and trims. Wooden items that need repair first can go to our [[carpentry team|/services/carpentry]].",
+        "Because overspray can travel, spraying is best planned with the surroundings in mind.",
+      ],
+    },
+  },
+  {
+    slug: "industrial-painting",
+    category: "trade",
+    title: "Industrial Painting Services",
+    shortTitle: "Industrial Painting",
+    seoTitle: "Industrial Painting Services",
+    tagline: "Painting for warehouses, workshops and factory units",
+    ctaHeading: "Planning an Industrial Paint Job?",
+    description:
+      "Industrial painting in Dubai for warehouses, workshops and factory units: walls, ceilings, doors, steel frames and railings.",
+    overview:
+      "Industrial painting covers warehouses, workshops, storage units and factory buildings. These spaces have large walls, high ceilings and surfaces such as steel frames, doors and railings that take heavy wear. We survey the site, agree what can be painted while operations continue, and plan access for the heights involved. Send photos and the size of the unit on WhatsApp and we will tell you what we recommend and quote before we visit.",
+    icon: Building,
+    image: images.services["industrial-painting"],
+    heroImage: images.services["industrial-painting"],
+    problems: [
+      "Worn, stained or peeling paint on warehouse walls",
+      "Steel frames, doors and railings showing rust or wear",
+      "High walls and ceilings that need proper access",
+      "A unit that must keep operating while painting goes on",
+      "Premises that need repainting before a lease handover",
+    ],
+    included: [
+      "Wall and ceiling painting for large units",
+      "Steel frame, door and railing painting",
+      "Surface preparation and rust treatment before painting",
+      "Line and area marking on request",
+      "Phased scheduling around operations",
+      "Cleaning and clearing after the work",
+    ],
+    benefits: [
+      { title: "Planned Around Operations", description: "Work is phased so the unit can keep running.", icon: Clock3 },
+      { title: "Proper Preparation", description: "Rust, loose paint and dirt are dealt with before coating.", icon: Hammer },
+      { title: "Large Areas Handled", description: "Access, height and area are planned before we start.", icon: Building },
+    ],
+    approach: [
+      "We survey the unit and note surfaces, heights and access.",
+      "Rust and loose coatings are treated before new paint is applied.",
+      "The schedule is built around operations and any restricted areas.",
+      "We walk the finished unit with you before we leave.",
+    ],
+    subServices: [
+      { title: "Warehouse Wall & Ceiling Painting", description: "Large interior surfaces repainted.", image: images.subServices["industrial-painting"][0] },
+      { title: "Steel Frame & Railing Painting", description: "Steel structures and railings prepared and repainted.", image: images.subServices["industrial-painting"][1] },
+      { title: "Workshop & Unit Repaint", description: "Smaller industrial units refreshed.", image: images.subServices["industrial-painting"][2] },
+      { title: "Handover Repaint", description: "Units repainted before a lease handover.", image: images.subServices["industrial-painting"][3] },
+    ],
+    process: serviceProcess["industrial-painting"],
+    faqs: [
+      {
+        question: "What industrial premises do you paint?",
+        answer:
+          "We paint warehouses, workshops, storage units and factory buildings, inside and out, within the scope we agree after a site survey.",
+      },
+      {
+        question: "Can you paint while the unit keeps operating?",
+        answer:
+          "Often yes, by phasing the work and keeping to agreed areas. We plan this after the survey.",
+      },
+      {
+        question: "Do you paint steel frames and railings?",
+        answer:
+          "Yes. We prepare and repaint steel frames, doors and railings, treating rust and loose paint before coating.",
+      },
+      {
+        question: "Do you work in free zones and industrial areas?",
+        answer:
+          "We confirm access rules and permits for your site before the visit.",
+      },
+      {
+        question: "How do I get a quote for industrial painting?",
+        answer:
+          "Send photos and the unit size on WhatsApp. We survey the site and quote the scope in writing before work starts.",
+      },
+    ],
+    relatedSlugs: ["commercial-painting", "waterproofing", "commercial-maintenance"],
+    metaDescription:
+      "Industrial painting in Dubai for warehouses, workshops and factory units. Site survey and written quote.",
+    guide: {
+      eyebrow: "Industrial Guide",
+      title: "What Affects Industrial Painting",
+      description: "Large units bring access, preparation and scheduling questions that smaller jobs do not.",
+      items: [
+        {
+          title: "Surface Condition",
+          text: "Rust, flaking paint and dirt must be dealt with before a new coat will last.",
+        },
+        {
+          title: "Height and Access",
+          text: "High walls and ceilings need proper access, which affects time and cost.",
+        },
+        {
+          title: "Operations",
+          text: "Phasing the work lets the unit keep running.",
+        },
+        {
+          title: "Site Rules",
+          text: "Industrial areas often have access and permit rules we confirm first.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Industrial Painting in Dubai",
+      paragraphs: [
+        "Industrial paint work is mostly preparation: dealing with rust, loose coatings and dirt so the new coat holds. The painting itself is the shorter part.",
+        "Water ingress on roofs and walls should be dealt with first by our [[waterproofing team|/services/waterproofing]], and general upkeep of units can sit with our [[commercial maintenance|/services/commercial-maintenance]] service.",
+        "For offices and shop units, see [[commercial painting|/services/commercial-painting]].",
+      ],
+    },
+  },
+  {
+    slug: "exterior-painting",
+    category: "trade",
+    title: "Exterior Painting Services",
+    shortTitle: "Exterior Painting",
+    seoTitle: "Exterior Painting Services",
+    tagline: "Weather-ready exterior finishes for villas and buildings",
+    ctaHeading: "Ready to Repaint the Outside?",
+    description:
+      "Exterior painting in Dubai for villas, low-rise buildings, boundary walls and balconies, with crack repair and preparation first.",
+    overview:
+      "Sun, heat, humidity and sand wear exterior paint faster than interior paint. Exterior painting covers villa walls, boundary walls, low-rise buildings, balconies and gates. The work starts with cleaning and repairing the surface, because paint applied over dust, cracks or damp will not last. We inspect the walls, deal with cracks and loose paint, prime where needed and apply the coats the surface needs. Send photos of the property on WhatsApp for a free quote.",
+    icon: Home,
+    image: images.services["exterior-painting"],
+    heroImage: images.services["exterior-painting"],
+    problems: [
+      "Faded, chalky or peeling exterior paint",
+      "Cracks in render or plaster",
+      "Stains and algae on walls and boundary walls",
+      "Sand and dust ground into the surface",
+      "Exterior walls that look tired next to the neighbours",
+    ],
+    included: [
+      "Exterior wall painting for villas and low-rise buildings",
+      "Boundary wall and gate painting",
+      "Cleaning and washing of surfaces before painting",
+      "Crack filling and plaster repair",
+      "Priming and sealing where needed",
+      "Balcony and parapet painting",
+    ],
+    benefits: [
+      { title: "Prepared Properly", description: "Cleaning and repair come before paint, so the finish lasts.", icon: Hammer },
+      { title: "Climate-Aware", description: "The work is planned around Dubai's heat and sun.", icon: ShieldCheck },
+      { title: "Protects Surfaces", description: "Sealed, painted walls resist weathering better than bare render.", icon: Paintbrush },
+    ],
+    approach: [
+      "We inspect the walls for cracks, damp and loose paint.",
+      "Surfaces are cleaned and repaired before any paint is applied.",
+      "Primer and coats are chosen to suit the surface.",
+      "We check the finish in daylight before we finish.",
+    ],
+    subServices: [
+      { title: "Villa Exterior Repaint", description: "Full exterior repaint for villas.", image: images.subServices["exterior-painting"][0] },
+      { title: "Boundary Wall Painting", description: "Compound and boundary walls repainted.", image: images.subServices["exterior-painting"][1] },
+      { title: "Balcony & Parapet Painting", description: "Balcony walls and parapets refreshed.", image: images.subServices["exterior-painting"][2] },
+      { title: "Crack & Render Repair", description: "Cracks and damaged render repaired before painting.", image: images.subServices["exterior-painting"][3] },
+    ],
+    process: serviceProcess["exterior-painting"],
+    faqs: [
+      {
+        question: "How often should a villa exterior be repainted?",
+        answer:
+          "It depends on the paint, the exposure and the condition of the walls. Fading, chalking, peeling or cracks are signs it is time. We can advise after seeing the property.",
+      },
+      {
+        question: "Do you repair cracks before painting?",
+        answer:
+          "Yes. Cracks and damaged render are filled and repaired first, because paint will not hold over them.",
+      },
+      {
+        question: "Can you paint boundary walls and gates?",
+        answer:
+          "Yes. Boundary walls, gates and parapets are part of our exterior painting.",
+      },
+      {
+        question: "Do you need access from inside the villa?",
+        answer:
+          "Usually only to the exterior. We confirm access and any scaffolding or equipment needs when we quote.",
+      },
+      {
+        question: "How do I get a quote for exterior painting?",
+        answer:
+          "Send photos of the property on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "waterproofing", "villa-maintenance"],
+    metaDescription:
+      "Exterior painting in Dubai for villas, boundary walls and low-rise buildings. Crack repair, preparation and a free quote.",
+    guide: {
+      eyebrow: "Exterior Guide",
+      title: "Why Exterior Paint Fails in Dubai",
+      description: "Most exterior paint problems start with the surface, not the paint.",
+      items: [
+        {
+          title: "Heat and Sun",
+          text: "Strong sun fades and chalks paint over time.",
+        },
+        {
+          title: "Dust and Sand",
+          text: "Paint applied over dirt does not bond well; walls must be cleaned first.",
+        },
+        {
+          title: "Cracks and Damp",
+          text: "Water entering through cracks lifts paint from behind.",
+        },
+        {
+          title: "Skipped Preparation",
+          text: "Priming and repairs are what make a repaint last.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Exterior Painting in Dubai",
+      paragraphs: [
+        "The outside of a property takes the weather, so preparation matters more than the colour. Repair and cleaning decide how long a repaint lasts.",
+        "Interior work and full-property repaints are covered by our [[painting service|/services/painting]], and [[waterproofing|/services/waterproofing]] deals with water getting into walls and roofs. Villa owners can include exterior upkeep in [[villa maintenance|/services/villa-maintenance]].",
+        "If you want a regular check on exterior surfaces, a [[maintenance contract|/maintenance-contracts]] can include it.",
+      ],
+    },
+  },
+  {
+    slug: "door-painting",
+    category: "trade",
+    title: "Door Painting Services",
+    shortTitle: "Door Painting",
+    seoTitle: "Door Painting Services",
+    tagline: "Doors, frames and trims repainted with clean edges",
+    ctaHeading: "Want Your Doors Repainted?",
+    description:
+      "Door painting in Dubai for interior and entrance doors, frames, skirting and cabinets, with sanding and priming for a lasting finish.",
+    overview:
+      "Doors and frames take knocks, fingerprints and sun, and they are often the first part of a room to look worn. Door painting covers interior doors, entrance doors, frames, skirting boards and cabinet fronts. We remove or mask hardware, sand away the old finish, fill dents and prime before painting, so the new coat sticks and looks smooth. Send photos of the doors on WhatsApp for a free quote.",
+    icon: PaintRoller,
+    image: images.services["door-painting"],
+    heroImage: images.services["door-painting"],
+    problems: [
+      "Peeling, chipped or faded door paint",
+      "Doors yellowed by sun or age",
+      "Scratches and dents on doors and frames",
+      "Skirting and frames that no longer match fresh walls",
+      "Wanting a new colour on tired doors",
+    ],
+    included: [
+      "Interior and entrance door painting",
+      "Door frame and architrave painting",
+      "Skirting board painting",
+      "Cabinet front painting",
+      "Sanding, filling and priming",
+      "Hardware removal or masking",
+    ],
+    benefits: [
+      { title: "Clean Edges", description: "Careful masking and sanding give sharp, neat finishes.", icon: Paintbrush },
+      { title: "Fresh Look Fast", description: "New paint on doors and trims lifts a room without a full repaint.", icon: Sparkles },
+      { title: "Repairs Included", description: "Dents and damage are filled before painting.", icon: Hammer },
+    ],
+    approach: [
+      "We check the door material and the condition of the old finish.",
+      "Hardware is removed or masked before sanding starts.",
+      "Dents are filled and surfaces primed for good adhesion.",
+      "Doors are checked for drips and missed edges before we finish.",
+    ],
+    subServices: [
+      { title: "Interior Door Painting", description: "Bedroom, bathroom and room doors repainted.", image: images.subServices["door-painting"][0] },
+      { title: "Entrance Door Painting", description: "Front and entrance doors refreshed.", image: images.subServices["door-painting"][1] },
+      { title: "Frames & Skirting Painting", description: "Frames, architraves and skirting repainted to match.", image: images.subServices["door-painting"][2] },
+      { title: "Cabinet Front Painting", description: "Cabinet doors and fronts given a new finish.", image: images.subServices["door-painting"][3] },
+    ],
+    process: serviceProcess["door-painting"],
+    faqs: [
+      {
+        question: "Can you repaint doors without replacing them?",
+        answer:
+          "Yes. Repainting is often enough when doors are structurally sound. We sand, fill and prime before painting.",
+      },
+      {
+        question: "Do you paint frames and skirting too?",
+        answer:
+          "Yes. Frames, architraves and skirting are painted to match the doors.",
+      },
+      {
+        question: "Can you change the colour of my doors?",
+        answer:
+          "Yes. We prepare the surface so the new colour covers evenly.",
+      },
+      {
+        question: "Do you paint cabinet fronts?",
+        answer:
+          "Yes. Cabinet doors and fronts can be repainted after preparation.",
+      },
+      {
+        question: "How do I get a quote for door painting?",
+        answer:
+          "Send photos and the number of doors on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "spray-painting", "carpentry"],
+    metaDescription:
+      "Door painting in Dubai for interior and entrance doors, frames and skirting. Clean finish and a free quote.",
+    guide: {
+      eyebrow: "Door Guide",
+      title: "Getting a Lasting Finish on Doors",
+      description: "Doors are handled constantly, so preparation decides how long the paint lasts.",
+      items: [
+        {
+          title: "Sand and Key the Surface",
+          text: "A lightly sanded surface helps the new coat grip.",
+        },
+        {
+          title: "Fill Dents First",
+          text: "Filling marks before painting avoids visible damage.",
+        },
+        {
+          title: "Prime Bare Patches",
+          text: "Primer stops uneven absorption and patchy colour.",
+        },
+        {
+          title: "Allow Drying Time",
+          text: "Doors need to dry before they are closed against frames.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Door Painting in Dubai",
+      paragraphs: [
+        "Repainting doors and frames is a quick way to refresh a room, especially when the walls are being painted at the same time.",
+        "Our [[painting team|/services/painting]] often does doors alongside wall repainting, and [[spray painting|/services/spray-painting]] suits doors and cabinets where a very smooth finish is wanted. Damaged doors can be repaired by our [[carpentry team|/services/carpentry]].",
+        "If the lock or hinge is the real problem, see our [[locksmith service|/services/locksmith]].",
       ],
     },
   },

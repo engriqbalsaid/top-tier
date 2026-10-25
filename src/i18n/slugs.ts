@@ -48,6 +48,13 @@ export const arabicSegments: Record<string, string> = {
   "curtains-blinds": "تركيب-الستائر-والبرادي",
   "cctv-installation": "تركيب-كاميرات-المراقبة",
   "aluminium-glass": "اعمال-الالمنيوم-والزجاج",
+  "studio-painting": "دهان-الاستوديو",
+  "office-painting": "دهان-المكاتب",
+  "commercial-painting": "دهان-المباني-التجارية",
+  "spray-painting": "دهان-بالرش",
+  "industrial-painting": "دهان-المنشآت-الصناعية",
+  "exterior-painting": "دهان-الواجهات-الخارجية",
+  "door-painting": "دهان-الابواب",
 
   // Areas
   "downtown-dubai": "وسط-مدينة-دبي",
