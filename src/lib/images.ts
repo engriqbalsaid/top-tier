@@ -23,6 +23,12 @@ const paintingPhotos = {
   boundaryWall: "/images/painting/villa-boundary-wall-painting-dubai.jpg",
   doorFrame: "/images/painting/door-frame-painting-dubai.jpg",
   wallSanding: "/images/painting/wall-sanding-surface-preparation-dubai.jpg",
+  // Original illustrative images (generated), used as page heroes only.
+  apartmentRoom: "/images/painting/apartment-painting-living-room-dubai.jpg",
+  villaRoom: "/images/painting/villa-painting-living-room-dubai.jpg",
+  doorWhite: "/images/painting/door-painting-white-door-frame-dubai.jpg",
+  moveOutRoom: "/images/painting/move-out-painting-empty-room-dubai.jpg",
+  commercialSpace: "/images/painting/commercial-painting-office-space-dubai.jpg",
 };
 
 export const imageAlts: Record<string, string> = {
@@ -40,6 +46,11 @@ export const imageAlts: Record<string, string> = {
   [paintingPhotos.boundaryWall]: "Painter painting a villa boundary wall in Dubai",
   [paintingPhotos.doorFrame]: "Painter brushing a door frame with masking tape for a clean edge in Dubai",
   [paintingPhotos.wallSanding]: "Painter sanding a filled wall for smooth surface preparation before painting",
+  [paintingPhotos.apartmentRoom]: "Dubai apartment living room with furniture covered and one wall half painted during a repaint",
+  [paintingPhotos.villaRoom]: "Spacious villa living room in Dubai prepared for painting, with covered furniture and a ladder",
+  [paintingPhotos.doorWhite]: "Freshly painted white interior door and frame with a paint can on a drop cloth",
+  [paintingPhotos.moveOutRoom]: "Empty, freshly painted apartment room ready for handover after move-out painting",
+  [paintingPhotos.commercialSpace]: "Large commercial space prepared for painting, with covered floors, a scaffold tower and roller poles",
 };
 
 export const images = {
@@ -123,15 +134,15 @@ export const images = {
     "aluminium-glass": unsplash("photo-1631193816258-28b44b21e78b"),
     "studio-painting": paintingPhotos.beforeAfter,
     "office-painting": paintingPhotos.villaHallway,
-    "commercial-painting": paintingPhotos.villaCeiling,
+    "commercial-painting": paintingPhotos.commercialSpace,
     "spray-painting": paintingPhotos.boundaryWall,
     "industrial-painting": paintingPhotos.crackRepair,
     "exterior-painting": paintingPhotos.villaExterior,
-    "door-painting": paintingPhotos.doorFrame,
-    "apartment-painting": paintingPhotos.apartmentWall,
-    "villa-painting": paintingPhotos.luxuryLivingRoom,
+    "door-painting": paintingPhotos.doorWhite,
+    "apartment-painting": paintingPhotos.apartmentRoom,
+    "villa-painting": paintingPhotos.villaRoom,
     "wall-painting": paintingPhotos.wallSanding,
-    "move-out-painting": paintingPhotos.moveOut,
+    "move-out-painting": paintingPhotos.moveOutRoom,
   } as Record<string, string>,
 
   projects: {
