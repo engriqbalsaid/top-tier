@@ -3,6 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 import { services, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService } from "@/lib/dubai-areas";
 import { images } from "@/lib/images";
+import { areaPhotos } from "@/lib/area-photos";
 import { projects } from "@/lib/projects-data";
 import { getPublishedPosts } from "@/lib/blog-data";
 import { languageAlternates, localizePath } from "@/i18n/config";
@@ -69,7 +70,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(),
         changeFrequency: "monthly" as const,
         priority: 0.6,
-        images: uniqueImages([images.areas[area.slug] ?? service.heroImage]),
+        images: uniqueImages([...(areaPhotos[area.slug]?.map((photo) => photo.src) ?? []), images.areas[area.slug] ?? service.heroImage]),
       })
     )
   );

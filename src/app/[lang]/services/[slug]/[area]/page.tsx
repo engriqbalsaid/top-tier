@@ -9,12 +9,14 @@ import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getAreaGuide, getAreaIntroParagraphs, pickForArea } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
+import { areaPhotos } from "@/lib/area-photos";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { AreaServiceFocus } from "@/components/services/AreaServiceFocus";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
@@ -67,7 +69,7 @@ export async function generateMetadata(
     `${descriptionBase} ${t("Free quotes and fast scheduling.")}`,
     descriptionBase,
   ].find((option) => option.length <= 155) ?? descriptionBase;
-  const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
+  const areaHeroImage = areaPhotos[area.slug]?.[0].src ?? images.areas[area.slug] ?? service.heroImage;
 
   const base = buildMetadata({
     locale: lang,
@@ -168,6 +170,8 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
           ))}
         </Container>
       </section>
+
+      <AreaPhotos areaSlug={area.slug} areaName={area.name} />
 
       {areaGuide && (
         <section className="bg-surface py-16 sm:py-20">
