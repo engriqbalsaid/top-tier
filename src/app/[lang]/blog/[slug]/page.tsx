@@ -5,9 +5,10 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { BlogBlocks } from "@/components/blog/BlogBlocks";
+import { BlogSidebar } from "@/components/blog/BlogSidebar";
 import { RelatedServices } from "@/components/services/RelatedServices";
 import { QuoteSection } from "@/components/home/QuoteSection";
-import { absoluteImageUrl, getPostBySlug, getPublishedPosts } from "@/lib/blog-data";
+import { absoluteImageUrl, getPostBySlug, getPublishedPosts, getRelatedPosts, headingAnchor } from "@/lib/blog-data";
 import { getServiceBySlug } from "@/lib/services-data";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
@@ -65,6 +66,20 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
   const showLeadImage = !post.sections.some((section) =>
     section.blocks.some((block) => block.type === "image" && block.src === post.image.src)
   );
+  const tocItems = [
+    { id: "quick-answer", label: t("Quick answer") },
+    { id: "key-takeaways", label: t("Key takeaways") },
+    ...post.sections.map((section, index) => ({
+      id: headingAnchor(found.sections[index].heading, index),
+      label: section.heading,
+    })),
+    { id: "faq", label: t("Frequently asked questions") },
+    { id: "sources", label: t("Sources") },
+  ];
+  const relatedPosts = getRelatedPosts(found).map((other) => {
+    const localized = loc(other);
+    return { slug: localized.slug, title: localized.title };
+  });
   const relatedServices = post.relatedServiceSlugs
     .map((serviceSlug) => getServiceBySlug(serviceSlug))
     .filter((service): service is Service => Boolean(service))
@@ -110,9 +125,9 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       <article>
         <header className="border-b border-ink-100 bg-surface py-10">
           <Container>
-            <div className="mx-auto flex max-w-3xl flex-col gap-4">
+            <div className="mx-auto flex max-w-6xl flex-col gap-4">
               <Breadcrumbs items={[{ label: t("Blog"), href: "/blog" }, { label: post.title }]} />
-              <h1 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{post.title}</h1>
+              <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{post.title}</h1>
               <p className="text-sm text-ink-500">
                 {t("By the {name} team", { name: t(siteConfig.name) })} · {t("Published")}{" "}
                 <time dateTime={post.published}>{dateFormat.format(new Date(post.published))}</time>
@@ -130,7 +145,8 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
         </header>
 
         <Container className="py-12 sm:py-16">
-          <div className="mx-auto flex max-w-3xl flex-col gap-10">
+          <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,48rem)_1fr] lg:gap-12">
+          <div className="flex min-w-0 flex-col gap-10">
             {showLeadImage && (
               <Image
                 src={post.image.src}
@@ -143,14 +159,14 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
                 className="aspect-[2/1] h-auto w-full rounded-2xl object-cover"
               />
             )}
-            <section aria-labelledby="quick-answer" className="rounded-2xl border border-primary/20 bg-primary/5 p-6">
+            <section aria-labelledby="quick-answer" className="scroll-mt-28 rounded-2xl border border-primary/20 bg-primary/5 p-6">
               <h2 id="quick-answer" className="text-sm font-bold uppercase tracking-wide text-primary">
                 {t("Quick answer")}
               </h2>
               <p className="mt-3 text-base leading-relaxed text-ink-800 sm:text-lg">{post.quickAnswer}</p>
             </section>
 
-            <section aria-labelledby="key-takeaways" className="flex flex-col gap-3">
+            <section aria-labelledby="key-takeaways" className="flex scroll-mt-28 flex-col gap-3">
               <h2 id="key-takeaways" className="text-2xl font-extrabold leading-tight text-ink-900">
                 {t("Key takeaways")}
               </h2>
@@ -161,14 +177,14 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               </ul>
             </section>
 
-            {post.sections.map((section) => (
+            {post.sections.map((section, index) => (
               <section key={section.heading} className="flex flex-col gap-4">
-                <h2 className="text-2xl font-extrabold leading-tight text-ink-900">{section.heading}</h2>
+                <h2 id={tocItems[index + 2].id} className="scroll-mt-28 text-2xl font-extrabold leading-tight text-ink-900">{section.heading}</h2>
                 <BlogBlocks blocks={section.blocks} />
               </section>
             ))}
 
-            <section aria-labelledby="faq" className="flex flex-col gap-4">
+            <section aria-labelledby="faq" className="flex scroll-mt-28 flex-col gap-4">
               <h2 id="faq" className="text-2xl font-extrabold leading-tight text-ink-900">
                 {t("Frequently asked questions")}
               </h2>
@@ -180,7 +196,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               ))}
             </section>
 
-            <section aria-labelledby="sources" className="flex flex-col gap-3 border-t border-ink-100 pt-8">
+            <section aria-labelledby="sources" className="flex scroll-mt-28 flex-col gap-3 border-t border-ink-100 pt-8">
               <h2 id="sources" className="text-lg font-extrabold text-ink-900">
                 {t("Sources")}
               </h2>
@@ -200,6 +216,8 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
                 {t("← More maintenance guides")}
               </Link>
             </p>
+          </div>
+          <BlogSidebar items={tocItems} related={relatedPosts} />
           </div>
         </Container>
       </article>
