@@ -188,7 +188,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What if the cleaning uncovers other problems?",
+        heading: "What if water tank cleaning uncovers other problems?",
         blocks: [
           {
             type: "p",
@@ -617,7 +617,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "How is a ceiling leak fixed?",
+        heading: "How is a ceiling water leak fixed in a Dubai apartment?",
         blocks: [
           {
             type: "p",
@@ -713,7 +713,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What is ordinary wear and tear on walls?",
+        heading: "What counts as ordinary wear and tear on walls in a Dubai rental?",
         blocks: [
           {
             type: "p",
@@ -766,7 +766,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What should landlords do between tenancies?",
+        heading: "What should Dubai landlords do between tenancies?",
         blocks: [
           {
             type: "p",
@@ -855,7 +855,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Where is the water actually coming from?",
+        heading: "Where is the water from a leaking water heater actually coming from?",
         blocks: [
           {
             type: "p",
@@ -884,7 +884,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Repair or replace: how do you decide?",
+        heading: "Should you repair or replace a leaking water heater?",
         blocks: [
           {
             type: "p",
@@ -980,7 +980,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What can you check yourself?",
+        heading: "What can you check yourself when a split AC runs but does not cool?",
         blocks: [
           {
             type: "ol",
@@ -999,7 +999,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What are the common causes?",
+        heading: "What are the common causes of a split AC fan running without cooling?",
         blocks: [
           { type: "h3", text: "The outdoor unit has no power" },
           {
@@ -1034,7 +1034,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "When should you call a technician?",
+        heading: "When should you call an AC technician in Dubai?",
         blocks: [
           {
             type: "p",
@@ -1096,6 +1096,30 @@ export function getPostBySlug(slug: string) {
 // Published articles, newest first.
 export function getPublishedPosts() {
   return blogPosts.filter((post) => isPublished(post)).sort((a, b) => b.published.localeCompare(a.published));
+}
+
+// Up to `limit` other published articles, ranked by shared services then recency.
+export function getRelatedPosts(post: BlogPost, limit = 3) {
+  const score = (other: BlogPost) =>
+    other.relatedServiceSlugs.filter((slug) => post.relatedServiceSlugs.includes(slug)).length;
+  return getPublishedPosts()
+    .filter((other) => other.slug !== post.slug)
+    .map((other, index) => ({ other, score: score(other), index }))
+    .sort((a, b) => b.score - a.score || a.index - b.index)
+    .slice(0, limit)
+    .map(({ other }) => other);
+}
+
+// Stable, ASCII anchor id for a section heading (taken from the English text so
+// links are the same in both languages).
+export function headingAnchor(heading: string, index: number) {
+  const slug = heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 60)
+    .replace(/-+$/g, "");
+  return `${slug || "section"}-${index + 1}`;
 }
 
 // Absolute URL for an article image, whether self-hosted or remote.
