@@ -9,11 +9,13 @@ import { getT } from "@/i18n/server";
 interface ServiceSubServicesShowcaseProps {
   shortTitle: string;
   subServices: SubService[];
+  hrefs: (string | undefined)[];
 }
 
 export async function ServiceSubServicesShowcase({
   shortTitle,
   subServices,
+  hrefs,
 }: ServiceSubServicesShowcaseProps) {
   const t = await getT();
   const shortLabel = shortTitle.replace(/ (Works|Services)$/, "");
@@ -55,13 +57,19 @@ export async function ServiceSubServicesShowcase({
                       isDark ? "text-white" : "text-ink-900"
                     }`}
                   >
-                    {sub.title}
+                    {hrefs[index] ? (
+                      <Link href={hrefs[index]} className="hover:underline">
+                        {sub.title}
+                      </Link>
+                    ) : (
+                      sub.title
+                    )}
                   </h3>
                   <p className={`text-sm leading-relaxed ${isDark ? "text-ink-300" : "text-ink-600"}`}>
                     {sub.description}
                   </p>
                   <Link
-                    href="#quote"
+                    href={hrefs[index] ?? "#quote"}
                     className={`inline-flex items-center gap-1.5 text-sm font-semibold underline underline-offset-4 ${
                       isDark ? "text-white" : "text-ink-900"
                     }`}

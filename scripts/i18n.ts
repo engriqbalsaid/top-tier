@@ -64,6 +64,7 @@ async function extract() {
 
   // 2. Data files, walked exactly like localize() does at runtime.
   const { services } = await import("../src/lib/services-data");
+  const { subServicePages } = await import("../src/lib/sub-service-pages");
   const { dubaiAreaList } = await import("../src/lib/dubai-areas");
   const { areaGuides, getAreaIntroParagraphs } = await import("../src/lib/area-content");
   const { generalFaqs } = await import("../src/lib/faq-data");
@@ -75,6 +76,7 @@ async function extract() {
 
   const data = [
     services,
+    subServicePages,
     dubaiAreaList,
     Object.values(areaGuides),
     generalFaqs,
@@ -96,6 +98,7 @@ async function extract() {
   // Every page slug needs an Arabic URL segment (src/i18n/slugs.ts).
   const slugs = [
     ...services.map((x: { slug: string }) => x.slug),
+    ...subServicePages.map((x: { slug: string }) => x.slug),
     ...dubaiAreaList.map((x: { slug: string }) => x.slug),
     ...blogPosts.map((x: { slug: string }) => x.slug),
   ];

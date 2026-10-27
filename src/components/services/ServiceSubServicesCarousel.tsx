@@ -11,10 +11,12 @@ import { useLocale } from "@/i18n/context";
 interface ServiceSubServicesProps {
   shortTitle: string;
   subServices: SubService[];
-  text: { eyebrow: string; title: string; previous: string; next: string; getQuote: string; imageAlts: string[] };
+  // Page each card's title links to, or undefined while that page does not exist.
+  hrefs: (string | undefined)[];
+  text: { eyebrow: string; title: string; previous: string; next: string; getQuote: string; learnMore: string; imageAlts: string[] };
 }
 
-export function ServiceSubServicesCarousel({ shortTitle, subServices, text }: ServiceSubServicesProps) {
+export function ServiceSubServicesCarousel({ shortTitle, subServices, hrefs, text }: ServiceSubServicesProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const rtl = useLocale() === "ar";
 
@@ -76,13 +78,21 @@ export function ServiceSubServicesCarousel({ shortTitle, subServices, text }: Se
                 />
               </div>
               <div className="flex flex-1 flex-col gap-2 px-2 pb-2 pt-4">
-                <h3 className="text-lg font-bold text-ink-900">{sub.title}</h3>
+                <h3 className="text-lg font-bold text-ink-900">
+                  {hrefs[subIndex] ? (
+                    <Link href={hrefs[subIndex]} className="hover:text-primary">
+                      {sub.title}
+                    </Link>
+                  ) : (
+                    sub.title
+                  )}
+                </h3>
                 <p className="text-sm leading-relaxed text-ink-600">{sub.description}</p>
                 <Link
-                  href="#quote"
+                  href={hrefs[subIndex] ?? "#quote"}
                   className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-semibold text-primary"
                 >
-                  {text.getQuote}
+                  {hrefs[subIndex] ? text.learnMore : text.getQuote}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
               </div>

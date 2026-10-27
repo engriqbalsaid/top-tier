@@ -11,6 +11,33 @@ export interface SubService {
   image: string;
 }
 
+// A dedicated page for one of a service's "Explore More" cards, served at
+// /services/<parent>/<slug>.
+export interface SubServicePage {
+  parent: string;
+  slug: string;
+  // Must match the parent service's subServices[].title it belongs to.
+  cardTitle: string;
+  title: string;
+  seoTitle?: string;
+  metaDescription: string;
+  tagline: string;
+  // A short, direct answer to "what is this and who is it for", written to be
+  // quoted by search and AI answer engines.
+  quickAnswer: string;
+  // Paragraphs may contain `[[anchor text|/href]]` markers (see rich-text.tsx).
+  intro: string[];
+  signs: string[];
+  scope: { title: string; text: string }[];
+  steps: ServiceProcessStep[];
+  factors: string[];
+  faqs: { question: string; answer: string }[];
+  image: string;
+  contentImage?: string;
+  // Slugs of other services worth linking to from this page.
+  related: string[];
+}
+
 export interface Service {
   slug: string;
   category: "trade" | "property";

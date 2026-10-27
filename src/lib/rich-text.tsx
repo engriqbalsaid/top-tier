@@ -40,3 +40,9 @@ export function renderRichText(text: string): ReactNode[] {
 
   return nodes;
 }
+
+// Plain-text version of a string that may carry `[[anchor|/href]]` markers,
+// for places that cannot render links (structured data, meta descriptions).
+export function stripRichText(text: string): string {
+  return text.replace(LINK_PATTERN, (_match, label: string) => label);
+}
