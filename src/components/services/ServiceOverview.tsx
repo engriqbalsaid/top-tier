@@ -1,6 +1,8 @@
 import { AlertTriangle, CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { getIconForText } from "@/lib/icon-matcher";
+import { ContentFigure } from "@/components/services/ContentFigure";
+import { getServiceContentImages } from "@/lib/services-data";
 import type { Service } from "@/types";
 import { getT } from "@/i18n/server";
 
@@ -9,9 +11,13 @@ export async function ServiceOverview({ service }: { service: Service }) {
   return (
     <section className="py-16 sm:py-20">
       <Container className="flex flex-col gap-12">
-        <p className="mx-auto max-w-3xl text-center text-base leading-relaxed text-ink-600 sm:text-lg">
-          {service.overview}
-        </p>
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14">
+          <p className="text-base leading-relaxed text-ink-600 sm:text-lg">{service.overview}</p>
+          <ContentFigure
+            src={getServiceContentImages(service)[0]}
+            fallbackAlt={t("{service} in Dubai", { service: service.title })}
+          />
+        </div>
 
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16">
           <div>

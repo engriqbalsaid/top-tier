@@ -2,6 +2,8 @@
 // Centralized here so image sourcing is consistent and easy to swap for
 // the client's own photography later.
 
+import { tx } from "@/i18n/translate";
+
 function unsplash(id: string, w = 1600, q = 80) {
   return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=${q}`;
 }
@@ -34,7 +36,94 @@ const paintingPhotos = {
   commercialShowroom: "/images/painting/commercial-painting-showroom-dubai.jpg",
 };
 
+// Licensed Shutterstock photos (Standard licence) of well-known Dubai areas.
+// File names carry the area and the scene so they read well in image search.
+const areaPhotoFiles = {
+  marina: "/images/dubai/areas/dubai-marina-skyline-towers-beach-sunset.jpg",
+  jbr: "/images/dubai/areas/jbr-jumeirah-beach-residence-beach-skyline-ain-dubai.jpg",
+  businessBay: "/images/dubai/areas/business-bay-canal-skyline-burj-khalifa-view.jpg",
+  jlt: "/images/dubai/areas/jumeirah-lake-towers-jlt-lakeside-skyscrapers.jpg",
+  palm: "/images/dubai/areas/palm-jumeirah-aerial-sunset-fronds.jpg",
+  downtown: "/images/dubai/areas/downtown-dubai-skyscrapers-sheikh-zayed-road-night.jpg",
+};
+
+// What each area photo shows, used in the hero image's alt text.
+export const areaImageScenes: Record<string, string> = {
+  [areaPhotoFiles.marina]: tx("Dubai Marina towers above the beach at sunset"),
+  [areaPhotoFiles.jbr]: tx("Jumeirah Beach Residence towers and beach with Ain Dubai in the distance"),
+  [areaPhotoFiles.businessBay]: tx("Business Bay canal and skyline with the Burj Khalifa at dusk"),
+  [areaPhotoFiles.jlt]: tx("Jumeirah Lake Towers skyscrapers beside the lake"),
+  [areaPhotoFiles.palm]: tx("Aerial view of Palm Jumeirah fronds at sunset"),
+  [areaPhotoFiles.downtown]: tx("Downtown Dubai skyscrapers and Sheikh Zayed Road at night"),
+};
+
+const servicePhotos = {
+  "plumbing": "/images/services/dubai/plumber-repairing-sink-pipe-dubai.jpg",
+  "ac-maintenance-repair": "/images/services/dubai/ac-technician-servicing-ceiling-cassette-unit-dubai.jpg",
+  "ac-cleaning": "/images/services/dubai/ac-cleaning-technician-washing-split-unit-dubai.jpg",
+  "pest-control": "/images/services/dubai/pest-control-technician-spraying-apartment-dubai.jpg",
+  "locksmith": "/images/services/dubai/locksmith-fitting-door-lock-dubai.jpg",
+  "leak-detection": "/images/services/dubai/plumber-checking-pipe-leak-dubai.jpg",
+  "drain-cleaning": "/images/services/dubai/plumber-clearing-blocked-kitchen-drain-dubai.jpg",
+  "ac-installation": "/images/services/dubai/technician-installing-split-ac-dubai.jpg",
+  "appliance-repair": "/images/services/dubai/technician-repairing-washing-machine-dubai.jpg",
+  "cctv-installation": "/images/services/dubai/cctv-dome-camera-installation-dubai.jpg",
+  "furniture-assembly": "/images/services/dubai/furniture-assembly-wardrobe-installation-dubai.jpg",
+  "curtains-blinds": "/images/services/dubai/curtain-installation-technician-dubai.jpg",
+  "waterproofing": "/images/services/dubai/roof-waterproofing-membrane-application-dubai.jpg",
+  "tiling": "/images/services/dubai/floor-tile-laying-with-spacers-dubai.jpg",
+  "sofa-carpet-cleaning": "/images/services/dubai/sofa-upholstery-cleaning-dubai.jpg",
+  "deep-cleaning": "/images/services/dubai/deep-cleaning-team-apartment-dubai.jpg",
+  "emergency-maintenance": "/images/services/dubai/emergency-pipe-repair-plumber-dubai.jpg",
+  "aluminium-glass": "/images/services/dubai/aluminium-glass-door-window-installation-dubai.jpg",
+  "swimming-pool-maintenance": "/images/services/dubai/swimming-pool-cleaning-net-dubai.jpg",
+  "commercial-maintenance": "/images/services/dubai/office-building-ac-maintenance-technician-dubai.jpg",
+  "gypsum-false-ceiling": "/images/services/dubai/gypsum-false-ceiling-installation-dubai.jpg",
+  "ac-duct-cleaning": "/images/services/dubai/ac-duct-cleaning-technician-dubai.jpg",
+  "water-tank-cleaning": "/images/services/dubai/rooftop-water-tank-cleaning-dubai.jpg",
+} as const;
+
+const orderedFirst = (first: string, rest: string[]) => [first, ...rest.filter((src) => src !== first)];
+const acGallery = (slug: keyof typeof servicePhotos) =>
+  orderedFirst(servicePhotos[slug], [
+    servicePhotos["ac-maintenance-repair"],
+    servicePhotos["ac-cleaning"],
+    servicePhotos["ac-installation"],
+    servicePhotos["ac-duct-cleaning"],
+    servicePhotos["commercial-maintenance"],
+  ]);
+const plumbingGallery = (slug: keyof typeof servicePhotos) =>
+  orderedFirst(servicePhotos[slug], [
+    servicePhotos.plumbing,
+    servicePhotos["leak-detection"],
+    servicePhotos["drain-cleaning"],
+    servicePhotos["emergency-maintenance"],
+  ]);
+
 export const imageAlts: Record<string, string> = {
+  [servicePhotos["plumbing"]]: tx("Plumber repairing the drain pipes under a sink in a Dubai home"),
+  [servicePhotos["ac-maintenance-repair"]]: tx("AC technician servicing a ceiling cassette air conditioner in Dubai"),
+  [servicePhotos["ac-cleaning"]]: tx("Technician cleaning the filters and coil of a split AC unit in a Dubai apartment"),
+  [servicePhotos["pest-control"]]: tx("Pest control technician in protective suit spraying a Dubai apartment"),
+  [servicePhotos["locksmith"]]: tx("Locksmith fitting a new door lock on an apartment door in Dubai"),
+  [servicePhotos["leak-detection"]]: tx("Plumber tightening a leaking drain pipe joint during leak detection in Dubai"),
+  [servicePhotos["drain-cleaning"]]: tx("Plumber clearing a blocked kitchen sink drain in a Dubai home"),
+  [servicePhotos["ac-installation"]]: tx("Technician installing a split air conditioner on a wall in Dubai"),
+  [servicePhotos["appliance-repair"]]: tx("Technician repairing a front-loading washing machine in a Dubai home"),
+  [servicePhotos["cctv-installation"]]: tx("Hands fitting a dome CCTV security camera on a wall in Dubai"),
+  [servicePhotos["furniture-assembly"]]: tx("Technician assembling and fixing a fitted wardrobe with a drill in Dubai"),
+  [servicePhotos["curtains-blinds"]]: tx("Technician hanging curtains on a window in a Dubai apartment"),
+  [servicePhotos["waterproofing"]]: tx("Worker torch-applying a bitumen waterproofing membrane on a roof in Dubai"),
+  [servicePhotos["tiling"]]: tx("Tiler laying floor tiles with spacers and a level in Dubai"),
+  [servicePhotos["sofa-carpet-cleaning"]]: tx("Upholstery cleaning of a sofa with a handheld extractor in Dubai"),
+  [servicePhotos["deep-cleaning"]]: tx("Professional cleaning team deep cleaning a Dubai apartment living room"),
+  [servicePhotos["emergency-maintenance"]]: tx("Plumber carrying out an emergency pipe repair inside a wall in Dubai"),
+  [servicePhotos["aluminium-glass"]]: tx("Installer fitting an aluminium and glass door with a drill in Dubai"),
+  [servicePhotos["swimming-pool-maintenance"]]: tx("Swimming pool cleaning with a skimmer net in Dubai"),
+  [servicePhotos["commercial-maintenance"]]: tx("Maintenance technician servicing an air conditioning unit in a Dubai office"),
+  [servicePhotos["gypsum-false-ceiling"]]: tx("Workers fitting a gypsum false ceiling in a Dubai apartment"),
+  [servicePhotos["ac-duct-cleaning"]]: tx("Technician cleaning and inspecting AC ductwork in a Dubai building"),
+  [servicePhotos["water-tank-cleaning"]]: tx("Rooftop water tank on a Dubai building before cleaning"),
   [paintingPhotos.beforeAfter]: "Apartment living room before and after repainting and flooring refresh in Dubai",
   [paintingPhotos.apartmentWall]: "Painter rolling white paint on an apartment wall in a high-rise in Dubai",
   [paintingPhotos.moveOut]: "Freshly painted empty apartment room after move-out painting in Dubai",
@@ -73,20 +162,20 @@ export const images = {
   // every service+area page for that area. Areas without a specific photo
   // available share a fitting villa/apartment-style photo with similar areas.
   areas: {
-    "downtown-dubai": "/images/dubai/burj-khalifa-fountain.jpg",
-    "dubai-marina": "/images/dubai/marina.jpg",
-    "jumeirah-beach-residence": "/images/dubai/jbr.jpg",
-    "business-bay": "/images/dubai/business-bay.jpg",
+    "downtown-dubai": areaPhotoFiles.downtown,
+    "dubai-marina": areaPhotoFiles.marina,
+    "jumeirah-beach-residence": areaPhotoFiles.jbr,
+    "business-bay": areaPhotoFiles.businessBay,
     "jumeirah-village-circle": "/images/dubai/apartment-generic.jpg",
     "arabian-ranches": "/images/dubai/villa-generic.jpg",
     "dubai-hills-estate": "/images/dubai/villa-golf.jpg",
     "al-barsha": "/images/dubai/villa-golf.jpg",
     mirdif: "/images/dubai/villa-generic.jpg",
-    "jumeirah-lake-towers": "/images/dubai/lake-towers.jpg",
+    "jumeirah-lake-towers": areaPhotoFiles.jlt,
     "the-springs-and-the-meadows": "/images/dubai/villa-generic.jpg",
     "emirates-hills": "/images/dubai/villa-golf.jpg",
     "dubai-silicon-oasis": "/images/dubai/apartment-generic.jpg",
-    "palm-jumeirah": "/images/dubai/atlantis-palm.jpg",
+    "palm-jumeirah": areaPhotoFiles.palm,
     "al-barari": "/images/dubai/villa-generic.jpg",
     "motor-city": "/images/dubai/apartment-generic.jpg",
     "damac-hills": "/images/dubai/villa-golf.jpg",
@@ -106,38 +195,38 @@ export const images = {
   // Self-hosted — these are the LCP (priority) image on every service page,
   // so avoiding the Unsplash proxy round-trip matters a lot here.
   services: {
-    "ac-maintenance-repair": "/images/services/ac-maintenance-repair.jpg",
+    "ac-maintenance-repair": servicePhotos["ac-maintenance-repair"],
     electrical: "/images/services/electrical.jpg",
-    plumbing: "/images/services/plumbing.jpg",
+    plumbing: servicePhotos["plumbing"],
     painting: "/images/services/painting.jpg",
     carpentry: "/images/services/carpentry.jpg",
     "water-heater": "/images/water-heater/hero.jpg",
-    waterproofing: "/images/services/waterproofing.jpg",
-    tiling: "/images/services/tiling.jpg",
-    "gypsum-false-ceiling": "/images/services/gypsum-false-ceiling.jpg",
+    waterproofing: servicePhotos["waterproofing"],
+    tiling: servicePhotos["tiling"],
+    "gypsum-false-ceiling": servicePhotos["gypsum-false-ceiling"],
     "renovation-fit-out": "/images/services/renovation-fit-out.jpg",
     "villa-maintenance": "/images/services/villa-maintenance.jpg",
     "apartment-maintenance": "/images/services/apartment-maintenance.jpg",
-    "commercial-maintenance": "/images/services/commercial-maintenance.jpg",
-    "ac-duct-cleaning": unsplash("photo-1574334292321-4844f63aefef"),
-    "water-tank-cleaning": unsplash("photo-1778178933409-705e5a5c6a48"),
-    "swimming-pool-maintenance": unsplash("photo-1774109556498-652c0458d4af"),
-    "ac-cleaning": unsplash("photo-1744123146393-4b5438a5d98f"),
-    "ac-installation": unsplash("photo-1759772238012-9d5ad59ae637"),
-    "leak-detection": unsplash("photo-1538474705339-e87de81450e8"),
-    "drain-cleaning": unsplash("photo-1693907986952-3cd372e4c9d8"),
-    "furniture-assembly": unsplash("photo-1611021061285-16c871740efa"),
+    "commercial-maintenance": servicePhotos["commercial-maintenance"],
+    "ac-duct-cleaning": servicePhotos["ac-duct-cleaning"],
+    "water-tank-cleaning": servicePhotos["water-tank-cleaning"],
+    "swimming-pool-maintenance": servicePhotos["swimming-pool-maintenance"],
+    "ac-cleaning": servicePhotos["ac-cleaning"],
+    "ac-installation": servicePhotos["ac-installation"],
+    "leak-detection": servicePhotos["leak-detection"],
+    "drain-cleaning": servicePhotos["drain-cleaning"],
+    "furniture-assembly": servicePhotos["furniture-assembly"],
     "move-in-move-out-maintenance": paintingPhotos.moveOut,
     "holiday-home-maintenance": unsplash("photo-1600210491369-e753d80a41f3"),
-    "emergency-maintenance": unsplash("photo-1621905251189-08b45d6a269e"),
-    "pest-control": unsplash("photo-1564078516393-cf04bd966897"),
-    "deep-cleaning": unsplash("photo-1616137148650-4aa14651e02b"),
-    "sofa-carpet-cleaning": unsplash("photo-1630699144035-c0f6311ec482"),
-    "locksmith": unsplash("photo-1561297331-a9c00b9c2c44"),
-    "appliance-repair": unsplash("photo-1615774925655-a0e97fc85c14"),
-    "curtains-blinds": unsplash("photo-1600210491369-e753d80a41f3"),
-    "cctv-installation": unsplash("photo-1758101755915-462eddc23f57"),
-    "aluminium-glass": unsplash("photo-1631193816258-28b44b21e78b"),
+    "emergency-maintenance": servicePhotos["emergency-maintenance"],
+    "pest-control": servicePhotos["pest-control"],
+    "deep-cleaning": servicePhotos["deep-cleaning"],
+    "sofa-carpet-cleaning": servicePhotos["sofa-carpet-cleaning"],
+    "locksmith": servicePhotos["locksmith"],
+    "appliance-repair": servicePhotos["appliance-repair"],
+    "curtains-blinds": servicePhotos["curtains-blinds"],
+    "cctv-installation": servicePhotos["cctv-installation"],
+    "aluminium-glass": servicePhotos["aluminium-glass"],
     "studio-painting": paintingPhotos.studioApartment,
     "office-painting": paintingPhotos.officeOpenPlan,
     "commercial-painting": paintingPhotos.commercialShowroom,
@@ -154,8 +243,8 @@ export const images = {
   projects: {
     villa: unsplash("photo-1640877268187-2fa6b2ed7a5f"),
     apartment: unsplash("photo-1722502831726-6cea3afa8ced"),
-    painting: unsplash("photo-1652829069834-2c05031199c5"),
-    ac: unsplash("photo-1668602824628-35426cb70003"),
+    painting: paintingPhotos.villaExterior,
+    ac: servicePhotos["ac-cleaning"],
     plumbing: unsplash("photo-1676210134188-4c05dd172f89"),
     electrical: unsplash("photo-1635335874521-7987db781153"),
     renovation: unsplash("photo-1517581177682-a085bb7ffb15"),
@@ -435,6 +524,28 @@ export const images = {
   // set of interior/exterior lifestyle photos fits better than the
   // close-up tool shots used elsewhere on the page.
   galleryOverrides: {
+    // Gallery sets built from the licensed service photos. The service's own
+    // photo comes first, then closely related ones.
+    "ac-maintenance-repair": acGallery("ac-maintenance-repair"),
+    "ac-cleaning": acGallery("ac-cleaning"),
+    "ac-installation": acGallery("ac-installation"),
+    "ac-duct-cleaning": acGallery("ac-duct-cleaning"),
+    "commercial-maintenance": [
+      servicePhotos["commercial-maintenance"],
+      servicePhotos["ac-maintenance-repair"],
+      servicePhotos["ac-duct-cleaning"],
+      servicePhotos["gypsum-false-ceiling"],
+    ],
+    plumbing: plumbingGallery("plumbing"),
+    "leak-detection": plumbingGallery("leak-detection"),
+    "drain-cleaning": plumbingGallery("drain-cleaning"),
+    "emergency-maintenance": plumbingGallery("emergency-maintenance"),
+    waterproofing: [servicePhotos.waterproofing, servicePhotos["water-tank-cleaning"], servicePhotos["leak-detection"]],
+    "water-tank-cleaning": [servicePhotos["water-tank-cleaning"], servicePhotos.waterproofing, servicePhotos["leak-detection"]],
+    "deep-cleaning": [servicePhotos["deep-cleaning"], servicePhotos["sofa-carpet-cleaning"]],
+    "sofa-carpet-cleaning": [servicePhotos["sofa-carpet-cleaning"], servicePhotos["deep-cleaning"]],
+    "gypsum-false-ceiling": [servicePhotos["gypsum-false-ceiling"], servicePhotos.tiling],
+    tiling: [servicePhotos.tiling, servicePhotos["gypsum-false-ceiling"]],
     painting: [
       paintingPhotos.beforeAfter,
       paintingPhotos.villaExterior,
@@ -462,3 +573,33 @@ export const images = {
     ],
   } as Record<string, string[]>,
 };
+
+// Sub-service cards: lead with the licensed photo that matches each card and
+// keep the existing photo where no matching one is available yet.
+const sp = servicePhotos;
+const kept = (slug: string, index: number) => images.subServices[slug][index];
+Object.assign(images.subServices, {
+  "ac-maintenance-repair": [sp["ac-maintenance-repair"], sp["ac-duct-cleaning"], sp["ac-installation"], sp["commercial-maintenance"]],
+  "ac-duct-cleaning": [sp["ac-duct-cleaning"], sp["ac-cleaning"], sp["ac-maintenance-repair"], sp["commercial-maintenance"]],
+  "ac-cleaning": [sp["ac-cleaning"], sp["ac-maintenance-repair"], sp["ac-duct-cleaning"], sp["drain-cleaning"]],
+  "ac-installation": [sp["ac-installation"], sp["ac-maintenance-repair"], sp["commercial-maintenance"], sp["ac-duct-cleaning"]],
+  plumbing: [sp["leak-detection"], sp["drain-cleaning"], sp.plumbing, sp["emergency-maintenance"]],
+  "leak-detection": [sp["leak-detection"], sp.plumbing, sp["emergency-maintenance"], sp.waterproofing],
+  "drain-cleaning": [sp["drain-cleaning"], sp.plumbing, sp["leak-detection"], sp["emergency-maintenance"]],
+  "emergency-maintenance": [sp["emergency-maintenance"], kept("emergency-maintenance", 1), sp["ac-maintenance-repair"], sp.plumbing],
+  "water-tank-cleaning": [sp["water-tank-cleaning"], sp.waterproofing, sp["leak-detection"], sp.plumbing],
+  waterproofing: [sp.waterproofing, sp["water-tank-cleaning"], sp["leak-detection"], kept("waterproofing", 3)],
+  "swimming-pool-maintenance": [sp["swimming-pool-maintenance"], ...images.subServices["swimming-pool-maintenance"].slice(1)],
+  tiling: [sp.tiling, ...images.subServices.tiling.slice(1)],
+  "gypsum-false-ceiling": [sp["gypsum-false-ceiling"], ...images.subServices["gypsum-false-ceiling"].slice(1)],
+  "deep-cleaning": [sp["deep-cleaning"], ...images.subServices["deep-cleaning"].slice(1)],
+  "sofa-carpet-cleaning": [sp["sofa-carpet-cleaning"], ...images.subServices["sofa-carpet-cleaning"].slice(1)],
+  "pest-control": [sp["pest-control"], ...images.subServices["pest-control"].slice(1)],
+  locksmith: [sp.locksmith, ...images.subServices.locksmith.slice(1)],
+  "appliance-repair": [sp["appliance-repair"], ...images.subServices["appliance-repair"].slice(1)],
+  "curtains-blinds": [sp["curtains-blinds"], ...images.subServices["curtains-blinds"].slice(1)],
+  "cctv-installation": [sp["cctv-installation"], ...images.subServices["cctv-installation"].slice(1)],
+  "aluminium-glass": [sp["aluminium-glass"], ...images.subServices["aluminium-glass"].slice(1)],
+  "furniture-assembly": [sp["furniture-assembly"], ...images.subServices["furniture-assembly"].slice(1)],
+  "commercial-maintenance": [sp["commercial-maintenance"], sp["ac-maintenance-repair"], sp["ac-duct-cleaning"], sp.plumbing],
+});

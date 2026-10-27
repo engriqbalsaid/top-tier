@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { Caret } from "@/components/ui/Caret";
 
 interface SelectProps {
@@ -11,9 +11,11 @@ interface SelectProps {
   // Optional display labels per option value (the submitted value stays as-is).
   labels?: Record<string, string>;
   className?: string;
+  // Optional leading icon shown inside the field.
+  icon?: ReactNode;
 }
 
-export function Select({ id, name, options, placeholder, labels, className = "" }: SelectProps) {
+export function Select({ id, name, options, placeholder, labels, className = "", icon }: SelectProps) {
   const listId = useId();
   const [open, setOpen] = useState(false);
   const [value, setValue] = useState("");
@@ -37,6 +39,7 @@ export function Select({ id, name, options, placeholder, labels, className = "" 
   return (
     <div ref={ref} className="relative">
       <input type="hidden" name={name} value={value} />
+      {icon}
       <button
         type="button"
         id={id}

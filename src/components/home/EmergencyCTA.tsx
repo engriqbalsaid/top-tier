@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { images } from "@/lib/images";
-import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
 import { getT } from "@/i18n/server";
 
 export async function EmergencyCTA() {
@@ -29,7 +28,6 @@ export async function EmergencyCTA() {
             {t("Get a Free Quote")}
           </Button>
         </div>
-        <CustomerServiceLine />
       </Container>
     </section>
   );
