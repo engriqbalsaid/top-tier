@@ -81,6 +81,10 @@ const servicePhotos = {
   "gypsum-false-ceiling": "/images/services/dubai/gypsum-false-ceiling-installation-dubai.jpg",
   "ac-duct-cleaning": "/images/services/dubai/ac-duct-cleaning-technician-dubai.jpg",
   "water-tank-cleaning": "/images/services/dubai/rooftop-water-tank-cleaning-dubai.jpg",
+  "electrical": "/images/services/dubai/electrician-hard-hat-checking-fuse-panel-dubai.jpg",
+  "electrical-wiring": "/images/services/dubai/electrician-wiring-wall-switch-dubai.jpg",
+  "carpentry": "/images/services/dubai/carpenter-fitting-kitchen-cabinet-door-dubai.jpg",
+  "carpentry-fixing": "/images/services/dubai/carpenter-drilling-cabinet-door-fixing-dubai.jpg",
 } as const;
 
 const orderedFirst = (first: string, rest: string[]) => [first, ...rest.filter((src) => src !== first)];
@@ -124,6 +128,10 @@ export const imageAlts: Record<string, string> = {
   [servicePhotos["gypsum-false-ceiling"]]: tx("Workers fitting a gypsum false ceiling in a Dubai apartment"),
   [servicePhotos["ac-duct-cleaning"]]: tx("Technician cleaning and inspecting AC ductwork in a Dubai building"),
   [servicePhotos["water-tank-cleaning"]]: tx("Rooftop water tank on a Dubai building before cleaning"),
+  [servicePhotos["electrical"]]: tx("Electrician in a hard hat checking the circuit breakers in a fuse panel in Dubai"),
+  [servicePhotos["electrical-wiring"]]: tx("Electrician connecting the wiring of a wall switch box in a Dubai home"),
+  [servicePhotos["carpentry"]]: tx("Carpenter fitting a wooden cabinet door in a new kitchen in Dubai"),
+  [servicePhotos["carpentry-fixing"]]: tx("Carpenter drilling a fixing into a cabinet door in a Dubai home"),
   [paintingPhotos.beforeAfter]: "Apartment living room before and after repainting and flooring refresh in Dubai",
   [paintingPhotos.apartmentWall]: "Painter rolling white paint on an apartment wall in a high-rise in Dubai",
   [paintingPhotos.moveOut]: "Freshly painted empty apartment room after move-out painting in Dubai",
@@ -196,10 +204,10 @@ export const images = {
   // so avoiding the Unsplash proxy round-trip matters a lot here.
   services: {
     "ac-maintenance-repair": servicePhotos["ac-maintenance-repair"],
-    electrical: "/images/services/electrical.jpg",
+    electrical: servicePhotos["electrical"],
     plumbing: servicePhotos["plumbing"],
     painting: "/images/services/painting.jpg",
-    carpentry: "/images/services/carpentry.jpg",
+    carpentry: servicePhotos["carpentry"],
     "water-heater": "/images/water-heater/hero.jpg",
     waterproofing: servicePhotos["waterproofing"],
     tiling: servicePhotos["tiling"],
@@ -546,6 +554,8 @@ export const images = {
     "sofa-carpet-cleaning": [servicePhotos["sofa-carpet-cleaning"], servicePhotos["deep-cleaning"]],
     "gypsum-false-ceiling": [servicePhotos["gypsum-false-ceiling"], servicePhotos.tiling],
     tiling: [servicePhotos.tiling, servicePhotos["gypsum-false-ceiling"]],
+    electrical: [servicePhotos.electrical, servicePhotos["electrical-wiring"]],
+    carpentry: [servicePhotos.carpentry, servicePhotos["carpentry-fixing"], servicePhotos["furniture-assembly"]],
     painting: [
       paintingPhotos.beforeAfter,
       paintingPhotos.villaExterior,
@@ -602,4 +612,6 @@ Object.assign(images.subServices, {
   "aluminium-glass": [sp["aluminium-glass"], ...images.subServices["aluminium-glass"].slice(1)],
   "furniture-assembly": [sp["furniture-assembly"], ...images.subServices["furniture-assembly"].slice(1)],
   "commercial-maintenance": [sp["commercial-maintenance"], sp["ac-maintenance-repair"], sp["ac-duct-cleaning"], sp.plumbing],
+  electrical: [sp.electrical, sp["electrical-wiring"], ...images.subServices.electrical.slice(2)],
+  carpentry: [sp.carpentry, sp["carpentry-fixing"], ...images.subServices.carpentry.slice(2)],
 });
