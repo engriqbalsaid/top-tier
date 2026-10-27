@@ -1,8 +1,26 @@
 import type { SubServicePage } from "@/types";
 import { cctvSubServices } from "./sub-services/cctv-installation";
+import { acMaintenanceSubServices } from "./sub-services/ac-maintenance-repair";
+import { acDuctCleaningSubServices } from "./sub-services/ac-duct-cleaning";
+import { acCleaningSubServices } from "./sub-services/ac-cleaning";
+import { acInstallationSubServices } from "./sub-services/ac-installation";
+import { plumbingSubServices } from "./sub-services/plumbing";
+import { leakDetectionSubServices } from "./sub-services/leak-detection";
+import { drainCleaningSubServices } from "./sub-services/drain-cleaning";
+import { electricalSubServices } from "./sub-services/electrical";
 
 // Dedicated pages for "Explore More" cards, served at /services/<parent>/<slug>.
-export const subServicePages: SubServicePage[] = [...cctvSubServices];
+export const subServicePages: SubServicePage[] = [
+  ...cctvSubServices,
+  ...acMaintenanceSubServices,
+  ...acDuctCleaningSubServices,
+  ...acCleaningSubServices,
+  ...acInstallationSubServices,
+  ...plumbingSubServices,
+  ...leakDetectionSubServices,
+  ...drainCleaningSubServices,
+  ...electricalSubServices,
+];
 
 export function getSubServicePage(parent: string, slug: string): SubServicePage | undefined {
   return subServicePages.find((page) => page.parent === parent && page.slug === slug);
