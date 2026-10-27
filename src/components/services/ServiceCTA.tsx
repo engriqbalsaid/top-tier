@@ -3,7 +3,6 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
-import { CustomerServiceLine } from "@/components/trust/CustomerServiceLine";
 import { getT } from "@/i18n/server";
 
 export async function ServiceCTA({ service }: { service: Service }) {
@@ -30,7 +29,6 @@ export async function ServiceCTA({ service }: { service: Service }) {
             {t("Get a Free Quote")}
           </Button>
         </div>
-        <CustomerServiceLine />
       </Container>
     </section>
   );

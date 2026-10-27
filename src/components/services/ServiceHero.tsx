@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { IconBox } from "@/components/ui/IconBox";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
+import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 import { getT } from "@/i18n/server";
 
@@ -12,7 +13,11 @@ export async function ServiceHero({ service }: { service: Service }) {
     <section className="relative overflow-hidden bg-ink-950">
       <Image
         src={service.heroImage}
-        alt={t("{service} in Dubai", { service: service.title })}
+        alt={
+          imageAlts[service.heroImage]
+            ? t("{service} in Dubai: {scene}", { service: service.title, scene: t(imageAlts[service.heroImage]) })
+            : t("{service} in Dubai", { service: service.title })
+        }
         fill
         priority
         fetchPriority="high"

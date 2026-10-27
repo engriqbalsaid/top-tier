@@ -4870,6 +4870,14 @@ export function getServiceGalleryImages(service: Service): string[] {
   return Array.from(new Set(candidates));
 }
 
+// Photos for inline use beside the page copy: the service's other photos,
+// never the hero image itself, so a page does not repeat its hero.
+export function getServiceContentImages(service: Service): string[] {
+  const pool = [...getServiceGalleryImages(service), ...service.subServices.map((sub) => sub.image)];
+  const unique = Array.from(new Set(pool.filter((src) => src && src !== service.heroImage)));
+  return unique.length > 0 ? unique : [service.heroImage];
+}
+
 export const featuredServiceSlugs = [
   "ac-maintenance-repair",
   "electrical",

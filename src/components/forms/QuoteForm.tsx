@@ -1,17 +1,19 @@
 "use client";
 
 import { FormEvent, useId, useState } from "react";
-import { Send, CheckCircle2 } from "lucide-react";
+import { Send, CheckCircle2, User, Phone, Wrench, MessageSquareText } from "lucide-react";
 import { Select } from "@/components/ui/Select";
 import { services } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
 import { useLocale } from "@/i18n/context";
 
 const inputClasses =
-  "w-full rounded-md border border-ink-200 bg-white px-4 h-12 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+  "w-full rounded-md border border-ink-200 bg-white ps-11 pe-4 h-12 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
 
 const textareaClasses =
-  "w-full rounded-md border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+  "w-full rounded-md border border-ink-200 bg-white ps-11 pe-4 py-3 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+
+const iconClasses = "pointer-events-none absolute start-3.5 h-5 w-5 text-ink-400";
 
 const labelClasses = "mb-1.5 block text-base font-bold text-ink-800";
 
@@ -124,6 +126,8 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
           <label htmlFor={`${formId}-name`} className={labelClasses}>
             {text.fullName} <span className="text-primary">*</span>
           </label>
+          <div className="relative">
+          <User className={`${iconClasses} top-3.5`} aria-hidden="true" />
           <input
             id={`${formId}-name`}
             name="name"
@@ -133,11 +137,14 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
             placeholder={text.namePlaceholder}
             className={inputClasses}
           />
+          </div>
         </div>
         <div>
           <label htmlFor={`${formId}-phone`} className={labelClasses}>
             {text.phone} <span className="text-primary">*</span>
           </label>
+          <div className="relative">
+          <Phone className={`${iconClasses} top-3.5`} aria-hidden="true" />
           <input
             id={`${formId}-phone`}
             name="phone"
@@ -148,6 +155,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
             dir="ltr"
             className={`${inputClasses} ${locale === "ar" ? "text-end" : ""}`}
           />
+          </div>
         </div>
       </div>
 
@@ -162,6 +170,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
           labels={text.serviceLabels}
           options={[...services.map((service) => service.title), "Not sure / Multiple services"]}
           className={inputClasses}
+          icon={<Wrench className={`${iconClasses} top-3.5`} aria-hidden="true" />}
         />
       </div>
 
@@ -169,6 +178,8 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
         <label htmlFor={`${formId}-description`} className={labelClasses}>
           {text.details} <span className="text-primary">*</span>
         </label>
+        <div className="relative">
+        <MessageSquareText className={`${iconClasses} top-3.5`} aria-hidden="true" />
         <textarea
           id={`${formId}-description`}
           name="description"
@@ -177,6 +188,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
           placeholder={text.detailsPlaceholder}
           className={`${textareaClasses} resize-none`}
         />
+        </div>
       </div>
 
       <button

@@ -8,7 +8,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
-import { images } from "@/lib/images";
+import { images, imageAlts } from "@/lib/images";
 import { getLocalized } from "@/i18n/server";
 import { isLocale } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
@@ -220,7 +220,8 @@ export default async function MaintenanceContractsPage() {
       </section>
 
       <section className="bg-surface py-16 sm:py-20">
-        <Container className="mx-auto flex max-w-3xl flex-col gap-6">
+        <Container className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-14">
+          <div className="flex flex-col gap-6">
           <SectionHeading align="left" eyebrow={t("Scope")} title={t("What a Contract Can Cover")} />
           <p className="text-base leading-relaxed text-ink-600">
             {t("One provider can look after the trades a property needs, so you are not coordinating separate contractors for each one.")}
@@ -241,6 +242,17 @@ export default async function MaintenanceContractsPage() {
           <p className="text-base leading-relaxed text-ink-600">
             {t("Property size, the number of AC units, the services included and how often we visit all change the scope of work. That is why we quote every property individually after an assessment instead of publishing a fixed price.")}
           </p>
+          </div>
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-card lg:sticky lg:top-28">
+            <Image
+              src={images.services["ac-maintenance-repair"]}
+              alt={t(imageAlts[images.services["ac-maintenance-repair"]])}
+              fill
+              sizes="(min-width: 1024px) 40vw, 100vw"
+              quality={70}
+              className="object-cover"
+            />
+          </div>
         </Container>
       </section>
 
@@ -249,12 +261,29 @@ export default async function MaintenanceContractsPage() {
           <SectionHeading eyebrow={t("By Property")} title={t("Maintenance Contracts by Property Type")} />
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {propertyTypes.map((type) => (
-              <article key={type.label} className="rounded-2xl border border-ink-100 bg-white p-6 shadow-card">
+              <article key={type.label} className="overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card">
+                {(() => {
+                  const photo = images.services[type.href.replace("/services/", "")];
+                  return photo ? (
+                    <div className="relative aspect-[16/10] w-full">
+                      <Image
+                        src={photo}
+                        alt={imageAlts[photo] ? t(imageAlts[photo]) : t("{type} maintenance contract in Dubai", { type: t(type.label) })}
+                        fill
+                        sizes="(min-width: 768px) 33vw, 100vw"
+                        quality={70}
+                        className="object-cover"
+                      />
+                    </div>
+                  ) : null;
+                })()}
+                <div className="p-6">
                 <h3 className="text-lg font-extrabold text-ink-900">{t(type.label)}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink-600">{t(type.text)}</p>
                 <Link href={type.href} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
                   {t("Learn more")}
                 </Link>
+                </div>
               </article>
             ))}
           </div>

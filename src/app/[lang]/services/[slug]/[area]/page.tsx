@@ -3,12 +3,12 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "@/i18n/link";
 import { MapPin, ChevronRight } from "lucide-react";
-import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
+import { services, getServiceContentImages, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getAreaGuide, getAreaIntroParagraphs, pickForArea } from "@/lib/area-content";
 import { siteConfig } from "@/lib/site-config";
-import { images } from "@/lib/images";
+import { images, areaImageScenes } from "@/lib/images";
 import { areaPhotos } from "@/lib/area-photos";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -16,6 +16,7 @@ import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { AreaServiceFocus } from "@/components/services/AreaServiceFocus";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
@@ -128,7 +129,15 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
       <section className="relative overflow-hidden bg-ink-950">
         <Image
           src={areaHeroImage}
-          alt={t("{service} in {area}", { service: service.title, area: areaWithCity })}
+          alt={
+            areaImageScenes[areaHeroImage]
+              ? t("{service} in {area}: {scene}", {
+                  service: service.title,
+                  area: areaWithCity,
+                  scene: t(areaImageScenes[areaHeroImage]),
+                })
+              : t("{service} in {area}", { service: service.title, area: areaWithCity })
+          }
           fill
           priority
           fetchPriority="high"
@@ -162,12 +171,18 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
 
 
       <section className="py-16 sm:py-20">
-        <Container className="mx-auto flex max-w-3xl flex-col gap-6">
-          {introParagraphs.map((paragraph, index) => (
-            <p key={index} className="text-base leading-relaxed text-ink-600">
-              {paragraph}
-            </p>
-          ))}
+        <Container className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-14">
+          <div className="flex flex-col gap-6">
+            {introParagraphs.map((paragraph, index) => (
+              <p key={index} className="text-base leading-relaxed text-ink-600">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+          <ContentFigure
+            src={getServiceContentImages(foundService)[0]}
+            fallbackAlt={t("{service} in {area}", { service: service.title, area: areaWithCity })}
+          />
         </Container>
       </section>
 
