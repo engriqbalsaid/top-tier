@@ -2,6 +2,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import type { Service } from "@/types";
+import { stripRichText } from "@/lib/rich-text";
 import { getT } from "@/i18n/server";
 
 export async function ServiceFAQ({
@@ -23,7 +24,7 @@ export async function ServiceFAQ({
       name: faq.question,
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.answer,
+        text: stripRichText(faq.answer),
       },
     })),
   };

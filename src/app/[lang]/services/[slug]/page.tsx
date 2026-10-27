@@ -5,6 +5,7 @@ import { siteConfig } from "@/lib/site-config";
 import { ServiceHero } from "@/components/services/ServiceHero";
 import { ServiceHeroSplit } from "@/components/services/ServiceHeroSplit";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
+import { getSubServiceHref } from "@/lib/sub-service-pages";
 import { ServiceSubServices } from "@/components/services/ServiceSubServices";
 import { ServiceSubServicesShowcase } from "@/components/services/ServiceSubServicesShowcase";
 import { ServiceBenefits } from "@/components/services/ServiceBenefits";
@@ -61,6 +62,8 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
   const related = getRelatedServices(found).map((item) => loc(item));
   // Painting is piloting a new page style (split hero + showcase sub-services).
   const useSplitStyle = service.slug === "painting";
+  // Linked from the English titles so the lookup works in both languages.
+  const subServiceHrefs = found.subServices.map((sub) => getSubServiceHref(found.slug, sub.title));
   const processLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
 
   const schema = {
@@ -87,9 +90,9 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       {useSplitStyle ? <ServiceHeroSplit service={service} /> : <ServiceHero service={service} />}
       <ServiceOverview service={service} />
       {useSplitStyle ? (
-        <ServiceSubServicesShowcase shortTitle={service.shortTitle} subServices={service.subServices} />
+        <ServiceSubServicesShowcase shortTitle={service.shortTitle} subServices={service.subServices} hrefs={subServiceHrefs} />
       ) : (
-        <ServiceSubServices shortTitle={service.shortTitle} subServices={service.subServices} />
+        <ServiceSubServices shortTitle={service.shortTitle} subServices={service.subServices} hrefs={subServiceHrefs} />
       )}
       <ServiceBenefits service={service} />
       <ServiceApproach service={service} />

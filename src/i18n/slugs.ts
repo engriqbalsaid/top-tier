@@ -60,6 +60,12 @@ export const arabicSegments: Record<string, string> = {
   "wall-painting": "دهان-الجدران",
   "move-out-painting": "دهان-الاخلاء-والتسليم",
 
+  // Sub-service pages
+  "home-cctv-installation": "كاميرات-مراقبة-للمنازل",
+  "shop-and-office-cctv": "كاميرات-مراقبة-للمحلات-والمكاتب",
+  "cctv-cabling-and-power": "تمديد-كابلات-وطاقة-الكاميرات",
+  "cctv-repair": "اصلاح-كاميرات-المراقبة",
+
   // Areas
   "downtown-dubai": "وسط-مدينة-دبي",
   "dubai-marina": "دبي-مارينا",
