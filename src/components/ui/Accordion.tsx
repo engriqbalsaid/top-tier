@@ -2,6 +2,7 @@
 
 import { useId, useState } from "react";
 import { Caret } from "@/components/ui/Caret";
+import { renderRichText } from "@/lib/rich-text";
 import type { FAQItem } from "@/types";
 
 export function Accordion({ items }: { items: FAQItem[] }) {
@@ -45,7 +46,7 @@ export function Accordion({ items }: { items: FAQItem[] }) {
             >
               <div className="overflow-hidden">
                 <p className="px-5 pb-5 text-sm leading-relaxed text-ink-600 sm:px-6">
-                  {item.answer}
+                  {renderRichText(item.answer)}
                 </p>
               </div>
             </div>

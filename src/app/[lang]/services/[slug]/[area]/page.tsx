@@ -7,6 +7,8 @@ import { services, getServiceContentImages, getServiceBySlug, getRelatedServices
 import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getAreaGuide, getAreaIntroParagraphs, pickForArea } from "@/lib/area-content";
+import { subServicePages, getSubServicePage } from "@/lib/sub-service-pages";
+import { SubServicePageView } from "@/components/services/SubServicePageView";
 import { siteConfig } from "@/lib/site-config";
 import { images, areaImageScenes } from "@/lib/images";
 import { areaPhotos } from "@/lib/area-photos";
@@ -27,11 +29,16 @@ import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
+import { stripRichText } from "@/lib/rich-text";
 
 export function generateStaticParams() {
-  return services.flatMap((service) =>
-    getAreasForService(service.slug).map((area) => ({ slug: service.slug, area: area.slug }))
-  );
+  return [
+    ...services.flatMap((service) =>
+      getAreasForService(service.slug).map((area) => ({ slug: service.slug, area: area.slug }))
+    ),
+    // Sub-service pages share this segment: /services/<service>/<sub-service>.
+    ...subServicePages.map((page) => ({ slug: page.parent, area: page.slug })),
+  ];
 }
 
 export async function generateMetadata(
@@ -39,6 +46,19 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const { lang, slug, area: areaSlug } = await props.params;
   if (!isLocale(lang)) return {};
+  const subPage = getSubServicePage(slug, areaSlug);
+  if (subPage) {
+    const localized = localize(lang, subPage);
+    const pageTitle = translate(lang, "{service} in Dubai", { service: localized.seoTitle ?? localized.title });
+    const subBase = buildMetadata({
+      locale: lang,
+      path: `/services/${subPage.parent}/${subPage.slug}`,
+      title: pageTitle,
+      description: stripRichText(localized.metaDescription),
+      image: subPage.image,
+    });
+    return { ...subBase, openGraph: { ...subBase.openGraph, title: `${pageTitle} | ${translate(lang, siteConfig.name)}` } };
+  }
   const foundService = getServiceBySlug(slug);
   const foundArea = getAreaBySlug(areaSlug);
   if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) return {};
@@ -85,6 +105,9 @@ export async function generateMetadata(
 export default async function ServiceAreaPage(props: PageProps<"/[lang]/services/[slug]/[area]">) {
   const { slug, area: areaSlug } = await props.params;
   const { locale, t, localize: loc } = await getLocalized();
+  const subPage = getSubServicePage(slug, areaSlug);
+  const subParent = subPage && getServiceBySlug(subPage.parent);
+  if (subPage && subParent) return <SubServicePageView page={subPage} parent={subParent} />;
   const foundService = getServiceBySlug(slug);
   const foundArea = getAreaBySlug(areaSlug);
   if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) notFound();

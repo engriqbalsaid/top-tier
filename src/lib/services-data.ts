@@ -186,6 +186,21 @@ export const services: Service[] = [
     process: serviceProcess["ac-duct-cleaning"],
     faqs: [
       {
+        question: "Do you clean AC vents and grilles as well as the ducts?",
+        answer:
+          "Yes. As well as cleaning the supply and return ducts, we remove and clean the grilles and diffusers, check and clean the AC filters, check the drain tray and condensate drain, and protect floors and furniture while we work.",
+      },
+      {
+        question: "Where do you offer air duct and vent cleaning in Dubai?",
+        answer:
+          "We clean air ducts and vents in villas, apartments and offices across Dubai, including areas such as Downtown Dubai, Dubai Marina, Al Barari and Arabian Ranches. Tell us your location and we can usually schedule a visit within the same week.",
+      },
+      {
+        question: "Can you clean central air conditioning ducts?",
+        answer:
+          "Yes. For ducted and central AC systems we clean the ducts, grilles and diffusers, check the filters and clear the drain tray and condensate drain, protecting floors and furniture while we work.",
+      },
+      {
         question: "How often should AC ducts be cleaned in Dubai?",
         answer:
           "Dust and sand build up faster in Dubai than in most places, so ducts usually need cleaning more often than general guidance from other countries suggests. Cleaning them when you move in, and again whenever you notice dust from the vents or a musty smell, is a sensible approach. We can advise on timing after seeing your system.",
@@ -220,6 +235,7 @@ export const services: Service[] = [
         "Dubai's dust and sand get into AC systems through return grilles, gaps in the ductwork and every time doors and windows are opened. Filters catch some of it, but fine dust settles inside the ducts and builds up over months. When the AC runs, some of that dust is blown back out into the rooms, which is why ducted systems in Dubai often need cleaning more often than people expect.",
         "Duct cleaning works best alongside a regular AC service. Our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team cleans the unit's filters, coils and drain, while duct cleaning deals with the air path to each room, so combining the two gives the biggest improvement in air quality and airflow.",
         "We clean AC ducts and vents for apartments, villas and offices across Dubai. For properties that want it done on a schedule, duct cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] plan.",
+        "Not sure whether your ducts need cleaning? Our guide on [[how often AC ducts should be cleaned in Dubai|/blog/how-often-clean-ac-ducts-dubai]] explains what the U.S. EPA advises and the signs to look for.",
       ],
     },
   },
@@ -360,6 +376,11 @@ export const services: Service[] = [
     process: serviceProcess["plumbing"],
     faqs: [
       {
+        question: "Do you offer sanitary pipe installation and repair services in Dubai?",
+        answer:
+          "Yes. Our plumbers replace and repair water supply and drain pipes and fittings, and install and repair toilets, mixers and other sanitary fittings, both for new installations and for faults in existing bathrooms and kitchens. We inspect first and quote before work starts.",
+      },
+      {
         question: "Can you find a hidden leak inside a wall or floor?",
         answer:
           "Yes, we investigate the source of hidden leaks and carry out the necessary pipe repairs or replacement.",
@@ -394,6 +415,7 @@ export const services: Service[] = [
         "Dubai's water is notably hard, which speeds up limescale build-up in pipes, mixer taps and water heaters compared to softer-water cities. In high-rise apartments, water pressure can also vary a lot floor to floor, while villas are more prone to slow, hidden leaks under tiled floors and behind walls that aren't discovered until a damp patch or a high water bill gives it away.",
         "Because a hidden leak can quietly damage flooring and paintwork before it's noticed, plumbing issues are often found alongside other repairs — see some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it in the same visit rather than sending a second technician out.",
         "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles emergency call-outs, leak repairs, drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
+        "White crust on taps, clogged showerheads and falling flow can be signs of hard water. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains what to look for and what you can do.",
       ],
     },
   },
@@ -733,6 +755,11 @@ export const services: Service[] = [
     process: serviceProcess["water-heater"],
     faqs: [
       {
+        question: "Do you offer water heater repair and installation service in Dubai?",
+        answer:
+          "Yes. We provide water heater installation and repair across Dubai for villas, apartments and offices, covering electric and gas units of all brands. We inspect first, tell you honestly whether repair or replacement makes sense, and fit a new unit in the same visit where we can. Failed or leaking heaters are treated as priority call-outs.",
+      },
+      {
         question: "How much does water heater repair cost in Dubai?",
         answer:
           "It depends on the fault — for example a thermostat or heating element compared with a leaking tank — the parts needed and your heater type. We inspect first and give a clear quote before any work starts, so there are no surprises.",
@@ -861,6 +888,7 @@ export const services: Service[] = [
         "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
         "If you need water heater repair, installation or replacement across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
         "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
+        "Choosing a new heater? See our guide to [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]], and read how [[hard water affects water heaters|/blog/hard-water-dubai-taps-heaters]].",
       ],
     },
   },
@@ -946,6 +974,7 @@ export const services: Service[] = [
       paragraphs: [
         "Dubai doesn't get much rain, but when it does, poorly waterproofed roofs, balconies and bathroom floors are where problems show up fastest — water finds the smallest crack and works its way into ceilings and walls over time. Flat roofs and terraces are particularly exposed to UV degradation year-round, which slowly breaks down membranes that were never an issue when first installed.",
         "Waterproofing is easiest to get right before a leak appears rather than after, and it's often carried out alongside [[Tiling Works|/services/tiling]] when a bathroom or balcony floor needs to come up anyway. If you've noticed a damp patch or discoloured ceiling and aren't sure where the water is coming from, [[contact us|/contact]] for an inspection before it spreads further.",
+        "Before the rainy months, read our guide to [[roof waterproofing in Dubai|/blog/roof-waterproofing-dubai]] for the signs to look for and what a proper repair involves.",
       ],
     },
   },
@@ -1262,6 +1291,11 @@ export const services: Service[] = [
     process: serviceProcess["water-tank-cleaning"],
     faqs: [
       {
+        question: "Do you offer underground water tank cleaning services?",
+        answer:
+          "Yes. We clean underground and ground-level storage tanks as well as rooftop tanks. Because underground tanks are harder to work in, we agree the access and timing first, then drain the tank, remove the sludge, scrub and disinfect every surface, rinse and refill. We also check the hatch, vents and fittings, and for buildings the work is usually arranged with the owner or management.",
+      },
+      {
         question: "How often should a water tank be cleaned in Dubai?",
         answer:
           "Every six months is ideal, and at least once a year for most villas and buildings, or sooner if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
@@ -1404,6 +1438,7 @@ export const services: Service[] = [
         "A pool in Dubai works harder than one in a milder climate. Strong sun breaks chlorine down quickly, water temperatures in summer encourage algae, and sand and dust storms leave fine debris that settles on the floor and clogs filters. Regular cleaning, water testing and filter care are what keep the water clear through the hottest months.",
         "Pool pumps run for hours every day, so they wear like any other piece of equipment. Electrical faults on a pump or its timer are handled by our [[Electrical Works|/services/electrical]] team, and leaks in the pool's pipework by our [[Plumbing Works|/services/plumbing]] team, so you don't need a separate contractor for each problem.",
         "We look after private pools for villas across Dubai, including communities such as Arabian Ranches, Dubai Hills Estate, Emirates Hills, Mirdif and the Springs and Meadows. Pool care can be combined with a [[villa maintenance|/services/villa-maintenance]] plan so the pool, AC and plumbing are all looked after by one team.",
+        "Dubai Municipality sets water quality targets and a testing schedule for private villa pools. Our [[villa pool maintenance checklist|/blog/pool-maintenance-checklist-dubai-villa]] sets them out and adds a daily, weekly and monthly routine.",
       ],
     },
   },
@@ -1571,6 +1606,7 @@ export const services: Service[] = [
         "Villas typically run more than one [[water heater|/services/water-heater]] across different wings of the property, so checking these units is usually folded into the same villa maintenance visit as AC and electrical work rather than booked as a separate call-out.",
         "Villa maintenance in Dubai usually falls into two patterns: one-off visits to fix a specific fault, and a regular schedule that covers AC, plumbing, electrical and painting so problems are caught before they become repairs. Landlords and owners with several villas tend to prefer a schedule, while single-home owners often start with a one-off visit and add scheduled checks later.",
         "For larger and luxury villas, home maintenance matters even more: bigger floor plans mean more AC units, more plumbing runs and more finishes to protect. We schedule visits around your household, protect floors and furniture throughout, and keep a record of what's been done, so a high-specification villa stays in the condition it was handed over in.",
+        "Our [[villa maintenance checklist for Dubai|/blog/villa-maintenance-checklist-dubai]] lists what to check every month, every season and every year.",
       ],
     },
   },
@@ -1624,6 +1660,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["apartment-maintenance"],
     faqs: [
+      {
+        question: "Do you provide apartment building maintenance and repair services in Dubai?",
+        answer:
+          "Yes. Our apartment maintenance and repair services across Dubai cover AC servicing and repairs, plumbing and electrical maintenance, painting and touch-ups, and carpentry and fixture repairs, plus move-in and move-out condition checks. We work with owners, landlords and tenants, and coordinate access with building management where required.",
+      },
       {
         question: "Can you coordinate access with my building's management?",
         answer:
@@ -1761,6 +1802,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["commercial-maintenance"],
     faqs: [
+      {
+        question: "Who can handle maintenance for large commercial properties in Dubai?",
+        answer:
+          "We provide commercial maintenance for offices, retail units and larger multi-floor properties: AC, electrical and plumbing maintenance, painting and general repairs on scheduled visits, out-of-hours work where required, and coordination across multiple units and floors. Tell us the size of the property and the systems involved and we will propose a visit schedule.",
+      },
       {
         question: "Can maintenance be scheduled outside business hours?",
         answer:
@@ -2542,6 +2588,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["furniture-assembly"],
     faqs: [
+      {
+        question: "Do you offer furniture assembly and setup services in Dubai?",
+        answer:
+          "Yes. We assemble beds, wardrobes, chests of drawers, desks, shelving and TV units, and set up office furniture and workstations, in homes and offices across Dubai. We can also fix tall furniture to the wall for safety, re-tighten wobbly pieces and take the packaging away on request.",
+      },
       {
         question: "Do you assemble flat-pack furniture in Dubai?",
         answer:

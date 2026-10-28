@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { services, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService } from "@/lib/dubai-areas";
+import { subServicePages } from "@/lib/sub-service-pages";
 import { images } from "@/lib/images";
 import { areaPhotos } from "@/lib/area-photos";
 import { projects } from "@/lib/projects-data";
@@ -75,6 +76,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     )
   );
 
+  const subServiceEntries: MetadataRoute.Sitemap = subServicePages.flatMap((page) =>
+    bothLocales(`/services/${page.parent}/${page.slug}`, {
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      images: uniqueImages([page.image]),
+    })
+  );
+
   const blogEntries: MetadataRoute.Sitemap = getPublishedPosts().flatMap((post) =>
     bothLocales(`/blog/${post.slug}`, {
       lastModified: new Date(post.updated),
@@ -84,5 +94,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...staticEntries, ...serviceEntries, ...serviceAreaEntries, ...blogEntries];
+  return [...staticEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...blogEntries];
 }
