@@ -13,6 +13,12 @@ import { waterproofingSubServices } from "./sub-services/waterproofing";
 import { tilingSubServices } from "./sub-services/tiling";
 import { gypsumSubServices } from "./sub-services/gypsum-false-ceiling";
 import { renovationSubServices } from "./sub-services/renovation-fit-out";
+import { deepCleaningSubServices } from "./sub-services/deep-cleaning";
+import { sofaCarpetCleaningSubServices } from "./sub-services/sofa-carpet-cleaning";
+import { pestControlSubServices } from "./sub-services/pest-control";
+import { applianceRepairSubServices } from "./sub-services/appliance-repair";
+import { locksmithSubServices } from "./sub-services/locksmith";
+import { curtainsBlindsSubServices } from "./sub-services/curtains-blinds";
 
 // Dedicated pages for "Explore More" cards, served at /services/<parent>/<slug>.
 export const subServicePages: SubServicePage[] = [
@@ -30,6 +36,12 @@ export const subServicePages: SubServicePage[] = [
   ...tilingSubServices,
   ...gypsumSubServices,
   ...renovationSubServices,
+  ...deepCleaningSubServices,
+  ...sofaCarpetCleaningSubServices,
+  ...pestControlSubServices,
+  ...applianceRepairSubServices,
+  ...locksmithSubServices,
+  ...curtainsBlindsSubServices,
 ];
 
 export function getSubServicePage(parent: string, slug: string): SubServicePage | undefined {
