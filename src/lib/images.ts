@@ -34,6 +34,24 @@ const paintingPhotos = {
   studioApartment: "/images/painting/studio-painting-apartment-dubai.jpg",
   officeOpenPlan: "/images/painting/office-painting-open-plan-dubai.jpg",
   commercialShowroom: "/images/painting/commercial-painting-showroom-dubai.jpg",
+  sprayDoor: "/images/painting/spraying-wooden-door-spray-gun-tarp-dubai.jpg",
+  sprayCeiling: "/images/painting/painter-airless-spraying-ceiling-white-suit-dubai.jpg",
+  sprayRailing: "/images/painting/spraying-white-paint-ornamental-metal-railing-dubai.jpg",
+  sprayFurniture: "/images/painting/spraying-wooden-chair-paint-booth-dubai.jpg",
+  warehouseHall: "/images/painting/empty-warehouse-hall-scissor-lift-dubai.jpg",
+  industrialUnit: "/images/painting/empty-industrial-unit-hall-scissor-lift-dubai.jpg",
+  steelPainting: "/images/painting/painter-brushing-steel-structure-dubai.jpg",
+  workshopPainter: "/images/painting/painter-on-lift-red-steel-beams-workshop-dubai.jpg",
+  clinicReception: "/images/painting/clinic-reception-green-accent-wall-dubai.jpg",
+  restaurantInterior: "/images/painting/restaurant-dining-room-yellow-walls-banquette-dubai.jpg",
+  shopPainter: "/images/painting/painter-rolling-white-wall-ladder-buckets-dubai.jpg",
+  interiorDoor: "/images/painting/brushing-white-paint-panel-door-dubai.jpg",
+  entranceDoor: "/images/painting/painting-front-door-bright-pink-green-frame-dubai.jpg",
+  skirtingMasked: "/images/painting/skirting-board-masked-painters-tape-dubai.jpg",
+  cabinetFront: "/images/painting/roller-painting-white-cabinet-door-front-dubai.jpg",
+  officeMeeting: "/images/painting/bright-office-meeting-room-conference-table-dubai.jpg",
+  officeCorridor: "/images/painting/empty-office-corridor-white-walls-glass-doors-dubai.jpg",
+  officeOpenFloor: "/images/painting/empty-open-plan-office-floor-carpet-dubai.jpg",
 };
 
 // Licensed Shutterstock photos (Standard licence) of well-known Dubai areas.
@@ -338,6 +356,24 @@ export const imageAlts: Record<string, string> = {
   [paintingPhotos.studioApartment]: "Compact studio apartment with a dark feature wall, a red armchair and a paint tray on a drop cloth",
   [paintingPhotos.officeOpenPlan]: "Open-plan office with desks covered and a red feature wall being painted with a roller",
   [paintingPhotos.commercialShowroom]: "Large commercial showroom with a red painted accent band, a scaffold tower and covered floors",
+  [paintingPhotos.sprayDoor]: "Painter in protective gloves spraying a wooden door with a spray gun",
+  [paintingPhotos.sprayCeiling]: "Painter in a protective suit spraying a ceiling with a spray gun indoors",
+  [paintingPhotos.sprayRailing]: "Worker spraying white paint on an ornamental metal railing",
+  [paintingPhotos.sprayFurniture]: "Worker in overalls spraying a wooden chair in a paint booth",
+  [paintingPhotos.warehouseHall]: "Empty warehouse hall with a scissor lift ready for wall and ceiling painting",
+  [paintingPhotos.industrialUnit]: "Empty industrial unit with a scissor lift and clean walls ready for handover",
+  [paintingPhotos.steelPainting]: "Painter brushing paint onto a steel structure",
+  [paintingPhotos.workshopPainter]: "Painter with a brush working beside red steel beams in a workshop",
+  [paintingPhotos.clinicReception]: "Clinic reception with a white desk and a green accent wall",
+  [paintingPhotos.restaurantInterior]: "Restaurant dining room with yellow walls and a banquette",
+  [paintingPhotos.shopPainter]: "Painter in overalls rolling a white wall beside a ladder and paint buckets",
+  [paintingPhotos.interiorDoor]: "Brush applying white paint to a panelled door",
+  [paintingPhotos.entranceDoor]: "Brush painting a front door in bright pink with a green frame",
+  [paintingPhotos.skirtingMasked]: "Skirting board and corner masked with blue painter's tape before painting",
+  [paintingPhotos.cabinetFront]: "Small roller painting white paint over a panelled cabinet door front",
+  [paintingPhotos.officeMeeting]: "Bright office meeting room with a large conference table",
+  [paintingPhotos.officeCorridor]: "Empty office corridor with white walls and glass doors",
+  [paintingPhotos.officeOpenFloor]: "Empty open-plan office floor with grey carpet and glass partitions",
 };
 
 export const images = {
@@ -773,6 +809,7 @@ export const images = {
 // Sub-service cards: lead with the licensed photo that matches each card and
 // keep the existing photo where no matching one is available yet.
 const sp = servicePhotos;
+const pp = paintingPhotos;
 const kept = (slug: string, index: number) => images.subServices[slug][index];
 Object.assign(images.subServices, {
   "ac-maintenance-repair": [sp["ac-gas-refilling"], sp["ac-duct-cleaning"], sp["ac-installation"], sp["central-ac-repair"]],
@@ -804,5 +841,10 @@ Object.assign(images.subServices, {
   "apartment-maintenance": [sp["ac-cleaning"], sp.plumbing, images.subServices["apartment-maintenance"][2], sp["am-remote"]],
   "holiday-home-maintenance": [sp["apartment-handyman"], sp["ac-cleaning"], sp["holiday-home-maintenance"], sp["villa-maintenance"]],
   "move-in-move-out-maintenance": [images.subServices["move-in-move-out-maintenance"][0], paintingPhotos.crackRepair, sp["ac-cleaning"], sp["carpentry-fixing"]],
+  "office-painting": [pp.officeMeeting, pp.officeOpenFloor, pp.officeCorridor, pp.doorFrame],
+  "commercial-painting": [pp.shopPainter, pp.restaurantInterior, pp.clinicReception, pp.boundaryWall],
+  "spray-painting": [pp.sprayDoor, pp.sprayCeiling, pp.sprayRailing, pp.sprayFurniture],
+  "industrial-painting": [pp.warehouseHall, pp.steelPainting, pp.workshopPainter, pp.industrialUnit],
+  "door-painting": [pp.interiorDoor, pp.entranceDoor, pp.skirtingMasked, pp.cabinetFront],
   "renovation-fit-out": [sp["reno-layout"], sp["reno-workstation"], sp["reno-flooring"], sp["reno-reception"]],
 });
