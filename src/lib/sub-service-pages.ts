@@ -8,6 +8,11 @@ import { plumbingSubServices } from "./sub-services/plumbing";
 import { leakDetectionSubServices } from "./sub-services/leak-detection";
 import { drainCleaningSubServices } from "./sub-services/drain-cleaning";
 import { electricalSubServices } from "./sub-services/electrical";
+import { waterHeaterSubServices } from "./sub-services/water-heater";
+import { waterproofingSubServices } from "./sub-services/waterproofing";
+import { tilingSubServices } from "./sub-services/tiling";
+import { gypsumSubServices } from "./sub-services/gypsum-false-ceiling";
+import { renovationSubServices } from "./sub-services/renovation-fit-out";
 
 // Dedicated pages for "Explore More" cards, served at /services/<parent>/<slug>.
 export const subServicePages: SubServicePage[] = [
@@ -20,6 +25,11 @@ export const subServicePages: SubServicePage[] = [
   ...leakDetectionSubServices,
   ...drainCleaningSubServices,
   ...electricalSubServices,
+  ...waterHeaterSubServices,
+  ...waterproofingSubServices,
+  ...tilingSubServices,
+  ...gypsumSubServices,
+  ...renovationSubServices,
 ];
 
 export function getSubServicePage(parent: string, slug: string): SubServicePage | undefined {
