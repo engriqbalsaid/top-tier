@@ -2997,6 +2997,1026 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["water-heater", "plumbing", "electrical"],
   },
+  {
+    slug: "annual-maintenance-contract-dubai",
+    title: "Annual Maintenance Contracts in Dubai: What Should Be Included?",
+    metaTitle: "Maintenance Contract in Dubai: What to Include",
+    description:
+      "What an annual maintenance contract should include in Dubai: the scope, visit schedule, response times, exclusions and questions to ask before you sign.",
+    keyword: "annual maintenance contract",
+    published: "2026-11-16",
+    updated: "2026-11-16",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/office-building-ac-maintenance-technician-dubai.jpg",
+      alt: "Maintenance technician servicing an air conditioning unit in a Dubai office",
+      width: 1920,
+      height: 1278,
+    },
+    quickAnswer:
+      "A good annual maintenance contract in Dubai lists exactly which systems are covered, how many planned visits you get and when, what is and isn't included in the price, how fast the company responds to faults, and how the contract renews or ends. It should name a licensed company and give you a report after every visit.",
+    keyTakeaways: [
+      "The contract should name each system covered, such as AC, plumbing, electrical, water tanks and pool, rather than promise to maintain everything.",
+      "Use Dubai's own guidance as a benchmark: water tanks cleaned at least every six months, villa pools tested daily and maintained by a competent person, and smoke alarms tested monthly.",
+      "Response times, parts and emergency call-outs should be in writing. Don't assume they are included.",
+      "Check the company's trade licence number with the licensing authority before you sign.",
+    ],
+    sections: [
+      {
+        heading: "What is an annual maintenance contract?",
+        blocks: [
+          {
+            type: "p",
+            text: "An annual maintenance contract is an agreement under which a company looks after a property's systems for a year, with planned preventive visits and an agreed way of handling faults. For a villa, an apartment owner with several units or a commercial landlord, it replaces calling a different person each time something breaks. It works only if the contract spells out what the company will actually do.",
+          },
+        ],
+      },
+      {
+        heading: "What should an annual maintenance contract include?",
+        blocks: [
+          {
+            type: "p",
+            text: "List each system and what will be done to it. Use Dubai's guidance as a benchmark for how often.",
+          },
+          {
+            type: "ul",
+            items: [
+              "AC: a full service of every unit before the hot season, with filters, coils, drains and electrical checks. ENERGY STAR advises an annual pre-season check-up by a professional, and the U.S. Department of Energy says annual maintenance can improve comfort and efficiency and prolong the unit's life.",
+              "Water tanks: Dubai Municipality advises cleaning and disinfecting water tanks and plumbing at least every six months, using approved companies, so the contract should say how often and who does it.",
+              "Swimming pool: Dubai Municipality's private pool guidelines require the owner or occupier to make sure a competent person maintains the pool, its filtration and its disinfection system, with water tested daily before use.",
+              "Plumbing and water heaters: leak checks, taps, valves, drains, and a yearly check of each water heater.",
+              "Electrical: a check of the distribution board, protection devices, sockets and outdoor lighting by a qualified electrician.",
+              "Fire safety: testing smoke alarms. The National Fire Protection Association advises testing all smoke alarms at least once a month and replacing them when they are 10 years old.",
+              "Roof, terraces and outdoor areas: a check before the rainy months, and drains cleared.",
+              "General: doors, locks, windows, sealant, paint touch-ups and small repairs, if you want them included.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[villa maintenance checklist|/blog/villa-maintenance-checklist-dubai]] shows what to check monthly, seasonally and yearly. It is a useful list to compare against any contract.",
+          },
+        ],
+      },
+      {
+        heading: "What should the contract say about visits, response times and parts?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Planned visits: how many, how often and roughly when, for example AC servicing before summer and tank cleaning every six months.",
+              "Fault call-outs: whether they are included, how to report a fault, and the response time the company commits to, in writing. Don't assume a response time that isn't stated.",
+              "Emergencies and out-of-hours: whether they are covered and whether there is an extra charge.",
+              "Parts and materials: what is included, what is charged separately, and the approval you give before any extra cost is incurred.",
+              "Labour: whether repairs found during a planned visit are included or quoted separately.",
+              "Reports: a written record after each visit listing what was checked, what was found and what was done.",
+              "Access and who attends: the technicians who will come, and how you arrange access to the property.",
+              "Work guarantee: what repairs are covered and for how long.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What are the red flags in a maintenance contract?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A vague promise to maintain everything, with no list of systems or tasks.",
+              "No visit schedule, only a statement that they will come when needed.",
+              "No stated response time, or one that is described only verbally.",
+              "Parts, consumables or call-outs excluded in small print.",
+              "Automatic renewal with a long notice period or a penalty for leaving.",
+              "No company name, trade licence number or office address.",
+              "A price far below others with no explanation of what is left out.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Ask for the trade licence number and check it with the authority that issued it. In mainland Dubai that is the Department of Economy and Tourism, which licenses businesses. If the company is licensed in a free zone, check with that free zone instead.",
+          },
+        ],
+      },
+      {
+        heading: "Who should sign and pay for the contract?",
+        blocks: [
+          {
+            type: "p",
+            text: "In a rented property, Dubai's tenancy law, Law No. 26 of 2007, Article 16, makes the landlord responsible for maintenance and repairs unless the tenancy contract says otherwise. So a landlord or owner usually arranges the annual contract, and a tenant should agree with the landlord, in writing, who arranges and pays for what. Owners with several apartments or a commercial building can put them under one contract.",
+          },
+          {
+            type: "p",
+            text: "Our [[maintenance contracts|/maintenance-contracts]] cover [[villas|/services/villa-maintenance]], [[apartments|/services/apartment-maintenance]] and [[commercial properties|/services/commercial-maintenance]], with the scope and visit schedule written out. To discuss what your property needs, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does an annual maintenance contract cost in Dubai?",
+        answer:
+          "It depends on the property, the number and type of systems and the visit schedule, so we don't give a figure here. Ask for an itemised quote, and compare what is included before you compare the totals.",
+      },
+      {
+        question: "Is an annual maintenance contract worth it for an apartment?",
+        answer:
+          "It can be if you own several units, rent them out, or would otherwise forget scheduled jobs such as AC servicing. For a single apartment where the building looks after the main systems, one-off visits may be enough.",
+      },
+      {
+        question: "Does the contract cover emergencies?",
+        answer:
+          "Only if it says so. Check whether call-outs are included, what the response time is, and whether out-of-hours work costs extra. Get these answers in writing.",
+      },
+      {
+        question: "Can I cancel an annual maintenance contract?",
+        answer:
+          "Check the notice period, any penalty for ending early and whether the contract renews automatically. Raise these points before you sign, because they are hard to change afterwards.",
+      },
+      {
+        question: "What is the difference between a contract and one-off visits?",
+        answer:
+          "A contract plans preventive visits ahead and sets an agreed way of handling faults. One-off visits happen only when you call, so scheduled jobs such as tank cleaning and AC servicing depend on you remembering them.",
+      },
+    ],
+    sources: [
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+      {
+        label: "Dubai Municipality: Safe Water for a Healthy Community initiative (via Zawya)",
+        url: "https://www.zawya.com/en/press-release/government-news/dubai-municipality-launches-safe-water-for-a-healthy-community-initiative-hqha6skk",
+      },
+      {
+        label: "Dubai Municipality: Private Swimming Pools Safety Guidelines (DM-HSD-GU80-PRSPS2)",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2022/03/DM-HSD-GU80_PRSPS2_Private-Swimming-Pools-Safety-Guidelines_V1-1.pdf",
+      },
+      {
+        label: "NFPA: Smoke alarms at home safety tip sheet",
+        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/smokealarmssafetytips.pdf",
+      },
+      {
+        label: "Dubai Department of Economy and Tourism: Business licensing",
+        url: "https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      },
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["villa-maintenance", "apartment-maintenance", "commercial-maintenance"],
+  },
+  {
+    slug: "apartment-handover-checklist-dubai",
+    title: "Apartment Handover Checklist: What to Check Before You Move In",
+    metaTitle: "Apartment Handover Checklist for Dubai",
+    description:
+      "A room-by-room apartment handover checklist for Dubai tenants: what to test, photograph and agree in writing with the landlord before you move in.",
+    keyword: "apartment maintenance dubai",
+    published: "2026-11-17",
+    updated: "2026-11-17",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/empty-apartment-move-out-dubai.jpg",
+      alt: "Empty apartment room with a carpet and a balcony window ready for handover",
+      width: 1920,
+      height: 1281,
+    },
+    quickAnswer:
+      "Before you move in, inspect the apartment with the landlord or agent, test the AC, taps, drains, sockets and doors, and photograph every defect. List the defects in writing and agree who fixes them. Dubai's tenancy law requires you to return the property as you received it, apart from ordinary wear and tear, so a dated record protects you.",
+    keyTakeaways: [
+      "Article 21 of Dubai Law No. 26 of 2007 says tenants must return the property in the same condition they received it, except for ordinary wear and tear.",
+      "A dated record of the condition at handover, with photos and a written defect list, is your evidence if there is a dispute at move-out.",
+      "Article 16 makes the landlord responsible for maintenance and repairs unless the contract says otherwise, so defects found at handover should be raised before you move in.",
+      "DEWA requires an Ejari number from tenants to activate electricity and water.",
+    ],
+    sections: [
+      {
+        heading: "Why does a handover inspection matter?",
+        blocks: [
+          {
+            type: "p",
+            text: "The condition you record on day one decides what you are responsible for on the last day. Article 21 of Dubai Law No. 26 of 2007 says the tenant must hand the property back in the same condition in which they received it, except for ordinary wear and tear. Without a record of the starting condition, an existing mark or fault is hard to separate from damage you caused.",
+          },
+          {
+            type: "p",
+            text: "Article 16 of the same law makes the landlord responsible for the property's maintenance and for repairing defects, unless the contract says otherwise. That is why it is better to raise problems at handover than to discover them after you have moved in.",
+          },
+        ],
+      },
+      {
+        heading: "What should you arrange before the inspection?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Ejari: DEWA requires tenants to submit their Ejari number to activate electricity and water, so make sure the tenancy contract is registered.",
+              "The tenancy contract and any inventory or condition report from the landlord or agent.",
+              "A phone or camera with enough storage for photos and a short video of each room.",
+              "The keys, access cards and parking fobs, and a count of each.",
+              "Time for the inspection. Do it in daylight, with the AC and water on.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check room by room?",
+        blocks: [
+          { type: "h3", text: "Entrance, doors and windows" },
+          {
+            type: "ul",
+            items: [
+              "Doors open, close and lock smoothly, with no rubbing or gaps. See [[why doors stick and swell|/blog/why-doors-stick-swell-dubai]] if one drags.",
+              "Door handles, locks and the intercom work.",
+              "Windows and balcony doors slide freely, lock and have intact seals.",
+              "Count the keys and test each one.",
+            ],
+          },
+          { type: "h3", text: "Walls, ceilings and floors" },
+          {
+            type: "ul",
+            items: [
+              "Look for cracks, stains, peeling paint, mould and uneven patches on walls and ceilings. Stains on a ceiling can mean a leak above.",
+              "Check floors for loose, cracked or hollow-sounding tiles, scratches and damage.",
+              "Check skirting boards, cabinets and fitted wardrobes for damage.",
+            ],
+          },
+          { type: "h3", text: "Air conditioning" },
+          {
+            type: "ul",
+            items: [
+              "Run each unit on Cool and check it blows cold air within a few minutes.",
+              "Look for water dripping from the indoor unit, and listen for rattles or grinding.",
+              "Check the thermostat or remote works, and ask when the AC was last serviced.",
+              "Ask who is responsible for servicing and filters under the contract.",
+            ],
+          },
+          { type: "h3", text: "Kitchen" },
+          {
+            type: "ul",
+            items: [
+              "Run the taps, hot and cold, and check the water pressure.",
+              "Check under the sink for damp, stains or drips, and test that the sink drains quickly.",
+              "Test the hob, oven and extractor fan, and the fridge or dishwasher if they are included.",
+              "Check the cabinets, hinges and drawers.",
+            ],
+          },
+          { type: "h3", text: "Bathrooms" },
+          {
+            type: "ul",
+            items: [
+              "Flush the toilet, check it refills properly and doesn't keep running.",
+              "Run the shower and basin, check the drains empty quickly and there are no leaks around the fittings.",
+              "Check the water heater gives hot water, and look underneath it for rust or drips.",
+              "Look at grout and sealant for gaps and mould, and check the extractor fan.",
+              "Look for stains on the ceiling below or the wall beside the bathroom. Our guide on [[bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] explains what they can mean.",
+            ],
+          },
+          { type: "h3", text: "Electrical and safety" },
+          {
+            type: "ul",
+            items: [
+              "Test every light, switch and socket, for example with a phone charger or a plug-in socket tester.",
+              "Look at the distribution board. Press the test button on any residual current device and check it trips.",
+              "Press the test button on every smoke alarm. The National Fire Protection Association advises testing smoke alarms at least once a month.",
+              "Look for scorch marks, loose sockets and exposed wires.",
+            ],
+          },
+          { type: "h3", text: "Balcony and utilities" },
+          {
+            type: "ul",
+            items: [
+              "Check the balcony railing, floor drain and door.",
+              "Take a photo of the electricity and water meter readings, or the readings that appear on the DEWA account, on the day you move in.",
+              "Check for signs of pests, such as droppings or live insects, in the kitchen and bathrooms.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you record and agree the defects?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Photograph or film every room and every defect, with the date on the file. Take wide shots and close-ups.",
+              "Write a list of the defects, room by room, with what each one is and where it is.",
+              "Send the list and photos to the landlord or agent by email or message, so there is a record of when you sent them.",
+              "Agree in writing who will fix each defect and by when, before you move in where possible.",
+              "Keep a copy of everything, and a copy of the agreed list with the tenancy contract.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Don't start repairs yourself without permission. Article 19 of Dubai Law No. 26 of 2007 says tenants may not carry out maintenance works without the landlord's permission.",
+          },
+        ],
+      },
+      {
+        heading: "What if you are buying a new apartment rather than renting?",
+        blocks: [
+          {
+            type: "p",
+            text: "The same room-by-room checks apply when you take handover from a developer, but the rules are different. Your rights on defects depend on your sales agreement and on Dubai Land Department and RERA rules, so check them before you sign a handover certificate, and consider a professional snagging inspection. We have not quoted warranty periods here because they should be confirmed against your contract and the current regulations.",
+          },
+          {
+            type: "p",
+            text: "Our [[apartment maintenance service|/services/apartment-maintenance]] fixes the defects a handover inspection finds, from AC and plumbing to electrical and small repairs, and our [[handyman service|/services/handyman]] covers fittings and touch-ups. To book a visit, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What should I do if I find defects after I have moved in?",
+        answer:
+          "Report them to the landlord or agent in writing straight away, with photos, and keep a copy. Under Article 16 of Dubai Law No. 26 of 2007 the landlord is responsible for maintenance unless the contract says otherwise.",
+      },
+      {
+        question: "Do I really need to photograph everything?",
+        answer:
+          "Yes. Dated photos and a short video of each room are the strongest evidence of the condition you received, and they cost nothing. Ordinary wear and tear is allowed at the end of the tenancy, but damage is not.",
+      },
+      {
+        question: "Who pays for repairs found at handover?",
+        answer:
+          "Unless the tenancy contract says otherwise, the landlord is responsible for maintenance and repairs under Article 16. Agree in writing who will fix each defect and by when.",
+      },
+      {
+        question: "Can I fix things myself before moving in?",
+        answer:
+          "Not without permission. Article 19 says tenants may not carry out maintenance works without the landlord's permission, so ask first and keep the reply.",
+      },
+      {
+        question: "How do I activate DEWA when I move in?",
+        answer:
+          "DEWA requires tenants to submit their Ejari number for its move-in service. Make sure the tenancy contract is registered with Ejari before you move in.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+      {
+        label: "DEWA: Activation of electricity and water (move-in)",
+        url: "https://www.dewa.gov.ae/en/consumer/supply-management/activation-of-electricity-water-move-in",
+      },
+      {
+        label: "NFPA: Smoke alarms at home safety tip sheet",
+        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/smokealarmssafetytips.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["apartment-maintenance", "move-in-move-out-maintenance", "handyman"],
+  },
+  {
+    slug: "gypsum-false-ceiling-cracks-dubai",
+    title: "Cracks in Gypsum False Ceilings: Causes and When to Worry",
+    metaTitle: "Gypsum False Ceiling Cracks: Causes and Fixes",
+    description:
+      "Why gypsum false ceilings crack, which cracks are harmless and which signal water damage or sagging, and how a cracked false ceiling is repaired properly.",
+    keyword: "false ceiling dubai",
+    published: "2026-11-18",
+    updated: "2026-11-18",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/gypsum-false-ceiling-installation-dubai.jpg",
+      alt: "Workers fitting a gypsum false ceiling in a Dubai apartment",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Thin cracks along gypsum false ceiling joints are usually caused by movement, as the board and its support expand and contract at different rates with temperature and humidity, and they are normally cosmetic. Worry about cracks with stains, bulging, sagging or wet board. These point to a leak or a failing support and need attention quickly.",
+    keyTakeaways: [
+      "The Gypsum Association links joint cracking to gypsum and wood framing expanding and contracting at different rates with temperature and humidity changes.",
+      "A hairline crack on a joint line is usually cosmetic. A crack with a stain, a bulge or sagging is not.",
+      "The U.S. EPA advises drying water-damaged materials within 24 to 48 hours, and says wallboard may be dried in place only if it isn't obviously swollen and the seams are intact.",
+      "Find and fix the cause before you repaint. A crack that is only filled will usually come back.",
+    ],
+    sections: [
+      {
+        heading: "What causes cracks in a gypsum false ceiling in Dubai?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Movement at the joints: the Gypsum Association explains that cracking at board joints stems from the different rates at which gypsum and the wood framing it is fixed to expand and contract with temperature and humidity changes. The same idea applies to any support that moves differently from the board, and Dubai's hot, humid summers and air-conditioned interiors create those swings.",
+              "Weak or poor jointing: joint tape and compound that were applied thinly or on a damp board can open up.",
+              "Water: a leaking AC drain, a leaking pipe above or a roof leak can soak the board and stain, soften and crack it.",
+              "Overloading or poor support: heavy light fittings, or hangers and framing that are spaced too widely, can make the ceiling flex and sag.",
+              "Vibration or settlement: building movement or heavy work nearby can show up as cracks along joints and corners.",
+              "Long, unbroken ceiling runs: wide, continuous ceilings with no movement joints are more likely to crack.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which cracks are harmless and which need attention?",
+        blocks: [
+          {
+            type: "p",
+            text: "Look at the pattern, the colour and whether the ceiling has changed shape.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Usually cosmetic: thin straight cracks along a joint or a corner, with no staining and a flat surface.",
+              "Needs attention: a crack that is widening, runs across a board, or keeps coming back after repair.",
+              "Needs attention soon: any brown or yellow stain, dampness, bubbling or peeling paint, which point to water.",
+              "Urgent: a bulge, sagging, a board that has come away from its frame, or pieces falling.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When should you worry about a cracked false ceiling?",
+        blocks: [
+          {
+            type: "p",
+            text: "Worry when cracks come with moisture or movement. Water is the main risk. The U.S. EPA advises drying water-damaged areas and items within 24 to 48 hours to prevent mould growth. For wallboard it says the board may be dried in place if there is no obvious swelling and the seams are intact. If not, it should be removed, discarded and replaced. For ceiling tiles it lists only discard and replace.",
+          },
+          {
+            type: "ul",
+            items: [
+              "If the ceiling is wet or dripping, find the source and stop it first. See our guide on [[what to do about a ceiling water leak|/blog/ceiling-water-leak-dubai-apartment]], and [[water leaking from a split AC|/blog/split-ac-leaking-water-indoor-unit]] if the leak is near an AC unit.",
+              "If a part of the ceiling is bulging or sagging, keep people away from underneath it and switch off lights and power on that circuit if water is near them.",
+              "Don't poke or press on a swollen board. It can collapse, and the water behind it can fall.",
+              "If cracks keep returning, or you see them spread across several rooms, have the framing and supports checked.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How is a cracked gypsum false ceiling repaired?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Find the cause: check for leaks above, moisture, loose or overloaded fixings and framing movement.",
+              "Stop any leak and dry the area. Replace board that is swollen, soft or stained through, in line with the EPA guidance above.",
+              "Re-fix loose boards to the framing and add support where the ceiling flexes or sags.",
+              "Open the cracked joint slightly, clean it, and re-tape and fill it with joint compound, building up thin layers.",
+              "Sand the joint smooth, prime it and repaint the ceiling so the repair doesn't show.",
+              "Where a long ceiling run keeps cracking, ask for a movement joint or a better support detail. The Gypsum Association's guidance on cracking in wide ceiling spans includes resilient channels.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Filling and painting over a crack without finding the cause is the most common reason it returns within a few months.",
+          },
+        ],
+      },
+      {
+        heading: "How can you prevent false ceiling cracks?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Fix leaks, especially AC drains and pipes above the ceiling, as soon as they appear.",
+              "Keep indoor humidity steady and ventilate bathrooms and kitchens.",
+              "Don't hang heavy fixtures from the board. They should be fixed to the structure.",
+              "Use a qualified installer who follows the board manufacturer's instructions for framing, fixings and joints.",
+              "Ask for movement joints on long or wide ceilings.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[gypsum and false ceiling service|/services/gypsum-false-ceiling]] repairs cracks and sagging, replaces damaged boards and fits new ceilings. If a leak is behind the damage, our [[plumbing team|/services/plumbing]] can trace it first. To book an inspection, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a hairline crack in my false ceiling serious?",
+        answer:
+          "Usually not. A thin crack along a joint with no stain and no sagging is generally cosmetic and caused by normal movement. Watch it. If it widens or a stain appears, have it checked.",
+      },
+      {
+        question: "Why do cracks appear along the joint lines?",
+        answer:
+          "The joints are where boards meet and where movement concentrates. The Gypsum Association links joint cracking to gypsum and wood framing expanding and contracting at different rates with temperature and humidity changes.",
+      },
+      {
+        question: "Can I just paint over the crack?",
+        answer:
+          "Painting alone won't hold. A crack needs to be opened, re-taped and filled, and the cause found, or it will reopen. If there is a stain, find and stop the water first.",
+      },
+      {
+        question: "Is a sagging false ceiling dangerous?",
+        answer:
+          "It can be. A sagging or bulging board may be holding water or have lost its support and could fall. Keep people away from underneath it, and have it checked urgently.",
+      },
+      {
+        question: "Should wet ceiling board be replaced?",
+        answer:
+          "The U.S. EPA says wallboard may be dried in place only if there is no obvious swelling and the seams are intact, and that otherwise it should be removed and replaced. Boards that stayed wet for a long time, or have started to grow mould, generally need replacing.",
+      },
+    ],
+    sources: [
+      {
+        label: "Construction Dive: Gypsum Association tells how long ceiling spans can be crack-free (GA-227-13)",
+        url: "https://www.constructiondive.com/news/gypsum-association-tells-how-long-ceiling-spans-can-be-crack-free/172363/",
+      },
+      {
+        label: "U.S. EPA: Mold remediation in schools and commercial buildings, Chapter 4",
+        url: "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-4",
+      },
+    ],
+    relatedServiceSlugs: ["gypsum-false-ceiling", "plumbing", "ac-maintenance-repair"],
+  },
+  {
+    slug: "regrouting-vs-retiling-dubai",
+    title: "Regrouting vs Retiling: Fixing Old Bathroom and Kitchen Tiles",
+    metaTitle: "Regrouting or Retiling? How to Decide",
+    description:
+      "Regrout or retile? How to tell whether old bathroom and kitchen tiles need new grout or a full re-lay, and what each job involves in Dubai.",
+    keyword: "tiling contractors dubai",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/floor-tile-laying-with-spacers-dubai.jpg",
+      alt: "Tiler laying floor tiles with spacers and a level in Dubai",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Regrout if the tiles are firmly bonded and only the grout is stained, cracked or missing. Retile if tiles sound hollow, are loose or cracked, or if there is water damage or a failed waterproof layer underneath. Tap the tiles and check for moisture before you decide, because new grout over a hidden problem won't last.",
+    keyTakeaways: [
+      "Grout can be replaced on its own when the tiles are sound. Loose, hollow or cracked tiles need re-laying.",
+      "Tap each tile. A hollow sound means the tile has lost its bond to the base.",
+      "Stains, damp and mould on tiles can mean water is getting in. The U.S. EPA says the key to mould control is moisture control.",
+      "In a bathroom, check the waterproofing before you choose. Regrouting won't fix a failed membrane.",
+    ],
+    sections: [
+      {
+        heading: "Should you regrout or retile?",
+        blocks: [
+          {
+            type: "p",
+            text: "The deciding question is what is wrong with the tiles themselves, not how the surface looks. If the tiles are firmly stuck down and undamaged, and the grout between them is the problem, replacing the grout is quicker, cleaner and cheaper than re-laying everything. If the tiles or the base beneath them have failed, new grout only hides the problem for a while.",
+          },
+        ],
+      },
+      {
+        heading: "When is regrouting enough?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The grout is stained, discoloured or dirty and won't come clean.",
+              "There are cracks, gaps or missing sections in the grout lines, but the tiles are not moving.",
+              "The tiles sound solid when you tap them and none is loose or cracked.",
+              "There is no sign of leaking, such as stains on the ceiling below or damp on the wall next to the bathroom.",
+              "You want a refresh, such as a lighter or darker grout colour, and the tiles are in good condition.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When do you need to retile?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Tiles sound hollow, rock when you press them or have lifted.",
+              "Several tiles are cracked, chipped or badly worn.",
+              "Grout keeps cracking along the same lines, which suggests the base is moving.",
+              "Water has got behind the tiles, shown by dark patches, swollen skirting, stains below or a musty smell.",
+              "The waterproof layer under the tiles has failed, so the floor or walls are leaking.",
+              "The surface is uneven, or the tiles are lifting at edges and corners.",
+              "You want a new layout or tile, or the old tiles are no longer made and can't be matched for repairs.",
+            ],
+          },
+          {
+            type: "p",
+            text: "In a bathroom or shower, retiling is the moment to check the waterproofing. See our guide on [[bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] for the signs it has failed and how a repair is done.",
+          },
+        ],
+      },
+      {
+        heading: "How can you tell which one you need?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Tap the tiles with a coin or the handle of a screwdriver, row by row. A solid, bright sound means the tile is bonded. A dull, hollow sound means it is not.",
+              "Press the corners and edges of tiles and look for movement or lifting.",
+              "Look at where the grout has failed. Cracks at the corners and along the floor-wall joint suggest movement or failed sealant, while a crack that runs across many tiles suggests the base is moving.",
+              "Look for water damage: stains below, damp skirting, and mould on grout, ceilings or walls.",
+              "If you suspect a leak, run a meter test before you decide, as explained in our guide to [[finding hidden leaks|/blog/water-leak-detection-hidden-leaks-dubai]].",
+            ],
+          },
+          {
+            type: "p",
+            text: "The U.S. EPA says the key to mould control is moisture control, and advises fixing plumbing leaks and other water problems as soon as possible. If grout keeps going black, don't just keep regrouting. Find out why it stays damp.",
+          },
+        ],
+      },
+      {
+        heading: "What does regrouting involve?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Clear and clean the area, and protect fittings and the floor.",
+              "Remove the old grout from the joints to a consistent depth, without chipping the tile edges.",
+              "Vacuum and clean the joints so the new grout bonds.",
+              "Mix and apply the new grout, pack it into the joints and wipe off the excess.",
+              "Replace the sealant at the corners and where tiles meet the bath, shower tray or worktop with flexible sealant, not grout.",
+              "Let it cure for the time the product specifies before it gets wet, and seal the grout if the product calls for it.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For mould on tiles and grout that is otherwise sound, the EPA advises scrubbing mould off hard surfaces with detergent and water and drying completely. That deals with the surface, but not with the moisture that caused it.",
+          },
+        ],
+      },
+      {
+        heading: "What does retiling involve?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Remove the tiles and old adhesive, taking care not to damage pipes, wiring or the waterproof layer.",
+              "Inspect the base. Repair cracks and level the surface, and check the slope to the drain in wet areas.",
+              "Repair or replace the waterproofing, and test it before any tile goes down.",
+              "Lay the new tiles with the right adhesive for the tile and the base, with spacers and a level for even joints.",
+              "Grout the joints and use flexible sealant at corners and movement joints.",
+              "Let it cure before use, then clean and seal as the products require.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[tiling service|/services/tiling]] repairs, regrouts and re-lays floors and walls, and our [[waterproofing team|/services/waterproofing]] handles the layer underneath when it has failed. To get a tiling contractor in Dubai to look at your tiles, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can new grout be applied over old grout?",
+        answer:
+          "Old grout normally needs to be removed first, so the new grout can bond and fill the joint properly. Applying it over the top gives a thin layer that tends to crack and peel.",
+      },
+      {
+        question: "Why does grout keep turning black?",
+        answer:
+          "Black grout is usually mould or dirt on a joint that stays damp, with poor ventilation. Scrub it with detergent and water and dry it. If it keeps coming back, find out why the area stays wet, such as a leak or poor ventilation.",
+      },
+      {
+        question: "How long does regrouting take?",
+        answer:
+          "It depends on the size of the area and the grout used, including the time it needs to cure before getting wet. A technician can give you a schedule after seeing the tiles.",
+      },
+      {
+        question: "Can a few loose tiles be replaced without retiling the whole room?",
+        answer:
+          "Often, yes, if the base is sound and a matching tile is available. If many tiles are loose, or water has damaged the base, re-laying a larger area is more reliable.",
+      },
+      {
+        question: "Is silicone better than grout in corners?",
+        answer:
+          "In corners and where tiles meet a bath, tray or worktop, a flexible sealant is better than grout because it can move with the joint. Rigid grout in a corner tends to crack.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+    ],
+    relatedServiceSlugs: ["tiling", "waterproofing", "leak-detection"],
+  },
+  {
+    slug: "how-long-does-interior-paint-last-dubai",
+    title: "How Long Does Interior Paint Last in Dubai?",
+    metaTitle: "How Long Does Interior Paint Last in Dubai?",
+    description:
+      "How long interior paint lasts in Dubai homes, what shortens it, the signs it is time to repaint and how to make a paint job last longer.",
+    keyword: "painting services dubai",
+    published: "2026-11-20",
+    updated: "2026-11-20",
+    readingMinutes: 6,
+    image: {
+      src: "/images/painting/apartment-wall-painting-high-rise-dubai.jpg",
+      alt: "Painter rolling white paint on an apartment wall in a high-rise in Dubai",
+      width: 1000,
+      height: 750,
+    },
+    quickAnswer:
+      "There is no fixed lifespan for interior paint. Painting contractors commonly quote roughly five to ten years for a well-prepared job in a normal home, but that is a rule of thumb, not a standard. Sun, humidity, moisture, traffic, paint quality and preparation all change it, so repaint when the paint fades, peels, stains or can no longer be cleaned.",
+    keyTakeaways: [
+      "No official lifespan exists. Five to ten years is a contractor rule of thumb for a well-prepared interior job.",
+      "Kitchens, bathrooms, hallways and rooms with strong sun usually need repainting sooner than bedrooms.",
+      "Moisture is the main enemy. Fix leaks and damp before repainting, or the new paint will fail too.",
+      "Check the paint's data sheet for what the manufacturer says about the finish and where it can be used.",
+    ],
+    sections: [
+      {
+        heading: "How long does interior paint last?",
+        blocks: [
+          {
+            type: "p",
+            text: "It depends on the room, the paint and the preparation, and there is no official figure for homes in Dubai. Painting contractors commonly quote something like five to ten years for a good job on walls that aren't unusually exposed, with busy or damp rooms needing attention sooner. Treat that as a guide, not a guarantee, and look at the condition of the paint rather than the calendar.",
+          },
+          {
+            type: "p",
+            text: "Manufacturers publish technical data sheets for each paint, covering the finish, where it can be used and how it should be applied. They are the best place to see what a particular product is designed to do.",
+          },
+        ],
+      },
+      {
+        heading: "What shortens the life of paint in Dubai homes?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Sunlight: strong sun through windows fades colours, especially darker ones, on walls and ceilings near glass.",
+              "Moisture: steam in bathrooms and kitchens, condensation, and leaks from AC drains or pipes make paint blister, peel and grow mould.",
+              "Dust and sand: fine dust settles on walls and, with regular wiping, wears down softer finishes.",
+              "Traffic and handling: hallways, doorways, stairs and children's rooms get scuffed and marked.",
+              "Poor preparation: painting over dirt, loose paint, cracks or damp is the commonest reason a job fails early.",
+              "Low-quality paint or the wrong finish for the room.",
+              "Strong cleaning products or hard scrubbing on a finish that is not scrubbable.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which rooms need repainting sooner?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Hallways, entrances and stair walls: more contact, more scuffs.",
+              "Kitchens: cooking vapour and grease.",
+              "Bathrooms: steam and humidity, where ventilation is poor.",
+              "Rooms with large, sunny windows: fading and chalking.",
+              "Children's rooms and playrooms: marks and scuffs.",
+              "Bedrooms and rarely used rooms: usually last longest.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What are the signs it is time to repaint?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The colour has faded or become patchy, particularly near windows.",
+              "The paint is peeling, flaking or bubbling.",
+              "A chalky powder comes off when you rub the wall.",
+              "There are stains, damp patches or mould. Find the cause before you repaint.",
+              "Cracks are showing through the paint. They need filling first.",
+              "Scuffs and marks no longer wipe off.",
+              "You are moving out or re-letting, and the walls are worn beyond ordinary wear and tear.",
+            ],
+          },
+          {
+            type: "p",
+            text: "On the last point, Article 21 of Dubai Law No. 26 of 2007 requires tenants to return the property in the condition they received it, except for ordinary wear and tear. Our guide on [[move-out painting in Dubai|/blog/move-out-painting-dubai]] explains what that means for walls.",
+          },
+        ],
+      },
+      {
+        heading: "Should you repaint, touch up or just clean?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Clean: if the walls are only dirty, gentle washing may be enough. Check the paint can take it.",
+              "Touch up: for a few marks. It works only if the old paint is the same colour, still in good condition and the touch-up is applied to a whole panel of wall, as patches often show.",
+              "Repaint one wall or one room: for a faded feature wall or a worn hallway.",
+              "Repaint the whole home: when the paint is widely faded, damaged or you want a new colour.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Repairing the cause matters as much as the paint. Stains and peeling from moisture will return unless the leak is fixed, and cracks need to be filled and primed.",
+          },
+        ],
+      },
+      {
+        heading: "How can you make a paint job last longer?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Prepare the surface: clean, fill cracks, sand and prime before painting.",
+              "Fix leaks and damp first, and ventilate kitchens and bathrooms.",
+              "Choose a paint and finish suited to the room, such as a more washable finish for kitchens, bathrooms and hallways, and check the data sheet.",
+              "Allow each coat to dry and cure as instructed before it is washed or heavily used.",
+              "Use blinds or curtains to limit direct sun on walls, and keep a small tin of the same paint for touch-ups.",
+              "Clean gently with a soft cloth and mild detergent rather than scrubbing.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[painting services|/services/painting]] cover [[wall painting|/services/wall-painting]], [[apartment painting|/services/apartment-painting]] and [[villa painting|/services/villa-painting]], with surface preparation included. To arrange a free quote, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How often should I repaint my apartment in Dubai?",
+        answer:
+          "There is no fixed rule. Painters' rules of thumb run from every few years for busy or damp rooms to around ten years for a bedroom. Repaint when the paint has faded, peeled, stained or can no longer be cleaned.",
+      },
+      {
+        question: "Does the sun in Dubai fade interior paint?",
+        answer:
+          "Yes, strong sunlight coming through windows can fade paint, especially darker colours, on nearby walls and ceilings. Curtains or blinds that limit direct sun on the walls help.",
+      },
+      {
+        question: "Is it worth repainting just the damaged wall?",
+        answer:
+          "Sometimes. A single wall can be repainted well if the colour still matches. If the rest of the paint is faded, the new wall will stand out and repainting the room is a better result.",
+      },
+      {
+        question: "Why is my paint peeling in the bathroom?",
+        answer:
+          "Moisture is the usual cause: steam, poor ventilation or a leak behind the wall. Find the source, let the wall dry, scrape back to a sound surface, prime and repaint with a finish suited to wet rooms.",
+      },
+      {
+        question: "Do I have to repaint before I move out?",
+        answer:
+          "Not necessarily. Under Article 21 of Dubai Law No. 26 of 2007, tenants must return the property in the condition they received it, except for ordinary wear and tear. Check your contract and take photos at move-in and move-out.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["painting", "wall-painting", "apartment-painting"],
+  },
+  {
+    slug: "pre-summer-ac-service-checklist-dubai",
+    title: "Pre-Summer AC Service Checklist for Dubai Homes",
+    metaTitle: "Pre-Summer AC Service Checklist for Dubai",
+    description:
+      "A pre-summer AC service checklist for Dubai homes: what to check yourself, what a proper service includes and when to book before the heat arrives.",
+    keyword: "ac service dubai",
+    published: "2026-11-21",
+    updated: "2026-11-21",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/ac-technician-servicing-ceiling-cassette-unit-dubai.jpg",
+      alt: "AC technician servicing a ceiling cassette air conditioner in Dubai",
+      width: 1920,
+      height: 1278,
+    },
+    quickAnswer:
+      "Service your AC before the hot months, when technicians are less busy. Check and clean the filters, clear the outdoor unit, check the drain and test-run each unit. A proper service also cleans the coils and checks refrigerant and electrical parts. ENERGY STAR advises an annual professional check-up, booked in spring because contractors get busy in summer.",
+    keyTakeaways: [
+      "ENERGY STAR advises checking the air filter monthly and having a professional do routine maintenance each year before the season.",
+      "The U.S. Department of Energy says annual maintenance can improve comfort and efficiency and prolong the unit's life, and that routinely cleaning or replacing filters can lower energy use by 5 to 15 percent.",
+      "The DOE says to check the evaporator coil every year and clean it as necessary, and to keep the outdoor unit clear of debris.",
+      "Low refrigerant means a leak. It should be repaired and the system recharged, not just topped up.",
+    ],
+    sections: [
+      {
+        heading: "When should you service your AC before summer?",
+        blocks: [
+          {
+            type: "p",
+            text: "Book it before the hot months arrive. ENERGY STAR advises an annual pre-season check-up by a professional, and says it's best to schedule the cooling system check-up in spring because contractors get busy once summer comes. In Dubai, the cooler months are a good time to do it. The AC is ready before the heat, and you are not waiting in a queue when it fails in July.",
+          },
+          {
+            type: "p",
+            text: "The U.S. Department of Energy says annual maintenance can improve your comfort and the efficiency of your air conditioner while prolonging the life of your unit.",
+          },
+        ],
+      },
+      {
+        heading: "What can you check yourself before the service?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Filters: check them once a month, as ENERGY STAR advises, and clean or replace dirty ones. The DOE says routinely cleaning or replacing filters can lower an air conditioner's energy use by 5 to 15 percent.",
+              "Outdoor unit: clear leaves, dust, debris and anything stacked around it, as the DOE advises for split systems, and make sure there is space around it for airflow.",
+              "Drain: look for water or marks around the indoor unit, and check the drain line outlet is running freely. See [[water leaking from a split AC|/blog/split-ac-leaking-water-indoor-unit]] if it drips.",
+              "Remote and thermostat: replace the batteries and check the settings.",
+              "Test run: run each unit on Cool for 15 to 20 minutes. It should blow cold air, run quietly and not smell.",
+              "Breakers: check the breakers and isolators for each unit are on.",
+              "Make a note of anything odd: noises, smells, weak airflow, ice on the unit or leaks, so the technician knows.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What does a proper AC service include?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Cleaning or replacing the filters.",
+              "Checking and cleaning the indoor evaporator coil. The DOE says to check it every year and clean it as necessary.",
+              "Cleaning the outdoor coil and straightening bent fins, and clearing debris from the fan, compressor and condenser.",
+              "Clearing the drain line and checking the drain tray.",
+              "Checking the refrigerant level and looking for leaks.",
+              "Checking the electrical connections, capacitors, fan motors and compressor.",
+              "Checking the thermostat, sensors and controls.",
+              "Testing the unit's cooling and airflow, and checking for unusual noise or vibration.",
+              "A short written report of what was checked, found and done, with any repairs you are advised to make.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Ducted systems should have the ducts and diffusers inspected. See our guide on [[how often AC ducts should be cleaned|/blog/how-often-clean-ac-ducts-dubai]] for what to look for.",
+          },
+        ],
+      },
+      {
+        heading: "What are the signs your AC needs more than a service?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Weak or no cooling. See [[why an AC stops cooling|/blog/why-is-my-ac-not-cooling]] and [[a split AC that blows air but isn't cold|/blog/split-ac-not-cooling-fan-running]].",
+              "Ice on the indoor unit or pipes.",
+              "Water leaking from the indoor unit.",
+              "Loud, grinding or clicking noises.",
+              "A burning or musty smell.",
+              "The breaker tripping when the AC starts.",
+              "A high electricity bill with no change in use.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The DOE notes that low refrigerant could mean the unit is leaking, and says to call a trained technician to repair the leak and recharge the system. So a repeated gas top-up is a sign of a leak that needs to be found.",
+          },
+        ],
+      },
+      {
+        heading: "How do you get the most from the service?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Book all your units together so they are done in one visit, and book early.",
+              "Tell the technician about any problems you have noticed.",
+              "Ask for the report, and keep it with your maintenance records.",
+              "Agree any extra repairs in writing before they are done.",
+              "Set a reminder to clean the filters every month, as ENERGY STAR advises.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] services split, ducted and cassette units, and our [[AC cleaning|/services/ac-cleaning]] covers filters, coils and drains. If you want regular visits, they can be part of a [[villa maintenance|/services/villa-maintenance]] or [[maintenance contract|/maintenance-contracts]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How often should an AC be serviced in Dubai?",
+        answer:
+          "At least once a year, before the hot season, according to ENERGY STAR and the Department of Energy. If your AC runs hard for most of the year, ask your technician whether a second check is worthwhile.",
+      },
+      {
+        question: "What is included in an AC service?",
+        answer:
+          "Cleaning filters and coils, clearing the drain, checking refrigerant and electrical parts, testing cooling and airflow, and a report of what was found. Ask what is included before you book.",
+      },
+      {
+        question: "Does my AC need gas every year?",
+        answer:
+          "No. A sealed system shouldn't lose refrigerant. If it is low, there is a leak, which the Department of Energy says should be repaired by a trained technician before the system is recharged.",
+      },
+      {
+        question: "Can I clean the filters myself?",
+        answer:
+          "Yes. ENERGY STAR advises checking the filter monthly and cleaning it if it is reusable, or replacing it if not. Leave the coils, the electrical parts and the refrigerant to a technician.",
+      },
+      {
+        question: "Is an AC service the same as duct cleaning?",
+        answer:
+          "No. A service covers the unit: filters, coils, drain, refrigerant and electrical parts. Duct cleaning covers the ductwork, grilles and diffusers, and it is needed only when the ducts show a problem.",
+      },
+    ],
+    sources: [
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["ac-maintenance-repair", "ac-cleaning", "ac-duct-cleaning"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
