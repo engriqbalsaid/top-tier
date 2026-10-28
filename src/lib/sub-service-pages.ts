@@ -31,6 +31,18 @@ import { commercialMaintenanceSubServices } from "./sub-services/commercial-main
 import { moveInMoveOutSubServices } from "./sub-services/move-in-move-out-maintenance";
 import { holidayHomeSubServices } from "./sub-services/holiday-home-maintenance";
 import { emergencyMaintenanceSubServices } from "./sub-services/emergency-maintenance";
+import { paintingSubServices } from "./sub-services/painting";
+import { wallPaintingSubServices } from "./sub-services/wall-painting";
+import { apartmentPaintingSubServices } from "./sub-services/apartment-painting";
+import { villaPaintingSubServices } from "./sub-services/villa-painting";
+import { studioPaintingSubServices } from "./sub-services/studio-painting";
+import { moveOutPaintingSubServices } from "./sub-services/move-out-painting";
+import { officePaintingSubServices } from "./sub-services/office-painting";
+import { commercialPaintingSubServices } from "./sub-services/commercial-painting";
+import { sprayPaintingSubServices } from "./sub-services/spray-painting";
+import { industrialPaintingSubServices } from "./sub-services/industrial-painting";
+import { exteriorPaintingSubServices } from "./sub-services/exterior-painting";
+import { doorPaintingSubServices } from "./sub-services/door-painting";
 
 // Dedicated pages for "Explore More" cards, served at /services/<parent>/<slug>.
 export const subServicePages: SubServicePage[] = [
@@ -66,6 +78,18 @@ export const subServicePages: SubServicePage[] = [
   ...moveInMoveOutSubServices,
   ...holidayHomeSubServices,
   ...emergencyMaintenanceSubServices,
+  ...paintingSubServices,
+  ...wallPaintingSubServices,
+  ...apartmentPaintingSubServices,
+  ...villaPaintingSubServices,
+  ...studioPaintingSubServices,
+  ...moveOutPaintingSubServices,
+  ...officePaintingSubServices,
+  ...commercialPaintingSubServices,
+  ...sprayPaintingSubServices,
+  ...industrialPaintingSubServices,
+  ...exteriorPaintingSubServices,
+  ...doorPaintingSubServices,
 ];
 
 export function getSubServicePage(parent: string, slug: string): SubServicePage | undefined {
