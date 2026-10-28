@@ -62,7 +62,7 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 | Fri | Water Heater Leaking From the Bottom: Repair or Replace? | water heater leak / water leak from water heater | 90 / 90 | 25 / 19 | water-heater |
 | Sat | Split AC Not Cooling but the Fan Is Running: What It Means | split ac not cooling but fan is running | 30 | 10 | ac-maintenance-repair |
 
-## Week 2 — 2 to 7 November: before the rainy season
+## Week 2 — 2 to 7 November: before the rainy season (written)
 
 | Day | Working title | Target keyword | Vol | SD | Links to |
 |---|---|---|---|---|---|
