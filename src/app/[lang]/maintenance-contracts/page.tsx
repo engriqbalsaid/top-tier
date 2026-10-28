@@ -281,7 +281,7 @@ export default async function MaintenanceContractsPage() {
                 <h3 className="text-lg font-extrabold text-ink-900">{t(type.label)}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink-600">{t(type.text)}</p>
                 <Link href={type.href} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
-                  {t("Learn more")}
+                  {t("Learn more about {type}", { type: t(type.label) })}
                 </Link>
                 </div>
               </article>

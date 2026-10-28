@@ -74,7 +74,7 @@ export async function ServiceSubServicesShowcase({
                       isDark ? "text-white" : "text-ink-900"
                     }`}
                   >
-                    {t("Read More")}
+                    {hrefs[index] ? t("Read more about {title}", { title: sub.title }) : t("Get a quote for {title}", { title: sub.title })}
                     <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                   </Link>
                 </div>

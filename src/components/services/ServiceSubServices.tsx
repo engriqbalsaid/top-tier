@@ -22,7 +22,8 @@ export async function ServiceSubServices({ shortTitle, subServices, hrefs }: Ser
         previous: t("Previous {service} services", { service: shortTitle }),
         next: t("Next {service} services", { service: shortTitle }),
         getQuote: t("Get a Quote"),
-        learnMore: t("Learn More"),
+        learnMore: subServices.map((sub) => t("Learn more about {title}", { title: sub.title })),
+        getQuoteFor: subServices.map((sub) => t("Get a quote for {title}", { title: sub.title })),
         imageAlts: subServices.map((sub) =>
           t("{title} — {service} service in Dubai", { title: sub.title, service: shortTitle })
         ),
