@@ -1,7 +1,7 @@
 import Link from "@/i18n/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { ServicesBrowser } from "@/components/services/ServicesBrowser";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ServiceCard } from "@/components/ui/ServiceCard";
 import { EmergencyCTA } from "@/components/home/EmergencyCTA";
@@ -32,6 +32,11 @@ export default async function ServicesPage() {
   const { t, localize } = await getLocalized();
   const tradeServices = localize(allTrade);
   const propertyServices = localize(allProperty);
+  const toItem = (service: (typeof tradeServices)[number]) => ({
+    slug: service.slug,
+    searchText: [service.title, service.shortTitle, service.tagline, service.description].join(" "),
+    card: <ServiceCard service={service} />,
+  });
   return (
     <>
       <div className="border-b border-ink-100 bg-surface py-10">
@@ -47,24 +52,20 @@ export default async function ServicesPage() {
       </div>
 
       <section className="py-16 sm:py-20">
-        <Container className="flex flex-col gap-14">
-          <div className="flex flex-col gap-8">
-            <SectionHeading align="left" eyebrow={t("Trade Services")} title={t("By Type of Work")} />
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {tradeServices.map((service) => (
-                <ServiceCard key={service.slug} service={service} />
-              ))}
-            </div>
-          </div>
-
-          <div className="flex flex-col gap-8">
-            <SectionHeading align="left" eyebrow={t("Property Maintenance")} title={t("By Property Type")} />
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {propertyServices.map((service) => (
-                <ServiceCard key={service.slug} service={service} />
-              ))}
-            </div>
-          </div>
+        <Container>
+          <ServicesBrowser
+            labels={{
+              label: t("Search services"),
+              placeholder: t("Search services, e.g. AC repair, plumbing, painting"),
+              clear: t("Clear search"),
+              empty: t("No services match your search. Try a different word, or send us the job on WhatsApp and we will point you to the right team."),
+              results: t("{count} services found"),
+            }}
+            groups={[
+              { id: "trade", eyebrow: t("Trade Services"), title: t("By Type of Work"), items: tradeServices.map(toItem) },
+              { id: "property", eyebrow: t("Property Maintenance"), title: t("By Property Type"), items: propertyServices.map(toItem) },
+            ]}
+          />
         </Container>
       </section>
 
