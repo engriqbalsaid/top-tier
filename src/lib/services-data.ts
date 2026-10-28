@@ -186,6 +186,21 @@ export const services: Service[] = [
     process: serviceProcess["ac-duct-cleaning"],
     faqs: [
       {
+        question: "Do you clean AC vents and grilles as well as the ducts?",
+        answer:
+          "Yes. As well as cleaning the supply and return ducts, we remove and clean the grilles and diffusers, check and clean the AC filters, check the drain tray and condensate drain, and protect floors and furniture while we work.",
+      },
+      {
+        question: "Where do you offer air duct and vent cleaning in Dubai?",
+        answer:
+          "We clean air ducts and vents in villas, apartments and offices across Dubai, including areas such as Downtown Dubai, Dubai Marina, Al Barari and Arabian Ranches. Tell us your location and we can usually schedule a visit within the same week.",
+      },
+      {
+        question: "Can you clean central air conditioning ducts?",
+        answer:
+          "Yes. For ducted and central AC systems we clean the ducts, grilles and diffusers, check the filters and clear the drain tray and condensate drain, protecting floors and furniture while we work.",
+      },
+      {
         question: "How often should AC ducts be cleaned in Dubai?",
         answer:
           "Dust and sand build up faster in Dubai than in most places, so ducts usually need cleaning more often than general guidance from other countries suggests. Cleaning them when you move in, and again whenever you notice dust from the vents or a musty smell, is a sensible approach. We can advise on timing after seeing your system.",
@@ -359,6 +374,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["plumbing"],
     faqs: [
+      {
+        question: "Do you offer sanitary pipe installation and repair services in Dubai?",
+        answer:
+          "Yes. Our plumbers replace and repair water supply and drain pipes and fittings, and install and repair toilets, mixers and other sanitary fittings, both for new installations and for faults in existing bathrooms and kitchens. We inspect first and quote before work starts.",
+      },
       {
         question: "Can you find a hidden leak inside a wall or floor?",
         answer:
@@ -732,6 +752,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["water-heater"],
     faqs: [
+      {
+        question: "Do you offer water heater repair and installation service in Dubai?",
+        answer:
+          "Yes. We provide water heater installation and repair across Dubai for villas, apartments and offices, covering electric and gas units of all brands. We inspect first, tell you honestly whether repair or replacement makes sense, and fit a new unit in the same visit where we can. Failed or leaking heaters are treated as priority call-outs.",
+      },
       {
         question: "How much does water heater repair cost in Dubai?",
         answer:
@@ -1262,6 +1287,11 @@ export const services: Service[] = [
     process: serviceProcess["water-tank-cleaning"],
     faqs: [
       {
+        question: "Do you offer underground water tank cleaning services?",
+        answer:
+          "Yes. We clean underground and ground-level storage tanks as well as rooftop tanks. Because underground tanks are harder to work in, we agree the access and timing first, then drain the tank, remove the sludge, scrub and disinfect every surface, rinse and refill. We also check the hatch, vents and fittings, and for buildings the work is usually arranged with the owner or management.",
+      },
+      {
         question: "How often should a water tank be cleaned in Dubai?",
         answer:
           "Every six months is ideal, and at least once a year for most villas and buildings, or sooner if you notice sediment, smell or discoloured water. Dust and heat in Dubai mean tanks collect sediment faster than many people expect.",
@@ -1625,6 +1655,11 @@ export const services: Service[] = [
     process: serviceProcess["apartment-maintenance"],
     faqs: [
       {
+        question: "Do you provide apartment building maintenance and repair services in Dubai?",
+        answer:
+          "Yes. Our apartment maintenance and repair services across Dubai cover AC servicing and repairs, plumbing and electrical maintenance, painting and touch-ups, and carpentry and fixture repairs, plus move-in and move-out condition checks. We work with owners, landlords and tenants, and coordinate access with building management where required.",
+      },
+      {
         question: "Can you coordinate access with my building's management?",
         answer:
           "Yes, we can liaise with building management or facilities teams to arrange access and any required permits.",
@@ -1761,6 +1796,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["commercial-maintenance"],
     faqs: [
+      {
+        question: "Who can handle maintenance for large commercial properties in Dubai?",
+        answer:
+          "We provide commercial maintenance for offices, retail units and larger multi-floor properties: AC, electrical and plumbing maintenance, painting and general repairs on scheduled visits, out-of-hours work where required, and coordination across multiple units and floors. Tell us the size of the property and the systems involved and we will propose a visit schedule.",
+      },
       {
         question: "Can maintenance be scheduled outside business hours?",
         answer:
@@ -2542,6 +2582,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["furniture-assembly"],
     faqs: [
+      {
+        question: "Do you offer furniture assembly and setup services in Dubai?",
+        answer:
+          "Yes. We assemble beds, wardrobes, chests of drawers, desks, shelving and TV units, and set up office furniture and workstations, in homes and offices across Dubai. We can also fix tall furniture to the wall for safety, re-tighten wobbly pieces and take the packaging away on request.",
+      },
       {
         question: "Do you assemble flat-pack furniture in Dubai?",
         answer:
