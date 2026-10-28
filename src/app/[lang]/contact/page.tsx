@@ -77,7 +77,7 @@ export default async function ContactPage() {
                   <method.icon className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-xs font-semibold uppercase tracking-wide text-ink-400">
+                  <span className="block text-xs font-semibold uppercase tracking-wide text-ink-500">
                     {t(method.label)}
                   </span>
                   <span dir="ltr" className="block break-words text-base font-bold text-ink-900 text-start rtl:text-end">{method.value}</span>
@@ -90,7 +90,7 @@ export default async function ContactPage() {
                 <MapPin className="h-6 w-6" aria-hidden="true" />
               </span>
               <span>
-                <span className="block text-xs font-semibold uppercase tracking-wide text-ink-400">
+                <span className="block text-xs font-semibold uppercase tracking-wide text-ink-500">
                   {t("Coverage Area")}
                 </span>
                 <span className="block text-base font-bold text-ink-900">{t("Dubai, United Arab Emirates")}</span>
@@ -102,7 +102,7 @@ export default async function ContactPage() {
                 <Clock className="h-6 w-6" aria-hidden="true" />
               </span>
               <span className="flex flex-col gap-0.5">
-                <span className="block text-xs font-semibold uppercase tracking-wide text-ink-400">
+                <span className="block text-xs font-semibold uppercase tracking-wide text-ink-500">
                   {t("Working Hours")}
                 </span>
                 {siteConfig.hours.map((h) => (

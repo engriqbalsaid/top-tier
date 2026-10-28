@@ -9,6 +9,20 @@ const nextConfig: NextConfig = {
   experimental: {
     inlineCss: true,
   },
+  // Production builds use webpack (`next build --webpack`). Swap Next's bundled
+  // polyfill module for an empty file in the browser bundle: every browser Next
+  // supports already has those features, and it costs about 17 KiB.
+  webpack: (config, { isServer, webpack }) => {
+    if (!isServer) {
+      config.plugins.push(
+        new webpack.NormalModuleReplacementPlugin(
+          /build[\\/]polyfills[\\/]polyfill-module$/,
+          path.join(__dirname, "src/lib/empty-polyfill.ts")
+        )
+      );
+    }
+    return config;
+  },
   async redirects() {
     return [
       {

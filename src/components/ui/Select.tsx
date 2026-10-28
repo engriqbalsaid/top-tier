@@ -49,7 +49,7 @@ export function Select({ id, name, options, placeholder, labels, className = "",
         aria-controls={listId}
         className={`flex items-center justify-between gap-3 text-start ${className}`}
       >
-        <span className={value ? "text-ink-900" : "text-ink-400"}>{value ? (labels?.[value] ?? value) : placeholder}</span>
+        <span className={value ? "text-ink-900" : "text-ink-500"}>{value ? (labels?.[value] ?? value) : placeholder}</span>
         <Caret className={`h-2.5 w-2.5 shrink-0 text-ink-900 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
       </button>
 
