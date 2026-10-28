@@ -63,6 +63,7 @@ const paintingPhotos = {
   darkFeature: "/images/painting/dark-feature-wall-living-room-white-sofa-dubai.jpg",
   coveredSofa: "/images/painting/living-room-furniture-covered-before-repaint-dubai.jpg",
   touchUp: "/images/painting/small-brush-touching-up-white-wall-dubai.jpg",
+  balconyRailing: "/images/painting/gloved-hand-painting-balcony-railing-black-dubai.jpg",
 };
 
 // Licensed Shutterstock photos (Standard licence) of well-known Dubai areas.
@@ -206,6 +207,10 @@ const servicePhotos = {
   "am-remote": "/images/services/dubai/property-agent-tablet-inspecting-empty-room-dubai.jpg",
   "cm-it": "/images/services/dubai/technician-network-cabling-cabinet-dubai.jpg",
   "cm-multifloor": "/images/services/dubai/workers-hard-hats-walking-office-corridor-dubai.jpg",
+  "cm-night": "/images/services/dubai/technician-reaching-office-ceiling-tile-lighting-dubai.jpg",
+  "wt-ground": "/images/services/dubai/large-white-ground-water-storage-tank-dubai.jpg",
+  "wt-villa": "/images/services/dubai/villa-white-plastic-water-tank-beside-house-dubai.jpg",
+  "wt-valve": "/images/services/dubai/hands-fitting-ball-valve-water-pipe-dubai.jpg",
 } as const;
 
 const orderedFirst = (first: string, rest: string[]) => [first, ...rest.filter((src) => src !== first)];
@@ -345,6 +350,10 @@ export const imageAlts: Record<string, string> = {
   [servicePhotos["am-remote"]]: tx("Property agent in a suit with a tablet inspecting an empty apartment room"),
   [servicePhotos["cm-it"]]: tx("Technician connecting network cables in a cabinet"),
   [servicePhotos["cm-multifloor"]]: tx("Two workers in hard hats walking along an office corridor"),
+  [servicePhotos["cm-night"]]: tx("Technician in blue overalls reaching into an office ceiling to work on the lighting"),
+  [servicePhotos["wt-ground"]]: tx("Large white plastic water storage tank standing on the ground outdoors"),
+  [servicePhotos["wt-villa"]]: tx("Beige water storage tank beside a villa wall with pipework"),
+  [servicePhotos["wt-valve"]]: tx("Hands fitting a ball valve to a blue water pipe"),
   [paintingPhotos.beforeAfter]: "Apartment living room before and after repainting and flooring refresh in Dubai",
   [paintingPhotos.apartmentWall]: "Painter rolling white paint on an apartment wall in a high-rise in Dubai",
   [paintingPhotos.moveOut]: "Freshly painted empty apartment room after move-out painting in Dubai",
@@ -396,6 +405,7 @@ export const imageAlts: Record<string, string> = {
   [paintingPhotos.darkFeature]: "Living room with a dark feature wall and a white sofa",
   [paintingPhotos.coveredSofa]: "Living room with the sofa wrapped in plastic and paint supplies on the floor",
   [paintingPhotos.touchUp]: "Man touching up a white wall with a small brush and a paint plate",
+  [paintingPhotos.balconyRailing]: "Gloved hand painting a black balcony railing with a brush",
 };
 
 export const images = {
@@ -842,7 +852,7 @@ Object.assign(images.subServices, {
   "leak-detection": [sp["hidden-pipe-leak"], sp["bathroom-leak"], sp["roof-balcony-leak"], sp["ceiling-leak"]],
   "drain-cleaning": [sp["kitchen-sink-unblocking"], sp["shower-drain"], sp["floor-drain"], sp["drain-pipe-repair"]],
   "emergency-maintenance": [sp["emergency-maintenance"], kept("emergency-maintenance", 1), sp["ac-maintenance-repair"], sp.plumbing],
-  "water-tank-cleaning": [sp["water-tank-cleaning"], sp.waterproofing, sp["leak-detection"], sp.plumbing],
+  "water-tank-cleaning": [sp["water-tank-cleaning"], sp["wt-ground"], sp["wt-villa"], sp["wt-valve"]],
   waterproofing: [sp["wp-roof"], sp["wp-bathroom"], sp["wp-balcony"], sp["wp-crack"]],
   "swimming-pool-maintenance": [sp["swimming-pool-maintenance"], sp["sp-test"], sp["sp-pump"], sp["sp-villa"]],
   tiling: [sp["tile-floor"], sp["tile-wall"], sp["tile-grout"], sp["tile-replace"]],
@@ -856,7 +866,7 @@ Object.assign(images.subServices, {
   "cctv-installation": [sp["cctv-home"], sp["cctv-shop"], sp["cctv-cabling"], sp["cctv-repair"]],
   "aluminium-glass": [sp["aluminium-glass"], sp["ag-glass"], sp["ag-shower"], sp["ag-partition"]],
   "furniture-assembly": [sp["furniture-assembly"], sp["fa-desk"], sp["fa-tv"], sp["fa-wall"]],
-  "commercial-maintenance": [sp["commercial-maintenance"], sp["cm-it"], sp["ac-duct-cleaning"], sp["cm-multifloor"]],
+  "commercial-maintenance": [sp["commercial-maintenance"], sp["cm-it"], sp["cm-night"], sp["cm-multifloor"]],
   electrical: [sp["db-repair"], sp["socket-switch"], sp["panel-wiring"], sp["home-rewiring"]],
   carpentry: [sp.carpentry, sp["carpentry-fixing"], sp["tp-shelving"], ...images.subServices.carpentry.slice(3)],
   "villa-maintenance": [sp["ac-maintenance-repair"], sp["vm-exterior"], ...images.subServices["villa-maintenance"].slice(2)],
@@ -867,7 +877,7 @@ Object.assign(images.subServices, {
   "apartment-painting": [pp.maskingTeam, pp.roomPrepared, pp.ceilingRoller, pp.moveOut],
   "studio-painting": [pp.moveOut, pp.touchUp, pp.studioWhite, pp.luxuryLivingRoom],
   "move-out-painting": [pp.wallSanding, pp.apartmentWall, pp.coveredSofa, pp.beforeAfter],
-  "exterior-painting": [pp.luxuryVilla, pp.boundaryWall, pp.villaExterior, pp.renderRepair],
+  "exterior-painting": [pp.luxuryVilla, pp.boundaryWall, pp.balconyRailing, pp.renderRepair],
   painting: [...images.subServices.painting.slice(0, 7), pp.fillerKnife, ...images.subServices.painting.slice(8)],
   "office-painting": [pp.officeMeeting, pp.officeOpenFloor, pp.officeCorridor, pp.officeHandover],
   "commercial-painting": [pp.shopPainter, pp.restaurantInterior, pp.clinicReception, pp.boundaryWall],
