@@ -25,6 +25,12 @@ import { furnitureAssemblySubServices } from "./sub-services/furniture-assembly"
 import { handymanSubServices } from "./sub-services/handyman";
 import { waterTankCleaningSubServices } from "./sub-services/water-tank-cleaning";
 import { swimmingPoolSubServices } from "./sub-services/swimming-pool-maintenance";
+import { villaMaintenanceSubServices } from "./sub-services/villa-maintenance";
+import { apartmentMaintenanceSubServices } from "./sub-services/apartment-maintenance";
+import { commercialMaintenanceSubServices } from "./sub-services/commercial-maintenance";
+import { moveInMoveOutSubServices } from "./sub-services/move-in-move-out-maintenance";
+import { holidayHomeSubServices } from "./sub-services/holiday-home-maintenance";
+import { emergencyMaintenanceSubServices } from "./sub-services/emergency-maintenance";
 
 // Dedicated pages for "Explore More" cards, served at /services/<parent>/<slug>.
 export const subServicePages: SubServicePage[] = [
@@ -54,6 +60,12 @@ export const subServicePages: SubServicePage[] = [
   ...handymanSubServices,
   ...waterTankCleaningSubServices,
   ...swimmingPoolSubServices,
+  ...villaMaintenanceSubServices,
+  ...apartmentMaintenanceSubServices,
+  ...commercialMaintenanceSubServices,
+  ...moveInMoveOutSubServices,
+  ...holidayHomeSubServices,
+  ...emergencyMaintenanceSubServices,
 ];
 
 export function getSubServicePage(parent: string, slug: string): SubServicePage | undefined {
