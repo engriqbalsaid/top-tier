@@ -252,6 +252,12 @@ export const arabicSegments: Record<string, string> = {
   "move-out-painting-dubai": "دهان-ما-قبل-الانتقال-في-دبي",
   "water-heater-leaking-from-bottom": "سخان-المياه-يتسرب-من-الاسفل",
   "split-ac-not-cooling-fan-running": "المكيف-السبليت-لا-يبرد-والمروحة-تعمل",
+  "roof-waterproofing-dubai": "العزل-المائي-للاسطح-في-دبي",
+  "pool-maintenance-checklist-dubai-villa": "قائمة-صيانة-مسبح-الفيلا-في-دبي",
+  "how-often-clean-ac-ducts-dubai": "كم-مرة-يجب-تنظيف-مجاري-المكيفات-في-دبي",
+  "50-or-80-litre-water-heater": "سخان-مياه-50-او-80-لتر",
+  "villa-maintenance-checklist-dubai": "قائمة-صيانة-الفلل-في-دبي",
+  "hard-water-dubai-taps-heaters": "المياه-العسرة-في-دبي-والحنفيات-والسخانات",
 };
 
 const englishFromArabic: Record<string, string> = Object.fromEntries(

@@ -1077,6 +1077,962 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["ac-maintenance-repair", "electrical", "villa-maintenance"],
   },
+  {
+    slug: "roof-waterproofing-dubai",
+    title: "Roof Waterproofing in Dubai: Get It Done Before the Winter Rains",
+    metaTitle: "Roof Waterproofing in Dubai Before the Rains",
+    description:
+      "Dubai's rain is rare but can be heavy. The signs your roof waterproofing has failed, how to check it before the rains and what a proper repair involves.",
+    keyword: "roof waterproofing dubai",
+    published: "2026-11-02",
+    updated: "2026-11-02",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/roof-waterproofing-membrane-application-dubai.jpg",
+      alt: "Technician applying a waterproofing membrane to a flat roof",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Check your roof and its waterproofing before the rains arrive, because a Dubai roof can go months without being tested and then face a downpour. Clear the drains, look for cracks, blisters, lifting edges and standing water, and repair any failed membrane or joint first. Leaks found after the rain are harder to trace and fix.",
+    keyTakeaways: [
+      "Dubai's rain is infrequent, so a failed roof can go unnoticed until a heavy downpour tests it all at once.",
+      "In April 2024 the UAE's National Center of Meteorology recorded 254 mm of rain in under 24 hours in Al Ain, more than any rainfall in its records since 1949.",
+      "Check drains and outlets, the junctions at parapets, pipes and AC platforms, and the membrane itself for cracks, blisters and ponding.",
+      "A patch in the wrong place often sends water somewhere else. Find the source before you repair it.",
+    ],
+    sections: [
+      {
+        heading: "Why does roof waterproofing matter in Dubai if it rarely rains?",
+        blocks: [
+          {
+            type: "p",
+            text: "Because the roof is only tested a few times a year, and a defect that has been growing for months shows up all at once. Summer sun heats and cools the roof surface every day. That movement can crack coatings, open joints and lift membranes long before any rain falls on them.",
+          },
+          {
+            type: "p",
+            text: "When heavy rain does arrive, it can be exceptional. The UAE's National Center of Meteorology described the rainfall in the 24 hours to 9 pm on 16 April 2024 as an exceptional event in the country's climate history. The highest reading was 254 mm in under 24 hours at Khatm Al Shakla in Al Ain, and the rainfall exceeded all records kept since 1949. That event was extreme, but it shows why a roof that has never leaked is not proof that it is sound.",
+          },
+        ],
+      },
+      {
+        heading: "What are the signs your roof waterproofing has failed?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Damp patches, stains or peeling paint on the ceiling below the roof, especially after rain or after the roof has been washed.",
+              "White salt deposits or a musty smell on the top-floor ceiling or walls.",
+              "Cracks, splits or blisters in the membrane, screed or coating.",
+              "Edges that are lifting or pulling away where the roof meets a parapet wall, pipe or AC platform.",
+              "Water that stands on the roof long after the surface around it has dried.",
+              "Brittle, cracked or missing sealant around pipes, vents and joints.",
+              "Drains and outlets blocked with sand, leaves or debris.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Any one of these is worth fixing before the rains. If you are already seeing a stain on the ceiling, read our guide on [[what to do about a ceiling water leak|/blog/ceiling-water-leak-dubai-apartment]] first.",
+          },
+        ],
+      },
+      {
+        heading: "How do you check your roof before the rains?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Only go onto the roof if access is safe and there is a proper edge or parapet. If it isn't, ask a technician to inspect it.",
+              "Clear the drains, outlets and gutters of sand, leaves and debris, so water can leave the roof quickly.",
+              "Walk the edges and look at every junction: where the roof meets parapets, pipes, vents, AC platforms and water tank bases. Many leaks start at junctions.",
+              "Look across the surface for cracks, blisters, loose or lifting areas and patches where the coating has worn away.",
+              "Look for places where water collects and stays. Photograph them so you can compare after the rains.",
+              "Note any stains on the ceilings below and match them to the roof above.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A technician can add a controlled water test, wetting one section at a time to see where water gets in. It is the most reliable way to find the source of a slow leak.",
+          },
+        ],
+      },
+      {
+        heading: "What does a roof waterproofing repair involve?",
+        blocks: [
+          {
+            type: "p",
+            text: "A proper repair finds the cause first, then restores the waterproof layer. The steps are usually these.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Inspect the roof and any ceilings below to find where water is getting in.",
+              "Clear and clean the surface, removing loose material, dust and any failed coating.",
+              "Repair cracks, joints and the details at pipes, parapet bases and drains.",
+              "Apply the waterproofing system, such as a liquid-applied or sheet membrane, following the manufacturer's instructions and curing times.",
+              "Protect the membrane where the roof is walked on or exposed to the sun, with a protective layer or finish that suits the system.",
+              "Test the result and check that water drains away rather than ponding.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Which system suits a roof depends on its construction, slope, exposure and how it is used. Water also travels along slabs, so a leak often appears away from where it enters. That is why patching only the stain on the ceiling rarely works.",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for the roof in a villa or apartment?",
+        blocks: [
+          {
+            type: "p",
+            text: "In a villa, the owner is normally responsible for the roof. In an apartment building the roof is usually part of the common areas, so a top-floor leak should be reported to building management or the owners' association. Tenants should tell the landlord promptly, because water damage grows quickly. Check your tenancy contract and building rules for the exact split.",
+          },
+          {
+            type: "p",
+            text: "Our [[waterproofing service|/services/waterproofing]] inspects and repairs roofs, terraces and balconies, and it can be added to a [[villa maintenance|/services/villa-maintenance]] plan so the roof is checked every year. To book an inspection, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I tell whether a ceiling leak comes from the roof or from plumbing?",
+        answer:
+          "A roof leak usually appears or gets worse after rain or roof washing and stops when it dries. A plumbing leak tends to continue regardless of the weather. If you are not sure, a technician can test each possible source in turn.",
+      },
+      {
+        question: "Can roof waterproofing be done during rainy weather?",
+        answer:
+          "Most waterproofing systems need a clean, dry surface to bond properly and time to cure. Follow the manufacturer's conditions for the product used. That is why it is better to book the work before the rains rather than after.",
+      },
+      {
+        question: "Is heat-reflective roof paint the same as waterproofing?",
+        answer:
+          "Not necessarily. Reflective coatings are designed to reduce heat, while waterproofing is designed to keep water out. Some products claim to do both, so check the product's data sheet for what it is rated for.",
+      },
+      {
+        question: "How long does roof waterproofing take?",
+        answer:
+          "It depends on the roof area, its condition and the system used, including curing times between layers. A technician can give you a realistic schedule after inspecting the roof.",
+      },
+      {
+        question: "Should I clean the roof drains myself?",
+        answer:
+          "Clearing loose sand and leaves from outlets is usually fine if access is safe. If a drain is blocked deeper in the pipe, or you cannot reach the roof safely, ask a technician.",
+      },
+    ],
+    sources: [
+      {
+        label: "Gulf News: UAE witnesses largest amount of rainfall in 75 years (National Center of Meteorology statement, April 2024)",
+        url: "https://gulfnews.com/uae/weather/uae-witnesses-largest-amount-of-rainfall-in-75-years-1.1713319645595",
+      },
+    ],
+    relatedServiceSlugs: ["waterproofing", "villa-maintenance", "plumbing"],
+  },
+  {
+    slug: "pool-maintenance-checklist-dubai-villa",
+    title: "Swimming Pool Maintenance Checklist for Dubai Villas",
+    metaTitle: "Dubai Villa Pool Maintenance Checklist",
+    description:
+      "Dubai Municipality's water quality targets for private pools, how often to test, and a daily, weekly and monthly pool maintenance checklist for villas.",
+    keyword: "pool maintenance dubai",
+    published: "2026-11-03",
+    updated: "2026-11-03",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/pool-water-test-kit-ph-chlorine-dubai.jpg",
+      alt: "Hand holding a pH and chlorine test kit beside a swimming pool",
+      width: 1920,
+      height: 1289,
+    },
+    quickAnswer:
+      "Dubai Municipality's private pool guidelines say to test pH, chlorine and temperature every day before use, and to test calcium hardness, alkalinity, saturation index and cyanuric acid every 15 days, recording the readings in a logbook. Free chlorine should be 1 to 2 mg/L and pH 7.4 to 7.6.",
+    keyTakeaways: [
+      "Dubai Municipality asks villa pool owners to test pH, chlorine and temperature daily before use, and to log the readings.",
+      "The target range for free chlorine is 1 to 2 mg/L, and for pH it is 7.4 to 7.6.",
+      "The owner or occupier must make sure a competent person maintains the pool, its filtration and its disinfection system.",
+      "Villa pools must be registered with Dubai Municipality before construction, and the enclosure must be at least 1.20 metres high.",
+    ],
+    sections: [
+      {
+        heading: "What does Dubai Municipality require for a private villa pool?",
+        blocks: [
+          {
+            type: "p",
+            text: "Dubai Municipality's Private Swimming Pools Safety Guidelines (DM-HSD-GU80) set out the rules for pools in private villas. The ones that affect maintenance are these.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Registration: every pool in a private villa must be registered with Dubai Municipality before construction or installation, and it can't be altered, for example with a diving board or slide, without approval.",
+              "Maintenance: the owner or occupier must make sure a competent person maintains the pool and its filtration and disinfection system, and that equipment is serviced according to the manufacturer's instructions.",
+              "Enclosure: the wall or fence around the pool must have a minimum effective height of 1.20 metres. A safety cover or net is recommended as additional protection, not as a replacement.",
+              "Chemicals: store and handle them according to the manufacturer's instructions and safety data sheet, in a dedicated storage area with a lock.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should the pool water test show?",
+        blocks: [
+          {
+            type: "p",
+            text: "The guidelines give a table of acceptable ranges for pool water, which are the targets to keep to at all times.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Free chlorine: 1 to 2 mg/L.",
+              "Bromine (if used instead of chlorine): 2 to 4 mg/L.",
+              "pH: 7.4 to 7.6.",
+              "Total alkalinity: 70 to 100 ppm.",
+              "Calcium hardness: 100 to 500 ppm.",
+              "Saturation index: −0.5 to 0.5.",
+              "Cyanuric acid (stabiliser): 20 to 60 mg/L.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The water must also be clear and free of floating debris, algae and cloudiness. For comparison, the U.S. Centers for Disease Control and Prevention recommends a pH of 7.0 to 7.8 and at least 1 ppm of chlorine in pools, or at least 2 ppm if the pool uses cyanuric acid. Dubai's pH range is narrower than that, so follow the local figures.",
+          },
+        ],
+      },
+      {
+        heading: "How often should you test a villa pool in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "The guidelines set a testing schedule that is more frequent than many owners expect.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Every day before use: pH, chlorine and water temperature.",
+              "Every 15 days: calcium hardness, total alkalinity, saturation index and cyanuric acid.",
+              "Every two months: microbiological tests, with maximum limits of 0 for total coliforms, fecal coliforms, Pseudomonas aeruginosa and fecal streptococci, and 1,000 cfu/ml for the heterotrophic plate count.",
+              "Every time: write the readings in a logbook.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The CDC also advises testing chlorine and pH at least twice a day, and more often when many people are using the pool.",
+          },
+        ],
+      },
+      {
+        heading: "What is the daily, weekly and monthly pool maintenance checklist?",
+        blocks: [
+          { type: "h3", text: "Daily" },
+          {
+            type: "ul",
+            items: [
+              "Test and record pH, chlorine and temperature before anyone swims.",
+              "Skim leaves, insects and dust from the surface.",
+              "Check the water level is in the recommended range and the pump and filter are running.",
+              "Check the gate and latch on the enclosure close and lock properly.",
+            ],
+          },
+          { type: "h3", text: "Weekly" },
+          {
+            type: "ul",
+            items: [
+              "Brush the walls and floor, and vacuum the pool.",
+              "Empty the skimmer and pump baskets and clean the strainers.",
+              "Check the filter pressure and clean or backwash the filter as its manufacturer instructs.",
+              "Look for any change in water clarity, colour or smell.",
+            ],
+          },
+          { type: "h3", text: "Every 15 days and every two months" },
+          {
+            type: "ul",
+            items: [
+              "Test calcium hardness, alkalinity, saturation index and cyanuric acid, and adjust.",
+              "Arrange a laboratory microbiological test every two months.",
+              "Inspect the pump, motor, pipes and seals for leaks, noise or wear, and have damaged parts repaired or replaced immediately.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The guideline also says the pool water's retention time must not exceed four hours. In practical terms, the pump and filter need to be able to circulate the pool's whole volume at least that often, so ask your technician to confirm yours can.",
+          },
+        ],
+      },
+      {
+        heading: "Why is pool care harder in Dubai's climate?",
+        blocks: [
+          {
+            type: "p",
+            text: "Heat and strong sun use up chlorine quickly, which is why a stabiliser such as cyanuric acid is used and why daily testing matters. Warm water helps algae grow fast, so a pool that is neglected for a few days can turn cloudy or green. Wind and dust bring sand and debris that clog skimmers and filters, and evaporation lowers the water level. Each of these is manageable with a routine, and each is the reason the guidelines ask for daily checks rather than occasional ones.",
+          },
+        ],
+      },
+      {
+        heading: "When should you call a pool technician?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The water stays cloudy or green after you have treated it.",
+              "Chlorine or pH won't stay in range, however much you adjust.",
+              "The pump is noisy, loses prime or the filter pressure keeps rising.",
+              "The water level drops more than you would expect from evaporation, which can indicate a leak.",
+              "You want a competent person on a regular schedule, as the guidelines require.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[swimming pool maintenance service|/services/swimming-pool-maintenance]] covers cleaning, water testing and balancing, and pump and filter checks, and it can sit alongside a [[villa maintenance|/services/villa-maintenance]] plan. [[Contact us|/contact]] to arrange regular visits.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need to register my villa pool with Dubai Municipality?",
+        answer:
+          "Yes. The guidelines say every pool in a private residential villa must be registered with Dubai Municipality before construction or installation. If you are not sure that an existing pool was registered, ask the developer or landlord, or contact Dubai Municipality.",
+      },
+      {
+        question: "Is a pool cover enough instead of a fence?",
+        answer:
+          "No. The guidelines require an enclosure at least 1.20 metres high, and recommend a safety cover or net as additional protection. A safety cover must be removed completely before anyone uses the pool.",
+      },
+      {
+        question: "Can I use bromine instead of chlorine?",
+        answer:
+          "The guidelines list a bromine range of 2 to 4 mg/L alongside the chlorine range, so it is an accepted disinfectant. Don't mix the two without advice, and follow the product instructions and safety data sheet.",
+      },
+      {
+        question: "Who should maintain the pool if I rent the villa?",
+        answer:
+          "The guidelines place the duty on the owner or occupier of the pool. Your tenancy contract should say who arranges and pays for pool maintenance. Agree it in writing with the landlord.",
+      },
+      {
+        question: "Do I need a logbook?",
+        answer:
+          "Yes. The guidelines say all test readings must be recorded in a logbook. It also helps a technician see how the pool behaves over time.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Private Swimming Pools Safety Guidelines (DM-HSD-GU80-PRSPS2)",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2022/03/DM-HSD-GU80_PRSPS2_Private-Swimming-Pools-Safety-Guidelines_V1-1.pdf",
+      },
+      {
+        label: "U.S. CDC: Home pool and hot tub water treatment and testing",
+        url: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html",
+      },
+    ],
+    relatedServiceSlugs: ["swimming-pool-maintenance", "villa-maintenance", "plumbing"],
+  },
+  {
+    slug: "how-often-clean-ac-ducts-dubai",
+    title: "How Often Should AC Ducts Be Cleaned in Dubai?",
+    metaTitle: "How Often Should AC Ducts Be Cleaned in Dubai?",
+    description:
+      "There is no fixed interval for duct cleaning. What the U.S. EPA says, the signs that mean your AC ducts need cleaning and what to do between cleanings.",
+    keyword: "ac duct cleaning",
+    published: "2026-11-04",
+    updated: "2026-11-04",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/ac-duct-cleaning-technician-dubai.jpg",
+      alt: "Technician cleaning an air conditioning duct",
+      width: 1920,
+      height: 1277,
+    },
+    quickAnswer:
+      "There is no official fixed interval for cleaning AC ducts. The U.S. EPA says ducts should be cleaned as needed, not routinely: when there is substantial visible mould, vermin, or ducts clogged with dust and debris. In Dubai, a sensible approach is to inspect the ducts at your yearly AC service and clean them if you find a problem.",
+    keyTakeaways: [
+      "The U.S. EPA does not recommend routine duct cleaning. It recommends cleaning when there is visible mould, vermin or ducts clogged with dust and debris.",
+      "The EPA also notes that duct cleaning has never been shown to prevent health problems.",
+      "Musty smells, dust blowing from vents, weak airflow and visible growth on grilles are the signs to act on.",
+      "Clean or replace filters regularly. It protects the ducts and the AC between cleanings.",
+    ],
+    sections: [
+      {
+        heading: "Is there a recommended interval for cleaning AC ducts?",
+        blocks: [
+          {
+            type: "p",
+            text: "No. We did not find an official fixed interval for homes in Dubai. The U.S. Environmental Protection Agency, in its consumer guidance on duct cleaning, says it does not recommend that air ducts be cleaned routinely, but only as needed. That is why the right question is not how often, but whether your ducts show a reason to be cleaned.",
+          },
+        ],
+      },
+      {
+        heading: "When should AC ducts be cleaned?",
+        blocks: [
+          {
+            type: "p",
+            text: "The EPA lists three situations in which you should consider having ducts cleaned.",
+          },
+          {
+            type: "ul",
+            items: [
+              "There is substantial visible mould growth inside hard-surface ducts, such as sheet metal.",
+              "The ducts are infested with vermin, such as rodents or insects.",
+              "The ducts are clogged with excessive amounts of dust and debris.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The EPA adds a note of caution. It says duct cleaning has never been shown to actually prevent health problems, and that studies do not conclusively show that dust levels in homes increase because of dirty ducts. So duct cleaning is best treated as maintenance for a visible problem, not as a health treatment.",
+          },
+        ],
+      },
+      {
+        heading: "What are the signs your ducts need cleaning?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A musty or stale smell when the AC starts.",
+              "Dust or debris blowing from the vents.",
+              "Visible dirt, black or green growth on the diffusers, grilles or inside the nearest duct.",
+              "Airflow that is weaker than it used to be, even with a clean filter.",
+              "Signs of rodents or insects around the ducts or vents.",
+              "Heavy dust after building or renovation work in the home.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Some of these have other causes, such as a dirty coil or a blocked filter, so an inspection should come before any cleaning. Our guide to [[why an AC stops cooling|/blog/why-is-my-ac-not-cooling]] covers the other common causes of weak airflow.",
+          },
+        ],
+      },
+      {
+        heading: "What does professional duct cleaning involve?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Inspect the ducts and vents, often with a camera, to see how dirty they are and whether there is mould, pests or damage.",
+              "Open access points in the ducting where needed, and protect the surrounding area.",
+              "Loosen the dirt with brushes or air tools, while a powerful vacuum collects it so that it isn't blown back into the home.",
+              "Clean the diffusers, grilles and the accessible parts of the AC system.",
+              "Check the duct insulation, joints and seals, and close the access points.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The EPA advises caution about extras. If a company offers to apply chemical biocides or sealants inside the ducts, make sure you understand what is being used and why before you agree.",
+          },
+        ],
+      },
+      {
+        heading: "What can you do between duct cleanings?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Clean or replace the filters regularly. The U.S. Department of Energy says routinely cleaning or replacing filters can lower an air conditioner's energy use by 5 to 15 percent.",
+              "Wipe the supply and return grilles and keep them clear of furniture and curtains.",
+              "Keep the indoor unit and drain line serviced, so moisture doesn't encourage growth.",
+              "Have the ducts inspected at your yearly AC service. It is a quick check that tells you whether cleaning is needed.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[AC duct cleaning service|/services/ac-duct-cleaning]] starts with an inspection and cleans only what needs cleaning. If you also want a service for the AC itself, see our [[AC maintenance and repair|/services/ac-maintenance-repair]], or [[contact us|/contact]] for an inspection.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I clean my AC ducts every year?",
+        answer:
+          "There is no official rule that says so. The EPA recommends cleaning only when there is visible mould, vermin or heavy dust and debris. An annual inspection at your AC service is a reasonable way to find out whether cleaning is needed.",
+      },
+      {
+        question: "Will cleaning the ducts improve my health?",
+        answer:
+          "The EPA says duct cleaning has never been shown to prevent health problems, so we can't promise that. It is worth doing if there is a clear problem such as mould or pests, or if the ducts are blocked with dust.",
+      },
+      {
+        question: "Do I need to clean the ducts after renovation work?",
+        answer:
+          "Construction dust can settle in ducts and vents, especially if the AC ran during the work. Inspect the ducts after the work is finished and clean them if you find heavy dust or debris.",
+      },
+      {
+        question: "Can I clean the vents myself?",
+        answer:
+          "You can wipe the grilles and diffusers and vacuum the accessible parts. Cleaning inside the ducts, or near the coil and fan, needs the right tools and care, so leave it to a technician.",
+      },
+      {
+        question: "Is duct cleaning the same as AC cleaning?",
+        answer:
+          "No. AC cleaning covers the indoor unit, filters and coil. Duct cleaning covers the ductwork, grilles and diffusers that carry the air. Both can be done at the same visit.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: Should you have the air ducts in your home cleaned?",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["ac-duct-cleaning", "ac-maintenance-repair", "villa-maintenance"],
+  },
+  {
+    slug: "50-or-80-litre-water-heater",
+    title: "50 or 80 Litre Water Heater: Which Size Does Your Home Need?",
+    metaTitle: "50 or 80 Litre Water Heater: Which Size?",
+    description:
+      "How to choose between a 50 and an 80 litre water heater: first-hour rating, how much hot water you use at peak, and what to check before you buy.",
+    keyword: "50 litre water heater",
+    published: "2026-11-05",
+    updated: "2026-11-05",
+    readingMinutes: 6,
+    image: {
+      src: "/images/water-heater/thermostat.jpg",
+      alt: "Technician in a hard hat standing beside a wall-mounted water heater",
+      width: 1200,
+      height: 800,
+    },
+    quickAnswer:
+      "Choose by first-hour rating, not tank size alone. Work out how much hot water your home uses in its busiest hour, then pick a heater whose first-hour rating is equal to or greater than that. A 50 litre heater can be enough for a small household. An 80 litre one gives more margin for larger households or heavier use.",
+    keyTakeaways: [
+      "Size a storage water heater by its first-hour rating compared with your peak hour demand, not by litres alone.",
+      "The industry method, used by the Pacific Northwest National Laboratory's sizing tool, is to choose a first-hour rating equal to or greater than the peak hour demand.",
+      "The tool advises using high-end hot water use figures, so the heater still suits you over its average 13-year life.",
+      "A full 80 litre tank holds about 80 kilograms of water, so the wall, bracket and space matter as much as the size.",
+    ],
+    sections: [
+      {
+        heading: "Is a bigger water heater always better?",
+        blocks: [
+          {
+            type: "p",
+            text: "No. A larger tank gives you more hot water in reserve, but it takes longer to heat, costs more to keep hot and needs more space and a stronger wall. A tank that is too small runs out of hot water in the busiest hour. The aim is the smallest heater that comfortably covers your busiest hour, with a sensible margin.",
+          },
+        ],
+      },
+      {
+        heading: "How do you size a water heater properly?",
+        blocks: [
+          {
+            type: "p",
+            text: "The standard method compares two figures. The first-hour rating is how much hot water a storage heater can deliver in one hour starting from a full tank. It is higher than the tank size because the heater keeps heating while you use it, and it is usually printed on the product label or in the data sheet. The peak hour demand is how much hot water your household uses in its busiest single hour.",
+          },
+          {
+            type: "p",
+            text: "The Pacific Northwest National Laboratory's sizing tool, which follows guidance from the Air-Conditioning, Heating, and Refrigeration Institute (AHRI), says to select a storage water heater with a first-hour rating equal to or greater than the peak hour demand result. It also advises entering high-end hot water use figures rather than low-flow ones, so the heater still meets your needs over its average 13-year life.",
+          },
+        ],
+      },
+      {
+        heading: "How much hot water do you actually use in your busiest hour?",
+        blocks: [
+          {
+            type: "p",
+            text: "Think about the morning or evening when the most people wash at once. List what runs in that hour and how much hot water each use takes: showers, the kitchen sink, the dishwasher, the washing machine if it takes hot water, and a bath if you use one.",
+          },
+          {
+            type: "p",
+            text: "For showers you can estimate it. Multiply the shower's flow rate in litres per minute by the minutes of use and by the number of showers in that hour. As an illustration only, a showerhead using 9 litres a minute for 8 minutes uses 72 litres of water, and two such showers in the hour use 144 litres. That is the total flow, not the hot water alone, because a shower mixes hot water with cold. The heater needs to supply only the hot part, so this figure is an upper bound.",
+          },
+          {
+            type: "p",
+            text: "Use your own fixtures and habits. Check the flow rate of the showerhead if it is printed on it or its packaging, and be honest about how long people take.",
+          },
+        ],
+      },
+      {
+        heading: "When does a 50 litre heater make sense, and when an 80 litre?",
+        blocks: [
+          {
+            type: "p",
+            text: "There is no official table that matches households to tank sizes, so treat these as rules of thumb and check them against the first-hour rating of the model you are considering.",
+          },
+          {
+            type: "ul",
+            items: [
+              "A 50 litre heater often suits a small household with one bathroom, such as a studio or a one-bedroom apartment, where showers don't overlap and there is no bath.",
+              "An 80 litre heater gives more margin for larger households, back-to-back showers, a bath or a heater that also serves the kitchen.",
+              "In a villa or large apartment with several bathrooms, installers often fit a separate heater for each bathroom rather than one large tank that serves them all, which shortens the pipe run and the wait for hot water.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you are choosing between two sizes and your peak hour is close to the smaller model's first-hour rating, take the larger one. Running out of hot water costs more in annoyance than the larger tank costs in space.",
+          },
+        ],
+      },
+      {
+        heading: "What else should you check before choosing a size?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The wall. Water weighs about 1 kilogram per litre, so a full 80 litre tank holds around 80 kilograms of water before you add the weight of the unit. It must be fixed to a solid wall with the right brackets, not to a thin partition.",
+              "The space. Larger tanks are taller or wider, and need room for the pipe connections and for a technician to reach them later.",
+              "The electrical supply. Check the heater's rating against the circuit and its protection, and have it installed by a qualified electrician or plumber.",
+              "The water supply. Pressure and the quality of the water affect the valves and the life of the tank. Hard water forms scale inside heaters, which our guide on [[hard water and your water heater|/blog/hard-water-dubai-taps-heaters]] explains.",
+              "The brand. Any common brand can be installed; what matters is that the model's first-hour rating suits your use and that it has a proper pressure relief arrangement.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[water heater service|/services/water-heater]] installs, repairs and replaces water heaters of all brands. If you are replacing an old heater that keeps failing, see our guide on [[water heater leaks from the bottom|/blog/water-heater-leaking-from-bottom]], or [[contact us|/contact]] and we will help you choose a size.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many people can a 50 litre water heater serve?",
+        answer:
+          "It depends on how and when the household uses hot water, not just on head count. A 50 litre heater often copes with one or two people who shower at different times. Check the model's first-hour rating against your busiest hour.",
+      },
+      {
+        question: "Is an 80 litre water heater too big for a small apartment?",
+        answer:
+          "It is not too big for the wall if the wall and bracket are suitable, but it may be more than you need. It takes longer to heat and costs more to keep hot, so compare your peak hour demand with the first-hour rating of the 50 litre model first.",
+      },
+      {
+        question: "What is a first-hour rating?",
+        answer:
+          "It is how much hot water a storage heater can deliver in one hour starting from a full tank. It is higher than the tank size because the heater keeps heating while you use it. It is usually on the product label or data sheet.",
+      },
+      {
+        question: "Can I replace a 50 litre heater with an 80 litre one?",
+        answer:
+          "Usually yes, if the space, wall, pipe connections and electrical supply suit the larger unit. The bracket and wall need to take the extra weight, so have a technician check before you buy.",
+      },
+      {
+        question: "Does the size affect the electricity bill?",
+        answer:
+          "A larger tank holds more heated water and loses more heat while it waits, so it usually costs more to keep hot than a smaller one. What matters most is not heating more water than you need.",
+      },
+    ],
+    sources: [
+      {
+        label: "Pacific Northwest National Laboratory, Building America Solution Center: DHW first-hour rating calculator",
+        url: "https://basc.pnnl.gov/redcalc/tool/dhw-first-hour-rating",
+      },
+    ],
+    relatedServiceSlugs: ["water-heater", "plumbing", "electrical"],
+  },
+  {
+    slug: "villa-maintenance-checklist-dubai",
+    title: "Villa Maintenance Checklist for Dubai: Monthly, Seasonal and Yearly",
+    metaTitle: "Dubai Villa Maintenance Checklist",
+    description:
+      "A monthly, seasonal and yearly villa maintenance checklist for Dubai owners and landlords, covering AC, water tanks, pools, roofs, smoke alarms and more.",
+    keyword: "villa maintenance dubai",
+    published: "2026-11-06",
+    updated: "2026-11-06",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/villa-white-exterior-garden-dubai.jpg",
+      alt: "White contemporary villa with palm trees and a lawn in Dubai",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "A villa in Dubai needs a short monthly check, a bigger check every few months and a full inspection each year. Monthly: test smoke alarms, clean AC filters and test the pool. Every six months: clean the water tanks, which Dubai Municipality advises. Yearly: service the AC, check the roof, drains, plumbing and electrics.",
+    keyTakeaways: [
+      "Test every smoke alarm at least once a month and replace each alarm when it is 10 years old, as the National Fire Protection Association advises.",
+      "Dubai Municipality advises cleaning and disinfecting water tanks at least every six months, using approved companies.",
+      "Villa pools need daily water testing, according to Dubai Municipality's private pool guidelines.",
+      "Check the roof and its drains before the rainy months, and the AC before summer.",
+    ],
+    sections: [
+      {
+        heading: "Why does a Dubai villa need a maintenance routine?",
+        blocks: [
+          {
+            type: "p",
+            text: "A villa has more systems that you are responsible for than an apartment does: its own roof, water tanks, outdoor areas, often a pool and several AC units. Small faults in any of them cost more the longer they are left. A simple routine splits the work into short checks you can do monthly, and bigger jobs you book once or twice a year.",
+          },
+        ],
+      },
+      {
+        heading: "What should you check every month?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Smoke alarms: press the test button on every alarm. The National Fire Protection Association (NFPA) advises testing all smoke alarms at least once a month.",
+              "AC filters: clean or replace them. The U.S. Department of Energy says routinely cleaning or replacing filters can lower an air conditioner's energy use by 5 to 15 percent, and in Dubai the AC runs hard for most of the year.",
+              "Pool: test the water, skim it and check the pump. Dubai Municipality's private pool guidelines ask for daily pH, chlorine and temperature tests before use. Our [[pool maintenance checklist|/blog/pool-maintenance-checklist-dubai-villa]] has the details.",
+              "Leaks: look under sinks, around toilets and water heaters, and at the garden taps and irrigation for drips and damp.",
+              "Drains: run water through floor drains, shower drains and outdoor drains that are seldom used, and check for slow draining.",
+              "Doors, gates and locks: check that they close, latch and lock properly, including the pool gate if you have one.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check every three to six months?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Water tanks: Dubai Municipality advises cleaning and disinfecting water tanks and plumbing at least every six months, using approved companies. Our [[water tank cleaning service|/services/water-tank-cleaning]] can be put on a schedule.",
+              "AC units: have the indoor and outdoor units serviced, and the condensate drains checked, before the hottest months.",
+              "Roof and drains: clear the drains and outlets and look for cracks, lifting edges and ponding before the rainy months. Our guide to [[roof waterproofing in Dubai|/blog/roof-waterproofing-dubai]] explains what to look for.",
+              "Pest check: look for droppings, nests and gaps around the villa, kitchen and garden.",
+              "Outdoor areas: look at walls, boundary walls, paving, lights and sockets for damage, and trim plants away from the walls.",
+              "Water heaters: check the units for leaks, rust at the base and temperature problems.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you do every year?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A full AC service for every unit, including the ducts if there is a sign of a problem.",
+              "A roof and terrace inspection, with any waterproofing repaired. A leak found early is far cheaper than one found after the rain.",
+              "An electrical check by a qualified electrician: the distribution board, protection devices, sockets, switches and outdoor lighting.",
+              "A plumbing check: stop valves, taps, pumps, the water heater and the pipes you can see.",
+              "Exterior walls and paint: look for cracks, peeling and damp, and repair them before they let water in.",
+              "Waterproofing around balconies, wet areas and the base of walls.",
+              "Pool equipment: a full service of the pump, filter and dosing equipment, in line with the manufacturer's instructions.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you replace on a schedule?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Smoke alarms: NFPA advises replacing all smoke alarms when they are 10 years old.",
+              "AC filters: as often as the filter and your use require. Check them monthly.",
+              "Anything the manufacturer gives a service interval for, such as pool pump seals, water heater parts and tank floats.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Keep a simple log with the date of each check, what you found and who did the work. It helps you spot patterns, and it is useful if you sell the villa or hand it to a tenant.",
+          },
+        ],
+      },
+      {
+        heading: "Should you do it yourself or use a maintenance contract?",
+        blocks: [
+          {
+            type: "p",
+            text: "The monthly checks are simple enough to do yourself. The bigger jobs, such as AC servicing, tank cleaning, roof inspections and electrical checks, need trained people and the right equipment. Many owners and landlords book them together under a yearly plan, so nothing is forgotten and the visits are planned in advance.",
+          },
+          {
+            type: "p",
+            text: "Our [[villa maintenance service|/services/villa-maintenance]] covers the AC, plumbing, electrical, pool, tank and roof checks in this list, and our [[maintenance contracts|/maintenance-contracts]] put them on a schedule. [[Contact us|/contact]] to talk about what your villa needs.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How often should a villa be inspected in Dubai?",
+        answer:
+          "A short check every month, bigger checks every three to six months, and a full inspection once a year works for most villas. Water tanks should be cleaned at least every six months, according to Dubai Municipality.",
+      },
+      {
+        question: "Which maintenance jobs should be done before summer?",
+        answer:
+          "Have the AC units serviced and the filters and drains checked, and make sure the pool's pump, filter and chlorine routine are working. Hot weather puts the most strain on cooling and on pool water.",
+      },
+      {
+        question: "Which jobs should be done before the rainy months?",
+        answer:
+          "Clear the roof drains and outlets, inspect the roof and terrace for cracks and ponding, and check the gutters, boundary walls and external drainage so water can leave the property.",
+      },
+      {
+        question: "Who is responsible for villa maintenance when it is rented?",
+        answer:
+          "It depends on the tenancy contract. Landlords commonly handle structural items, such as the roof and major systems, while tenants handle day-to-day care. Agree who pays for the AC, pool and tank work in writing.",
+      },
+      {
+        question: "Is a maintenance contract worth it for a villa?",
+        answer:
+          "It can be, if you would otherwise forget scheduled jobs or want one team to handle several trades. Check what the contract includes, how often visits happen and how emergencies are handled.",
+      },
+    ],
+    sources: [
+      {
+        label: "NFPA: Smoke alarms at home safety tip sheet",
+        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/smokealarmssafetytips.pdf",
+      },
+      {
+        label: "Dubai Municipality: Safe Water for a Healthy Community initiative (via Zawya)",
+        url: "https://www.zawya.com/en/press-release/government-news/dubai-municipality-launches-safe-water-for-a-healthy-community-initiative-hqha6skk",
+      },
+      {
+        label: "Dubai Municipality: Private Swimming Pools Safety Guidelines (DM-HSD-GU80-PRSPS2)",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2022/03/DM-HSD-GU80_PRSPS2_Private-Swimming-Pools-Safety-Guidelines_V1-1.pdf",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["villa-maintenance", "swimming-pool-maintenance", "water-tank-cleaning"],
+  },
+  {
+    slug: "hard-water-dubai-taps-heaters",
+    title: "Hard Water in Dubai: How It Damages Taps, Showers and Water Heaters",
+    metaTitle: "Hard Water in Dubai: Damage to Taps and Heaters",
+    description:
+      "What hard water is, how limescale damages taps, showers and water heaters, how to tell if your water is hard and what you can do about it.",
+    keyword: "hard water dubai",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    readingMinutes: 6,
+    image: {
+      src: "/images/water-heater/hero.jpg",
+      alt: "Technician working on the connections underneath a wall-mounted water heater",
+      width: 1800,
+      height: 1200,
+    },
+    quickAnswer:
+      "Hard water carries dissolved calcium that leaves scale when it is heated or evaporates. The U.S. Geological Survey says the deposits can lower the efficiency of electric water heaters and clog pipes. You see it as white crust on taps and showerheads, weak flow, spotted glass and soap that does not lather well.",
+    keyTakeaways: [
+      "The U.S. Geological Survey classes water as soft up to 60 mg/L of calcium carbonate, moderately hard at 61 to 120, hard at 121 to 180 and very hard above 180.",
+      "When hard water is heated it leaves calcium carbonate deposits that can lower the efficiency of electric water heaters and clog pipes.",
+      "Hard water reacts with soap, so you need more soap or detergent to get things clean.",
+      "How hard your water is depends on your supply, tanks and plumbing, so test it rather than assume.",
+    ],
+    sections: [
+      {
+        heading: "What is hard water?",
+        blocks: [
+          {
+            type: "p",
+            text: "Hard water is water with a high level of dissolved minerals, mainly calcium and magnesium. The U.S. Geological Survey measures hardness in milligrams per litre (mg/L) of calcium carbonate and classes it like this.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Soft: 0 to 60 mg/L.",
+              "Moderately hard: 61 to 120 mg/L.",
+              "Hard: 121 to 180 mg/L.",
+              "Very hard: more than 180 mg/L.",
+            ],
+          },
+          {
+            type: "p",
+            text: "We did not find an official published hardness figure for Dubai tap water, and what comes out of a particular tap depends on the supply, the building's tanks and pipes, and how the water is treated. That is why testing your own water is the only reliable way to know.",
+          },
+        ],
+      },
+      {
+        heading: "How does hard water damage taps, showers and water heaters?",
+        blocks: [
+          {
+            type: "p",
+            text: "The damage comes from scale. When hard water is heated, or when it dries, it leaves solid deposits of calcium carbonate behind. The U.S. Geological Survey notes that this can lower the efficiency of electric water heaters and clog pipes.",
+          },
+          { type: "h3", text: "Taps and showerheads" },
+          {
+            type: "p",
+            text: "Scale builds up as a white or grey crust on tap spouts, aerators and shower heads. It blocks the small holes, so the flow weakens or sprays sideways, and it dulls chrome and glass.",
+          },
+          { type: "h3", text: "Water heaters" },
+          {
+            type: "p",
+            text: "Scale forms on heating elements and on the inside of the tank, where the water is hottest. It insulates the element from the water, so the heater works harder to give the same temperature, and it can contribute to early failure of the element. Scale and sediment that settle at the bottom of the tank can also stress the tank and its fittings. If your heater is already leaking from the bottom, see our guide on [[water heater leaks and whether to repair or replace|/blog/water-heater-leaking-from-bottom]].",
+          },
+          { type: "h3", text: "Pipes and fittings" },
+          {
+            type: "p",
+            text: "Over time scale narrows pipes, valves and float valves, which lowers the flow and pressure and makes them stick or wear.",
+          },
+          { type: "h3", text: "Soap, skin and laundry" },
+          {
+            type: "p",
+            text: "In hard water, soap reacts with calcium and forms a scum, so more soap or detergent is needed to get things clean. Taps, glass shower screens and dishes are often left spotted.",
+          },
+        ],
+      },
+      {
+        heading: "How can you tell if your water is hard?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "White crust on taps, showerheads, kettles and the water heater's outlet.",
+              "Spotted glass, dishes and shower screens after they dry.",
+              "Weak or uneven flow from showerheads and aerators that were fine when new.",
+              "Soap and shampoo that don't lather well, and a film left on skin and tiles.",
+              "Hot water that takes longer to heat or runs out sooner than it used to.",
+            ],
+          },
+          {
+            type: "p",
+            text: "To measure it, use a hardness test kit or test strips, or send a sample to a laboratory. A TDS meter measures total dissolved solids, not hardness, so it is not a direct measure. Test the water at the tap and, if you have one, at the storage tank, as the tank and its sediment can change the result.",
+          },
+        ],
+      },
+      {
+        heading: "What can you do about hard water?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Descale taps, aerators and showerheads regularly, using a product suitable for the finish and following its instructions. Some acids can damage chrome and stone.",
+              "Have the water heater inspected and descaled, and flush sediment from the tank, in line with the manufacturer's instructions.",
+              "Keep storage tanks clean. Sediment from the tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps.",
+              "Consider a water softener or conditioner on the main supply if the water is very hard. Ask the installer about what it does to the drinking water and how often it needs to be maintained.",
+              "Choose or replace heaters with hard water in mind, and check that the model's first-hour rating and quality suit your use. Our guide on [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]] covers sizing.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When should you call a plumber?",
+        blocks: [
+          {
+            type: "p",
+            text: "Call a plumber if low flow affects the whole property rather than a single tap, if the heater trips, runs cold or leaks, if the float valve in the tank keeps sticking, or if descaling does not restore the flow. Our [[water heater service|/services/water-heater]] repairs and replaces heaters of all brands, and our [[plumbing team|/services/plumbing]] looks after taps, valves and pipework. [[Contact us|/contact]] to book a visit.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is hard water harmful to drink?",
+        answer:
+          "Hard water is mainly an appliance and household problem. It is a measure of dissolved minerals, not of whether water is safe. If you have any concern about your drinking water, ask a qualified laboratory to test it.",
+      },
+      {
+        question: "Does a water softener fix every limescale problem?",
+        answer:
+          "It reduces the minerals that cause scale, so the build-up on taps, heaters and pipes slows down. It does not clean the scale already there, and it needs regular maintenance. Ask the installer about its effect on drinking water.",
+      },
+      {
+        question: "How often should a water heater be descaled?",
+        answer:
+          "Follow the manufacturer's maintenance advice for your model. The more scale your water leaves, the more often it needs checking. A technician can inspect the element and the tank at the same visit.",
+      },
+      {
+        question: "Why do my showerheads keep clogging?",
+        answer:
+          "Scale builds up in the small spray holes, and sediment from tanks and pipes can add to it. Descaling the showerhead usually restores the flow. If it clogs again quickly, the supply is carrying a lot of minerals or sediment.",
+      },
+      {
+        question: "Can I use vinegar to descale?",
+        answer:
+          "Many people do for taps and showerheads, but acids can damage some finishes, such as natural stone and certain coatings. Check the fixture's care instructions, and rinse well afterwards.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. Geological Survey: Hardness of water",
+        url: "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+      },
+    ],
+    relatedServiceSlugs: ["water-heater", "plumbing", "water-tank-cleaning"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
