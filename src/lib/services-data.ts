@@ -291,6 +291,11 @@ export const services: Service[] = [
     process: serviceProcess["electrical"],
     faqs: [
       {
+        question: "What does an electrician in Dubai do?",
+        answer:
+          "An electrician diagnoses and repairs a property's electrical systems: sockets and switches, lighting, distribution boards and wiring faults. Our electricians trace the cause of tripping breakers, dead sockets and flickering lights, repair or replace the faulty part and test the circuit. We work in homes, apartments and offices across Dubai.",
+      },
+      {
         question: "Can you fix a distribution board that keeps tripping?",
         answer:
           "Yes, our technicians diagnose the circuit causing the trip and repair or safely rewire it as needed.",
@@ -378,6 +383,16 @@ export const services: Service[] = [
     process: serviceProcess["plumbing"],
     faqs: [
       {
+        question: "What does a plumber in Dubai do?",
+        answer:
+          "A plumber installs, repairs and maintains a property's water supply, drainage and fittings. That includes leak repairs, drain unblocking, pipe and fitting replacement, mixers, toilets and water pressure problems. We work in homes and offices across Dubai, and we inspect first and quote before any work starts.",
+      },
+      {
+        question: "What are plumbing works?",
+        answer:
+          "Plumbing works is the general term for installing, repairing and replacing the pipes, fittings and fixtures that bring water into a building and take waste out. In practice it covers new installations in a fit-out as well as fixing leaks, blockages and faulty sanitary fittings.",
+      },
+      {
         question: "Do you offer sanitary pipe installation and repair services in Dubai?",
         answer:
           "Yes. Our plumbers replace and repair water supply and drain pipes and fittings, and install and repair toilets, mixers and other sanitary fittings, both for new installations and for faults in existing bathrooms and kitchens. We inspect first and quote before work starts.",
@@ -410,7 +425,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection", "villa-maintenance"],
     metaDescription:
-      "Reliable plumbing services in Dubai — leak repairs, drain unblocking, pipe replacement and sanitary fittings for homes and offices.",
+      "Plumber in Dubai for leak repairs, drain unblocking, pipe replacement and sanitary fittings in homes and offices. Inspection first, quote before work.",
     seoSection: {
       title: "Common Plumbing Issues in Dubai Homes",
       paragraphs: [
@@ -480,6 +495,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["painting"],
     faqs: [
+      {
+        question: "What do painting services in Dubai include?",
+        answer:
+          "Painting services cover preparation, repair and painting: filling cracks, sanding, masking and protecting floors and furniture, then applying primer and finish coats. We paint interiors and exteriors for villas, apartments and offices, including move-out repainting before handover. Good surface preparation is what makes a finish last.",
+      },
       {
         question: "Do you do home painting for houses, villas and apartments?",
         answer:
@@ -616,6 +636,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["carpentry"],
     faqs: [
+      {
+        question: "How do I find a reliable carpenter in Dubai?",
+        answer:
+          "Look for a carpenter who inspects the job before quoting, explains the repair in plain terms and puts the scope in writing. Our carpenters repair doors, cabinets and wardrobes, build custom shelving and partitions, and assemble furniture for homes and offices across Dubai, with a clear quote before work starts.",
+      },
       {
         question: "Can you fix a door that won't close properly?",
         answer:
@@ -946,6 +971,11 @@ export const services: Service[] = [
     process: serviceProcess["waterproofing"],
     faqs: [
       {
+        question: "What does waterproofing in Dubai involve?",
+        answer:
+          "Waterproofing stops water entering a structure by sealing the surfaces it passes through, such as roofs, terraces, balconies and bathroom floors. The work usually means finding the source, preparing the surface, repairing cracks and joints and applying a suitable membrane, then checking that water drains away instead of ponding.",
+      },
+      {
         question: "Can you find the source of a roof leak?",
         answer:
           "Yes, our team investigates the source of the leak before recommending and applying the appropriate waterproofing treatment.",
@@ -973,7 +1003,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["plumbing", "tiling", "renovation-fit-out", "leak-detection", "villa-maintenance"],
     metaDescription:
-      "Roof, terrace and bathroom waterproofing services in Dubai to stop leaks and protect your property.",
+      "Waterproofing in Dubai for roofs, terraces, balconies and bathrooms. We find where the water gets in, repair it and seal the surface. Free quote.",
     seoSection: {
       title: "Why Waterproofing Matters Before Dubai's Rainy Season",
       paragraphs: [
@@ -1034,6 +1064,11 @@ export const services: Service[] = [
     process: serviceProcess["tiling"],
     faqs: [
       {
+        question: "What do tiling contractors in Dubai do?",
+        answer:
+          "Tiling contractors prepare the surface, lay or replace floor and wall tiles, and finish with grout and sealing. We also repair cracked or loose tiles and re-grout worn joints in bathrooms, kitchens and living areas. Good preparation matters most, because poor installation is one of the most common reasons tiles fail.",
+      },
+      {
         question: "Can you replace a few cracked tiles without redoing the whole floor?",
         answer:
           "Yes, spot repairs and replacement of individual tiles are possible where matching tiles are available.",
@@ -1061,7 +1096,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["waterproofing", "renovation-fit-out", "plumbing"],
     metaDescription:
-      "Tiling, re-grouting and flooring repair services in Dubai for bathrooms, kitchens and living areas.",
+      "Tiling contractors in Dubai for bathrooms, kitchens and living areas: tile laying, replacement, re-grouting and floor repairs. Free quote.",
     seoSection: {
       title: "Tiling and Grouting in Dubai Homes",
       paragraphs: [
@@ -1120,6 +1155,11 @@ export const services: Service[] = [
     process: serviceProcess["gypsum-false-ceiling"],
     faqs: [
       {
+        question: "What is a false ceiling and why is it used in Dubai?",
+        answer:
+          "A false ceiling is a second ceiling fitted below the structural slab, usually from gypsum boards on a metal frame. It conceals wiring, AC ducts and pipework, creates space for recessed and cove lighting, and gives a room a cleaner, more modern finish. We install and repair gypsum ceilings and partitions for homes and offices.",
+      },
+      {
         question: "Can you repair a water-damaged section of ceiling?",
         answer:
           "Yes, once any leak is fixed, we repair or replace the affected gypsum board section and refinish it to match.",
@@ -1147,7 +1187,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["electrical", "renovation-fit-out", "painting"],
     metaDescription:
-      "Gypsum ceiling and partition installation and repair services in Dubai for homes and offices.",
+      "False ceiling and gypsum partition installation and repair in Dubai for homes and offices, including cove lighting and ceiling repairs. Free quote.",
     seoSection: {
       title: "Gypsum Ceilings in Dubai Villas and Offices",
       paragraphs: [
@@ -1207,6 +1247,16 @@ export const services: Service[] = [
     process: serviceProcess["renovation-fit-out"],
     faqs: [
       {
+        question: "What does a fit out company in Dubai do?",
+        answer:
+          "An interior fit-out company turns a bare or outdated space into a finished, usable one. That usually means coordinating carpentry, electrical, plumbing, painting, ceilings and flooring under one team, so you deal with a single contact. We handle renovation and fit-out for villas, apartments, offices and retail spaces.",
+      },
+      {
+        question: "What is the difference between fit-out and renovation?",
+        answer:
+          "Fit-out prepares an interior for use, for example finishing an empty shell or office for a new occupant. Renovation upgrades a space that is already finished, such as updating a kitchen, bathroom or whole villa. Both involve several trades, so the same coordinated team can handle either.",
+      },
+      {
         question: "Can Top Tier manage a multi-trade renovation project?",
         answer:
           "Yes, we coordinate the trades required — carpentry, electrical, plumbing, painting, tiling and more — under one team.",
@@ -1239,7 +1289,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "tiling", "gypsum-false-ceiling"],
     metaDescription:
-      "Renovation and fit-out services in Dubai for villas, apartments, offices and retail spaces — one team, start to finish.",
+      "Interior fit out company in Dubai for villas, apartments, offices and retail spaces: renovation and fit-out with one team, start to finish.",
     seoSection: {
       title: "Planning a Renovation or Fit-Out in Dubai",
       paragraphs: [
@@ -1298,6 +1348,11 @@ export const services: Service[] = [
     ],
     process: serviceProcess["water-tank-cleaning"],
     faqs: [
+      {
+        question: "What is water tank cleaning?",
+        answer:
+          "Water tank cleaning means draining a storage tank, removing sludge and sediment, scrubbing and disinfecting the surfaces, then rinsing and refilling it. Dubai Municipality advises cleaning and disinfecting water tanks and plumbing at least every six months, using approved companies. Our team drains, scrubs, disinfects and refills villa, apartment and building tanks.",
+      },
       {
         question: "Do you offer underground water tank cleaning services?",
         answer:
@@ -1406,6 +1461,16 @@ export const services: Service[] = [
     ],
     process: serviceProcess["swimming-pool-maintenance"],
     faqs: [
+      {
+        question: "What does swimming pool maintenance in Dubai include?",
+        answer:
+          "Regular pool maintenance includes skimming and brushing, vacuuming, testing and balancing the water, and checking the pump and filter. Dubai Municipality's private pool guidelines ask owners to test pH, chlorine and temperature daily before use and to have a competent person maintain the pool and its filtration. A pool maintenance company can do this on a schedule.",
+      },
+      {
+        question: "How do I choose a swimming pool maintenance company in Dubai?",
+        answer:
+          "Ask what each visit covers, how often the water is tested and balanced, and whether the pump and filter are checked. Dubai Municipality says the owner or occupier must make sure a competent person maintains the pool. Our visits cover cleaning, water testing and balancing, and pump and filter checks, one-off or on a schedule.",
+      },
       {
         question: "How often should a pool be serviced in Dubai?",
         answer:
@@ -1813,6 +1878,11 @@ export const services: Service[] = [
     process: serviceProcess["commercial-maintenance"],
     faqs: [
       {
+        question: "What does commercial maintenance in Dubai include?",
+        answer:
+          "Commercial maintenance keeps the systems and finishes of an office, shop or business unit working: AC, electrical and plumbing upkeep, painting and general repairs. We carry it out on scheduled visits, work outside business hours where required and coordinate across multiple units and floors, so the business is disrupted as little as possible.",
+      },
+      {
         question: "Who can handle maintenance for large commercial properties in Dubai?",
         answer:
           "We provide commercial maintenance for offices, retail units and larger multi-floor properties: AC, electrical and plumbing maintenance, painting and general repairs on scheduled visits, out-of-hours work where required, and coordination across multiple units and floors. Tell us the size of the property and the systems involved and we will propose a visit schedule.",
@@ -1865,7 +1935,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
     metaDescription:
-      "Commercial property maintenance and commercial unit maintenance services in Dubai, UAE for offices, retail units and business properties.",
+      "Commercial maintenance in Dubai for offices, retail units and business properties: AC, electrical, plumbing, painting and repairs. Free quote.",
     guide: {
       eyebrow: "Commercial Maintenance Guide",
       title: "Commercial Property Maintenance Services in Dubai",
