@@ -1,0 +1,226 @@
+import type { SubServicePage } from "@/types";
+import { images } from "@/lib/images";
+
+const sp = images.subServices["move-in-move-out-maintenance"];
+
+export const moveInMoveOutSubServices: SubServicePage[] = [
+  {
+    parent: "move-in-move-out-maintenance",
+    slug: "refresh-touch-ups",
+    cardTitle: "Refresh & Touch-Ups",
+    title: "Refresh and Touch-Ups",
+    seoTitle: "Refresh & Touch-Ups",
+    metaDescription:
+      "Refresh and touch-ups for move-in and move-out in Dubai: marks, holes and scuffs repaired and repainted before handover or a new tenancy. Free quote.",
+    tagline: "Marks, holes and scuffs repaired and repainted",
+    quickAnswer:
+      "Refresh and touch-up work repairs the everyday marks a tenancy leaves behind, such as nail holes, scuffs, scratches and small paint damage, and repaints the affected areas. It is a lighter alternative to a full repaint when the walls are mostly in good condition.",
+    intro: [
+      "Most tenancies leave small marks: nail and screw holes, furniture scuffs, scratches on doors and skirting, and the odd stain. A full repaint is not always necessary, and spot repairs done well are cheaper and faster, but only if they blend with the surrounding paint.",
+      "We walk through the unit, list what needs doing and agree the plan before quoting. Floors and fittings are protected and the unit is left clean. We also tell you what is normal wear and tear and what usually needs fixing. If the walls need a full repaint, see [[move-out painting|/services/move-out-painting]] and our [[wall painting|/services/wall-painting]] service. The full service is on our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] page.",
+    ],
+    signs: [
+      "Nail, screw and picture-hook holes in walls",
+      "Scuffs and marks on walls, doors and skirting",
+      "Small areas of paint damage or staining",
+      "A handover inspection or a new tenant coming soon",
+      "A unit that looks tired but not in need of a full repaint",
+    ],
+    scope: [
+      { title: "Walk-Through", text: "We walk through the unit and list what needs doing before quoting." },
+      { title: "Filling Holes and Cracks", text: "Holes and small cracks are filled, sanded and made good." },
+      { title: "Spot Repainting", text: "Repaired and marked areas are repainted so they blend with the surrounding paint." },
+      { title: "Doors, Frames and Skirting", text: "Marks on doors, frames and skirting are repaired and touched up." },
+      { title: "Protection and Clean-Up", text: "Floors and fittings are protected, and the unit is left clean." },
+      { title: "Advice on Wear and Tear", text: "We tell you what is normal wear and tear and what usually needs fixing." },
+    ],
+    steps: [
+      { title: "Send Photos or Book a Walk-Through", description: "Send photos of the marks, or book a visit to list what needs doing, on WhatsApp." },
+      { title: "Plan and Quote", description: "We agree the work around your handover or move-in date and confirm the price." },
+      { title: "Repair and Repaint", description: "Holes and marks are repaired and repainted, with floors protected." },
+      { title: "Check and Clean Up", description: "We check the result with you and clean up." },
+    ],
+    factors: [
+      "The number and size of marks and holes",
+      "How well new paint will match the old",
+      "Whether touch-ups or a full wall repaint is better",
+      "The handover or move-in date",
+      "The size of the unit",
+    ],
+    faqs: [
+      {
+        question: "Do I have to repaint when I move out in Dubai?",
+        answer:
+          "It depends on your tenancy contract and the condition of the walls. Check your contract and what your landlord expects. We can tell you what usually needs fixing, and whether touch-ups or a repaint makes sense.",
+      },
+      {
+        question: "Will the touch-ups be visible?",
+        answer:
+          "Done well they blend in, but an exact match can be harder on older paint. We tell you beforehand if a full repaint of a wall would look better.",
+      },
+      {
+        question: "How early should I book?",
+        answer:
+          "As early as you can, because work is planned around the handover date. Tell us the date when you contact us.",
+      },
+      {
+        question: "Can you work on a vacant unit while the owner is abroad?",
+        answer:
+          "Yes. We coordinate access, quote before work and send photos before and after.",
+      },
+      {
+        question: "How much do refresh and touch-ups cost?",
+        answer:
+          "It depends on the number of marks and the size of the unit. We confirm the price before any work starts.",
+      },
+    ],
+    image: sp[1],
+    related: ["move-out-painting", "wall-painting", "deep-cleaning"],
+  },
+  {
+    parent: "move-in-move-out-maintenance",
+    slug: "ac-plumbing-checks",
+    cardTitle: "AC & Plumbing Checks",
+    title: "AC and Plumbing Checks",
+    seoTitle: "AC & Plumbing Checks for Move-In and Move-Out",
+    metaDescription:
+      "AC and plumbing checks for move-in and move-out in Dubai: systems checked and serviced before handover or a new tenancy, with faults reported. Free quote.",
+    tagline: "Systems checked and serviced before handover",
+    quickAnswer:
+      "AC and plumbing checks test the cooling and water systems of a unit before it is handed back or taken over. We service the AC, look for leaks and faults in the plumbing and report what we find, so problems are dealt with before the handover inspection or the new tenant arrives.",
+    intro: [
+      "Handover inspections often turn up faults that were not visible: an AC that cools poorly, a drain that is slow, a tap that drips, a leak under a basin. Finding them before the handover gives you time to fix them, and finding them when you move in tells you whether they are yours or the previous tenant's.",
+      "We check the AC units, run the taps, drains and toilets, look for leaks and report what we find, with photos for owners abroad. Where servicing or repairs are needed, we can do them in the same visit. See [[AC cleaning|/services/ac-cleaning]] and [[plumbing|/services/plumbing]]. The full service is on our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] page.",
+    ],
+    signs: [
+      "A handover or move-in inspection coming up",
+      "AC that has not been serviced for a long time",
+      "Slow drains, dripping taps or signs of a leak",
+      "A unit that has been empty and not been used",
+      "A need to document the condition of the systems",
+    ],
+    scope: [
+      { title: "AC Servicing and Test", text: "AC units are cleaned, serviced and tested for cooling, airflow and drainage." },
+      { title: "Taps, Drains and Toilets", text: "Taps, mixers, drains and toilets are run and checked, and faults are noted or repaired." },
+      { title: "Leak Check", text: "Visible pipework, under-basin areas and ceilings are checked for signs of leaks." },
+      { title: "Water Heater Check", text: "The water heater is checked for leaks and for heating properly." },
+      { title: "Report with Photos", text: "We report the condition of the systems, with photos for owners and landlords." },
+      { title: "Repairs", text: "With your approval, we repair faults in the same visit or quote for larger work." },
+    ],
+    steps: [
+      { title: "Tell Us the Dates", description: "Tell us the unit and handover or move-in date on WhatsApp." },
+      { title: "Check the Systems", description: "We check the AC and plumbing and note any faults." },
+      { title: "Report", description: "We report what we found, with photos, and quote for any repairs." },
+      { title: "Fix What Is Needed", description: "With your approval, we fix faults before the handover." },
+    ],
+    factors: [
+      "The number of AC units",
+      "The number of bathrooms and plumbing points",
+      "Faults found and repairs required",
+      "How soon the handover or move-in is",
+      "Whether the unit has been empty",
+    ],
+    faqs: [
+      {
+        question: "What maintenance should I do before moving out in Dubai?",
+        answer:
+          "Typically AC servicing, checking for leaks and drips, fixing small defects and repairing wall marks. Check your tenancy contract for what is expected, and we can check the systems and report.",
+      },
+      {
+        question: "Do you offer move-in checks for new tenants or owners?",
+        answer:
+          "Yes. A check when you move in shows the starting condition of the AC and plumbing, which is useful if problems come up later.",
+      },
+      {
+        question: "Can you coordinate everything for a landlord?",
+        answer:
+          "Yes. We can liaise with owners or tenants and send photo updates.",
+      },
+      {
+        question: "Can you service the AC and do repairs in one visit?",
+        answer:
+          "Often yes. Small repairs can be done in the same visit. Larger repairs are quoted first.",
+      },
+      {
+        question: "How much do AC and plumbing checks cost?",
+        answer:
+          "It depends on the number of AC units and plumbing points. We confirm the price before any work starts.",
+      },
+    ],
+    image: sp[2],
+    related: ["ac-maintenance-repair", "plumbing", "water-heater"],
+  },
+  {
+    parent: "move-in-move-out-maintenance",
+    slug: "fittings-small-repairs",
+    cardTitle: "Fittings & Small Repairs",
+    title: "Fittings and Small Repairs",
+    seoTitle: "Fittings & Small Repairs for Move-In and Move-Out",
+    metaDescription:
+      "Fittings and small repairs for move-in and move-out in Dubai: doors, handles, sockets and fittings fixed before handover. Free quote.",
+    tagline: "Doors, handles, sockets and fittings fixed",
+    quickAnswer:
+      "Fittings and small repairs fix the minor faults a handover inspection finds: loose handles, sticking doors, broken sockets, damaged tiles and sealant. They are done in one coordinated visit so the unit is ready for the next tenant.",
+    intro: [
+      "A handover inspection lists every small fault: a door that does not close, a loose handle, a cracked socket cover, worn silicone around the bath, a missing fitting. None is large, but a dozen of them add up to a long list, and fixing them one contractor at a time is slow.",
+      "We fix them in one visit, group the jobs, protect floors and fittings and leave the unit clean. We tell you what is wear and tear and what usually needs fixing. For larger carpentry see [[carpentry|/services/carpentry]], and for general jobs see our [[handyman|/services/handyman]] service. The full service is on our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] page.",
+    ],
+    signs: [
+      "Loose or broken door handles and hinges",
+      "Doors that stick, rub or will not latch",
+      "Cracked or loose sockets, switches and covers",
+      "Worn silicone or loose tiles in bathrooms and kitchens",
+      "A long list of small faults from an inspection",
+    ],
+    scope: [
+      { title: "Doors and Handles", text: "Doors, handles, hinges and latches are fixed or adjusted so they work properly." },
+      { title: "Sockets and Switches", text: "Faulty sockets, switches and covers are replaced and tested." },
+      { title: "Tile and Silicone Touch-Ups", text: "Loose tiles are reset and worn silicone is replaced where needed." },
+      { title: "Fittings", text: "Curtain rails, shelves, mirrors and other fittings are refitted or repaired." },
+      { title: "Grouped Visit", text: "Small jobs are grouped into one visit instead of several call-outs." },
+      { title: "Clean-Up", text: "Floors are protected and the unit is left clean." },
+    ],
+    steps: [
+      { title: "Send the List", description: "Send the inspection list or photos of the faults on WhatsApp." },
+      { title: "Confirm Scope and Price", description: "We confirm what is involved, the price and the timing." },
+      { title: "Fix the Faults", description: "We repair the listed items in one visit, with floors protected." },
+      { title: "Check and Clean Up", description: "We check each item with you and clean up." },
+    ],
+    factors: [
+      "The number and type of faults",
+      "Whether parts need to be ordered",
+      "The handover or move-in date",
+      "Whether larger work such as carpentry is needed",
+      "The size of the unit",
+    ],
+    faqs: [
+      {
+        question: "Can you work from my inspection list?",
+        answer:
+          "Yes. Send the list or photos and we confirm what is involved and the price.",
+      },
+      {
+        question: "Do you handle small repairs, not just large jobs?",
+        answer:
+          "Yes. Small repairs are our everyday work, and several can be done in one visit.",
+      },
+      {
+        question: "What counts as wear and tear?",
+        answer:
+          "It depends on your contract and the landlord's view. We tell you what usually needs fixing, but check your tenancy contract for the rules.",
+      },
+      {
+        question: "Can you do repairs while the owner is abroad?",
+        answer:
+          "Yes. We coordinate access, quote before work and send photos before and after.",
+      },
+      {
+        question: "How much do fittings and small repairs cost?",
+        answer:
+          "It depends on the number and type of jobs. We confirm the price before any work starts.",
+      },
+    ],
+    image: sp[3],
+    related: ["handyman", "carpentry", "locksmith"],
+  },
+];

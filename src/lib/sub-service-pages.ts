@@ -13,6 +13,24 @@ import { waterproofingSubServices } from "./sub-services/waterproofing";
 import { tilingSubServices } from "./sub-services/tiling";
 import { gypsumSubServices } from "./sub-services/gypsum-false-ceiling";
 import { renovationSubServices } from "./sub-services/renovation-fit-out";
+import { deepCleaningSubServices } from "./sub-services/deep-cleaning";
+import { sofaCarpetCleaningSubServices } from "./sub-services/sofa-carpet-cleaning";
+import { pestControlSubServices } from "./sub-services/pest-control";
+import { applianceRepairSubServices } from "./sub-services/appliance-repair";
+import { locksmithSubServices } from "./sub-services/locksmith";
+import { curtainsBlindsSubServices } from "./sub-services/curtains-blinds";
+import { aluminiumGlassSubServices } from "./sub-services/aluminium-glass";
+import { carpentrySubServices } from "./sub-services/carpentry";
+import { furnitureAssemblySubServices } from "./sub-services/furniture-assembly";
+import { handymanSubServices } from "./sub-services/handyman";
+import { waterTankCleaningSubServices } from "./sub-services/water-tank-cleaning";
+import { swimmingPoolSubServices } from "./sub-services/swimming-pool-maintenance";
+import { villaMaintenanceSubServices } from "./sub-services/villa-maintenance";
+import { apartmentMaintenanceSubServices } from "./sub-services/apartment-maintenance";
+import { commercialMaintenanceSubServices } from "./sub-services/commercial-maintenance";
+import { moveInMoveOutSubServices } from "./sub-services/move-in-move-out-maintenance";
+import { holidayHomeSubServices } from "./sub-services/holiday-home-maintenance";
+import { emergencyMaintenanceSubServices } from "./sub-services/emergency-maintenance";
 
 // Dedicated pages for "Explore More" cards, served at /services/<parent>/<slug>.
 export const subServicePages: SubServicePage[] = [
@@ -30,6 +48,24 @@ export const subServicePages: SubServicePage[] = [
   ...tilingSubServices,
   ...gypsumSubServices,
   ...renovationSubServices,
+  ...deepCleaningSubServices,
+  ...sofaCarpetCleaningSubServices,
+  ...pestControlSubServices,
+  ...applianceRepairSubServices,
+  ...locksmithSubServices,
+  ...curtainsBlindsSubServices,
+  ...aluminiumGlassSubServices,
+  ...carpentrySubServices,
+  ...furnitureAssemblySubServices,
+  ...handymanSubServices,
+  ...waterTankCleaningSubServices,
+  ...swimmingPoolSubServices,
+  ...villaMaintenanceSubServices,
+  ...apartmentMaintenanceSubServices,
+  ...commercialMaintenanceSubServices,
+  ...moveInMoveOutSubServices,
+  ...holidayHomeSubServices,
+  ...emergencyMaintenanceSubServices,
 ];
 
 export function getSubServicePage(parent: string, slug: string): SubServicePage | undefined {
