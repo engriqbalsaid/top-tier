@@ -84,7 +84,7 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 | Fri | Hidden Water Leaks: How Plumbers Find Them Without Breaking Walls | water leakage detection | 590 | 44 | plumbing |
 | Sat | Water Heater Repair in Dubai: The 6 Most Common Faults | water heater repair dubai | 210 | 7 | water-heater |
 
-## Week 4 — 16 to 21 November: owners and landlords
+## Week 4 — 16 to 21 November: owners and landlords (written)
 
 | Day | Working title | Target keyword | Vol | SD | Links to |
 |---|---|---|---|---|---|
