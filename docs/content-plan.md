@@ -84,7 +84,7 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 | Fri | Hidden Water Leaks: How Plumbers Find Them Without Breaking Walls | water leakage detection | 590 | 44 | plumbing |
 | Sat | Water Heater Repair in Dubai: The 6 Most Common Faults | water heater repair dubai | 210 | 7 | water-heater |
 
-## Week 4 — 16 to 21 November: owners and landlords
+## Week 4 — 16 to 21 November: owners and landlords (written)
 
 | Day | Working title | Target keyword | Vol | SD | Links to |
 |---|---|---|---|---|---|
@@ -95,10 +95,100 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 | Fri | How Long Does Interior Paint Last in Dubai? | painting services dubai | 3,600 | 26 | painting |
 | Sat | Pre-Summer AC Service Checklist for Dubai Homes | ac service dubai | 2,400 | 12 | ac-maintenance-repair |
 
+## What the data said (28 October 2026)
+
+How weeks 5–8 were chosen. Sources: Search Console (28 days to 28 October), Ubersuggest `keyword_suggestions` for the UAE (location 2784), and the services already on the site.
+
+**Search Console, 28 days:** 41 clicks, 3,211 impressions, average position 40. Impressions climbed from about 40 a day in early October to 500–650 a day on 26–27 October, as the sub-pages and the first articles were indexed.
+
+- **Best query:** "apartment maintenance" (7 clicks at position 4.9). "villa maintenance dubai" has the most impressions (210, position 41).
+- **AC duct and vent cleaning** queries ("ac vent cleaning dubai" 25 impressions, "ac vent cleaning" 24, "best ac duct cleaning dubai" 23, plus about 20 more variants at 1–12 each) sit at positions 55–90. The week 2 duct article and a new vent article (week 6) are the support for them.
+- **"annual maintenance contract"** shows up at position 45 with 15 impressions. The week 4 article targets it.
+- **AC repair by area** (Emirates Hills, Marina, Business Bay, Al Barsha, JBR, Palm Jumeirah) is the largest group by volume of queries. The area pages already exist. The aim is more internal links to them from the blog, not more articles.
+
+**Ubersuggest (UAE monthly searches / search difficulty):** the service areas the blog has not covered yet are the biggest gaps.
+
+| Topic | Volume | SD |
+|---|---|---|
+| pest control dubai / pest control dubai municipality | 8,100 / 8,100 | 32 / 14 |
+| deep cleaning dubai | 2,900 | 26 |
+| washing machine repair dubai | 2,900 | 27 |
+| locksmith dubai | 2,400 | 16 |
+| sofa cleaning dubai | 1,900 | 25 |
+| cctv installation dubai | 880 | 21 |
+| curtain installation dubai | 320 | 25 |
+| ac vent cleaning | 260 | 30 |
+
+Weeks 5–8 therefore cover **pest control, cleaning, appliances and security, and winter and holiday preparation**. AC servicing and duct cleaning are done for now and return in March. Several suggestions have no measurable volume (rats, ants, holiday homes, rain checklists). They are kept because they are real customer questions and the services exist, and are marked "—".
+
+## Week 5 — 23 to 28 November: pest control
+
+Highest-demand service not yet covered. **Before writing:** check Dubai Municipality's current pest control rules at dm.gov.ae. Do not claim Top Tier is municipality-approved until the owner confirms it.
+
+| Day | Working title | Target keyword | Vol | SD | Links to |
+|---|---|---|---|---|---|
+| Mon | Pest Control in Dubai: What Dubai Municipality Expects and How to Check a Company | pest control dubai municipality | 8,100 | 14 | pest-control |
+| Tue | Cockroaches in Dubai Homes: Why They Come and How to Get Rid of Them | pest control dubai cockroaches / cockroach pest control dubai | 210 / 170 | 22 / 28 | pest-control |
+| Wed | Bed Bugs in a Dubai Apartment: Signs, Treatment and Preventing a Return | bed bugs pest control dubai | 210 | 15 | pest-control, sofa-carpet-cleaning |
+| Thu | Ants in the Kitchen: Why They Keep Coming Back | ant pest control dubai | 90 | 15 | pest-control |
+| Fri | Rats and Mice in Villas and Apartments: Signs and What to Do | — | — | — | pest-control, villa-maintenance |
+| Sat | How Often Should You Have Pest Control in a Dubai Home? | pest control dubai | 8,100 | 32 | pest-control, maintenance-contracts |
+
+## Week 6 — 30 November to 5 December: cleaning
+
+| Day | Working title | Target keyword | Vol | SD | Links to |
+|---|---|---|---|---|---|
+| Mon | Deep Cleaning in Dubai: What It Includes and When You Need It | deep cleaning dubai | 2,900 | 26 | deep-cleaning |
+| Tue | Villa Deep Cleaning Checklist, Room by Room | villa deep cleaning dubai | 170 | 11 | deep-cleaning, villa-maintenance |
+| Wed | Move-In and Move-Out Cleaning for Dubai Tenants | move in deep cleaning dubai | 40 | 16 | deep-cleaning, move-in-move-out-maintenance |
+| Thu | Sofa Cleaning in Dubai: Methods, Fabrics and How Often | sofa cleaning dubai | 1,900 | 25 | sofa-carpet-cleaning |
+| Fri | Kitchen Deep Cleaning: Extractors, Ovens and Cabinets | kitchen deep cleaning dubai | 110 | 16 | deep-cleaning |
+| Sat | AC Vents vs AC Ducts: What to Clean and When | ac vent cleaning | 260 | 30 | ac-duct-cleaning, ac-cleaning |
+
+The Saturday article must link to and differ from the week 2 duct article ("how often"), so the two don't compete. It covers grilles and diffusers versus the ductwork behind them. The move-in and move-out article should cite Article 21 of Law No. 26 of 2007, as the move-out painting article does.
+
+## Week 7 — 7 to 12 December: appliances and security
+
+**Before writing:** the CCTV article needs the current Dubai rules on CCTV installation and licensing (the Security Industry Regulatory Agency, SIRA). Do not write it until the owner confirms Top Tier's own licensing for CCTV work.
+
+| Day | Working title | Target keyword | Vol | SD | Links to |
+|---|---|---|---|---|---|
+| Mon | Washing Machine Not Draining? Common Causes and Fixes | washing machine repair dubai | 2,900 | 27 | appliance-repair |
+| Tue | Washing Machine Repair or Replace? How to Decide | lg washing machine repair dubai / samsung washing machine repair dubai | 260 / 110 | 13 / 9 | appliance-repair |
+| Wed | Locked Out of Your Dubai Home: What to Do and Who to Call | locksmith dubai / emergency locksmith dubai | 2,400 / 140 | 16 / 24 | locksmith |
+| Thu | Smart Locks for Dubai Homes: Pros, Cons and Installation | smart locksmith dubai | 480 | 19 | locksmith |
+| Fri | Home CCTV in Dubai: What to Know Before You Install | cctv installation dubai | 880 | 21 | cctv-installation |
+| Sat | Curtains and Blinds: How to Measure, Choose and Install | curtain installation dubai | 320 | 25 | curtains-blinds |
+
+## Week 8 — 14 to 19 December: winter and year-end
+
+Seasonal. The first two are likely to be searched in the weeks before the holidays.
+
+| Day | Working title | Target keyword | Vol | SD | Links to |
+|---|---|---|---|---|---|
+| Mon | Heavy Rain in Dubai: A Home Checklist for Before and After the Storm | — | — | — | waterproofing, villa-maintenance, emergency-maintenance |
+| Tue | Leaving Your Dubai Home Empty Over the Holidays: A Pre-Travel Checklist | — | — | — | villa-maintenance, holiday-home-maintenance |
+| Wed | Damp, Condensation and Mould in Dubai Apartments | mold in apartment dubai | 10 | 27 | waterproofing, ac-maintenance-repair |
+| Thu | Holiday Home Turnaround: A Between-Guest Maintenance Checklist | — | — | — | holiday-home-maintenance |
+| Fri | Year-End Maintenance Checklist for Landlords | — | — | — | apartment-maintenance, maintenance-contracts |
+| Sat | Refreshing a Kitchen or Bathroom Without a Full Renovation | — | — | — | renovation-fit-out, tiling, painting |
+
+**Sources already identified:** the National Center of Meteorology statement on the April 2024 rainfall (used in week 2) and the EPA mould guidance (used in week 4) for the rain and damp articles. DEWA publishes pre-travel advice for households, which should be fetched and read before the Tuesday article is written.
+
+## Month 2 housekeeping
+
+- **From 23 November:** check each week 1 article in Search Console (impressions, position). Anything at positions 8–20 after four weeks is a refresh candidate.
+- **Internal links:** link the new articles to the area pages for AC repair where relevant, since those pages already collect the most impressions.
+- **Next planning round:** 14 December, for weeks 9–12 (21 December to 16 January). Expect AC servicing and duct cleaning topics to return from late February.
+
 ## Topics that need the owner's input first
 
 - **Tenant vs landlord: who pays for repairs in Dubai.** This is high-interest, but it involves tenancy law (RERA / Law No. 26 of 2007). Only write it with the law cited directly and a clear "not legal advice" note.
 - **Water tank cleaning costs in Dubai.** This needs Top Tier's real price ranges.
+- **Pest control (week 5).** Which pest control products and methods Top Tier uses, whether it holds any Dubai Municipality approval, and whether treatments are safe for children and pets. Don't claim any of these without confirmation.
+- **CCTV (week 7).** Whether Top Tier holds the licence required for CCTV installation in Dubai. If not, the article should be dropped or reframed.
+- **Locksmith (week 7).** Whether an emergency or 24-hour service really exists, and its service area. Don't promise response times.
+- **Cleaning prices and appliance repair costs (weeks 5–7).** Real price ranges, if the owner wants them in the articles.
 - **Case studies** ("How we fixed a ceiling leak in a JVC apartment"). These are the strongest E-E-A-T content, but they need real jobs and real photos.
 
 ## Keeping the plan fresh
