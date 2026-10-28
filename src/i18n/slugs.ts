@@ -258,6 +258,12 @@ export const arabicSegments: Record<string, string> = {
   "50-or-80-litre-water-heater": "سخان-مياه-50-او-80-لتر",
   "villa-maintenance-checklist-dubai": "قائمة-صيانة-الفلل-في-دبي",
   "hard-water-dubai-taps-heaters": "المياه-العسرة-في-دبي-والحنفيات-والسخانات",
+  "how-to-choose-handyman-dubai": "كيف-تختار-عامل-صيانة-موثوقا-في-دبي",
+  "why-doors-stick-swell-dubai": "لماذا-تنتفخ-الابواب-وتعلق-في-دبي",
+  "why-does-my-breaker-keep-tripping": "لماذا-يفصل-القاطع-الكهربائي-باستمرار",
+  "bathroom-waterproofing-dubai": "العزل-المائي-للحمامات-في-دبي",
+  "water-leak-detection-hidden-leaks-dubai": "كشف-تسربات-المياه-الخفية-في-دبي",
+  "water-heater-repair-dubai-common-faults": "اصلاح-سخان-المياه-في-دبي-6-اعطال-شائعة",
 };
 
 const englishFromArabic: Record<string, string> = Object.fromEntries(

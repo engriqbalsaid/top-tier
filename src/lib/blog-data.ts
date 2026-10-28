@@ -2033,6 +2033,970 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["water-heater", "plumbing", "water-tank-cleaning"],
   },
+  {
+    slug: "how-to-choose-handyman-dubai",
+    title: "How to Choose a Reliable Handyman in Dubai",
+    metaTitle: "How to Choose a Reliable Handyman in Dubai",
+    description:
+      "How to check a handyman's licence, what to ask before you hire, which jobs need a specialist and the warning signs to avoid in Dubai.",
+    keyword: "handyman dubai",
+    published: "2026-11-09",
+    updated: "2026-11-09",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/apartment-handyman-carrying-toolbox-dubai.jpg",
+      alt: "Maintenance technician carrying a toolbox past a ladder in a Dubai apartment",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Choose a handyman who gives you a company name and trade licence number that you can check with the licensing authority, quotes the scope in writing and is clear about the jobs they won't do. Electrical alterations, gas and structural work need specialists, and tenants should get the landlord's permission before any repair.",
+    keyTakeaways: [
+      "Ask for the company name and trade licence number, then check them with Dubai's Department of Economy and Tourism, or with the free zone if the company is licensed there.",
+      "Get the scope, materials and timing in a written quote before work starts.",
+      "DEWA's regulations require the details of any new or additional electrical installation to be approved before the work begins, so changes to circuits are not handyman jobs.",
+      "Under Dubai's tenancy law, tenants may not carry out maintenance works without the landlord's permission.",
+    ],
+    sections: [
+      {
+        heading: "What does a handyman do, and which jobs need a specialist?",
+        blocks: [
+          {
+            type: "p",
+            text: "A handyman handles the small repairs and fixings that don't need a specialist trade. A good one is just as clear about what they won't do.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Suitable for a handyman: hanging shelves, mirrors and curtain rails, assembling furniture, adjusting doors and hinges, replacing a tap washer or a toilet flush part, swapping a socket, switch or light fitting like for like, and small sealant and paint touch-ups.",
+              "Needs a specialist: new circuits, rewiring and distribution board work, AC gas and refrigerant work, gas appliances, hidden leaks, waterproofing, structural changes and water tank cleaning.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The line is clearest for electrical work. DEWA's Regulations for Electrical Installations say that the technical details of any new or additional installation, large or small, must be submitted to DEWA for review and approval before it starts. A like-for-like swap is routine, but changing or extending a circuit is a job for a qualified electrician working within those rules.",
+          },
+        ],
+      },
+      {
+        heading: "How do you check a handyman's licence in Dubai?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Ask for the company name and the trade licence number. A genuine company will give them without fuss.",
+              "Check the licence with the authority that issued it. In mainland Dubai that is the Department of Economy and Tourism (DET), which licenses and classifies businesses. If the company is licensed in a free zone, check with that free zone's authority instead.",
+              "Confirm that the licence is active and has not expired.",
+              "Confirm that the licensed activities include the type of work you are asking for, such as building maintenance.",
+              "Make sure the name on the quote, the invoice and the licence is the same.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Someone who gives only a mobile number and no company name can't be checked this way. That alone is a reason to look elsewhere.",
+          },
+        ],
+      },
+      {
+        heading: "What should you ask a handyman before hiring?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "What exactly will you do, and what is not included?",
+              "Can I have the quote in writing, with the scope, materials and timing, before work starts?",
+              "Who supplies the materials, and will you show me the receipts or the product details?",
+              "Who will actually come to the property, and do they work for the company?",
+              "Have you done similar jobs recently? Can you show photos or give a reference?",
+              "Do you guarantee the work, what does that cover and for how long? Ask for it in writing.",
+              "Does your insurance cover damage to my property?",
+              "Will you clean up and take the waste away?",
+              "How and when do I pay, and will I get an invoice with your company name and licence number?",
+            ],
+          },
+          {
+            type: "p",
+            text: "Compare the scope of two quotes before you compare their totals. A lower figure that leaves out materials or clean-up is not really lower.",
+          },
+        ],
+      },
+      {
+        heading: "What are the warning signs to avoid?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "No company name, licence number or address, only a phone number.",
+              "No written quote, or a quote that says only a total with no scope.",
+              "A price far below everyone else's with no explanation.",
+              "Pressure to decide immediately, or a demand to pay everything upfront.",
+              "A promise to do any job, including electrical, gas or structural work that needs a specialist.",
+              "Being told to buy materials from one particular shop.",
+              "No invoice or receipt, or an invoice in a different name from the one on the quote.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Who decides and who pays when you are a tenant?",
+        blocks: [
+          {
+            type: "p",
+            text: "Check the contract before you call anyone. Under Dubai's tenancy law, Law No. 26 of 2007, Article 16 makes the landlord responsible for maintenance and repairs unless the contract says otherwise. Article 19 says tenants may not carry out maintenance works without the landlord's permission. So report the problem, agree who arranges and pays for the repair, and get the landlord's approval in writing before work begins.",
+          },
+          {
+            type: "p",
+            text: "Our [[handyman service|/services/handyman]] covers small repairs and fittings, and we send an [[electrician|/services/electrical]], [[plumber|/services/plumbing]] or [[carpenter|/services/carpentry]] when the job needs a specialist. We will tell you which one it is before we start. To book a visit, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does a handyman cost in Dubai?",
+        answer:
+          "It depends on the job, the materials, the access and how long it takes, so we don't quote a rate here. Ask for an itemised written quote, and compare the scope as well as the total.",
+      },
+      {
+        question: "Can a handyman do electrical work?",
+        answer:
+          "A handyman can do simple like-for-like swaps, such as a socket, switch or light fitting. Changes to circuits, the distribution board or wiring need a qualified electrician, and DEWA's regulations require new or additional installations to be approved before the work starts.",
+      },
+      {
+        question: "Should I pay a handyman upfront?",
+        answer:
+          "Avoid paying the full amount in advance. If materials have to be bought first, agree the deposit in writing, and pay the balance when the work is finished and you have checked it. Always ask for an invoice.",
+      },
+      {
+        question: "Do I need my landlord's permission for small repairs?",
+        answer:
+          "Article 19 of Dubai Law No. 26 of 2007 says tenants may not carry out maintenance works without the landlord's permission. Under Article 16 the landlord is responsible for maintenance unless the contract says otherwise. Ask first and keep the reply.",
+      },
+      {
+        question: "What should I do if the work is not done properly?",
+        answer:
+          "Keep the quote, invoice and photos, and tell the company in writing what is wrong and what you expect. If you can't agree, you can complain to the authority that licenses the company.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Department of Economy and Tourism: Business licensing",
+        url: "https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      },
+      {
+        label: "DEWA: Regulations for Electrical Installations, 2017 Edition",
+        url: "https://www.dewa.gov.ae/-/media/DEWA_Regulations_for_Electrical_Installations_2017_Edition.ashx",
+      },
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["handyman", "carpentry", "electrical", "plumbing"],
+  },
+  {
+    slug: "why-doors-stick-swell-dubai",
+    title: "Why Doors Stick and Swell in Dubai, and How a Carpenter Fixes Them",
+    metaTitle: "Why Doors Stick in Dubai and How to Fix Them",
+    description:
+      "Why wooden doors stick, swell and drag in Dubai homes, how to tell the cause, and how a carpenter fixes a door properly so it stays fixed.",
+    keyword: "carpenter dubai",
+    published: "2026-11-10",
+    updated: "2026-11-10",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/door-handle-latch-screwdriver-dubai.jpg",
+      alt: "Screwdriver tightening a door handle and latch plate",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Doors stick because wood takes up and gives off moisture until it matches the humidity of the air around it, so it swells in damp air and shrinks in dry air. In Dubai, doors between air-conditioned rooms and humid areas move the most. Loose hinges and sagging frames cause the same symptoms, so find the cause before you plane anything.",
+    keyTakeaways: [
+      "Wood's moisture settles toward the relative humidity of the surrounding air, according to the U.S. Forest Products Laboratory.",
+      "Seasonal swings in moisture are what cause trouble. Day-to-day changes are small.",
+      "Paint and sealer slow moisture movement but don't stop it, so seal every edge of the door, including the top and bottom.",
+      "Check hinges and the frame first. Planing a door that is only temporarily swollen can leave a gap when it dries.",
+    ],
+    sections: [
+      {
+        heading: "Why do doors stick and swell in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Wood is not fixed in size. The U.S. Forest Products Laboratory's Wood Handbook explains that the moisture in wood tends to come to equilibrium with the relative humidity of the surrounding air. A door that has taken up moisture swells and rubs against the frame, and one that has dried out shrinks and can leave a gap.",
+          },
+          {
+            type: "p",
+            text: "The handbook adds that the daily changes are small, and it is the seasonal swings in moisture that cause real problems. In Dubai, summer air outside is humid while the air indoors is cooled and dried by the AC. Doors that separate those two conditions, such as balcony doors, entrance doors and bathroom doors, take the biggest swings and are the ones that stick first.",
+          },
+        ],
+      },
+      {
+        heading: "What else makes a door stick, drag or fail to latch?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Loose hinge screws, so the door sags and the top corner rubs the frame.",
+              "A frame that has moved slightly, so the gaps around the door are no longer even.",
+              "Layers of paint that have built up on the edges and in the rebate.",
+              "A warped door that no longer sits flat in the frame.",
+              "A latch or strike plate that has drifted out of line, so the door won't click shut.",
+              "A new floor finish that has raised the floor level under the door.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How can you tell what is causing it?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Close the door slowly and watch where it touches. Rubbing marks on the frame or door edge show you the tight spot.",
+              "If it rubs at the top corner on the latch side, the door is probably sagging on its hinges.",
+              "If it rubs along the whole latch edge and worse in summer, swelling is the more likely cause.",
+              "If it catches at the bottom, look at the floor, the hinges and any new flooring.",
+              "Look at the gap around the closed door. An uneven gap points to hinges or the frame rather than the door.",
+              "Tighten every hinge screw before anything else. A surprising number of sticking doors are fixed at this step.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How does a carpenter fix a sticking door?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Find where and why the door rubs, using the steps above, before removing any wood.",
+              "Fix a sagging door by tightening the hinges, replacing stripped screws with longer ones that bite into the frame, or packing a hinge so the door sits true.",
+              "Only if the door is genuinely swollen, remove a small amount from the tight edge with a plane or sander. Don't over-trim, because the door will shrink again when the weather dries.",
+              "Re-align the latch, strike plate and lock so the door closes and holds properly.",
+              "Seal every cut edge, and ideally all edges, including the top and bottom, with paint or sealer so the door takes up moisture more slowly.",
+              "If the door has warped or the frame has moved badly, repair the frame or replace the door.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The Forest Products Laboratory notes that finishes slow dimensional change but do not stop it. A sealed door will still move a little, just more gradually. That is why trimming a door at the wrong time of year can swap a sticking door for a gappy one.",
+          },
+        ],
+      },
+      {
+        heading: "How do you stop doors sticking again?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Seal every surface of new and repaired doors, including the top and bottom edges that are easy to forget.",
+              "Keep bathrooms and kitchens ventilated so humid air doesn't build up around the doors.",
+              "Fix any leak that is wetting a door, frame or floor, as a door that keeps getting wet will keep swelling.",
+              "Don't build up thick coats of paint on the edges. Strip or sand back first if it has built up.",
+              "Let a new door sit in the room for a few days before it is fitted and sealed. The handbook says that wood installed at about the moisture level it will live at is unlikely to change much.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[door repair and adjustment service|/services/carpentry/door-repair-adjustment]] finds the cause before it cuts anything, and our [[carpentry team|/services/carpentry]] also repairs frames and fits new doors. If the paint on your doors is cracking or sticking, see our [[door painting service|/services/door-painting]]. To book a carpenter, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why does my door only stick in summer?",
+        answer:
+          "Wood swells as it takes up moisture from humid air, and Dubai's summer air outdoors is humid. Doors facing outside, or between cooled and uncooled rooms, take up the most. They often loosen again in cooler, drier weather.",
+      },
+      {
+        question: "Should I plane a swollen door?",
+        answer:
+          "Only if the swelling is permanent, or after you have checked the hinges. If the door is swollen only for part of the year, planing it can leave a gap when it dries. Seal any bare edge you expose.",
+      },
+      {
+        question: "Can I fix a sagging door myself?",
+        answer:
+          "Often, yes. Tighten all the hinge screws first. If a screw just spins, replace it with a longer one. If the door still rubs, or the frame has moved, it is a job for a carpenter.",
+      },
+      {
+        question: "Do I need to repaint after fixing a door?",
+        answer:
+          "Yes, if wood has been exposed. Bare wood takes up moisture quickly and will swell again. Seal and paint any edge that has been planed or sanded.",
+      },
+      {
+        question: "My door won't latch. Is it swollen?",
+        answer:
+          "Not necessarily. A latch that won't catch is often a strike plate that has moved out of line, or a door that sags slightly. Check the hinges and the strike plate before assuming the door has swollen.",
+      },
+    ],
+    sources: [
+      {
+        label: "W. T. Simpson (1999), Drying and control of moisture content and dimensional changes, Wood Handbook, USDA Forest Products Laboratory, FPL-GTR-113",
+        url: "https://research.fs.usda.gov/treesearch/7143",
+      },
+    ],
+    relatedServiceSlugs: ["carpentry", "door-painting", "handyman"],
+  },
+  {
+    slug: "why-does-my-breaker-keep-tripping",
+    title: "Why Does My Breaker Keep Tripping? Common Causes in Dubai Homes",
+    metaTitle: "Why Does My Breaker Keep Tripping? Causes",
+    description:
+      "Why a breaker keeps tripping in Dubai homes: overloads, short circuits and earth leakage, what you can check safely and when to call an electrician.",
+    keyword: "electrician dubai",
+    published: "2026-11-11",
+    updated: "2026-11-11",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/db-breaker-reset-tripped-dubai.jpg",
+      alt: "Hand resetting a tripped breaker on a distribution board",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "A breaker trips to protect the wiring from an overload, a short circuit or an earth leakage fault. Switch off or unplug what is on that circuit, then reset the breaker fully off and on. If it trips again, or you notice warm outlets, burning smells or sparks, stop and call a qualified electrician rather than resetting it repeatedly.",
+    keyTakeaways: [
+      "The common causes are an overloaded circuit, a short circuit, and an earth leakage or ground fault, often from a faulty appliance or moisture.",
+      "The National Fire Protection Association advises calling a qualified electrician if you have frequent tripped breakers, warm or discoloured outlets, a tingling feeling from an appliance, or burning smells.",
+      "Test ground-fault protection once a month, according to the manufacturer's instructions.",
+      "Never replace a breaker with a higher-rated one to stop it tripping. The breaker is protecting the cable.",
+    ],
+    sections: [
+      {
+        heading: "Why does a circuit breaker trip?",
+        blocks: [
+          {
+            type: "p",
+            text: "A breaker is a safety device. It switches a circuit off when something could overheat the wiring or give someone a shock. There are three main reasons it does so.",
+          },
+          { type: "h3", text: "An overloaded circuit" },
+          {
+            type: "p",
+            text: "Too many appliances on one circuit draw more current than the cable and breaker are rated for. In Dubai, it often happens in summer when AC units, a water heater, a kettle and an oven all run together. The breaker usually trips after the load has been on for a while.",
+          },
+          { type: "h3", text: "A short circuit" },
+          {
+            type: "p",
+            text: "A live conductor touches another conductor or a part that shouldn't be live. A very large current flows and the breaker trips immediately, often with a bang or a flash. A damaged cord, a faulty appliance or a damaged cable can cause it.",
+          },
+          { type: "h3", text: "An earth leakage or ground fault" },
+          {
+            type: "p",
+            text: "Some current escapes to earth through an appliance, a damp fitting or a person. Devices called residual current devices (RCDs or ELCBs), or ground-fault circuit interrupters (GFCIs), detect this and switch the circuit off quickly. Moisture is a common cause, especially in bathrooms, kitchens, outdoor sockets and fittings in wet areas.",
+          },
+        ],
+      },
+      {
+        heading: "What can you check safely when a breaker trips?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Switch off or unplug everything on the circuit that tripped.",
+              "Push the breaker fully to Off and then back to On. A tripped breaker may sit part-way, so a half-reset won't hold.",
+              "If it stays on, turn the appliances back on one at a time. The one that trips it again is the likely culprit.",
+              "If it trips with nothing connected, there may be a fault in the wiring or the breaker. Leave it off and call an electrician.",
+              "If an appliance trips it every time, stop using that appliance and have it checked or repaired.",
+              "If it only trips when several things run together, the circuit is overloaded. Spread the load, don't run several high-power appliances on one circuit, and ask an electrician about adding a circuit.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Don't open the distribution board cover or touch the wiring. Keep your hands and the floor dry when you reset anything.",
+          },
+        ],
+      },
+      {
+        heading: "When should you call an electrician?",
+        blocks: [
+          {
+            type: "p",
+            text: "The National Fire Protection Association (NFPA) says to call a qualified electrician, or your landlord, if you have any of these.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Frequent problems with blown fuses or tripping circuit breakers.",
+              "A tingling feeling when you touch an electrical appliance.",
+              "Discoloured or warm wall outlets.",
+              "A burning or rubbery smell from an appliance.",
+              "Flickering or dimming lights.",
+              "Sparks from an outlet.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Call as well if a breaker won't reset, if it trips with nothing connected, or if the distribution board is hot, scorched or buzzing. Switch off the main switch if you smell burning, and call for help if there is any sign of fire.",
+          },
+        ],
+      },
+      {
+        heading: "Why should you never use a bigger breaker?",
+        blocks: [
+          {
+            type: "p",
+            text: "The breaker is sized to protect the cable on that circuit. Fitting a higher-rated breaker, or bridging a trip, lets more current flow than the cable can take, and the cable can overheat inside the wall before anything trips. If a circuit keeps overloading, the solution is another circuit or a lighter load, not a bigger breaker.",
+          },
+        ],
+      },
+      {
+        heading: "How do you reduce nuisance tripping?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The NFPA advises plugging only one heat-producing appliance, such as a toaster, kettle or space heater, into an outlet at a time.",
+              "Plug major appliances directly into a wall socket. The NFPA advises against extension cords and plug strips for them.",
+              "Test ground-fault protection, and arc-fault protection if you have it, once a month, following the manufacturer's recommendations.",
+              "Keep water away from sockets, and ask an electrician to check outdoor and bathroom fittings that get wet.",
+              "Have all electrical work done by a qualified electrician.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[electrical service|/services/electrical]] repairs and upgrades [[distribution boards|/services/electrical/distribution-board-repair]], sockets and circuits, and tests the protection devices. For small like-for-like jobs, see our guide on [[choosing a handyman|/blog/how-to-choose-handyman-dubai]]. To book an electrician, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why does my breaker trip when the AC starts?",
+        answer:
+          "AC compressors draw a large current when they start. If the circuit is shared with other loads, or the AC has a fault such as a failing capacitor or compressor, the breaker can trip. Switch off the AC and call an AC technician or an electrician to find out which.",
+      },
+      {
+        question: "Is it dangerous to keep resetting a breaker?",
+        answer:
+          "Yes, if it trips again straight away. A breaker that trips repeatedly is warning you of a fault. Resetting it again and again risks overheating or fire, so stop and have the circuit checked.",
+      },
+      {
+        question: "Why does the breaker trip when it rains or after washing the balcony?",
+        answer:
+          "Water can enter outdoor sockets, light fittings and junction boxes, causing an earth leakage that trips the protection. Leave the circuit off and have the fitting dried, sealed or replaced by an electrician.",
+      },
+      {
+        question: "What is the difference between a breaker and an RCD?",
+        answer:
+          "A standard breaker protects against overload and short circuits. An RCD, or GFCI, detects small currents leaking to earth and protects people from shock. Many installations have both, so either can be the one that trips.",
+      },
+      {
+        question: "Can an old breaker fail on its own?",
+        answer:
+          "Yes. Breakers can wear out and trip at lower currents than they should, or fail to trip. Only an electrician can test one safely, so don't replace it yourself.",
+      },
+    ],
+    sources: [
+      {
+        label: "NFPA: Electrical safety tip sheet",
+        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/electricalsafetytips.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["electrical", "ac-maintenance-repair", "handyman"],
+  },
+  {
+    slug: "bathroom-waterproofing-dubai",
+    title: "Bathroom Waterproofing: Signs It Has Failed and What Repair Involves",
+    metaTitle: "Bathroom Waterproofing Dubai: Signs and Repair",
+    description:
+      "Stains below, loose tiles, damp walls or mould? The signs bathroom waterproofing has failed in Dubai, how to rule out pipes and what a repair involves.",
+    keyword: "bathroom waterproofing dubai",
+    published: "2026-11-12",
+    updated: "2026-11-12",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/bathroom-ceiling-leak-damage-dubai.jpg",
+      alt: "Water damage and peeling paint on a ceiling below a bathroom",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Bathroom waterproofing has probably failed if water stains appear on the ceiling or walls below or beside the bathroom, tiles are loose or hollow, grout keeps cracking, or the room smells musty with no pipe leak. Repair usually means finding the source, lifting the tiles, repairing the base, applying a membrane and flood testing it before re-tiling.",
+    keyTakeaways: [
+      "DEWA lists bathrooms, kitchens, water tanks and swimming pools as the most likely places for leaks.",
+      "Rule out a plumbing leak first with a meter test: if the water meter doesn't move when nothing is running, the pipes are less likely to be the problem.",
+      "Grout and tile are not a waterproof layer. The membrane under the tiles does the work.",
+      "A proper repair ends with a water test on the membrane before the tiles go back.",
+    ],
+    sections: [
+      {
+        heading: "What are the signs that bathroom waterproofing has failed?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Water stains, bubbling or peeling paint on the ceiling below the bathroom, or on the wall beside it.",
+              "A damp patch, mould or a musty smell in the bathroom or the next room.",
+              "Tiles that sound hollow, have come loose or have lifted.",
+              "Grout and sealant that keep cracking, crumbling or turning black.",
+              "Water that appears at the base of a wall or the door threshold after showers.",
+              "White salt deposits on walls or the ceiling.",
+              "Water that stays on the floor and doesn't drain properly.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The pattern is often the clue. If the stain gets worse after showers rather than all the time, the waterproofing is more likely than a pipe.",
+          },
+        ],
+      },
+      {
+        heading: "Is it the waterproofing or a plumbing leak?",
+        blocks: [
+          {
+            type: "p",
+            text: "Both cause the same stains, so rule out the pipes first. DEWA lists bathrooms, kitchens, water tanks and swimming pools as the most likely places for leaks, and it advises a meter test: switch off all water devices and check the meter. If the meter is still running, there is a leak.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Switch off every tap and appliance that uses water. This includes the washing machine, dishwasher and any irrigation.",
+              "Note the water meter reading. The U.S. Environmental Protection Agency suggests comparing the meter before and after a two-hour period when no water is being used. If the reading changes at all, you probably have a leak.",
+              "Check the toilets. Put a few drops of food colouring in the tank. If colour shows up in the bowl after 10 minutes, the toilet leaks.",
+              "If the meter doesn't move and the stain still gets worse after showers, the waterproofing, the grout or the shower waste is the more likely cause.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The meter test is not conclusive on its own. A small leak may move the meter very slowly, so a plumber can confirm with a pressure test. Our guide on [[finding hidden leaks|/blog/water-leak-detection-hidden-leaks-dubai]] explains how.",
+          },
+        ],
+      },
+      {
+        heading: "Why does bathroom waterproofing fail?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The membrane has aged, cracked or lost its bond to the floor.",
+              "The screed or substrate beneath has cracked from movement, so the membrane cracked with it.",
+              "Weak details at the corners, the floor-to-wall joint, the drain and the pipe penetrations, where most failures start.",
+              "The membrane stops too low on the shower walls, or is missing in the splash zone.",
+              "It was damaged when the tiles were drilled, chipped or replaced.",
+              "The floor doesn't slope properly to the drain, so water ponds and sits on the surface.",
+              "Movement joints or sealant at the corners have failed.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Tiles and grout don't stop water. Grout is porous and tile joints open with movement, so a tiled bathroom depends on the waterproof layer underneath.",
+          },
+        ],
+      },
+      {
+        heading: "What does a bathroom waterproofing repair involve?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Investigate: confirm the source with a meter test, moisture readings and, where needed, a pressure test of the pipes.",
+              "Lift the tiles in the affected area. If the membrane has failed widely, the whole floor and the lower walls usually need to come up.",
+              "Repair the base: fix cracks in the screed, correct the slope towards the drain, and clean and prime the surface.",
+              "Apply the waterproofing membrane over the floor and up the walls to the height the system and the room require, reinforcing the corners, the drain and the pipe penetrations.",
+              "Let it cure according to the manufacturer's instructions.",
+              "Test it. A flood test holds water on the membrane for the time the specification requires and checks that nothing gets through, before any tile goes back.",
+              "Re-tile with a suitable adhesive and grout, and use flexible sealant at the corners and movement joints.",
+              "Dry out and repair the ceiling or wall that was stained, once the source is stopped.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Membrane types, wall heights and curing times differ between products, so a repair should follow the data sheet for the system used. In some cases a technician can treat cracked sealant joints and small cracks without lifting tiles, but if the membrane under the tiles has failed it generally has to be redone.",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for a bathroom leak?",
+        blocks: [
+          {
+            type: "p",
+            text: "In a rented property, Dubai's tenancy law, Law No. 26 of 2007, Article 16, makes the landlord responsible for maintenance and repairs unless the contract says otherwise. In an apartment building a leak from your bathroom can damage the unit below, so report it at once and check your building's rules on who handles it. Don't paint over a stain before the source is found and stopped, or it will come back.",
+          },
+          {
+            type: "p",
+            text: "Our [[bathroom and wet area waterproofing|/services/waterproofing/bathroom-and-wet-area-waterproofing]] finds the source first, then repairs or re-applies the membrane and tests it. We also do the re-tiling through our [[tiling service|/services/tiling]]. If a stain has already appeared downstairs, read [[what to do about a ceiling water leak|/blog/ceiling-water-leak-dubai-apartment]], or [[contact us|/contact]] to book an inspection.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does bathroom waterproofing repair take?",
+        answer:
+          "It depends on how much of the bathroom needs redoing, the system used and its curing times, and the flood test. A technician can give you a schedule after inspecting the bathroom. Don't skip the cure or the test to save time.",
+      },
+      {
+        question: "Can bathroom waterproofing be repaired without removing the tiles?",
+        answer:
+          "Sometimes, for cracked sealant joints and small cracks. If the membrane under the tiles has failed, it can't be repaired from above and generally needs to be redone, which means lifting the tiles.",
+      },
+      {
+        question: "Is grout waterproof?",
+        answer:
+          "No. Grout is porous and tile joints can open with movement. The waterproof layer is the membrane beneath the tiles, which is why a good grout and sealant finish still needs it.",
+      },
+      {
+        question: "Will the mould go away after the repair?",
+        answer:
+          "Mould needs moisture to grow, so it should stop once the source is fixed and the area is dry. Existing mould still has to be cleaned or removed, and porous materials that stay damp may need replacing.",
+      },
+      {
+        question: "Do I need to waterproof the whole bathroom?",
+        answer:
+          "That depends on the bathroom's condition. A technician will advise on the floor, the shower area and the lower walls. The splash zones and the junctions are the areas that matter most.",
+      },
+    ],
+    sources: [
+      {
+        label: "Gulf News: DEWA issues advisory on leaks to save resources and bills",
+        url: "https://gulfnews.com/uae/environment/dubai-electricity-and-water-authority-issues-advisory-on-leaks-to-save-resources-and-bills-1.103483632",
+      },
+      {
+        label: "U.S. EPA WaterSense: Fix a Leak Week",
+        url: "https://www.epa.gov/watersense/fix-leak-week",
+      },
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["waterproofing", "tiling", "leak-detection", "plumbing"],
+  },
+  {
+    slug: "water-leak-detection-hidden-leaks-dubai",
+    title: "Hidden Water Leaks: How Plumbers Find Them Without Breaking Walls",
+    metaTitle: "Hidden Water Leaks: How Plumbers Find Them",
+    description:
+      "How to test for a hidden water leak yourself, and how plumbers find it without breaking walls using pressure tests, moisture meters and listening devices.",
+    keyword: "water leakage detection",
+    published: "2026-11-13",
+    updated: "2026-11-13",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/plumber-checking-pipe-leak-dubai.jpg",
+      alt: "Plumber checking a pipe for a leak",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Start with a meter test: switch off every tap and appliance, note the water meter, and check it again after two hours. If the reading has changed, water is leaking somewhere. A plumber then narrows down the location with pressure tests, moisture meters, thermal cameras and acoustic listening devices, so walls are opened only at the exact spot.",
+    keyTakeaways: [
+      "The U.S. EPA says the average household's leaks can waste more than 9,300 gallons of water a year, about 35,000 litres.",
+      "A two-hour meter test with all water use off shows whether you have a leak at all.",
+      "DEWA is responsible for connections up to the meter. The pipes after the meter are the customer's responsibility.",
+      "Leak detection narrows the search so that you open one small section of wall, not several large ones.",
+    ],
+    sections: [
+      {
+        heading: "How do you know you have a hidden leak?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A water bill that is higher than usual with no change in how you use water.",
+              "Damp patches, stains, peeling paint or a musty smell on walls, floors or ceilings.",
+              "Warm spots on a floor, which may indicate a leaking hot water pipe.",
+              "The sound of water running when everything is off.",
+              "Low water pressure that has no clear cause.",
+              "A water meter that keeps moving when nothing is running.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The U.S. EPA estimates that the average household's leaks can waste more than 9,300 gallons of water a year. That is about 35,000 litres, and a hidden leak can run for months before anyone sees it.",
+          },
+        ],
+      },
+      {
+        heading: "How can you test for a leak yourself?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Meter test: switch off every tap, the washing machine, the dishwasher and any irrigation. Note the meter reading, wait two hours without using water, and read it again. The EPA says that if the meter changes at all, you probably have a leak. DEWA also encourages customers to run a leak test twice a year by switching off all water devices and checking the meter.",
+              "Toilet test: put a few drops of food colouring in the cistern and wait 10 minutes without flushing. If colour appears in the bowl, the flapper or valve is leaking. Flush afterwards to avoid staining the tank.",
+              "Visual check: look at the washing machine hose, the toilet cistern, the water heater, taps and the connections under sinks for drips and water marks. DEWA says water spots on floors, walls and roofs, or around washing machines, can point to leaks in internal connections or the irrigation system.",
+              "Outdoor check: look at the irrigation, the water tank, any pool and the pipework outside. DEWA says water tanks, bathrooms, kitchens and swimming pools are the most likely areas for leaks.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do plumbers find hidden leaks without breaking walls?",
+        blocks: [
+          {
+            type: "p",
+            text: "A good leak detection visit uses several methods together, because no single one works in every case. Typical steps are these.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Isolation: closing valves to separate sections of pipework and watching the meter to see which section loses water.",
+              "Pressure testing: pressurising a section of pipe and watching whether the gauge holds. A drop shows the section has a leak.",
+              "Acoustic listening: using sensitive microphones on walls, floors and pipes to hear the sound of water escaping under pressure.",
+              "Moisture meters: measuring dampness in walls and floors to map where water has spread.",
+              "Thermal imaging: a camera shows temperature differences, such as a cooler damp area or a warm patch over a hot water pipe.",
+              "Drain cameras and dye: for drains and waste pipes, a camera or dye shows where water escapes.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Water travels along pipes, slabs and walls, so the wet patch is often some distance from the leak. That is why locating the source before cutting anything saves damage. Once the position is known, a small opening gives access, and it can be repaired and closed neatly.",
+          },
+        ],
+      },
+      {
+        heading: "What happens after the leak is found?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "The pipe, joint or fitting is repaired or replaced.",
+              "The system is pressure tested again to confirm the leak has stopped.",
+              "The wet area is dried out before anything is closed up or painted.",
+              "The wall, floor or ceiling is repaired and finished.",
+              "If the cause is a failed waterproofing layer, rather than a pipe, it goes to a waterproofing repair.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you have a stain on the ceiling and are not sure where it comes from, our guide on [[what to do about a ceiling water leak|/blog/ceiling-water-leak-dubai-apartment]] explains the next steps, and our guide on [[bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] covers the other common cause.",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for a leak in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "DEWA says its responsibility is limited to connections and maintenance up to the meter. The internal connections after the meter are the customer's responsibility. In a rented home, Dubai's tenancy law, Law No. 26 of 2007, Article 16, makes the landlord responsible for maintenance unless the contract says otherwise, so tell the landlord about the leak straight away. In an apartment building, leaks in shared pipework are normally for building management to handle.",
+          },
+          {
+            type: "p",
+            text: "Our [[leak detection service|/services/leak-detection]] starts with a meter and pressure test and uses the least invasive method to find the source, and our [[plumbing team|/services/plumbing]] makes the repair. See also [[hidden pipe leaks|/services/leak-detection/hidden-pipe-leaks]], or [[contact us|/contact]] to book a visit.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a leak be found without damaging walls?",
+        answer:
+          "Mostly. Pressure tests, listening devices, moisture meters and thermal cameras can narrow the location a long way before anything is opened. A small opening is usually still needed at the end, to repair the pipe.",
+      },
+      {
+        question: "How accurate is the water meter test?",
+        answer:
+          "It reliably shows whether a leak exists on the property side of the meter, provided nothing else is using water. A very slow leak may move the meter only slightly, so a plumber's pressure test is the better check.",
+      },
+      {
+        question: "How long does leak detection take?",
+        answer:
+          "It depends on the size of the property, how accessible the pipework is and how many sections need testing. A technician can give you an estimate after a first test.",
+      },
+      {
+        question: "Will a small leak stop by itself?",
+        answer:
+          "No. Leaks tend to get worse, and the water damages walls and floors and can lead to mould. It is better to find and fix it early.",
+      },
+      {
+        question: "Is the leak the landlord's or the tenant's problem?",
+        answer:
+          "Article 16 of Dubai Law No. 26 of 2007 makes the landlord responsible for maintenance and repairs unless the tenancy contract says otherwise. Report it in writing and keep a copy.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA WaterSense: Fix a Leak Week",
+        url: "https://www.epa.gov/watersense/fix-leak-week",
+      },
+      {
+        label: "Gulf News: DEWA issues advisory on leaks to save resources and bills",
+        url: "https://gulfnews.com/uae/environment/dubai-electricity-and-water-authority-issues-advisory-on-leaks-to-save-resources-and-bills-1.103483632",
+      },
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["leak-detection", "plumbing", "waterproofing"],
+  },
+  {
+    slug: "water-heater-repair-dubai-common-faults",
+    title: "Water Heater Repair in Dubai: The 6 Most Common Faults",
+    metaTitle: "Water Heater Repair in Dubai: 6 Common Faults",
+    description:
+      "No hot water, lukewarm water, leaks, a tripping breaker, noise or water that is too hot? The six most common water heater faults and what to check first.",
+    keyword: "water heater repair dubai",
+    published: "2026-11-14",
+    updated: "2026-11-14",
+    readingMinutes: 7,
+    image: {
+      src: "/images/water-heater/installation.jpg",
+      alt: "Wall-mounted water heaters in a marble-tiled bathroom",
+      width: 801,
+      height: 1200,
+    },
+    quickAnswer:
+      "The six most common water heater faults are no hot water, water that is not hot enough, leaks, a tripping breaker, noise or discoloured water, and water that is too hot. Many come down to power, the thermostat, the heating element, scale or a failed valve. Switch off and call a technician for leaks, tripping or burning smells.",
+    keyTakeaways: [
+      "No hot water is usually a power, thermostat or heating element problem.",
+      "Leaks and a repeatedly tripping breaker need a technician. Don't keep resetting or using the heater.",
+      "The U.S. EPA advises flushing the tank once a year and checking the temperature and pressure valve at least once a year.",
+      "The U.S. Consumer Product Safety Commission recommends a thermostat setting of 120°F (49°C) to reduce tap water scalds.",
+    ],
+    sections: [
+      {
+        heading: "What are the six most common water heater faults?",
+        blocks: [
+          {
+            type: "p",
+            text: "The faults below cover most calls we see. The first checks are things you can do safely. Switch the heater off at the isolator before you look any closer, and leave anything electrical or sealed to a technician.",
+          },
+        ],
+      },
+      {
+        heading: "1. Why is there no hot water at all?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "No power: check the isolator switch and the breaker. If the breaker keeps tripping, don't keep resetting it.",
+              "A tripped thermal cut-out or overheat protection: some heaters have a reset button, so check the manual.",
+              "A thermostat that has failed or been set too low.",
+              "A burned-out heating element in an electric heater.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the power is on and there is still no hot water, the thermostat or element needs testing. That is a technician's job.",
+          },
+        ],
+      },
+      {
+        heading: "2. Why is the water not hot enough, or why does it run out quickly?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The thermostat is set too low.",
+              "A heating element is only partly working.",
+              "Scale or sediment on the element and the bottom of the tank is reducing the heat transfer. The U.S. Geological Survey notes that scale deposits can lower the efficiency of electric water heaters.",
+              "The heater is too small for your use, especially if the household has grown. Our guide on [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]] explains how to size one.",
+              "A long pipe run, or a mixer or shower valve that isn't working properly.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "3. Why is the water heater leaking?",
+        blocks: [
+          {
+            type: "p",
+            text: "Leaks come from the tank itself, the inlet and outlet fittings, or the temperature and pressure relief valve. A leak from the bottom of the tank usually means the tank has failed, while a drip from a fitting or the valve can often be repaired. Switch off the power and the water supply to the heater, and have it checked. Our guide on [[water heater leaks from the bottom|/blog/water-heater-leaking-from-bottom]] explains when to repair and when to replace.",
+          },
+        ],
+      },
+      {
+        heading: "4. Why does the water heater trip the breaker?",
+        blocks: [
+          {
+            type: "p",
+            text: "A heater that trips the breaker, or the earth leakage protection, may have a failed element that is leaking current, damaged wiring or terminals, or water getting into the electrics. Switch it off and don't keep resetting the breaker. It is a safety fault, and a technician needs to test it. Our guide on [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] explains the possible causes.",
+          },
+        ],
+      },
+      {
+        heading: "5. Why is the heater noisy, or the water cloudy or discoloured?",
+        blocks: [
+          {
+            type: "p",
+            text: "Rumbling or popping noises and cloudy or rusty-looking water often point to sediment and scale in the tank, or to the condition of the tank and its fittings. The U.S. EPA advises flushing the water heater once a year to reduce sediment build-up, which can decrease efficiency. If the water is persistently discoloured or smells, have the heater and the tank supplying it checked. Our guide on [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains how scale forms.",
+          },
+        ],
+      },
+      {
+        heading: "6. Why is the water too hot?",
+        blocks: [
+          {
+            type: "p",
+            text: "The thermostat may be set too high or may have failed. This is a safety risk. The U.S. Consumer Product Safety Commission says most adults will suffer third-degree burns from two seconds in 150°F (66°C) water, six seconds at 140°F (60°C), or thirty seconds at 130°F (54°C). It recommends a thermostat setting of 120°F (49°C) to reduce or eliminate most tap water scald injuries, and always hand-testing water before bathing infants and young children.",
+          },
+          {
+            type: "p",
+            text: "If the water is much hotter than the thermostat setting, the thermostat or its controls need replacing.",
+          },
+        ],
+      },
+      {
+        heading: "How can you prevent water heater faults?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Have the heater serviced by a professional at least once a year, as the U.S. EPA suggests.",
+              "Flush the tank once a year to reduce sediment.",
+              "Check that the temperature and pressure relief valve works at least once a year.",
+              "Keep the thermostat at a safe setting.",
+              "Deal with hard water and tank sediment, as they speed up scale.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The Pacific Northwest National Laboratory's sizing tool uses an average life of 13 years for a storage water heater, so an older heater that keeps failing may be better replaced than repaired. Our [[water heater service|/services/water-heater]] repairs and replaces heaters of all brands. To book a technician, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I reset my water heater myself?",
+        answer:
+          "Some heaters have a reset button on the thermal cut-out, and the manual will say where. If it trips again, don't keep pressing it. Something is causing it, and a technician needs to find out what.",
+      },
+      {
+        question: "Is it safe to keep using a water heater that drips?",
+        answer:
+          "Switch it off and shut the water supply to it. A leaking heater can damage floors and ceilings, and water near the electrics is dangerous. Have it checked before you use it again.",
+      },
+      {
+        question: "How often should a water heater be serviced?",
+        answer:
+          "The U.S. EPA suggests a professional service at least once a year, along with flushing the tank and checking the pressure relief valve annually. Follow your manufacturer's instructions for your model too.",
+      },
+      {
+        question: "Why does my hot water look cloudy?",
+        answer:
+          "Cloudiness can come from tiny air bubbles that clear from the bottom up, or from sediment and scale. If it doesn't clear, or you see particles or rust-coloured water, have the heater and tank checked.",
+      },
+      {
+        question: "Should I repair or replace an old water heater?",
+        answer:
+          "If the tank itself leaks, or the heater is old and has repeated faults, replacement is usually better value than repeated repairs. A young heater with a failed thermostat or element is normally worth repairing.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA WaterSense: Home maintenance",
+        url: "https://www.epa.gov/watersense/home-maintenance",
+      },
+      {
+        label: "U.S. Consumer Product Safety Commission: Avoiding tap water scalds",
+        url: "https://www.cpsc.gov/s3fs-public/5098.pdf",
+      },
+      {
+        label: "U.S. Geological Survey: Hardness of water",
+        url: "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+      },
+      {
+        label: "Pacific Northwest National Laboratory, Building America Solution Center: DHW first-hour rating calculator",
+        url: "https://basc.pnnl.gov/redcalc/tool/dhw-first-hour-rating",
+      },
+    ],
+    relatedServiceSlugs: ["water-heater", "plumbing", "electrical"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
