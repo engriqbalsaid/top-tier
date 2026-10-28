@@ -13,7 +13,7 @@ interface ServiceSubServicesProps {
   subServices: SubService[];
   // Page each card's title links to, or undefined while that page does not exist.
   hrefs: (string | undefined)[];
-  text: { eyebrow: string; title: string; previous: string; next: string; getQuote: string; learnMore: string; imageAlts: string[] };
+  text: { eyebrow: string; title: string; previous: string; next: string; getQuote: string; getQuoteFor: string[]; learnMore: string[]; imageAlts: string[] };
 }
 
 export function ServiceSubServicesCarousel({ shortTitle, subServices, hrefs, text }: ServiceSubServicesProps) {
@@ -92,7 +92,7 @@ export function ServiceSubServicesCarousel({ shortTitle, subServices, hrefs, tex
                   href={hrefs[subIndex] ?? "#quote"}
                   className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-semibold text-primary"
                 >
-                  {hrefs[subIndex] ? text.learnMore : text.getQuote}
+                  {hrefs[subIndex] ? text.learnMore[subIndex] : text.getQuoteFor[subIndex]}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
               </div>
