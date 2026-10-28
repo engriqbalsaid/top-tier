@@ -73,7 +73,7 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 | Fri | Villa Maintenance Checklist for Dubai: Monthly, Seasonal and Yearly | villa maintenance dubai | 170 | 12 | villa-maintenance, maintenance-contracts |
 | Sat | Hard Water in Dubai: How It Damages Taps, Showers and Water Heaters | — | — | — | plumbing, water-heater |
 
-## Week 3 — 9 to 14 November: everyday repairs
+## Week 3 — 9 to 14 November: everyday repairs (written)
 
 | Day | Working title | Target keyword | Vol | SD | Links to |
 |---|---|---|---|---|---|
