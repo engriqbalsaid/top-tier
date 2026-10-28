@@ -49,7 +49,7 @@ export async function Testimonials() {
           </a>
         </p>
         {testimonials.some((testimonial) => testimonial.placeholder) && (
-          <p className="text-center text-xs text-ink-400">
+          <p className="text-center text-xs text-ink-500">
             {t("Sample reviews shown for illustration — to be replaced with verified customer feedback.")}
           </p>
         )}

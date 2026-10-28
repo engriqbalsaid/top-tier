@@ -8,10 +8,10 @@ import { siteConfig } from "@/lib/site-config";
 import { useLocale } from "@/i18n/context";
 
 const inputClasses =
-  "w-full rounded-md border border-ink-200 bg-white ps-11 pe-4 h-12 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+  "w-full rounded-md border border-ink-200 bg-white ps-11 pe-4 h-12 text-base text-ink-900 placeholder:text-ink-500 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
 
 const textareaClasses =
-  "w-full rounded-md border border-ink-200 bg-white ps-11 pe-4 py-3 text-base text-ink-900 placeholder:text-ink-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
+  "w-full rounded-md border border-ink-200 bg-white ps-11 pe-4 py-3 text-base text-ink-900 placeholder:text-ink-500 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20";
 
 const iconClasses = "pointer-events-none absolute start-3.5 h-5 w-5 text-ink-400";
 
@@ -198,7 +198,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
         {text.submit}
         <Send className="h-4 w-4" aria-hidden="true" />
       </button>
-      <p className="text-center text-xs text-ink-400">
+      <p className="text-center text-xs text-ink-500">
         {text.hint}
       </p>
     </form>
