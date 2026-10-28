@@ -332,7 +332,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     ],
   },
   "ac-maintenance-repair:the-springs-and-the-meadows": {
-    title: "AC Repair in The Springs and The Meadows",
+    title: "AC Service and Repair in The Springs and The Meadows",
     paragraphs: [
       "The Springs and The Meadows are established townhouse and villa communities built around landscaped lakes. Many homes here have been lived in for years, so some original AC systems are ageing and need more frequent attention: gas top-ups, worn capacitors and fan motors, blocked drains and thorough coil and condenser cleaning.",
       "Outdoor units in smaller gardens and on rooftops collect dust and leaves, which lowers efficiency in summer. Cleaning the condenser along with the indoor filters and coils is one of the simplest ways to restore cooling.",
@@ -340,9 +340,9 @@ export const areaGuides: Record<string, AreaGuide> = {
     ],
     faqs: [
       {
-        question: "Do you repair AC in The Springs and The Meadows?",
+        question: "Do you offer AC service and repair in The Springs & The Meadows?",
         answer:
-          "Yes. We repair and service split and ducted AC in townhouses and villas across The Springs and The Meadows, including gas top-ups, capacitor and fan motor replacement and drain clearing.",
+          "Yes. We service, repair and clean split and ducted AC in townhouses and villas across The Springs and The Meadows, including gas top-ups, capacitor and fan motor replacement and drain clearing.",
       },
       {
         question: "Do you offer AC cleaning in The Meadows?",
@@ -499,6 +499,68 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Which paint suits Dubai Marina's sea air and humidity?",
         answer:
           "Durable, washable finishes work well for living areas, and moisture-resistant paint suits bathrooms and other humid rooms. We advise on the right finish for each room during the quotation visit.",
+      },
+    ],
+  },
+  "swimming-pool-maintenance:dubai-hills-estate": {
+    title: "Swimming Pool Repair and Maintenance in Dubai Hills Estate",
+    paragraphs: [
+      "A villa pool in Dubai Hills Estate stays clear and safe only with regular attention. Our pool service covers skimming, brushing, vacuuming, testing and balancing the water, and pump and filter checks, so small problems are caught before they turn into a green pool or a failed pump.",
+      "If something is already wrong, such as a noisy or leaking pump, water that isn't circulating, or cloudy or green water, tell us what you see and we will diagnose it first and quote before any work starts.",
+      "For problems with the pool shell, tiles or finishes, describe what you see when you contact us and we will confirm whether it is something we can handle before you commit to a visit.",
+    ],
+    faqs: [
+      {
+        question: "Do you offer swimming pool repair in Dubai Hills Estate?",
+        answer:
+          "Yes, for the faults our pool service covers: pump and filter problems, circulation issues and cloudy or green water. We diagnose first and quote before any work. For shell, tile or finish problems, contact us with details and we will confirm whether we can help.",
+      },
+      {
+        question: "How often should a villa pool in Dubai Hills Estate be serviced?",
+        answer:
+          "Dubai Municipality's private pool guidelines ask owners to test pH, chlorine and temperature every day before use. Many owners arrange regular visits for cleaning, water balancing and equipment checks, and keep up the daily tests in between.",
+      },
+    ],
+  },
+  "swimming-pool-maintenance:jumeirah": {
+    title: "Swimming Pool Repair and Maintenance in Jumeirah",
+    paragraphs: [
+      "Villa pools across Jumeirah face the same demands as any pool in Dubai: sun that uses up chlorine, dust and debris in the skimmers, and warm water that lets algae take hold quickly. Regular cleaning, water testing and balancing, and pump and filter checks keep the water clear.",
+      "If your pool already has a fault, such as a pump that is noisy or leaking, poor circulation, or green or cloudy water, we diagnose the cause first and quote before any work starts.",
+    ],
+    faqs: [
+      {
+        question: "Do you offer swimming pool repair in Jumeirah, including Jumeirah Bay Island?",
+        answer:
+          "Yes, we look after villa pools across Jumeirah, covering pump and filter faults, circulation problems and cloudy or green water, as well as regular cleaning and water balancing. If your villa is on Jumeirah Bay Island, tell us when you book so we can arrange access.",
+      },
+    ],
+  },
+  "leak-detection:jumeirah": {
+    title: "Leak Detection in Jumeirah Villas and Apartments",
+    paragraphs: [
+      "A leak in a villa or apartment that is empty or rented out can go unnoticed until it stains a ceiling or raises the water bill. We trace the source of the leak, repair leaking pipes, fittings, valves and drains, and advise on any waterproofing or ceiling repair that is needed.",
+      "If you are away, our owner inspections check an empty or rented home on a schedule you choose, looking for leaks, AC and electrical problems and damp, and send you photos and a short report.",
+    ],
+    faqs: [
+      {
+        question: "Is there a service that checks my Jumeirah villa for leaks while I am away?",
+        answer:
+          "Yes. Our owner inspections check an empty or rented home on a schedule you choose, looking for leaks, AC and electrical problems and damp, and send you photos and a short report. If we find a leak we trace the source, quote before any work and repair it.",
+      },
+    ],
+  },
+  "leak-detection:palm-jumeirah": {
+    title: "Leak Detection on Palm Jumeirah",
+    paragraphs: [
+      "A leak in a Palm Jumeirah villa or apartment that is empty while you are away can go unnoticed until it stains a ceiling or raises the water bill. We trace the source of the leak, repair leaking pipes, fittings, valves and drains, and advise on any waterproofing or ceiling repair that is needed.",
+      "If you travel often, our owner inspections check an empty or rented home on a schedule you choose, looking for leaks, AC and electrical problems and damp, and send you photos and a short report.",
+    ],
+    faqs: [
+      {
+        question: "Is there a service that checks my Palm Jumeirah villa for leaks while I am away?",
+        answer:
+          "Yes. Our owner inspections check an empty or rented home on a schedule you choose, looking for leaks, AC and electrical problems and damp, and send you photos and a short report. If we find a leak we trace the source, quote before any work and repair it.",
       },
     ],
   },
