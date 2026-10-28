@@ -4017,6 +4017,977 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["ac-maintenance-repair", "ac-cleaning", "ac-duct-cleaning"],
   },
+  {
+    slug: "deep-cleaning-dubai-what-included",
+    title: "Deep Cleaning in Dubai: What It Includes and When You Need It",
+    metaTitle: "Deep Cleaning in Dubai: What's Included",
+    description:
+      "What deep cleaning includes in Dubai homes, how it differs from regular cleaning and disinfecting, when you need one and what to agree before you book.",
+    keyword: "deep cleaning dubai",
+    published: "2026-11-23",
+    updated: "2026-11-23",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/deep-cleaning-team-apartment-dubai.jpg",
+      alt: "Professional cleaning team deep cleaning a Dubai apartment living room",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Deep cleaning is a thorough, room-by-room clean that reaches what regular cleaning skips: behind and under furniture, inside cabinets and appliances, grout, fittings, window tracks and vents. Book one when you move in or out, after renovation, before a season of heavy dust, or when surfaces stay dirty after normal cleaning. Agree the scope in writing first.",
+    keyTakeaways: [
+      "The U.S. CDC says cleaning removes most germs, dirt and impurities from surfaces, while disinfecting kills most germs. Clean first, and disinfect only if needed.",
+      "The CDC says sanitising or disinfecting is likely not needed unless someone in the home is sick.",
+      "The U.S. EPA says dust mites are found in mattresses, pillows, carpets, upholstered furniture and bedcovers, so a deep clean should include them.",
+      "Never mix bleach with ammonia or any other cleaner. The CDC warns it can give off a poisonous gas.",
+    ],
+    sections: [
+      {
+        heading: "What does deep cleaning include?",
+        blocks: [
+          {
+            type: "p",
+            text: "There is no official definition of deep cleaning in Dubai, so what is included depends on the company and the checklist you agree. A good one covers these.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Kitchen: degreasing the hob, extractor and splashbacks, cleaning inside the oven, fridge and cabinets, and descaling taps and the sink.",
+              "Bathrooms: scrubbing and descaling tiles, grout, glass, taps, showers and toilets, and cleaning drains and extractor fans.",
+              "Floors: vacuuming and mopping, including under and behind furniture, and treating carpets and rugs if included.",
+              "Walls and ceilings: dusting and spot cleaning walls, skirting boards, doors, switches, light fittings and ceiling fans.",
+              "Windows and balconies: glass, frames, sliding tracks, sills, railings and balcony floors.",
+              "AC grilles and vents: wiping the visible grilles and diffusers. Cleaning the ductwork is a separate job.",
+              "Furniture and soft furnishings: sofas, mattresses and curtains, if you ask for them. These are often priced separately.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How is deep cleaning different from regular cleaning and disinfecting?",
+        blocks: [
+          {
+            type: "p",
+            text: "Regular cleaning keeps visible surfaces tidy. Deep cleaning goes into the corners, fittings and hidden areas, and removes built-up grease, limescale, dust and grime. Disinfecting is a different step again.",
+          },
+          {
+            type: "p",
+            text: "The U.S. Centers for Disease Control and Prevention (CDC) explains the difference. Cleaning removes most germs, dirt and impurities from surfaces, using water, soap and scrubbing. Disinfecting kills most germs on surfaces and objects, using stronger bleach mixtures or chemical products. The CDC's advice is to clean first, and then sanitise or disinfect if needed, which it says is likely not needed unless there are sick people in the home. So a deep clean doesn't automatically mean disinfecting everything.",
+          },
+        ],
+      },
+      {
+        heading: "When do you need a deep clean in Dubai?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "When you move in or out. See our guide on [[move-in and move-out cleaning|/blog/move-in-move-out-cleaning-dubai]].",
+              "After renovation or building work, when fine dust settles on everything and into the vents.",
+              "After a period of heavy dust or sand, or when the home has been closed up for weeks.",
+              "Before or after guests, a holiday or a season of heavy use.",
+              "When grease, limescale or grime won't come off with normal cleaning.",
+              "To reduce allergens. The U.S. EPA says dust mites live in mattresses, pillows, carpets, upholstered furniture and bedcovers.",
+              "After illness in the home, when you want a disinfecting step added to the clean.",
+            ],
+          },
+          {
+            type: "p",
+            text: "There is no official interval. Many households choose a full deep clean about once a year, and more often if there are children, pets, allergies or a lot of dust. Treat that as a rule of thumb.",
+          },
+        ],
+      },
+      {
+        heading: "What should you agree before you book a deep clean?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "The scope: a written room-by-room checklist, including what is extra, such as sofas, mattresses, carpets, balcony and inside the fridge or oven.",
+              "The time and the number of cleaners, and whether the job finishes in one visit.",
+              "Who supplies the products and equipment, and what the products are, especially if you have children, pets or allergies.",
+              "Drying time for anything cleaned with water, such as sofas and carpets, and how it will be dried.",
+              "Access, parking and whether you need to be home.",
+              "A walk-through at the end, so you can check the work against the checklist before the team leaves.",
+              "The company's trade licence number, which you can check with the authority that issued it. In mainland Dubai that is the Department of Economy and Tourism.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you keep deep cleaning safe?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Don't mix cleaning products. The CDC says never to mix bleach with ammonia or any other cleaner.",
+              "Open windows and doors when using products indoors, so fresh air can get in.",
+              "Dry wet items quickly. The U.S. EPA advises drying water-damaged areas and items within 24 to 48 hours to prevent mould growth, and the same principle applies to a freshly cleaned sofa or carpet.",
+              "For mould on hard surfaces, the EPA advises scrubbing it off with detergent and water and drying completely. If it keeps coming back, find the source of the moisture.",
+              "Use a vacuum with a HEPA filter on carpets and fabric furniture, as the EPA recommends, to reduce dust build-up.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[deep cleaning service|/services/deep-cleaning]] works from a written checklist, and can be combined with [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]]. For a villa, see our [[villa deep cleaning checklist|/blog/villa-deep-cleaning-checklist-dubai]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does a deep clean take?",
+        answer:
+          "It depends on the size of the property, its condition, the number of cleaners and what is included. A written checklist and a team size agreed in advance gives you a realistic estimate.",
+      },
+      {
+        question: "Does deep cleaning include sofas, mattresses and carpets?",
+        answer:
+          "Not always. These are often separate services, so ask whether they are included. The EPA says dust mites are found in mattresses, carpets and upholstered furniture, so they matter if allergens are a concern.",
+      },
+      {
+        question: "Does a deep clean disinfect the home?",
+        answer:
+          "Not necessarily. Cleaning removes most germs, dirt and impurities. The CDC says disinfecting is likely not needed unless someone at home is sick. Ask for it explicitly if you want it.",
+      },
+      {
+        question: "Should I be at home during a deep clean?",
+        answer:
+          "You don't have to be, if the company has access and you trust the team. Being there at the start and end lets you agree the checklist and check the result. Keep children and pets away from products and wet floors.",
+      },
+      {
+        question: "Will deep cleaning get rid of mould?",
+        answer:
+          "Surface mould on hard surfaces can be scrubbed off with detergent and water and dried completely, according to the EPA. If it returns, there is a moisture problem, such as a leak or poor ventilation, that needs fixing.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. CDC: When and how to clean and disinfect your home",
+        url: "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+      {
+        label: "U.S. EPA: Asthma triggers, gain control",
+        url: "https://www.epa.gov/asthma/asthma-triggers-gain-control",
+      },
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "Dubai Department of Economy and Tourism: Business licensing",
+        url: "https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      },
+    ],
+    relatedServiceSlugs: ["deep-cleaning", "sofa-carpet-cleaning", "villa-maintenance"],
+  },
+  {
+    slug: "villa-deep-cleaning-checklist-dubai",
+    title: "Villa Deep Cleaning Checklist, Room by Room",
+    metaTitle: "Villa Deep Cleaning Checklist for Dubai",
+    description:
+      "A room-by-room villa deep cleaning checklist for Dubai: kitchen, bathrooms, bedrooms, windows, outdoor areas, and the vents and tanks people forget.",
+    keyword: "villa deep cleaning dubai",
+    published: "2026-11-24",
+    updated: "2026-11-24",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/bathroom-tile-scrubbing-gloves-dubai.jpg",
+      alt: "Gloved hand scrubbing bathroom wall tiles with a brush",
+      width: 1920,
+      height: 1281,
+    },
+    quickAnswer:
+      "To deep clean a villa, work top to bottom and room by room: ceilings, vents and light fittings first, then walls and windows, then furniture and floors last. Include the kitchen, bathrooms, bedrooms, balconies and outdoor areas. Don't forget the AC grilles, window tracks, behind appliances, and the water tank and pool, which need their own scheduled care.",
+    keyTakeaways: [
+      "Work from the top down so that dust and drips fall onto surfaces you haven't cleaned yet.",
+      "Never mix bleach with ammonia or any other cleaner, and keep windows open while you use products, as the CDC advises.",
+      "Dubai Municipality advises cleaning and disinfecting water tanks at least every six months, and its private pool guidelines ask for daily water testing.",
+      "Wash bedding in hot water once a week and use a HEPA vacuum on carpets and fabric furniture, as the U.S. EPA advises for dust mites.",
+    ],
+    sections: [
+      {
+        heading: "How should you plan a villa deep clean?",
+        blocks: [
+          {
+            type: "p",
+            text: "A villa has more rooms, more glass, more outdoor space and more systems than an apartment, so a plan saves time. Clear surfaces first. Then work from the top down, with ceilings, fans, vents and light fittings first, then walls, windows and doors, and floors and carpets last, so that dust and drips fall onto areas you haven't cleaned yet. Do one floor at a time, finishing each room before you move on.",
+          },
+          {
+            type: "p",
+            text: "Gather your equipment first: microfibre cloths, a HEPA-filter vacuum, a mop, a soft brush, an extendable duster, gloves and a bucket. The U.S. EPA recommends a vacuum with a HEPA filter on carpet and fabric-covered furniture to reduce dust build-up.",
+          },
+        ],
+      },
+      {
+        heading: "What should you clean in the kitchen?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Degrease the hob, extractor hood and filters, and the splashback.",
+              "Clean inside and behind the oven, microwave and fridge, and defrost the freezer if needed.",
+              "Empty and wipe inside the cabinets and drawers, and wipe the doors and handles.",
+              "Descale the taps and sink, and clean the drain.",
+              "Wash the floor, including under and behind appliances where you can move them safely.",
+            ],
+          },
+          {
+            type: "p",
+            text: "See our guide on [[kitchen deep cleaning|/blog/kitchen-deep-cleaning-dubai]] for the extractor, oven and cabinet steps in detail.",
+          },
+        ],
+      },
+      {
+        heading: "What should you clean in the bathrooms?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Scrub and descale tiles, grout, glass screens, taps and showerheads. Our guide on [[hard water and limescale|/blog/hard-water-dubai-taps-heaters]] explains why scale builds up.",
+              "Clean the toilet, basin, bath or shower tray, and the drains.",
+              "Wash the extractor fan cover and wipe the mirrors and fittings.",
+              "Check the sealant and grout for gaps or black mould. For mould on hard surfaces the EPA advises scrubbing it off with detergent and water and drying completely.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you clean in the living areas and bedrooms?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Dust ceilings, fans, light fittings, curtain rails and tops of wardrobes, then walls, skirting boards, doors and switches.",
+              "Vacuum and mop floors, and move furniture to clean underneath and behind it.",
+              "Vacuum sofas, cushions and mattresses. The EPA says dust mites are found in mattresses, pillows, carpets, upholstered furniture and bedcovers.",
+              "Wash bedding in hot water once a week and dry it completely, as the EPA advises.",
+              "Wipe inside wardrobes and drawers, and clean mirrors and glass.",
+              "Wash or clean curtains and blinds according to their care labels, and book [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]] if they need extraction cleaning.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What about windows, AC vents and the outdoor areas?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Windows: clean the glass, frames, sills and sliding tracks, where sand and dust collect.",
+              "AC grilles and vents: wipe or vacuum the visible grilles and diffusers, and check the filters monthly. See our guide on [[AC vents and ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]].",
+              "Balconies, terraces and patios: sweep, wash the floors and railings, and clear the drains.",
+              "Garage, store and maid's room: sort, dust, sweep and clear any clutter that attracts dirt.",
+              "Entrance and driveway: sweep and wash, and clean the doors and gates.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which villa systems need their own scheduled care?",
+        blocks: [
+          {
+            type: "p",
+            text: "Some cleaning in a villa is not a one-off job.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Water tanks: Dubai Municipality advises cleaning and disinfecting water tanks and plumbing at least every six months, using approved companies. Our [[water tank cleaning service|/services/water-tank-cleaning]] can be scheduled.",
+              "Swimming pool: Dubai Municipality's private pool guidelines ask owners to test pH, chlorine and temperature every day before use and to have a competent person maintain the pool. See our [[pool maintenance checklist|/blog/pool-maintenance-checklist-dubai-villa]].",
+              "AC ducts: clean only when there is a reason, as the EPA advises. See [[how often to clean AC ducts|/blog/how-often-clean-ac-ducts-dubai]].",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[deep cleaning service|/services/deep-cleaning]] covers villas, and our [[villa maintenance service|/services/villa-maintenance]] looks after the systems. For what a deep clean is and isn't, read [[deep cleaning in Dubai|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How often should a villa be deep cleaned?",
+        answer:
+          "There is no official interval. Many households choose about once a year, and more often with children, pets, allergies or heavy dust. Water tanks and pools follow their own schedules.",
+      },
+      {
+        question: "Where do I start when deep cleaning a large villa?",
+        answer:
+          "Start at the top and work down, one floor at a time, finishing each room before moving on. Do the kitchen and bathrooms thoroughly, and leave floors until last in each room.",
+      },
+      {
+        question: "Can I use bleach for everything?",
+        answer:
+          "No. Bleach suits some hard surfaces only, and it must never be mixed with ammonia or any other cleaner, according to the CDC. Follow the label, open windows and keep children and pets away.",
+      },
+      {
+        question: "Do I need to clean the AC ducts as part of a deep clean?",
+        answer:
+          "Not routinely. The EPA recommends cleaning ducts only when there is substantial visible mould, vermin or ducts clogged with dust and debris. Wiping the visible grilles and checking the filters is usually enough.",
+      },
+      {
+        question: "How do I deal with sand and dust on windows and tracks?",
+        answer:
+          "Vacuum the loose sand from the tracks first, then wipe them with a damp cloth. Wiping dry sand can scratch the glass and clog the tracks.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: Asthma triggers, gain control",
+        url: "https://www.epa.gov/asthma/asthma-triggers-gain-control",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "Dubai Municipality: Safe Water for a Healthy Community initiative (via Zawya)",
+        url: "https://www.zawya.com/en/press-release/government-news/dubai-municipality-launches-safe-water-for-a-healthy-community-initiative-hqha6skk",
+      },
+      {
+        label: "Dubai Municipality: Private Swimming Pools Safety Guidelines (DM-HSD-GU80-PRSPS2)",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2022/03/DM-HSD-GU80_PRSPS2_Private-Swimming-Pools-Safety-Guidelines_V1-1.pdf",
+      },
+      {
+        label: "U.S. EPA: Should you have the air ducts in your home cleaned?",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      },
+    ],
+    relatedServiceSlugs: ["deep-cleaning", "villa-maintenance", "sofa-carpet-cleaning"],
+  },
+  {
+    slug: "move-in-move-out-cleaning-dubai",
+    title: "Move-In and Move-Out Cleaning for Dubai Tenants",
+    metaTitle: "Move-In and Move-Out Cleaning in Dubai",
+    description:
+      "A move-in and move-out cleaning checklist for Dubai tenants: what the tenancy law says, what to clean and how to record the condition.",
+    keyword: "move in deep cleaning dubai",
+    published: "2026-11-25",
+    updated: "2026-11-25",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/move-in-cleaning-new-tenant-room-dubai.jpg",
+      alt: "Two cleaners sweeping and wiping windows in an empty living room",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Clean a Dubai rental before you move in and again before you hand it back. Article 21 of Dubai Law No. 26 of 2007 requires tenants to return the property as they received it, except for ordinary wear and tear. It sets out no cleaning checklist, so check your contract, clean thoroughly and photograph the result.",
+    keyTakeaways: [
+      "Article 21 of Dubai Law No. 26 of 2007 requires tenants to return the property in the same condition they received it, except for ordinary wear and tear.",
+      "The law does not set out a cleaning checklist. Your tenancy contract may, so read it before you clean.",
+      "Clean first, as the CDC advises. Disinfecting is likely not needed unless someone is sick.",
+      "Photograph every room before and after cleaning, with the date on the file.",
+    ],
+    sections: [
+      {
+        heading: "What does Dubai's tenancy law say about the condition of a rental?",
+        blocks: [
+          {
+            type: "p",
+            text: "Article 21 of Dubai Law No. 26 of 2007 says the tenant must hand the property back in the same condition in which they received it, except for ordinary wear and tear. The law does not set out a cleaning checklist, so a dirty property can be argued to be in a worse condition than the one you received. Your tenancy contract may add cleaning obligations, so read it first.",
+          },
+          {
+            type: "p",
+            text: "Article 16 makes the landlord responsible for maintenance and repairs unless the contract says otherwise. Cleaning is not repair, and the line between a repair and dirt is where disputes can arise, so a dated record of the condition at both ends protects you. See our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] for the move-in inspection.",
+          },
+        ],
+      },
+      {
+        heading: "What should you clean before you move in?",
+        blocks: [
+          {
+            type: "p",
+            text: "Clean before you unpack, because it is far easier in an empty home.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Wipe inside the kitchen cabinets, drawers, fridge and oven before you put anything in them.",
+              "Clean the bathrooms, including the toilet, shower, basin and drains.",
+              "Vacuum and mop all floors, and clean the window tracks, sills and balcony.",
+              "Wipe the switches, door handles and wardrobe interiors.",
+              "Wipe the AC grilles and check the filters. See our guide on [[AC vents and ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]].",
+              "Photograph anything that was dirty or damaged when you arrived, and send the photos to the landlord or agent in writing.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The U.S. CDC says to clean first, and then sanitise or disinfect if needed, and that disinfecting is likely not needed unless there are sick people in the home. Don't mix cleaning products. The CDC says never to mix bleach with ammonia or any other cleaner.",
+          },
+        ],
+      },
+      {
+        heading: "What should you clean before you move out?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Kitchen: degrease the hob and extractor, clean inside the oven, fridge and cabinets, and descale the taps and sink.",
+              "Bathrooms: scrub tiles, grout, glass, taps and drains, and descale showerheads and fittings.",
+              "Floors: vacuum and mop everywhere, and treat marks and stains. Carpets may need professional cleaning.",
+              "Walls and doors: wipe marks and scuffs. Marks that won't wipe off may need paint. Our guide on [[move-out painting|/blog/move-out-painting-dubai]] explains what counts as ordinary wear and tear.",
+              "Windows, tracks and balcony: wash the glass and frames, clear the tracks and wash the balcony floor.",
+              "Wardrobes and storage: empty, wipe and check for marks.",
+              "AC: clean the filters and wipe the grilles.",
+              "Remove all your belongings, rubbish and cleaning supplies.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you record the condition and hand over the keys?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Compare the property with your move-in photos and the checklist you agreed at the start.",
+              "Photograph or film every room after cleaning, with the date on the file.",
+              "Invite the landlord or agent to inspect before you return the keys, and note any issues they raise.",
+              "Agree in writing anything that remains, such as a repair that is the landlord's responsibility.",
+              "Keep the cleaning company's invoice and the photos with the tenancy contract.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] covers repairs and touch-ups, and our [[deep cleaning service|/services/deep-cleaning]] covers the clean itself. For a wider checklist, read [[what deep cleaning includes|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to hire a professional cleaner when I move out?",
+        answer:
+          "Dubai Law No. 26 of 2007 doesn't say so. Article 21 requires you to return the property in the condition you received it, except for ordinary wear and tear. Check your tenancy contract for any cleaning clause, and either clean it thoroughly yourself or hire a team.",
+      },
+      {
+        question: "Can my landlord charge me for cleaning?",
+        answer:
+          "That depends on your contract and on the condition of the property compared with how you received it. Photos from the start and end of the tenancy are the best evidence. If there is a dispute, the relevant authority can look at it.",
+      },
+      {
+        question: "Should I clean before or after the landlord's inspection?",
+        answer:
+          "Before. Clean and photograph the property first, then invite the landlord or agent to inspect it, so you can resolve any issues before you return the keys.",
+      },
+      {
+        question: "What counts as ordinary wear and tear?",
+        answer:
+          "The law uses the term without a list. Light fading and minor marks from normal living are generally wear and tear, while dirt, damage and neglect are not. Our guide on move-out painting gives examples for walls.",
+      },
+      {
+        question: "Do I need to disinfect a rental before I move in?",
+        answer:
+          "Usually not. The CDC says cleaning removes most germs, dirt and impurities and that disinfecting is likely not needed unless someone in the home is sick. Clean thoroughly first.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+      {
+        label: "U.S. CDC: When and how to clean and disinfect your home",
+        url: "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+    ],
+    relatedServiceSlugs: ["deep-cleaning", "move-in-move-out-maintenance", "apartment-maintenance"],
+  },
+  {
+    slug: "sofa-cleaning-dubai-methods-fabrics",
+    title: "Sofa Cleaning in Dubai: Methods, Fabrics and How Often",
+    metaTitle: "Sofa Cleaning in Dubai: Methods and Fabrics",
+    description:
+      "How sofas are cleaned in Dubai: the main methods, which suit which fabrics, why drying matters, how often to clean and what to ask a cleaning company.",
+    keyword: "sofa cleaning dubai",
+    published: "2026-11-26",
+    updated: "2026-11-26",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/sofa-extraction-cleaning-grey-dubai.jpg",
+      alt: "Extraction cleaning head being used on a grey fabric sofa",
+      width: 1920,
+      height: 1278,
+    },
+    quickAnswer:
+      "Vacuum a sofa regularly, treat spills straight away, and have it deep cleaned when it looks or smells dirty, with a method chosen for the fabric, such as hot-water extraction, steam or low-moisture cleaning. Check the care label first and make sure the sofa will dry fully. The U.S. EPA says dust mites live in upholstered furniture.",
+    keyTakeaways: [
+      "The U.S. EPA says dust mites are found in mattresses, pillows, carpets, upholstered furniture and bedcovers, and recommends a HEPA-filter vacuum on fabric-covered furniture.",
+      "Check the care label before any cleaning. Fabrics and finishes differ, and the wrong method can leave rings, shrink or fade the fabric.",
+      "Drying matters. The EPA advises drying wet items within 24 to 48 hours to prevent mould growth.",
+      "Ask a cleaner how the sofa will be dried before you agree to extraction or steam cleaning.",
+    ],
+    sections: [
+      {
+        heading: "How often should you clean a sofa?",
+        blocks: [
+          {
+            type: "p",
+            text: "There is no official interval. Vacuum a sofa regularly, because dust and skin flakes build up in the fabric. The U.S. EPA says dust mites feed on human skin flakes and are found in mattresses, pillows, carpets, upholstered furniture and bedcovers, and it recommends a vacuum with a HEPA filter on carpet and fabric-covered furniture to reduce dust build-up.",
+          },
+          {
+            type: "p",
+            text: "Many households have a sofa deep cleaned about once a year, and more often with children, pets, allergies or heavy use. Do it sooner if the sofa smells, looks dull, or has stains that don't come out. Treat that as a rule of thumb, not a standard.",
+          },
+        ],
+      },
+      {
+        heading: "What are the main sofa cleaning methods?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Vacuuming: removes loose dust, crumbs and hair. Use a brush attachment, and a HEPA-filter vacuum if allergies are a concern.",
+              "Spot cleaning: for fresh spills and small stains. Blot the spill rather than rubbing it, and use a product suited to the fabric.",
+              "Hot-water extraction: sprays a cleaning solution into the fabric and pulls it out with strong suction. It is thorough, but leaves the fabric damp, so drying time matters.",
+              "Steam cleaning: uses heat and a little moisture to loosen dirt. It suits some fabrics and not others.",
+              "Low-moisture or dry cleaning: uses little water, so the sofa dries quickly. It is suited to delicate fabrics and sofas that can't take much water.",
+              "Leather care: leather is wiped with a suitable cleaner and conditioned. It should not be soaked.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you choose a method for your fabric?",
+        blocks: [
+          {
+            type: "p",
+            text: "Look for the care label, often under a seat cushion or on the frame. Some manufacturers use letter codes, such as W, S, WS and X. Retailers and cleaning companies commonly explain W as water-based cleaners, S as solvent-based cleaners only, WS as either, and X as vacuuming only. We did not find a single official standard for these codes, so treat them as a guide and follow the manufacturer's instructions for your sofa.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Cotton, linen and blends: often tolerate water-based cleaning, but can shrink or mark if over-wetted.",
+              "Microfibre and synthetic fabrics: usually durable, but check the label before using water.",
+              "Velvet and delicate fabrics: can be marked or crushed by water and rubbing, so use low-moisture methods and a professional's advice.",
+              "Leather and faux leather: don't soak them or use harsh solvents.",
+              "Cushions with removable covers: check whether the covers are washable before washing them.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If there is no label, ask the cleaner to test a hidden area first. Don't mix cleaning products. The U.S. CDC says never to mix bleach with ammonia or any other cleaner.",
+          },
+        ],
+      },
+      {
+        heading: "Why does drying matter?",
+        blocks: [
+          {
+            type: "p",
+            text: "A sofa that stays damp can smell sour and grow mould. The U.S. EPA advises drying water-damaged areas and items within 24 to 48 hours to prevent mould growth, and the same principle applies to an upholstered sofa cleaned with water. Good airflow, an open window or the AC, and low humidity all help.",
+          },
+          {
+            type: "p",
+            text: "Ask the cleaner how long the sofa will take to dry, how they remove excess water, and what you should do afterwards. Avoid sitting on a damp sofa or putting covers back on until it is dry. In Dubai's humid summer months, drying takes longer, so plan for it.",
+          },
+        ],
+      },
+      {
+        heading: "What should you ask a sofa cleaning company?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Which method will you use for my fabric, and why?",
+              "Will you test a hidden area first?",
+              "How long will it take to dry, and how do you remove excess water?",
+              "Which products do you use, and are they suitable for children, pets and allergies?",
+              "What happens if a stain doesn't come out, or the fabric is damaged?",
+              "Is the price per seat, per sofa or per room, and what does it include?",
+              "What is your trade licence number? In mainland Dubai the authority is the Department of Economy and Tourism.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[sofa and carpet cleaning service|/services/sofa-carpet-cleaning]] checks the fabric and care label first and explains the method before starting. For the rest of the home, see [[what deep cleaning includes|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I clean my sofa myself?",
+        answer:
+          "You can vacuum it and treat small, fresh spills by blotting. For a full clean, check the care label, test a hidden area and don't over-wet the fabric. A professional extraction cleans deeper, but it needs the right method for the fabric.",
+      },
+      {
+        question: "How long does a sofa take to dry after cleaning?",
+        answer:
+          "It depends on the method, the fabric and the humidity. Extraction leaves more moisture than low-moisture cleaning. Ask the cleaner for an estimate, and keep the room ventilated. A sofa that is still damp after a day or two needs more airflow.",
+      },
+      {
+        question: "Does steam cleaning kill dust mites?",
+        answer:
+          "Don't rely on any one method to remove dust mites completely. The U.S. EPA recommends regular vacuuming with a HEPA-filter vacuum on fabric-covered furniture to reduce dust build-up, and washing bedding in hot water once a week.",
+      },
+      {
+        question: "What should I do about a stain on my sofa?",
+        answer:
+          "Act quickly. Blot, don't rub, using a clean cloth, and use a product suited to the fabric. Test it on a hidden area first. If the stain doesn't lift, stop and ask a cleaner, because repeated scrubbing can spread it or damage the fabric.",
+      },
+      {
+        question: "Can leather sofas be steam cleaned?",
+        answer:
+          "Leather should not be soaked or cleaned with harsh solvents. It is normally wiped with a suitable cleaner and conditioned. Follow the manufacturer's care instructions.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: Asthma triggers, gain control",
+        url: "https://www.epa.gov/asthma/asthma-triggers-gain-control",
+      },
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+      {
+        label: "Dubai Department of Economy and Tourism: Business licensing",
+        url: "https://www.dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      },
+    ],
+    relatedServiceSlugs: ["sofa-carpet-cleaning", "deep-cleaning", "curtains-blinds"],
+  },
+  {
+    slug: "kitchen-deep-cleaning-dubai",
+    title: "Kitchen Deep Cleaning: Extractors, Ovens and Cabinets",
+    metaTitle: "Kitchen Deep Cleaning: Extractor, Oven, Cabinets",
+    description:
+      "How to deep clean a kitchen in Dubai: extractor, hob, oven, fridge, cabinets, sink and floor in the right order, and why grease is a fire risk.",
+    keyword: "kitchen deep cleaning dubai",
+    published: "2026-11-27",
+    updated: "2026-11-27",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/kitchen-cabinet-deep-cleaning-stepladder-dubai.jpg",
+      alt: "Cleaner on a stepladder wiping a kitchen cabinet door with a cloth",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Deep clean a kitchen from the top down: extractor and filters first, then the hob, oven, microwave and fridge, then cabinets, sink and taps, and the floor last. Remove grease thoroughly. In the United States, cooking oil, fat and grease were the first item ignited in half of home cooking fires that began with cooking materials. Never mix cleaning products.",
+    keyTakeaways: [
+      "The National Fire Protection Association (NFPA) says cooking is the leading cause of reported home fires in the United States, and unattended cooking is the leading factor.",
+      "In NFPA's 2017–2021 data, cooking oil, fat, grease and related substances were first ignited in 51 percent of home cooking fires that began with cooking materials.",
+      "The EPA advises cleaning dishes, crumbs and spills right away, and sealing cracks or openings around or inside cabinets, to discourage cockroaches.",
+      "The CDC says never to mix bleach with ammonia or any other cleaner.",
+    ],
+    sections: [
+      {
+        heading: "In what order should you deep clean a kitchen?",
+        blocks: [
+          {
+            type: "p",
+            text: "Work from the top down, so that grease and drips fall onto surfaces you haven't cleaned yet. Switch off and unplug appliances before cleaning them, and let hot surfaces cool.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Extractor hood and filters.",
+              "Splashback, wall tiles and the top of the cabinets.",
+              "Hob and surrounds.",
+              "Oven, grill and microwave.",
+              "Fridge and freezer.",
+              "Cabinets, drawers and handles, inside and out.",
+              "Sink, taps and drain.",
+              "Small appliances and worktops.",
+              "Floor, including under and behind appliances you can safely move.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Why does grease build-up matter?",
+        blocks: [
+          {
+            type: "p",
+            text: "Grease is sticky, attracts dust and is flammable. The NFPA's research on home cooking fires in the United States found that cooking was the leading cause of reported home fires and home fire injuries in 2017–2021, and that unattended cooking was the leading factor. Cooking oil, fat, grease and related substances were the first item ignited in half (51 percent) of the home cooking fires that began with cooking materials. Those figures are from the United States, but they show why grease is fuel and why keeping the hob, hood and filters clean is worth the effort.",
+          },
+          {
+            type: "p",
+            text: "Cleaning doesn't replace safe cooking. The same research points to not leaving cooking unattended.",
+          },
+        ],
+      },
+      {
+        heading: "How do you clean the extractor, hob and oven?",
+        blocks: [
+          { type: "h3", text: "Extractor hood and filters" },
+          {
+            type: "p",
+            text: "Check the manual first. Many metal grease filters can be removed and washed in hot water with a degreaser, but carbon filters usually can't be washed and need replacing. Wipe the hood inside and out, including the fan blades if they are accessible. A noisy or weak extractor may need servicing.",
+          },
+          { type: "h3", text: "Hob" },
+          {
+            type: "p",
+            text: "Remove the pan supports, burners or rings if the hob allows it, and soak and scrub them. Clean the surface and the gaps around the controls with a soft brush, taking care not to push water into the controls.",
+          },
+          { type: "h3", text: "Oven and microwave" },
+          {
+            type: "p",
+            text: "Remove the racks and soak them. Use an oven cleaner or a degreaser as the manufacturer instructs, ventilate the kitchen and wear gloves. Self-cleaning ovens have their own instructions. Wipe the microwave inside and out, including the door seal.",
+          },
+        ],
+      },
+      {
+        heading: "How do you clean the fridge, cabinets and sink?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Fridge: empty it, check dates, wash the shelves and drawers, wipe the seals, and clean the drip tray and the area behind and underneath if accessible. Defrost the freezer if needed.",
+              "Cabinets: empty them, wipe the insides, and degrease the doors and handles, where grease and fingerprints collect. Check hinges and look for signs of pests.",
+              "Sink and taps: descale and polish. Our guide on [[hard water and limescale|/blog/hard-water-dubai-taps-heaters]] explains what causes the white crust.",
+              "Drain: clear food debris and clean the strainer. A slow drain may need a plumber.",
+              "Bins and bin area: wash and dry them, and wipe the surrounding floor.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you keep a kitchen clean and pest-free?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Clean dishes, crumbs and spills right away. The U.S. EPA gives this advice for discouraging cockroaches.",
+              "Seal cracks or openings around or inside cabinets, as the EPA advises.",
+              "Store food in sealed containers, and empty the bin daily.",
+              "Wipe the hob and worktops after cooking, so grease doesn't build up.",
+              "Wash extractor filters regularly, as the manufacturer advises.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Use cleaning products safely. The U.S. CDC says never to mix bleach with ammonia or any other cleaner, and to open windows and doors to allow fresh air in when using products indoors.",
+          },
+        ],
+      },
+      {
+        heading: "When should you call a professional?",
+        blocks: [
+          {
+            type: "p",
+            text: "Call a team for a heavily greased extractor, a baked-on oven, a whole-kitchen deep clean before moving in or out, or when you want it done in one visit. If an appliance isn't working properly, such as a noisy extractor or a fridge that isn't cooling, it needs repair rather than cleaning. Our [[deep cleaning service|/services/deep-cleaning]] covers kitchens, and our [[appliance repair service|/services/appliance-repair]] fixes the appliances. See also [[what deep cleaning includes|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How often should a kitchen be deep cleaned?",
+        answer:
+          "There is no official interval. Many households do a full deep clean once or twice a year, with the extractor filters and oven cleaned more often if you cook heavily. Wipe the hob and worktops after every use.",
+      },
+      {
+        question: "Can I put extractor filters in the dishwasher?",
+        answer:
+          "Some metal grease filters are dishwasher safe, but not all, and carbon filters aren't washable. Check the manual for your extractor before you wash them.",
+      },
+      {
+        question: "Is oven cleaner safe to use?",
+        answer:
+          "Oven cleaners are strong chemicals. Follow the label, wear gloves, ventilate the kitchen and keep children and pets away. Never mix them with other cleaning products.",
+      },
+      {
+        question: "Why is my kitchen always greasy?",
+        answer:
+          "Cooking vapour carries oil that settles on surfaces and builds up. A weak extractor or dirty filters make it worse. Clean the filters, use the extractor while cooking, and wipe surfaces regularly.",
+      },
+      {
+        question: "Does a clean kitchen help prevent cockroaches?",
+        answer:
+          "Yes, it helps. The U.S. EPA advises cleaning dishes, crumbs and spills right away, and sealing cracks or openings around or inside cabinets. Cleaning removes the food and water they rely on.",
+      },
+    ],
+    sources: [
+      {
+        label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
+        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+      },
+      {
+        label: "U.S. EPA: Asthma triggers, gain control",
+        url: "https://www.epa.gov/asthma/asthma-triggers-gain-control",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+    ],
+    relatedServiceSlugs: ["deep-cleaning", "appliance-repair", "plumbing"],
+  },
+  {
+    slug: "ac-vents-vs-ac-ducts-cleaning-dubai",
+    title: "AC Vents vs AC Ducts: What to Clean and When",
+    metaTitle: "AC Vents vs AC Ducts: What to Clean and When",
+    description:
+      "The difference between cleaning AC vents and AC ducts, what you can safely wipe yourself, what needs a technician and the signs to act on in Dubai homes.",
+    keyword: "ac vent cleaning",
+    published: "2026-11-28",
+    updated: "2026-11-28",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/diffuser-grille-cleaning-brush-dubai.jpg",
+      alt: "Cleaning a dusty ceiling AC vent with a brush",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "AC vents are the grilles and diffusers you see in the ceiling, wall or floor. AC ducts are the hidden pipes behind them. You can wipe or vacuum vents yourself when they look dusty, and check the filter monthly. Ducts should be cleaned only when there is visible mould, vermin or heavy dust and debris, according to the U.S. EPA.",
+    keyTakeaways: [
+      "Vents, grilles and diffusers are easy to clean yourself. Ducts need a technician and are cleaned only when there is a reason.",
+      "The U.S. EPA does not recommend routine duct cleaning. It recommends cleaning when there is substantial visible mould, vermin or ducts clogged with dust and debris.",
+      "ENERGY STAR advises checking the air filter once a month, and the U.S. Department of Energy says routinely cleaning or replacing filters can lower energy use by 5 to 15 percent.",
+      "Black or musty vents can mean moisture. The EPA says the key to mould control is moisture control.",
+    ],
+    sections: [
+      {
+        heading: "What is the difference between AC vents and AC ducts?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Vents, grilles and diffusers: the visible openings that supply cool air into a room or draw air back to the unit. They collect dust and sometimes marks.",
+              "Ducts: the hidden channels above the ceiling or in the walls that carry the air between the AC unit and the vents. They are in ducted and central systems.",
+              "Filters and coils: in the AC unit itself, where air is cleaned and cooled.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Split AC units don't have ducts. They blow air straight from the indoor unit, so for them the filter, the front grille and the coil are what matter. Cleaning vents is a quick household job. Cleaning ducts is specialist work.",
+          },
+        ],
+      },
+      {
+        heading: "How do you clean AC vents and grilles yourself?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Switch the AC off before you start.",
+              "Vacuum the grille with a brush attachment to remove loose dust. Use a stable ladder for ceiling vents.",
+              "Wipe the grille with a damp cloth and mild detergent. Dry it completely.",
+              "If the grille or diffuser is removable, take it off, wash it, rinse it and dry it before refitting it.",
+              "Wipe the visible edge of the opening, without pushing a cloth into the duct.",
+              "Check and clean the filter at the same time, as ENERGY STAR advises, once a month.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Don't use harsh chemicals or mix cleaning products. The U.S. CDC says never to mix bleach with ammonia or any other cleaner.",
+          },
+        ],
+      },
+      {
+        heading: "When do AC ducts need cleaning?",
+        blocks: [
+          {
+            type: "p",
+            text: "The U.S. EPA does not recommend that ducts be cleaned routinely, only as needed. It lists three reasons to consider it: substantial visible mould growth inside hard-surface ducts, ducts infested with vermin such as rodents or insects, and ducts clogged with excessive dust and debris. The EPA also says duct cleaning has never been shown to actually prevent health problems.",
+          },
+          {
+            type: "p",
+            text: "Our guide on [[how often AC ducts should be cleaned|/blog/how-often-clean-ac-ducts-dubai]] explains what a duct clean involves and what to ask a company.",
+          },
+        ],
+      },
+      {
+        heading: "What do dark or dirty vents mean?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Grey dust or dark lines around a vent are often dust carried in the airflow and settling at the edge. A wipe usually removes them.",
+              "Black or green spots on a vent, or a musty smell, can mean moisture and mould. The EPA says the key to mould control is moisture control, so find out why the area is damp, such as condensation or a leaking drain.",
+              "Dust blowing out of the vents, weak airflow or a dirty filter point to a filter, coil or duct problem, not only a dirty grille.",
+              "Water dripping from a vent or the indoor unit needs attention. See [[water leaking from a split AC|/blog/split-ac-leaking-water-indoor-unit]].",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How does vent and filter cleaning help your AC?",
+        blocks: [
+          {
+            type: "p",
+            text: "A clogged filter restricts airflow, which reduces cooling and efficiency. The U.S. Department of Energy says routinely cleaning or replacing filters can lower an air conditioner's energy use by 5 to 15 percent. Clean grilles and filters don't replace a service, but they keep air moving and make problems easier to spot. For a full check before the hot months, see our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]].",
+          },
+          {
+            type: "p",
+            text: "Our [[AC cleaning service|/services/ac-cleaning]] covers filters, grilles, coils and drains, and our [[AC duct cleaning service|/services/ac-duct-cleaning]] starts with an inspection and cleans only what needs it. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is cleaning AC vents the same as cleaning AC ducts?",
+        answer:
+          "No. Vents are the visible grilles and diffusers, which you can wipe yourself. Ducts are the hidden channels behind them, which need a technician and are cleaned only when there is a reason, according to the EPA.",
+      },
+      {
+        question: "Can I wash AC vent covers with water?",
+        answer:
+          "Removable metal or plastic grilles can usually be washed, rinsed and dried completely before refitting. Check the manufacturer's instructions, and switch the AC off first.",
+      },
+      {
+        question: "Why are the edges of my AC vents black?",
+        answer:
+          "Often it is dust carried by the airflow that settles at the edge, which wipes off. Black spots with a damp or musty smell may be mould, which points to moisture that needs fixing.",
+      },
+      {
+        question: "How often should I clean my AC vents?",
+        answer:
+          "Wipe them when they look dusty, and check them when you check the filter each month. ENERGY STAR advises checking the air filter once a month.",
+      },
+      {
+        question: "Do my split AC units have ducts to clean?",
+        answer:
+          "No. A split AC blows air directly from the indoor unit. The filter, the front grille and the coil are what to clean, and a technician handles the coil and the drain.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: Should you have the air ducts in your home cleaned?",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      },
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+    ],
+    relatedServiceSlugs: ["ac-duct-cleaning", "ac-cleaning", "ac-maintenance-repair"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai

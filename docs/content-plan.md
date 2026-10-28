@@ -121,7 +121,9 @@ How weeks 5–8 were chosen. Sources: Search Console (28 days to 28 October), Ub
 
 Weeks 5–8 therefore cover **pest control, cleaning, appliances and security, and winter and holiday preparation**. AC servicing and duct cleaning are done for now and return in March. Several suggestions have no measurable volume (rats, ants, holiday homes, rain checklists). They are kept because they are real customer questions and the services exist, and are marked "—".
 
-## Week 5 — 23 to 28 November: pest control
+## Week 5 — pest control (on hold, 28 October)
+
+**On hold.** Dubai Municipality's approved pest control list (July 2026) has no entry for Top Tier, and its notes say every pest control company working in Dubai must hold a Municipality NOC. Do not publish these until the owner confirms Top Tier's approval or an approved partner company. The research is done: EPA integrated pest management and bed bug guidance, CDC rodent seal-up guidance (openings of a quarter inch), UC IPM ant guidance, and the Municipality's own guidance notes on its list. If it is confirmed, these take 30 November to 5 December (see below). If not, drop them and review the pest control service page.
 
 Highest-demand service not yet covered. **Before writing:** check Dubai Municipality's current pest control rules at dm.gov.ae. Do not claim Top Tier is municipality-approved until the owner confirms it.
 
@@ -134,7 +136,9 @@ Highest-demand service not yet covered. **Before writing:** check Dubai Municipa
 | Fri | Rats and Mice in Villas and Apartments: Signs and What to Do | — | — | — | pest-control, villa-maintenance |
 | Sat | How Often Should You Have Pest Control in a Dubai Home? | pest control dubai | 8,100 | 32 | pest-control, maintenance-contracts |
 
-## Week 6 — 30 November to 5 December: cleaning
+## Cleaning (written; moved forward into the 23 to 28 November slots)
+
+The cleaning articles took the 23–28 November slots when the pest control week was put on hold. The dates in the table below are the original plan; the published dates are 23 November (deep cleaning), 24 (villa checklist), 25 (move-in and move-out), 26 (sofa cleaning), 27 (kitchen) and 28 (AC vents vs ducts). **30 November to 5 December is free**: use it for the pest control week if approved, or bring week 7 forward.
 
 | Day | Working title | Target keyword | Vol | SD | Links to |
 |---|---|---|---|---|---|
