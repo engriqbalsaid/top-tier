@@ -9,12 +9,32 @@ import { EmergencyCTA } from "@/components/home/EmergencyCTA";
 import { Testimonials } from "@/components/home/Testimonials";
 import { FAQ } from "@/components/home/FAQ";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { QuickAnswers } from "@/components/home/QuickAnswers";
+import { siteConfig } from "@/lib/site-config";
+import { getLocalized } from "@/i18n/server";
+import { localizePath } from "@/i18n/config";
 
-export default function Home() {
+export default async function Home() {
+  const { locale, t } = await getLocalized();
+  // Marks the headline and the quick answers as the parts suited to being read aloud.
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: t("Property Maintenance & Technical Services Dubai"),
+    url: `${siteConfig.url}${localizePath("/", locale)}`,
+    inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
+    isPartOf: { "@type": "WebSite", name: t(siteConfig.name), url: `${siteConfig.url}/` },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "[data-speakable]"],
+    },
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <Hero />
       <TrustBar />
+      <QuickAnswers />
       <ServicesGrid />
       <WhyChooseUs />
       <HowItWorks />

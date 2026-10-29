@@ -184,6 +184,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       dir={dir}
       className={`${bodyFont.variable} ${headingFont.variable} ${arabicFont.variable} h-full antialiased`}
     >
+      <head>
+        <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+      </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <LocaleProvider locale={lang}>
           {/* Only load GTM on the live site so local dev visits don't pollute GA4.
