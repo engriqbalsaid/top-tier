@@ -585,6 +585,7 @@ export const images = {
     apartment: unsplash("photo-1722502831726-6cea3afa8ced"),
     painting: paintingPhotos.villaExterior,
     ac: servicePhotos["ac-cleaning"],
+    acDucted: servicePhotos["ducted-central-ac"],
     plumbing: unsplash("photo-1676210134188-4c05dd172f89"),
     electrical: unsplash("photo-1635335874521-7987db781153"),
     renovation: unsplash("photo-1517581177682-a085bb7ffb15"),
