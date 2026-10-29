@@ -276,4 +276,22 @@ export const serviceProcess: Record<string, ServiceProcessStep[]> = {
     ["Plan Backwards From the Date", "Work is scheduled to finish ahead of the handover."],
     ["Repaint, Clean and Check", "Walls are repaired and painted, and the property is left ready for inspection."]
   ),
+  "epoxy-flooring": steps(
+    ["Send Photos and Floor Size", "Share photos, the approximate area and what the space is used for."],
+    ["Check the Floor", "We check its condition, any cracks and the traffic it carries, then recommend a coating and quote."],
+    ["Prepare the Surface", "The floor is cleaned, ground where needed and repaired so the coating can bond."],
+    ["Coat, Cure and Inspect", "Coats go on in stages with curing time between them, and we inspect the finish with you."]
+  ),
+  "furniture-painting": steps(
+    ["Send Photos of the Pieces", "Share photos, how many pieces there are, what they are made of and the colour you want."],
+    ["Check Each Piece", "We check the material and condition of each piece and tell you which are worth repainting."],
+    ["Prepare the Surface", "Old paint and rust are removed, damage is filled and pieces are sanded and primed."],
+    ["Paint, Dry and Inspect", "Pieces are painted in coats with drying time between them, then checked with you."]
+  ),
+  "thermostat-installation": steps(
+    ["Send a Photo of the Thermostat", "Share a photo of the thermostat and describe the fault. A photo of the AC unit label helps."],
+    ["Diagnose the Fault", "We check whether the thermostat, its wiring or the AC unit is at fault before we quote."],
+    ["Isolate and Replace", "Power is isolated, then the old thermostat is removed and the new one wired and mounted."],
+    ["Set Up and Test", "We set the mode, temperature and schedule, test that the AC responds and show you the controls."]
+  ),
 };
