@@ -69,7 +69,7 @@ export default async function AboutPage() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-card-hover">
             <Image
               src={images.aboutVilla}
-              alt={t("Modern villa in Dubai maintained by Top Tier Technical Services")}
+              alt={t("Bedroom finished by Top Tier Technical Services with a painted grey panelled wall")}
               fill
               loading="eager"
               fetchPriority="high"

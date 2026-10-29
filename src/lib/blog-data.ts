@@ -545,10 +545,10 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-10-28",
     readingMinutes: 7,
     image: {
-      src: "https://images.unsplash.com/photo-1737739973200-61c2ae4d1272?auto=format&fit=crop&w=1600&h=1067&q=80",
-      alt: "Water-damaged ceiling with plaster and paint peeling away in a room",
+      src: "/images/work/wall-painting/grey-accent-wall-white-ceiling-pendant-dubai.jpg",
+      alt: "Freshly painted white ceiling with a ring pendant light above a grey wall",
       width: 1600,
-      height: 1067,
+      height: 1200,
     },
     quickAnswer:
       "If water is leaking from your ceiling, switch off the electricity to that area, contain the water, take photos and report it to your landlord or building management straight away. In Dubai apartments the usual sources are a bathroom or pipe in the unit above, an AC drain in the ceiling void, or the roof on top floors.",

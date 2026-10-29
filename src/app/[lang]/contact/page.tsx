@@ -5,6 +5,8 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { getQuoteFormText } from "@/components/forms/quote-form-text";
 import { siteConfig } from "@/lib/site-config";
+import { workPhotos } from "@/lib/images";
+import { ContentFigure } from "@/components/services/ContentFigure";
 import { renderRichText } from "@/lib/rich-text";
 import { getLocalized } from "@/i18n/server";
 import { isLocale } from "@/i18n/config";
@@ -112,9 +114,31 @@ export default async function ContactPage() {
                 ))}
               </span>
             </div>
+
+            <ContentFigure
+              src={workPhotos.painterUniform}
+              fallbackAlt={t("Top Tier technician at work in Dubai")}
+              className="aspect-[3/4]! max-w-sm"
+            />
           </div>
 
           <QuoteForm text={formText} />
+        </Container>
+      </section>
+
+      <section className="py-16 sm:py-20">
+        <Container className="flex flex-col gap-8">
+          <div className="flex max-w-3xl flex-col gap-3">
+            <h2 className="text-xl font-extrabold tracking-tight text-ink-900">{t("See the Kind of Work We Do")}</h2>
+            <p className="text-base leading-relaxed text-ink-600">
+              {renderRichText(t("Photos from our own jobs across Dubai, from painting and floor coating to furniture refinishing. See more in our [[projects|/projects]]."))}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+            {[workPhotos.wallGreyPanelled, workPhotos.epoxyStudio, workPhotos.patioSet].map((src) => (
+              <ContentFigure key={src} src={src} fallbackAlt={t("Top Tier job photo in Dubai")} />
+            ))}
+          </div>
         </Container>
       </section>
 
