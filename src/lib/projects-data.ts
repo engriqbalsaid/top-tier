@@ -39,8 +39,8 @@ export const projects: Project[] = [
     category: "AC Works",
     serviceSlug: "ac-maintenance-repair",
     description:
-      "Scheduled AC deep cleaning and gas checks across several split units in a single residential building.",
-    image: images.projects.ac,
+      "Scheduled AC deep cleaning and gas checks across several ducted units in a single residential building.",
+    image: images.projects.acDucted,
   },
   {
     slug: "plumbing-repair-jlt",
