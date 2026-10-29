@@ -70,7 +70,7 @@ const paintingPhotos = {
 // File names carry the area and the scene so they read well in image search.
 // Our own job photos, processed and named for the page that uses them. Alt
 // text is looked up by src (see imageAlts), like the painting photos above.
-const workPhotos = {
+export const workPhotos = {
   epoxyStudio: "/images/work/epoxy-flooring/epoxy-floor-glossy-white-coved-studio-dubai.jpg",
   epoxyEdge: "/images/work/epoxy-flooring/epoxy-floor-coating-edge-detail-site-dubai.jpg",
   epoxyRoller: "/images/work/epoxy-flooring/epoxy-floor-roller-application-white-dubai.jpg",
@@ -493,7 +493,7 @@ export const images = {
   // LCP image on the site's most-visited page.
   paintingHero: paintingPhotos.paintingTools,
   heroHome: "/images/hero/home.jpg",
-  aboutVilla: unsplash("photo-1735320859351-61dd67be547e", 1600),
+  aboutVilla: workPhotos.wallGreyPanelled,
   aboutTools: unsplash("photo-1585569695919-db237e7cc455", 1400),
   maintenanceContracts: unsplash("photo-1637747019989-fec01a8d70fa", 1600),
   emergencyCta: unsplash("photo-1652707228067-25672fa0b082", 1800),
