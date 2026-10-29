@@ -15,6 +15,9 @@ export async function ServiceGallery({ images, shortTitle }: { images: string[];
           service: shortTitle.toLowerCase(),
         }),
         loadMore: t("Load More"),
+        close: t("Close"),
+        previous: t("Previous image"),
+        next: t("Next image"),
         fallbackAlt: t("{service} project in Dubai", { service: shortTitle }),
         alts: Object.fromEntries(images.filter((src) => imageAlts[src]).map((src) => [src, t(imageAlts[src])])),
       }}
