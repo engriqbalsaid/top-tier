@@ -51,10 +51,23 @@ export function getAreaIntroParagraphs(
   ];
 }
 
+export interface AreaGuideFigure {
+  // Shown after the paragraph with this index.
+  after: number;
+  src: string;
+  alt: string;
+  caption?: string;
+}
+
 export interface AreaGuide {
   title: string;
+  // A 40 to 60 word direct answer, shown first so search and answer engines can quote it.
+  quickAnswer?: string;
   paragraphs: string[];
+  figures?: AreaGuideFigure[];
   faqs: { question: string; answer: string }[];
+  // Replaces the template meta description for this page.
+  metaDescription?: string;
 }
 
 // Hand-written, area-specific content for service+area pages that need to be
@@ -208,6 +221,66 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Why is my JBR apartment AC leaking water?",
         answer:
           "A blocked condensate drain or dirty drain tray in the fan coil unit is the most common cause. Clearing and cleaning the drain usually solves it.",
+      },
+    ],
+  },
+  "ac-duct-cleaning:arabian-ranches": {
+    title: "AC Duct Cleaning for Arabian Ranches Villas: What to Know",
+    metaDescription:
+      "AC duct cleaning for Arabian Ranches villas: ducts, vents and grilles cleaned and airflow checked in every room. Free quote on WhatsApp.",
+    quickAnswer:
+      "AC duct cleaning in Arabian Ranches removes dust and debris from the ducts, vents and grilles of a villa's ducted AC. We open the access points, clean the ductwork and every grille, check the filter and drain, and test the airflow room by room before we leave.",
+    paragraphs: [
+      "A villa usually has more ductwork than an apartment: longer runs, more vents and often more than one air handling unit. Dust from the desert edge, building work nearby and everyday living all settle inside the ducts over the years. When the AC runs, some of it is blown back into the rooms.",
+      "The signs are easy to spot once you know them: dark streaks or dust around the vents, a room that cools more slowly than the others, a musty smell when the AC starts, or dust returning to furniture a day or two after cleaning. None of these proves the ducts are dirty, because a blocked filter or a faulty unit can cause the same things, so we look inside before recommending anything.",
+      "On the day, we open the access points, loosen the dust from the duct walls, extract it, and wash and dry the grilles and diffusers. The filter and the condensate drain are checked on the same visit, since a blocked drain is a common cause of water stains near vents. Airflow is tested at each room at the end, so you can feel the difference.",
+      "How often to clean ducts depends on the house, the number of occupants and pets, and how much dust builds up. A sensible approach is to inspect first and clean only when the inspection shows dust or other problems worth fixing. Our [[AC duct cleaning service|/services/ac-duct-cleaning]] page explains what a visit includes.",
+      "Many Arabian Ranches villas also have outdoor condensers and older indoor units that benefit from a service at the same time. We can combine duct cleaning with [[AC maintenance and repair in Arabian Ranches|/services/ac-maintenance-repair/arabian-ranches]] in one visit, or plan it as part of [[villa maintenance|/services/villa-maintenance/arabian-ranches]].",
+    ],
+    figures: [
+      {
+        after: 1,
+        src: "/images/services/dubai/duct-cleaning-specialist-ventilation-dubai.jpg",
+        alt: "Technician fitting insulated ductwork connections on an AC system",
+        caption: "Ductwork is checked from the access points before any cleaning starts.",
+      },
+      {
+        after: 2,
+        src: "/images/work/ac-cleaning/ac-diffuser-removed-for-cleaning-dubai.jpg",
+        alt: "Square AC diffuser panel taken down so it can be cleaned",
+        caption: "Diffusers and grilles are taken down, washed and dried.",
+      },
+      {
+        after: 4,
+        src: "/images/areas/villa-community-lakeside-homes-aerial-dubai.jpg",
+        alt: "Aerial view of lakeside villas in a Dubai residential community",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need duct cleaning in my Arabian Ranches villa?",
+        answer:
+          "Not always. The US EPA says routine duct cleaning is not usually needed, but it can be worthwhile if there is visible mould, pests in the ducts, or ducts so full of dust that it is blown into the rooms. We inspect first and tell you honestly whether cleaning will help.",
+      },
+      {
+        question: "Do you clean the vents and grilles as well as the ducts?",
+        answer:
+          "Yes. Supply and return grilles and diffusers are taken down, washed and dried, and the dust behind them is removed. The filter and drain are checked at the same visit.",
+      },
+      {
+        question: "How long does duct cleaning take for a villa?",
+        answer:
+          "It depends on the number of vents, the size of the system and how much dust is inside. We confirm the time when we quote, after you tell us how many rooms and units the villa has.",
+      },
+      {
+        question: "Is duct cleaning the same as AC servicing?",
+        answer:
+          "No. Servicing cleans the indoor unit's filters and coils and checks gas, parts and the drain. Duct cleaning cleans the air paths between the unit and the rooms. Many villas need both, and we can do them on the same day.",
+      },
+      {
+        question: "How do I book duct cleaning in Arabian Ranches?",
+        answer:
+          "Send us your area, the number of vents and a photo of a vent on WhatsApp, or use the quote form. We confirm the scope and price before work starts.",
       },
     ],
   },

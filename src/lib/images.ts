@@ -165,6 +165,7 @@ export const areaImageScenes: Record<string, string> = {
   [areaPhotoFiles.jlt]: tx("Jumeirah Lake Towers skyscrapers beside the lake"),
   [areaPhotoFiles.palm]: tx("Aerial view of Palm Jumeirah fronds at sunset"),
   [areaPhotoFiles.downtown]: tx("Downtown Dubai skyscrapers and Sheikh Zayed Road at night"),
+  "/images/areas/villa-community-golf-course-aerial-dubai.jpg": tx("aerial view of a villa community with a golf course and lakes"),
 };
 
 const servicePhotos = {
@@ -507,7 +508,7 @@ export const images = {
     "jumeirah-beach-residence": areaPhotoFiles.jbr,
     "business-bay": areaPhotoFiles.businessBay,
     "jumeirah-village-circle": "/images/dubai/apartment-generic.jpg",
-    "arabian-ranches": "/images/dubai/villa-generic.jpg",
+    "arabian-ranches": "/images/areas/villa-community-golf-course-aerial-dubai.jpg",
     "dubai-hills-estate": "/images/dubai/villa-golf.jpg",
     "al-barsha": "/images/dubai/villa-golf.jpg",
     mirdif: "/images/dubai/villa-generic.jpg",
@@ -999,7 +1000,23 @@ Object.assign(images.galleryOverrides, {
   plumbing: withWork("plumbing", wp.showerMixer, wp.toiletWallHung, wp.vanityBasin, wp.bathroomFitOut, wp.floorDrain, wp.waterPump, wp.toiletBidet, wp.toiletSeat, wp.vanityToilet, wp.showerColumn),
   "water-heater": withWork("water-heater", wp.heaterNew, wp.heaterCeiling, wp.heaterWall, wp.heaterAccess),
   "ac-cleaning": withWork("ac-cleaning", wp.acDiffuserRemoved, wp.acGrilleCeiling, wp.acFilterDusty),
-  "ac-duct-cleaning": withWork("ac-duct-cleaning", wp.acDuctShaft, wp.acDiffuserSquare, wp.acGrilleWall, wp.acGrilleLinear, wp.acDiffuserWhite, wp.acDiffuserHand),
+  // Duct pages show ducts, vents and grilles only, not split units.
+  "ac-duct-cleaning": [
+    servicePhotos["ac-duct-cleaning"],
+    servicePhotos["duct-cleaning-process"],
+    servicePhotos["ducted-central-ac"],
+    servicePhotos["ac-diffuser-grille"],
+    servicePhotos["ac-filter-drain"],
+    wp.acDuctShaft,
+    wp.acDiffuserRemoved,
+    wp.acDiffuserSquare,
+    wp.acGrilleWall,
+    wp.acGrilleLinear,
+    wp.acGrilleCeiling,
+    wp.acDiffuserWhite,
+    wp.acDiffuserHand,
+    wp.acFilterDusty,
+  ],
   "ac-maintenance-repair": withWork("ac-maintenance-repair", wp.acCondenserTech, wp.acCondenser, wp.acPipeInsulation),
 });
 Object.assign(imageAlts, {

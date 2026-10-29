@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "@/i18n/link";
@@ -29,7 +30,7 @@ import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
-import { stripRichText } from "@/lib/rich-text";
+import { stripRichText, renderRichText } from "@/lib/rich-text";
 
 export function generateStaticParams() {
   return [
@@ -85,7 +86,8 @@ export async function generateMetadata(
     area: area.name,
     tagline: lang === "en" ? service.tagline.toLowerCase() : service.tagline,
   });
-  const description = [
+  const handWritten = getAreaGuide(foundService.slug, foundArea.slug)?.metaDescription;
+  const description = handWritten ? t(handWritten) : [
     `${descriptionBase} ${t("Licensed technicians, free quotes and fast scheduling.")}`,
     `${descriptionBase} ${t("Free quotes and fast scheduling.")}`,
     descriptionBase,
@@ -215,10 +217,26 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
         <section className="bg-surface py-16 sm:py-20">
           <Container className="mx-auto flex max-w-3xl flex-col gap-6">
             <SectionHeading align="left" eyebrow={t("Local Guide")} title={areaGuide.title} compact />
-            {areaGuide.paragraphs.map((paragraph, index) => (
-              <p key={index} className="text-base leading-relaxed text-ink-600">
-                {paragraph}
+            {areaGuide.quickAnswer && (
+              <p
+                data-speakable
+                className="rounded-2xl border border-primary/20 bg-white p-5 text-base font-medium leading-relaxed text-ink-800 shadow-card"
+              >
+                {areaGuide.quickAnswer}
               </p>
+            )}
+            {areaGuide.paragraphs.map((paragraph, index) => (
+              <Fragment key={index}>
+                <p className="text-base leading-relaxed text-ink-600">{renderRichText(paragraph)}</p>
+                {areaGuide.figures
+                  ?.filter((figure) => figure.after === index)
+                  .map((figure) => (
+                    <div key={figure.src} className="flex flex-col gap-2">
+                      <ContentFigure src={figure.src} fallbackAlt={figure.alt} className="aspect-[16/9]!" />
+                      {figure.caption && <p className="text-sm text-ink-500">{figure.caption}</p>}
+                    </div>
+                  ))}
+              </Fragment>
             ))}
           </Container>
         </section>
