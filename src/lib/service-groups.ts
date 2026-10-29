@@ -5,7 +5,7 @@ import { tx } from "@/i18n/translate";
 export const serviceGroups = [
   {
     title: tx("AC & Cooling"),
-    slugs: ["ac-maintenance-repair", "ac-duct-cleaning", "ac-cleaning", "ac-installation"],
+    slugs: ["ac-maintenance-repair", "ac-duct-cleaning", "ac-cleaning", "ac-installation", "thermostat-installation"],
   },
   {
     title: tx("Plumbing & Water"),
@@ -43,6 +43,7 @@ export const serviceGroups = [
       "villa-painting",
       "wall-painting",
       "move-out-painting",
+      "furniture-painting",
       "studio-painting",
       "exterior-painting",
       "door-painting",
@@ -50,7 +51,7 @@ export const serviceGroups = [
   },
   {
     title: tx("Commercial & Specialist Painting"),
-    slugs: ["office-painting", "commercial-painting", "industrial-painting", "spray-painting"],
+    slugs: ["office-painting", "commercial-painting", "industrial-painting", "spray-painting", "epoxy-flooring"],
   },
   {
     title: tx("Building & Finishing"),

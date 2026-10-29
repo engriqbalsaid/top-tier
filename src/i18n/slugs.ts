@@ -59,6 +59,9 @@ export const arabicSegments: Record<string, string> = {
   "villa-painting": "دهان-الفلل",
   "wall-painting": "دهان-الجدران",
   "move-out-painting": "دهان-الاخلاء-والتسليم",
+  "epoxy-flooring": "ارضيات-الايبوكسي",
+  "furniture-painting": "دهان-الاثاث",
+  "thermostat-installation": "تركيب-ثرموستات-المكيف",
 
   // Sub-service pages
   "home-cctv-installation": "كاميرات-مراقبة-للمنازل",

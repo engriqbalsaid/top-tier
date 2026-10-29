@@ -31,6 +31,9 @@ import {
   Globe,
   Headphones,
   TrendingUp,
+  Thermometer,
+  Layers,
+  Armchair,
 } from "lucide-react";
 import type { Service } from "@/types";
 import { images } from "./images";
@@ -134,6 +137,7 @@ export const services: Service[] = [
         "Ducted and central systems also collect dust inside the ductwork itself, which a unit service doesn't reach. Our [[AC duct cleaning|/services/ac-duct-cleaning]] service cleans the ducts, grilles and diffusers so cleaner air reaches every room.",
         "For AC-only jobs you can also book our dedicated air conditioning brand, [[AC Experts Dubai|https://acexpertsdubai.com]], run by the same Top Tier team — it focuses purely on AC repair, AC cleaning, gas refills and installation across Dubai.",
         "Before the hot months, use our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]] to check the basics yourself and know what a proper service includes.",
+        "If the problem is a blank display or a room that never reaches the set temperature, see our [[thermostat installation and replacement|/services/thermostat-installation]] page.",
       ],
     },
   },
@@ -729,6 +733,7 @@ export const services: Service[] = [
         "If you are looking for a carpenter in Dubai for a single repair, our carpenters can usually visit quickly for door, cabinet and wardrobe fixes. For bigger jobs, such as custom shelving, partitions or a full set of new internal doors, we measure on site and give a written quote before any work starts.",
         "Carpentry repairs are often bundled with a wider refresh — new shelving alongside a repaint, or wardrobe fixes as part of preparing a unit for a new tenant, which is why it pairs well with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. If you're not sure whether a repair or full replacement makes more sense for your fittings, [[get in touch|/contact]] and we'll advise after a quick inspection.",
         "Doors that stick or drag in summer are often a humidity problem. Our guide on [[why doors stick and swell in Dubai|/blog/why-doors-stick-swell-dubai]] explains the causes and how a carpenter fixes them.",
+        "Once a piece of furniture is repaired, our [[furniture painting|/services/furniture-painting]] service can give it a fresh finish.",
       ],
     },
   },
@@ -4083,6 +4088,7 @@ export const services: Service[] = [
         "Paint is part of how a business looks, so commercial painting is as much about timing as finish. The aim is a clean result and a short closure.",
         "We pair painting with our [[office painting|/services/office-painting]] service for offices and with the [[fit-out team|/services/renovation-fit-out]] when new partitions or ceilings are going in.",
         "Exterior and shared areas usually need approval from the landlord or building management, which we can help you plan for.",
+        "Commercial floors can be coated as well as painted. See our [[epoxy flooring|/services/epoxy-flooring]] page for seamless, easy-clean floors in shops, studios and showrooms.",
       ],
     },
   },
@@ -4193,6 +4199,7 @@ export const services: Service[] = [
         "Spraying is a method, not a different kind of paint job. It suits some surfaces very well and others poorly, so the first step is deciding whether it is the right choice.",
         "For standard wall and ceiling work our [[painting service|/services/painting]] uses brushes and rollers, and our [[door painting|/services/door-painting]] page covers doors, frames and trims. Wooden items that need repair first can go to our [[carpentry team|/services/carpentry]].",
         "Because overspray can travel, spraying is best planned with the surroundings in mind.",
+        "Loose furniture such as garden sets, chairs, tables and dressers is covered on our [[furniture painting|/services/furniture-painting]] page.",
       ],
     },
   },
@@ -4303,6 +4310,7 @@ export const services: Service[] = [
         "Industrial paint work is mostly preparation: dealing with rust, loose coatings and dirt so the new coat holds. The painting itself is the shorter part.",
         "Water ingress on roofs and walls should be dealt with first by our [[waterproofing team|/services/waterproofing]], and general upkeep of units can sit with our [[commercial maintenance|/services/commercial-maintenance]] service.",
         "For offices and shop units, see [[commercial painting|/services/commercial-painting]].",
+        "For workshop, warehouse and store floors, our [[epoxy flooring|/services/epoxy-flooring]] service adds a hard-wearing, easy-clean floor coating after the walls are done.",
       ],
     },
   },
@@ -4963,6 +4971,379 @@ export const services: Service[] = [
         "The aim of move-out painting is a property that passes inspection, not a redecoration. We repaint what needs it and repair what is damaged.",
         "Our [[painting team|/services/painting]] handles the work, and [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] adds repairs and checks around it. For flats, see [[apartment painting|/services/apartment-painting]].",
         "Check your tenancy contract first, since it determines what you are responsible for.",
+      ],
+    },
+  },
+  {
+    slug: "epoxy-flooring",
+    category: "trade",
+    title: "Epoxy Flooring Services",
+    shortTitle: "Epoxy Flooring",
+    seoTitle: "Epoxy Flooring Services",
+    pageSeoTitle: "Epoxy Flooring & Floor Coating",
+    tagline: "Seamless, easy-to-clean epoxy floors for studios, shops and units",
+    ctaHeading: "Planning an Epoxy Floor?",
+    description:
+      "Epoxy flooring and epoxy floor painting in Dubai for studios, showrooms, offices, workshops and garages, with proper surface preparation and a seamless finish.",
+    overview:
+      "Epoxy flooring is a resin coating that bonds to a concrete or screeded floor and sets into a hard, seamless surface that is easy to wipe clean. It suits studios, showrooms, offices, workshops, storerooms and garages, where ordinary floor paint would wear through quickly. The result depends far more on preparation than on the coating itself, so we start by checking the floor: its condition, any cracks, signs of damp and the traffic it has to carry. Send photos and the floor size on WhatsApp and we will tell you what we recommend before we quote.",
+    icon: Layers,
+    image: images.services["epoxy-flooring"],
+    heroImage: images.services["epoxy-flooring"],
+    problems: [
+      "Concrete floors that dust, stain or crumble at the surface",
+      "Floor paint that peels or wears through under foot traffic",
+      "Workshop, store or garage floors that are hard to keep clean",
+      "A studio, showroom or office that needs a clean, seamless floor",
+      "Cracks, joints and patched areas that show through the finish",
+    ],
+    included: [
+      "Epoxy floor coating for concrete and screed floors",
+      "Epoxy floor painting for lighter-duty areas",
+      "Cleaning, grinding and patching of the surface",
+      "Crack and joint repair before coating",
+      "Primer, base coat and top coat applied in stages",
+      "Recoating and repair of existing epoxy floors",
+    ],
+    benefits: [
+      { title: "Seamless Finish", description: "A continuous coating without tile joints or grout lines, so the floor is easier to sweep and wipe.", icon: Layers },
+      { title: "Hard-Wearing", description: "A properly applied epoxy coating copes with foot traffic and cleaning better than ordinary floor paint.", icon: ShieldCheck },
+      { title: "Honest Advice", description: "We tell you if a floor needs more preparation or if a different coating suits the use better.", icon: CheckCircle2 },
+    ],
+    approach: [
+      "We check the floor's condition, cracks and signs of damp before recommending a system.",
+      "The surface is cleaned, ground where needed and patched so the coating can bond.",
+      "Coats go on in stages, with the curing time the product needs between them.",
+      "We inspect the finished floor in good light and walk it through with you.",
+    ],
+    subServices: [
+      { title: "Studio & Showroom Floors", description: "Smooth, glossy floors for studios, showrooms and display areas.", image: images.subServices["epoxy-flooring"][0] },
+      { title: "Office & Retail Floors", description: "A clean, seamless finish for offices, shops and reception areas.", image: images.subServices["epoxy-flooring"][1] },
+      { title: "Workshop, Store & Garage Floors", description: "Tougher coatings for workshops, storerooms and garages.", image: images.subServices["epoxy-flooring"][2] },
+      { title: "Floor Repair & Recoating", description: "Crack repair, patching and recoating of worn epoxy floors.", image: images.subServices["epoxy-flooring"][3] },
+    ],
+    process: serviceProcess["epoxy-flooring"],
+    faqs: [
+      {
+        question: "What is epoxy flooring?",
+        answer:
+          "Epoxy flooring is a two-part resin coating applied over a concrete or screeded floor. It sets into a hard, seamless surface that is easier to clean than bare concrete or ordinary floor paint, and it is used in studios, showrooms, offices, workshops, stores and garages.",
+      },
+      {
+        question: "Is epoxy floor painting the same as epoxy flooring?",
+        answer:
+          "People use both terms. Epoxy floor paint is usually a thinner, lighter-duty coating, while an epoxy floor system is built up in thicker coats for heavier use. We recommend one or the other after checking the floor and how it will be used.",
+      },
+      {
+        question: "Why does preparation matter so much for an epoxy floor?",
+        answer:
+          "A coating can only bond as well as the surface beneath it. Dust, oil, old paint and damp are the usual reasons epoxy lifts, so cleaning, grinding and repair come before any coat is applied.",
+      },
+      {
+        question: "How long does an epoxy floor take?",
+        answer:
+          "It depends on the area, the condition of the floor and the product, because each coat needs curing time before the next goes on and before the floor is used. We confirm the schedule when we quote and follow the product's own instructions for curing.",
+      },
+      {
+        question: "Can you coat over my existing floor?",
+        answer:
+          "Often, if the surface is sound. Concrete and screed are the usual base. Tiles, loose or damaged areas and floors with a damp problem need checking first, and we will tell you if a floor is not a good candidate.",
+      },
+      {
+        question: "How do I look after an epoxy floor?",
+        answer:
+          "Sweep or vacuum and mop with a mild cleaner, avoid dragging heavy items and wipe up spills such as oil and solvents promptly. We give care advice for the product used when we hand the floor over.",
+      },
+      {
+        question: "Is epoxy flooring suitable for a villa or apartment?",
+        answer:
+          "It can work in garages, utility rooms and storerooms. Other floor finishes are often chosen for living areas, so we will say honestly whether epoxy suits the room.",
+      },
+      {
+        question: "How do I get a quote for an epoxy floor?",
+        answer:
+          "Send photos, the floor size and what the space is used for on WhatsApp. We confirm the system, scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["commercial-painting", "industrial-painting", "office-painting", "tiling"],
+    metaDescription:
+      "Epoxy flooring in Dubai for studios, showrooms, offices, workshops and garages. Careful preparation, seamless easy-clean finish. Free quote.",
+    guide: {
+      eyebrow: "Epoxy Guide",
+      title: "Epoxy Floor Coating or Floor Paint?",
+      description: "The right coating depends on how the floor is used.",
+      items: [
+        {
+          title: "Light Use: Offices and Studios",
+          text: "A thinner epoxy coating can give a clean, glossy, easy-wipe finish where the traffic is mostly people on foot.",
+        },
+        {
+          title: "Heavier Use: Workshops and Stores",
+          text: "Thicker, built-up systems suit trolleys, equipment and frequent cleaning.",
+        },
+        {
+          title: "Garages and Parking",
+          text: "Use a coating made for vehicles, and make sure the floor is sound and dry first.",
+        },
+        {
+          title: "Damp or Cracked Floors",
+          text: "Damp and movement cracks should be dealt with before coating, or the finish may lift.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Epoxy Flooring in Dubai",
+      paragraphs: [
+        "An epoxy floor is only as good as the work beneath it. Most failures trace back to dust, oil, old coatings or damp in the slab, so we spend our time checking and preparing the floor before the first coat goes on.",
+        "Epoxy is often chosen for studios, showrooms and offices that want a clean, uninterrupted floor, and for workshops, stores and garages that need something tougher than paint. For the walls, ceilings and doors in the same space, see our [[commercial painting|/services/commercial-painting]] and [[industrial painting|/services/industrial-painting]] pages, and for tiled floors our [[tiling team|/services/tiling]].",
+        "Send photos and the floor size on WhatsApp and we will tell you whether epoxy is the right choice, what preparation it needs and what the job involves, before we start.",
+      ],
+    },
+  },
+  {
+    slug: "furniture-painting",
+    category: "trade",
+    title: "Furniture Painting Services",
+    shortTitle: "Furniture Painting",
+    seoTitle: "Furniture Painting Services",
+    pageSeoTitle: "Furniture Painting & Refinishing",
+    tagline: "Garden, outdoor and indoor furniture repainted and refinished",
+    ctaHeading: "Got Furniture That Needs a New Finish?",
+    description:
+      "Furniture painting and refinishing in Dubai for outdoor sets, metal and wooden chairs, tables, dressers and shelving, with preparation and a lasting finish.",
+    overview:
+      "Good furniture often outlasts its finish. Garden sets fade and chip in the sun, wooden tables pick up marks, and dressers and shelving look dated long before they wear out. Repainting is often cheaper than replacing them, and the result depends on preparation: removing flaking paint, rust and grease, sanding, priming and choosing a coating that suits the material and where the piece will stand. We repaint loose furniture in metal, wood and laminate, on site where that suits the piece. Send photos on WhatsApp and we will tell you which pieces are worth repainting.",
+    icon: Armchair,
+    image: images.services["furniture-painting"],
+    heroImage: images.services["furniture-painting"],
+    problems: [
+      "Garden or balcony furniture that is faded, chipped or rusting",
+      "Wooden tables and chairs with marks, scratches or worn varnish",
+      "Dated dressers, shelving or cabinets that are still solid",
+      "A set of furniture that needs to match in one colour",
+      "Furniture to refresh before letting or selling a property",
+    ],
+    included: [
+      "Outdoor and garden furniture repainting",
+      "Rust treatment and repainting of metal furniture",
+      "Refinishing of wooden tables, chairs and cabinets",
+      "Dressers, shelving and storage units",
+      "Sanding, filling and priming",
+      "Colour matching across a set",
+    ],
+    benefits: [
+      { title: "Cheaper Than Replacing", description: "Repainting sound furniture often costs less than buying new, and keeps the pieces you already like.", icon: Wallet },
+      { title: "Suited to the Spot", description: "We choose a coating to suit where the piece will stand, whether that is a sunny terrace or a bedroom.", icon: Paintbrush },
+      { title: "Honest Advice", description: "We say so when a piece is too damaged to be worth repainting.", icon: ShieldCheck },
+    ],
+    approach: [
+      "We check the material, the damage and where the piece will be used.",
+      "Old paint, rust and grease are removed, and dents and chips are filled.",
+      "Pieces are primed and painted in coats, with drying time between them.",
+      "We inspect each piece in good light and check that fittings are refitted.",
+    ],
+    subServices: [
+      { title: "Outdoor & Garden Furniture", description: "Chairs, tables and dining sets repainted for sun and weather.", image: images.subServices["furniture-painting"][0] },
+      { title: "Metal Chairs & Tables", description: "Rust treated and metal furniture repainted for a smooth finish.", image: images.subServices["furniture-painting"][1] },
+      { title: "Wooden Tables & Chairs", description: "Marked or worn wooden furniture sanded and refinished.", image: images.subServices["furniture-painting"][2] },
+      { title: "Dressers, Shelving & Storage", description: "Indoor storage furniture given a fresh, even finish.", image: images.subServices["furniture-painting"][3] },
+    ],
+    process: serviceProcess["furniture-painting"],
+    faqs: [
+      {
+        question: "What furniture can you repaint?",
+        answer:
+          "Outdoor and garden sets, metal and wooden chairs and tables, dressers, shelving and storage units. We check the material and condition first, and tell you if a piece is better replaced.",
+      },
+      {
+        question: "Can you repaint metal garden furniture?",
+        answer:
+          "Yes. We remove loose paint and rust, treat bare metal, prime and repaint it. Cast and tubular metal pieces suit this well when the frame is sound.",
+      },
+      {
+        question: "Will the paint last outdoors in Dubai's heat?",
+        answer:
+          "Outdoor furniture takes strong sun, heat and dust, so we choose a coating suited to outdoor use, though no paint lasts forever. Keeping pieces in the shade and wiping them clean helps the finish last.",
+      },
+      {
+        question: "Is this the same as furniture and joinery spraying?",
+        answer:
+          "They overlap. Spraying is one method we use, and our [[furniture and joinery spraying|/services/spray-painting/furniture-joinery-spraying]] page explains it. This page covers the whole job of repainting loose furniture, whichever method suits the piece.",
+      },
+      {
+        question: "Can you change the colour of my furniture?",
+        answer:
+          "Yes. Priming first helps the new colour cover evenly, and several pieces can be matched to one shade.",
+      },
+      {
+        question: "Do you paint furniture on site?",
+        answer:
+          "Where it suits the piece and the space. We confirm the arrangements when we quote.",
+      },
+      {
+        question: "Is it worth repainting old furniture?",
+        answer:
+          "If the frame is solid, often yes, because the finish is what usually fails first. We say plainly when a piece is too damaged to be worth the cost.",
+      },
+      {
+        question: "How do I get a quote for furniture painting?",
+        answer:
+          "Send photos of the pieces, how many there are and the colour you want on WhatsApp. We confirm the scope and price before work starts.",
+      },
+    ],
+    relatedSlugs: ["painting", "spray-painting", "carpentry", "door-painting"],
+    metaDescription:
+      "Furniture painting in Dubai for outdoor sets, chairs, tables, dressers and shelving. Careful preparation and a lasting finish. Free quote.",
+    guide: {
+      eyebrow: "Furniture Guide",
+      title: "Is Your Furniture Worth Repainting?",
+      description: "A quick way to decide before you replace it.",
+      items: [
+        {
+          title: "A Solid Frame",
+          text: "If the joints are tight and the structure is sound, repainting usually gives good value.",
+        },
+        {
+          title: "Rust on Metal",
+          text: "Surface rust can be treated and repainted. Rust that has eaten through the metal usually means replacement.",
+        },
+        {
+          title: "Cracked or Loose Wood",
+          text: "Small damage can be filled. Loose joints may need carpentry before painting.",
+        },
+        {
+          title: "Cushions and Fabric",
+          text: "Repainting covers the frame, not the upholstery, so cushions and fabric are removed or masked.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Furniture Painting in Dubai",
+      paragraphs: [
+        "Sun, heat and dust are hard on furniture in Dubai, particularly pieces on terraces, balconies and in gardens. The paint is usually the first thing to fail, long before the frame does, which makes repainting a practical alternative to replacing a good set.",
+        "For built-in wardrobes and larger joinery, see [[furniture and joinery spraying|/services/spray-painting/furniture-joinery-spraying]]. If a piece needs a loose joint or damaged wood repaired first, our [[carpentry team|/services/carpentry]] can help, and our main [[painting service|/services/painting]] covers walls and ceilings.",
+        "Send photos on WhatsApp and we will say which pieces are worth repainting and what the job involves before we start.",
+      ],
+    },
+  },
+  {
+    slug: "thermostat-installation",
+    category: "trade",
+    title: "Thermostat Installation Services",
+    shortTitle: "Thermostat Installation",
+    seoTitle: "Thermostat Installation Services",
+    pageSeoTitle: "AC Thermostat Installation & Replacement",
+    tagline: "AC thermostats fitted, replaced and set up properly",
+    ctaHeading: "Need a Thermostat Fitted or Replaced?",
+    description:
+      "AC thermostat installation and replacement in Dubai: digital wall thermostats fitted, wired, set up and tested for your cooling system.",
+    overview:
+      "A wall thermostat controls how your air conditioning behaves: when it starts, when it stops and what temperature it holds. When it fails you get rooms that never cool, units that run all day, or a display that is blank or wrong. We install and replace digital room thermostats, check the wiring and settings, and set the temperature range and schedule with you. Send a photo of your thermostat and the AC unit label on WhatsApp and we will say whether a replacement is the right fix before we visit.",
+    icon: Thermometer,
+    image: images.services["thermostat-installation"],
+    heroImage: images.services["thermostat-installation"],
+    problems: [
+      "A blank, flickering or unresponsive thermostat display",
+      "A room that never reaches the temperature you set",
+      "An AC that runs constantly or switches on and off repeatedly",
+      "An old dial thermostat you want to replace with a digital one",
+      "A new apartment or fit-out that needs thermostats installed",
+    ],
+    included: [
+      "Digital thermostat installation and replacement",
+      "Wiring and connection checks",
+      "Temperature, mode and fan settings",
+      "Weekly schedules where the thermostat supports them",
+      "Testing that the AC responds to the thermostat",
+      "Advice on whether the thermostat or the AC unit is at fault",
+    ],
+    benefits: [
+      { title: "Fault Check First", description: "We test whether the thermostat is the real problem, so you do not pay to replace a part that works.", icon: CheckCircle2 },
+      { title: "Tidy Fitting", description: "The new thermostat is mounted neatly and the wall is left clean.", icon: Sparkles },
+      { title: "Clear Settings", description: "We show you how to set the temperature, fan and schedule so you can use it straight away.", icon: Timer },
+    ],
+    approach: [
+      "We check whether the fault is in the thermostat, the wiring or the AC unit.",
+      "Power is isolated before the old thermostat is removed.",
+      "The new thermostat is wired, mounted and set to the right mode for your system.",
+      "We test that the AC responds and show you the controls.",
+    ],
+    subServices: [
+      { title: "Thermostat Replacement", description: "Faulty or blank thermostats replaced with a working unit.", image: images.subServices["thermostat-installation"][0] },
+      { title: "New Thermostat Installation", description: "Digital thermostats fitted in new apartments and fit-outs.", image: images.subServices["thermostat-installation"][1] },
+      { title: "Digital & Programmable Thermostats", description: "Weekly schedules and temperature limits set up with you.", image: images.subServices["thermostat-installation"][2] },
+      { title: "Thermostat Faults & Settings", description: "Wrong temperatures, wrong modes and unresponsive controls diagnosed.", image: images.subServices["thermostat-installation"][3] },
+    ],
+    process: serviceProcess["thermostat-installation"],
+    faqs: [
+      {
+        question: "How do I know if my thermostat is faulty?",
+        answer:
+          "Common signs are a blank or flickering display, buttons that do not respond, a room that never reaches the set temperature, or an AC that runs constantly or cycles on and off. The AC unit itself can cause the same symptoms, so we check before replacing anything.",
+      },
+      {
+        question: "Can you replace my old thermostat with a digital one?",
+        answer:
+          "Often, as long as the new thermostat is compatible with your AC system. We check the system type and the wiring first.",
+      },
+      {
+        question: "Will any thermostat work with my AC?",
+        answer:
+          "No. Thermostats differ by system type, voltage and the number of connections, so a replacement has to match your unit. Send a photo of the old thermostat and the AC label and we will confirm.",
+      },
+      {
+        question: "Can the thermostat be at fault if the AC still runs?",
+        answer:
+          "Yes. A thermostat that reads the room temperature wrongly can leave the AC running too long or not enough. Part of our check is comparing its reading with the actual room temperature.",
+      },
+      {
+        question: "Do you install thermostats in new apartments?",
+        answer:
+          "Yes. We fit digital thermostats in new apartments, villas and fit-outs, and test each one with its AC unit.",
+      },
+      {
+        question: "Can you set up a weekly schedule?",
+        answer:
+          "Where the thermostat supports it. We set the schedule and temperature limits with you and show you how to change them.",
+      },
+      {
+        question: "How do I get a quote for a thermostat?",
+        answer:
+          "Send photos of the thermostat and the AC unit label on WhatsApp. We confirm what is needed and the price before work starts.",
+      },
+    ],
+    relatedSlugs: ["ac-maintenance-repair", "ac-installation", "electrical", "apartment-maintenance"],
+    metaDescription:
+      "AC thermostat installation and replacement in Dubai. Digital thermostats fitted, wired, set up and tested for your AC system. Free quote.",
+    guide: {
+      eyebrow: "Thermostat Guide",
+      title: "Thermostat or AC Fault?",
+      description: "Quick checks to make before you call.",
+      items: [
+        {
+          title: "Blank or Dead Display",
+          text: "Often the thermostat or its power supply. If the AC unit itself still responds elsewhere, the thermostat is the likely cause.",
+        },
+        {
+          title: "Room Never Cools",
+          text: "It could be the thermostat reading wrongly or the AC itself. Compare the display with a room thermometer.",
+        },
+        {
+          title: "AC Runs Constantly",
+          text: "A faulty thermostat can keep calling for cooling, but so can a dirty or undersized unit.",
+        },
+        {
+          title: "Wrong Mode or Schedule",
+          text: "Check the mode, fan and schedule settings first. Resetting or reprogramming may be all that is needed.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "AC Thermostat Installation in Dubai",
+      paragraphs: [
+        "The thermostat is the part of the AC you touch every day, and one of the simpler parts to fix, yet a faulty one is often mistaken for a failing AC. Checking it first can save a more expensive call-out.",
+        "We handle thermostat work alongside our wider [[AC maintenance and repair|/services/ac-maintenance-repair]] service, and fit them for units installed through our [[AC installation|/services/ac-installation]] service. Supply-side electrical faults are covered by our [[electrical team|/services/electrical]].",
+        "Send a photo of the thermostat and the AC label on WhatsApp and we will tell you what is likely wrong and what the job involves before we visit.",
       ],
     },
   },
