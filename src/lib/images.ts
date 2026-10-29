@@ -881,12 +881,12 @@ export const images = {
     "leak-detection": plumbingGallery("leak-detection"),
     "drain-cleaning": plumbingGallery("drain-cleaning"),
     "emergency-maintenance": plumbingGallery("emergency-maintenance"),
-    waterproofing: [servicePhotos.waterproofing, servicePhotos["water-tank-cleaning"], servicePhotos["leak-detection"]],
-    "water-tank-cleaning": [servicePhotos["water-tank-cleaning"], servicePhotos.waterproofing, servicePhotos["leak-detection"]],
+    waterproofing: [servicePhotos.waterproofing, servicePhotos["wp-roof"], servicePhotos["wp-bathroom"], servicePhotos["wp-balcony"], servicePhotos["wp-crack"]],
+    "water-tank-cleaning": [servicePhotos["water-tank-cleaning"], servicePhotos["wt-ground"], servicePhotos["wt-villa"], servicePhotos["wt-valve"]],
     "deep-cleaning": [servicePhotos["deep-cleaning"], servicePhotos["sofa-carpet-cleaning"]],
     "sofa-carpet-cleaning": [servicePhotos["sofa-carpet-cleaning"], servicePhotos["deep-cleaning"]],
-    "gypsum-false-ceiling": [servicePhotos["gypsum-false-ceiling"], servicePhotos.tiling],
-    tiling: [servicePhotos.tiling, servicePhotos["gypsum-false-ceiling"]],
+    "gypsum-false-ceiling": [servicePhotos["gypsum-false-ceiling"], servicePhotos["gyp-ceiling"], servicePhotos["gyp-partition"], servicePhotos["gyp-cove"], servicePhotos["gyp-repair"]],
+    tiling: [servicePhotos.tiling, servicePhotos["tile-floor"], servicePhotos["tile-wall"], servicePhotos["tile-grout"], servicePhotos["tile-replace"]],
     electrical: [servicePhotos.electrical, servicePhotos["electrical-wiring"]],
     "renovation-fit-out": [servicePhotos["renovation-fit-out"], servicePhotos["renovation-before-after"]],
     "apartment-maintenance": [servicePhotos["apartment-maintenance"], servicePhotos["apartment-handyman"], servicePhotos["renovation-before-after"]],
@@ -979,6 +979,7 @@ Object.assign(images.subServices, {
   "epoxy-flooring": [wp.epoxyStudio, wp.epoxyDoorway, wp.epoxyEdge, wp.epoxyRoller],
   "furniture-painting": [wp.patioSet, wp.chairBlack, wp.diningTable, wp.dresser],
   "thermostat-installation": [wp.thermostatBoxed, wp.thermostatSwitch, wp.thermostat20, wp.thermostatGreen],
+  "door-painting": [wp.doorWhitePanel, wp.doorLacquered, wp.doorBlackOak, wp.doorTeal],
 });
 // Adds work photos after a gallery's existing images, which stay first.
 const withWork = (slug: string, ...photos: string[]) => {
