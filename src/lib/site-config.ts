@@ -39,13 +39,14 @@ export const siteConfig = {
   contentUpdated: "2026-10-21",
 
   hours: [
-    { days: "Monday – Saturday", time: "8:00 AM – 6:00 PM" },
-    { days: "Sunday", time: "Emergency call-outs only" },
+    { days: "Monday – Saturday", time: "8:00 AM – 8:00 PM" },
+    { days: "Sunday", time: "Closed" },
   ],
 
   tradeLicenceNumber: "1381823",
   // Google Business Profile (knowledge panel), used for "read our reviews" links and schema sameAs.
-  googleBusinessProfileUrl: "https://www.google.com/search?kgmid=/g/11ln7mnpcd",
+  googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJe8HrXtewVgARXQ4LZMawVoA",
+  googleBusinessProfileUrl: "https://maps.google.com/maps?cid=9247773250980351581",
 
   social: {
     instagram: "https://www.instagram.com/toptiertechservices",

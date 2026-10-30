@@ -855,7 +855,7 @@ export const services: Service[] = [
       {
         question: "Do you offer emergency water heater replacement?",
         answer:
-          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out, including on Sundays when we only take emergency jobs. Switch the heater off at the isolator and close its isolation valve while you wait.",
+          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out, and we respond as quickly as we can, although we are closed on Sundays. Switch the heater off at the isolator and close its isolation valve while you wait.",
       },
       {
         question: "Do you repair and replace geysers, including Ariston?",
@@ -2921,7 +2921,7 @@ export const services: Service[] = [
     description:
       "Emergency maintenance for leaks, burst pipes, electrical faults, AC failures and no hot water, with call-outs by phone or WhatsApp.",
     overview:
-      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a water heater that is leaking. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai. On Sundays we handle emergency call-outs only; other enquiries are answered on the next working day.",
+      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a water heater that is leaking. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai. We are closed on Sundays; enquiries are answered on the next working day.",
     icon: ShieldAlert,
     image: images.services["emergency-maintenance"],
     heroImage: images.services["emergency-maintenance"],
@@ -2972,7 +2972,7 @@ export const services: Service[] = [
       {
         question: "Do you work on Sundays?",
         answer:
-          "On Sundays we handle emergency call-outs only. Other enquiries are answered on the next working day.",
+          "We are closed on Sundays. Enquiries are answered on the next working day.",
       },
       {
         question: "What should I do while I wait for a technician?",

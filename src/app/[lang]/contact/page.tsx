@@ -171,7 +171,7 @@ export default async function ContactPage() {
           <div className="flex flex-col gap-3">
             <h2 className="text-xl font-extrabold tracking-tight text-ink-900">{t("Urgent Problems")}</h2>
             <p className="text-base leading-relaxed text-ink-600">
-              {t("For a burst pipe, a major leak or an electrical fault, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. On Sundays we handle emergency call-outs only; other enquiries are answered on the next working day.")}
+              {t("For a burst pipe, a major leak or an electrical fault, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We are closed on Sundays; enquiries are answered on the next working day.")}
             </p>
           </div>
         </Container>
