@@ -111,7 +111,7 @@ export async function Footer() {
             <ul className="flex flex-col gap-3 text-sm text-ink-300">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                {t("Dubai, United Arab Emirates")}
+                {t(siteConfig.address.full)}
               </li>
               <li>
                 <a href={siteConfig.phoneHref} className="flex items-center gap-2.5 hover:text-white">

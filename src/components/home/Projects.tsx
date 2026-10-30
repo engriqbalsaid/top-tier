@@ -19,8 +19,8 @@ export async function Projects() {
           description={t("A look at recent maintenance and repair work completed for villas, apartments and commercial properties.")}
         />
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {featured.map((project, index) => (
-            <ProjectCard key={project.slug} project={project} alt={projectAlt(t, project)} priority={index === 0} />
+          {featured.map((project) => (
+            <ProjectCard key={project.slug} project={project} alt={projectAlt(t, project)} />
           ))}
         </div>
         <div className="flex justify-center">

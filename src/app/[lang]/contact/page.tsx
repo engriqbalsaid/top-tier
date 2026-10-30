@@ -93,6 +93,18 @@ export default async function ContactPage() {
               </span>
               <span>
                 <span className="block text-xs font-semibold uppercase tracking-wide text-ink-500">
+                  {t("Office")}
+                </span>
+                <span className="block text-base font-bold text-ink-900">{t(siteConfig.address.full)}</span>
+              </span>
+            </div>
+
+            <div className="flex items-start gap-4 rounded-2xl border border-ink-100 bg-white p-5">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <MapPin className="h-6 w-6" aria-hidden="true" />
+              </span>
+              <span>
+                <span className="block text-xs font-semibold uppercase tracking-wide text-ink-500">
                   {t("Coverage Area")}
                 </span>
                 <span className="block text-base font-bold text-ink-900">{t("Dubai, United Arab Emirates")}</span>

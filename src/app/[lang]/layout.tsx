@@ -57,7 +57,7 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
     metadataBase: new URL(siteConfig.url),
     applicationName: brand,
     title: {
-      default: `${t("Property Maintenance & Technical Services Dubai")} | ${shortBrand}`,
+      default: `${brand} | ${t("Maintenance & Repairs in Dubai")}`,
       template: `%s | ${shortBrand}`,
     },
     description,
@@ -113,11 +113,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness",
+    "@id": `${siteConfig.url}/#organization`,
     name: t(siteConfig.legalName),
     alternateName: lang === "ar" ? [siteConfig.legalName] : [t(siteConfig.legalName)],
     image: `${siteConfig.url}/brand/logo.png`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${siteConfig.url}/brand/logo.png`,
+    },
     url: `${siteConfig.url}${localizePath("/", lang)}`,
-    inLanguage: htmlLang,
     sameAs: [siteConfig.social.facebook, siteConfig.social.instagram, siteConfig.googleBusinessProfileUrl],
     identifier: {
       "@type": "PropertyValue",
@@ -128,6 +132,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     email: siteConfig.email,
     address: {
       "@type": "PostalAddress",
+      streetAddress: `${t(siteConfig.address.street)}, ${t(siteConfig.address.area)}`,
       addressLocality: t(siteConfig.address.locality),
       addressRegion: t(siteConfig.address.region),
       addressCountry: siteConfig.address.countryCode,
@@ -136,7 +141,14 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       "@type": "City",
       name: t("Dubai"),
     },
-    availableLanguage: ["English", "Arabic"],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone: siteConfig.phoneDisplay,
+      email: siteConfig.email,
+      areaServed: "AE",
+      availableLanguage: ["English", "Arabic"],
+    },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -150,6 +162,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const webSiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteConfig.url}/#website`,
+    publisher: { "@id": `${siteConfig.url}/#organization` },
     name: t(siteConfig.name),
     alternateName: [t("Top Tier"), t("Top Tier Technical Services Dubai")],
     url: `${siteConfig.url}/`,

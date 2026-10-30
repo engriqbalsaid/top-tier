@@ -144,8 +144,8 @@ export default async function AboutPage() {
               <dd>{t(siteConfig.legalName)}</dd>
               <dt className="font-semibold text-ink-900">{t("Trade licence no.")}</dt>
               <dd>{siteConfig.tradeLicenceNumber}</dd>
-              <dt className="font-semibold text-ink-900">{t("Based in")}</dt>
-              <dd>{t("Dubai, United Arab Emirates")}</dd>
+              <dt className="font-semibold text-ink-900">{t("Office")}</dt>
+              <dd>{t(siteConfig.address.full)}</dd>
               <dt className="font-semibold text-ink-900">{t("Phone & WhatsApp")}</dt>
               <dd>
                 <a href={siteConfig.phoneHref} className="font-semibold text-primary hover:underline"><span dir="ltr">{siteConfig.phoneDisplay}</span></a>

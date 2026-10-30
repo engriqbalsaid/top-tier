@@ -48,9 +48,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.flatMap((route) =>
     bothLocales(route, {
-      lastModified: new Date(),
-      changeFrequency: route === "" ? "weekly" : "monthly",
-      priority: route === "" ? 1 : 0.7,
       ...(route === "" && { images: uniqueImages([images.heroHome]) }),
       ...(route === "/projects" && { images: uniqueImages(projects.map((project) => project.image)) }),
     })
@@ -58,9 +55,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const serviceEntries: MetadataRoute.Sitemap = services.flatMap((service) =>
     bothLocales(`/services/${service.slug}`, {
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
       images: uniqueImages([service.heroImage, ...getServiceGalleryImages(service)]),
     })
   );
@@ -68,9 +62,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const serviceAreaEntries: MetadataRoute.Sitemap = services.flatMap((service) =>
     getAreasForService(service.slug).flatMap((area) =>
       bothLocales(`/services/${service.slug}/${area.slug}`, {
-        lastModified: new Date(),
-        changeFrequency: "monthly" as const,
-        priority: 0.6,
         images: uniqueImages([...(areaPhotos[area.slug]?.map((photo) => photo.src) ?? []), images.areas[area.slug] ?? service.heroImage]),
       })
     )
@@ -78,9 +69,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const subServiceEntries: MetadataRoute.Sitemap = subServicePages.flatMap((page) =>
     bothLocales(`/services/${page.parent}/${page.slug}`, {
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
       images: uniqueImages([page.image]),
     })
   );
@@ -88,8 +76,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogEntries: MetadataRoute.Sitemap = getPublishedPosts().flatMap((post) =>
     bothLocales(`/blog/${post.slug}`, {
       lastModified: new Date(post.updated),
-      changeFrequency: "monthly",
-      priority: 0.6,
       images: uniqueImages([post.image.src]),
     })
   );

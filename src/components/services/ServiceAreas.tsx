@@ -7,6 +7,9 @@ import { getAreasForService } from "@/lib/dubai-areas";
 import { getT } from "@/i18n/server";
 
 export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: string }) {
+  const areas = getAreasForService(slug);
+  // Umbrella pages (such as property maintenance) have no area pages of their own.
+  if (areas.length === 0) return null;
   const t = await getT();
   return (
     <section className="bg-surface py-16 sm:py-20">
@@ -17,7 +20,7 @@ export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTi
           description={t("Our technicians cover villas, apartments and commercial properties across Dubai, including:")}
         />
         <div className="mx-auto flex max-w-3xl flex-wrap justify-center gap-3">
-          {getAreasForService(slug).map((area) => (
+          {areas.map((area) => (
             <Link
               key={area.slug}
               href={`/services/${slug}/${area.slug}`}
