@@ -28,7 +28,7 @@ export function getAreaIntroParagraphs(
   const label = area.alias ? `${area.name} (${area.alias})` : area.name;
   return [
     t(
-      "{label} is one of Dubai's well-established communities, known for its {character}. Properties in {area} need dependable {service} just like anywhere else in the city, and our technicians are familiar with the building access rules and layouts common across {area}.",
+      "{label} is one of Dubai's well-established communities, known for {character}. Properties in {area} need dependable {service} just like anywhere else in the city, and our technicians are familiar with the building access rules and layouts common across {area}.",
       { label, character: area.character, area: area.name, service: service.shortTitle }
     ),
     t(
