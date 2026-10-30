@@ -137,6 +137,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
     inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
     url: `${siteConfig.url}${localizePath(`/services/${service.slug}/${area.slug}`, locale)}`,
     provider: {
+      "@id": `${siteConfig.url}/#organization`,
       "@type": "HomeAndConstructionBusiness",
       name: t(siteConfig.legalName),
       telephone: siteConfig.phoneDisplay,

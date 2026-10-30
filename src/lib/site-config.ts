@@ -26,6 +26,9 @@ export const siteConfig = {
   email: "info@toptiertechservices.com",
 
   address: {
+    street: "Al Shaikh Building 05",
+    area: "Al Khabeesi",
+    full: "Al Shaikh Building 05, Al Khabeesi, Dubai",
     locality: "Dubai",
     region: "Dubai",
     country: "United Arab Emirates",
