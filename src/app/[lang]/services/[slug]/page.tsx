@@ -29,6 +29,9 @@ export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
 }
 
+// Hourly, so links to scheduled blog articles appear on the article's publish date.
+export const revalidate = 3600;
+
 export async function generateMetadata(props: PageProps<"/[lang]/services/[slug]">): Promise<Metadata> {
   const { lang, slug } = await props.params;
   if (!isLocale(lang)) return {};
