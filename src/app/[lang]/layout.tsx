@@ -122,6 +122,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       url: `${siteConfig.url}/brand/logo.png`,
     },
     url: `${siteConfig.url}${localizePath("/", lang)}`,
+    hasMap: siteConfig.googleBusinessProfileUrl,
     sameAs: [siteConfig.social.facebook, siteConfig.social.instagram, siteConfig.googleBusinessProfileUrl],
     identifier: {
       "@type": "PropertyValue",
@@ -154,7 +155,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         "@type": "OpeningHoursSpecification",
         dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         opens: "08:00",
-        closes: "18:00",
+        closes: "20:00",
       },
     ],
   };

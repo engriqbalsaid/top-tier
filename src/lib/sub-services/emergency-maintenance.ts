@@ -17,7 +17,7 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
       "Urgent repairs cover problems that cannot wait but are not a burst pipe, an electrical fault or an AC breakdown, such as a door that will not lock, a broken window, a blocked drain that is overflowing or a failed water heater. For urgent problems call us rather than using the form; we make the situation safe first and then fix the cause.",
     intro: [
       "Not every emergency fits a neat category. A front door that will not lock, a broken window, an overflowing drain, a water heater leaking or a fitting that has come loose and is a hazard can all be urgent, even though they are not the classic burst pipe or electrical fault.",
-      "Call or WhatsApp us and tell us what is happening, with a photo if you can. We tell you what to switch off or isolate while we make our way, make the immediate danger safe first and then fix the cause. We respond as quickly as possible across Dubai. On Sundays we handle emergency call-outs only. For the common emergencies see [[leak detection|/services/leak-detection]], [[electrical services|/services/electrical]] and [[AC maintenance and repair|/services/ac-maintenance-repair]]. The full service is on our [[emergency maintenance|/services/emergency-maintenance]] page.",
+      "Call or WhatsApp us and tell us what is happening, with a photo if you can. We tell you what to switch off or isolate while we make our way, make the immediate danger safe first and then fix the cause. We respond as quickly as possible across Dubai. We are closed on Sundays. For the common emergencies see [[leak detection|/services/leak-detection]], [[electrical services|/services/electrical]] and [[AC maintenance and repair|/services/ac-maintenance-repair]]. The full service is on our [[emergency maintenance|/services/emergency-maintenance]] page.",
     ],
     signs: [
       "A door or window that cannot be secured",
@@ -43,7 +43,7 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
     factors: [
       "The nature of the fault and how safe it is to leave",
       "Whether parts are needed",
-      "The time of the call, with Sundays for emergency call-outs only",
+      "The time of the call, with Sunday being a closed day",
       "The location and access",
       "Whether you are a contract customer",
     ],
@@ -61,7 +61,7 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Do you work on Sundays?",
         answer:
-          "On Sundays we handle emergency call-outs only. Other enquiries are answered on the next working day.",
+          "We are closed on Sundays. Enquiries are answered on the next working day.",
       },
       {
         question: "Do contract customers get priority?",
