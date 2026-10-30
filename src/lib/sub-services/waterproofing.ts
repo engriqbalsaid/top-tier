@@ -9,7 +9,7 @@ export const waterproofingSubServices: SubServicePage[] = [
     slug: "roof-waterproofing",
     cardTitle: "Roof Waterproofing",
     title: "Roof Waterproofing",
-    seoTitle: "Roof Waterproofing",
+    seoTitle: "Roof Waterproofing & Leak Repair",
     metaDescription:
       "Roof waterproofing in Dubai: flat roofs and terraces prepared, repaired and treated with a membrane or coating, with drains and upstands detailed. Free quote.",
     tagline: "Flat roofs prepared, sealed and tested before they are handed back",

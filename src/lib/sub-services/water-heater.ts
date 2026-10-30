@@ -155,7 +155,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
     slug: "thermostat-and-element-replacement",
     cardTitle: "Thermostat & Element Replacement",
     title: "Water Heater Thermostat and Element Replacement",
-    seoTitle: "Water Heater Thermostat & Element Replacement",
+    seoTitle: "Water Heater Thermostat & Element",
     metaDescription:
       "Water heater thermostat and heating element replacement in Dubai: failed parts tested and replaced like-for-like, with the unit refilled and tested.",
     tagline: "Failed thermostats and heating elements replaced to the unit's rating",
