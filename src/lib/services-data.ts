@@ -5405,6 +5405,7 @@ export const featuredServiceSlugs = [
   "waterproofing",
   "tiling",
   "renovation-fit-out",
+  "property-maintenance",
 ];
 
 export const tradeServices = services.filter((s) => s.category === "trade");
