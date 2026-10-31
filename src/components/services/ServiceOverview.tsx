@@ -11,6 +11,14 @@ export async function ServiceOverview({ service }: { service: Service }) {
   return (
     <section className="py-16 sm:py-20">
       <Container className="flex flex-col gap-12">
+        {service.quickAnswer && (
+          <p
+            data-speakable
+            className="rounded-2xl border border-primary/20 bg-white p-6 text-base font-medium leading-relaxed text-ink-800 shadow-card sm:text-lg"
+          >
+            {service.quickAnswer}
+          </p>
+        )}
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14">
           <p className="text-base leading-relaxed text-ink-600 sm:text-lg">{service.overview}</p>
           <ContentFigure

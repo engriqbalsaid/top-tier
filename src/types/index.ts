@@ -90,6 +90,15 @@ export interface Service {
     // inline links by renderRichText — see src/lib/rich-text.tsx.
     paragraphs: string[];
   };
+  // A 40 to 60 word direct answer shown first on the page, for search and
+  // answer engines to quote.
+  quickAnswer?: string;
+  // Extra written sections after the Local Guide, each with an optional table.
+  extraSections?: {
+    title: string;
+    paragraphs: string[];
+    table?: { caption: string; headers: string[]; rows: string[][] };
+  }[];
 }
 
 export interface Project {
