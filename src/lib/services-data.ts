@@ -650,6 +650,7 @@ export const services: Service[] = [
         "We carry out painting for apartments, villas, townhouses and offices across Dubai, from Dubai Marina, Downtown and Business Bay to JVC, Arabian Ranches and Dubai Hills. Whether it is a single feature wall, a boundary wall, doors and frames, or a full villa repaint, request a free quote and we will get back to you quickly.",
         "Wondering when it is time to repaint? Our guide on [[how long interior paint lasts in Dubai|/blog/how-long-does-interior-paint-last-dubai]] explains what shortens paint life and the signs to look for.",
         "For a villa that needs repainting along with other repairs, our [[villa maintenance|/services/villa-maintenance]] team can plan the painting together with AC, plumbing and electrical work.",
+        "Doors and joinery that need repair before repainting go to our [[carpentry team|/services/carpentry]].",
       ],
     },
   },
@@ -789,6 +790,56 @@ export const services: Service[] = [
         },
       ],
     },
+    quickAnswer:
+      "Carpentry in Dubai covers repairing, adjusting and replacing doors, cabinets, wardrobes and other fitted woodwork, and building custom shelving and partitions. Top Tier Technical Services inspects the job first, repairs rather than replaces where it can, measures custom pieces on site and gives a written quotation before work starts.",
+    extraSections: [
+      {
+        title: "Repair, Adjust, Replace or Build New?",
+        paragraphs: [
+          "Most carpentry calls end in one of four outcomes. We tell you honestly which one fits, because a repair is usually faster and cheaper than replacement, but not always.",
+        ],
+        points: [
+          { title: "Adjust", text: "Doors that stick or won't close are often fixed by adjusting hinges, the frame or the lock, without replacing anything.", icon: Ruler },
+          { title: "Repair", text: "Cabinets, wardrobes and joinery are repaired where possible, including doors, drawers and hardware.", icon: Hammer },
+          { title: "Replace", text: "If a door or fitting is beyond repair, we replace and fit it, including hinges and locks.", icon: CheckCircle2 },
+          { title: "Build to Fit", text: "Custom shelving and partitions are measured on site and built to your exact space.", icon: Wrench },
+        ],
+        images: [
+          { src: workPhotos.doorLacquered, alt: "Glossy lacquered wooden entrance door with horizontal grooves" },
+          { src: workPhotos.shelving, alt: "Black open shelving unit holding books and decorative items" },
+        ],
+      },
+      {
+        title: "Carpentry for Homes, Offices and Rental Units",
+        paragraphs: [
+          "The same repair can mean different things depending on who it is for. These are the situations we see most often.",
+        ],
+        points: [
+          { title: "Villas and Family Homes", text: "Doors, wardrobes and kitchens that see daily use, repaired in one visit alongside other jobs where possible.", icon: Home },
+          { title: "Tenants and Landlords", text: "Doors, cabinets and fittings put right before handover, so a unit can be re-let without delay.", icon: Users },
+          { title: "Offices and Shops", text: "Partitions, shelving and door fixes scheduled around business hours.", icon: Briefcase },
+          { title: "Flat-Pack and Fitted Furniture", text: "Assembly of beds, wardrobes and desks, with tall units fixed to the wall for safety.", icon: Armchair },
+        ],
+      },
+      {
+        title: "Woodwork Check Routine for Dubai Properties",
+        paragraphs: [
+          "Wood and board fittings move with heat and humidity, so a quick check twice a year catches problems early. This is a typical routine. Adjust it to the age and use of the property.",
+        ],
+        table: {
+          caption: "Typical woodwork check routine for a Dubai home",
+          headers: ["Check", "Typical frequency", "What to look for"],
+          rows: [
+            ["Doors and hinges", "Twice a year", "Sticking, dragging, uneven gaps and loose hinge screws"],
+            ["Locks and handles", "Twice a year", "Stiff latches, loose handles and worn locks"],
+            ["Kitchen cabinet hinges and drawer runners", "Once a year", "Sagging doors, noisy or sticking drawers"],
+            ["Wardrobe sliding tracks", "Once a year", "Doors jumping the track and dirt in the runners"],
+            ["Tall furniture fixed to the wall", "Once a year", "Loose fixings that need re-tightening"],
+            ["Wood edges near bathrooms and kitchens", "As wear appears", "Swelling, lifting edges and damaged sealant"],
+          ],
+        },
+      },
+    ],
     seoSection: {
       title: "Common Carpentry Repairs in Dubai Properties",
       paragraphs: [
@@ -1316,6 +1367,7 @@ export const services: Service[] = [
         "False ceilings are one of the most common ways to modernise a room in Dubai — they neatly hide wiring, AC ducting and pipework while creating space for recessed and cove lighting that a flat ceiling can't offer. They're also one of the first places water damage shows up after a roof or pipe leak, appearing as a brown stain or a sagging section long before the source of the leak is obvious.",
         "A water-damaged section can usually be repaired without redoing the whole ceiling, provided the underlying leak — often electrical conduit or plumbing running above — is fixed first, which is why this work is frequently paired with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. Read more [[about our team|/about]] and how we sequence ceiling, electrical and plumbing work on the same job.",
         "Cracks in a false ceiling are not always harmless. Our guide to [[gypsum false ceiling cracks|/blog/gypsum-false-ceiling-cracks-dubai]] explains which cracks are cosmetic and which point to water or sagging.",
+        "Doors, frames and shelving around a new ceiling or partition are handled by our [[carpentry team|/services/carpentry]].",
       ],
     },
   },
@@ -1419,6 +1471,7 @@ export const services: Service[] = [
         "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Services|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
         "After a fit-out, our [[commercial maintenance|/services/commercial-maintenance]] team can look after the premises with scheduled visits.",
         "New bathrooms and kitchens need pipework and fittings. Our [[plumbing team|/services/plumbing]] handles installation and connections.",
+        "New partitions, shelving and built-in joinery are made by our [[carpentry team|/services/carpentry]] and fitted on site.",
       ],
     },
   },
@@ -2235,6 +2288,7 @@ export const services: Service[] = [
         "We work around business hours where possible to minimise disruption, and our [[Electrical Works|/services/electrical]] team is often the first call for commercial clients dealing with tripping breakers or lighting faults. For businesses that can't afford unplanned downtime, a [[maintenance contract|/maintenance-contracts]] gives priority response times and scheduled checks across AC, electrical and plumbing systems.",
         "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs: scheduled AC servicing and electrical checks catch faults before opening hours are affected, and a single team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
         "Washroom plumbing for offices and shops is handled by our [[plumbing team|/services/plumbing]], with visits outside business hours where needed.",
+        "Partitions, shelving and door fixes for offices and shops are handled by our [[carpentry team|/services/carpentry]], scheduled around business hours.",
       ],
     },
   },
@@ -3075,6 +3129,7 @@ export const services: Service[] = [
         "Handing back or taking over a rental? Our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]] explains what the tenancy law says and what to clean and photograph.",
         "Check that the water heater works before you hand over or move in. Our [[water heater service|/services/water-heater]] can inspect, repair or replace it.",
         "Check taps, drains, toilets and hoses before handover. Our [[plumbing team|/services/plumbing]] can repair what you find.",
+        "Doors, cabinets and fittings can be repaired before handover by our [[carpentry team|/services/carpentry]].",
       ],
     },
   },
@@ -3169,6 +3224,7 @@ export const services: Service[] = [
         "For several units, a [[maintenance contract|/maintenance-contracts]] keeps visits scheduled across your portfolio, and [[AC cleaning|/services/ac-cleaning]] before peak season keeps guests comfortable.",
         "A water heater left switched off or unused between guests should be checked. See our [[water heater repair and maintenance|/services/water-heater]] page.",
         "Leaks, blocked drains and dripping taps between guests are handled by our [[plumbing team|/services/plumbing]].",
+        "Worn doors, cabinets and fittings between guests are repaired by our [[carpentry team|/services/carpentry]].",
       ],
     },
   },
