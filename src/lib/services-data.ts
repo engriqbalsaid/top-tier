@@ -141,6 +141,7 @@ export const services: Service[] = [
         "If the problem is a blank display or a room that never reaches the set temperature, see our [[thermostat installation and replacement|/services/thermostat-installation]] page.",
         "Looking after the AC in a whole house? Our [[villa maintenance|/services/villa-maintenance]] service covers every AC unit in a villa alongside plumbing, electrical and painting, as one-off visits or an annual contract.",
         "Tenants and owners of flats can book AC servicing together with plumbing and electrical checks through our [[apartment maintenance|/services/apartment-maintenance]] service.",
+        "Offices, shops and showrooms can have AC servicing planned outside trading hours through our [[commercial maintenance|/services/commercial-maintenance]] service.",
       ],
     },
   },
@@ -340,6 +341,7 @@ export const services: Service[] = [
         "Electrical safety checks can be part of a regular [[villa maintenance|/services/villa-maintenance]] schedule, alongside AC, plumbing and painting.",
         "If a water heater keeps tripping the breaker, our [[water heater repair|/services/water-heater]] team checks the heating element and wiring together with the electrical connection.",
         "Socket, breaker and lighting repairs are part of our [[apartment maintenance|/services/apartment-maintenance]] service for tenants, owners and landlords.",
+        "Businesses can add electrical safety checks and repairs to a planned [[commercial maintenance|/services/commercial-maintenance]] schedule, with visits outside business hours where needed.",
       ],
     },
   },
@@ -446,6 +448,7 @@ export const services: Service[] = [
         "Villa owners can bundle plumbing checks with AC, electrical and painting under one [[villa maintenance contract|/services/villa-maintenance]], with a single point of contact.",
         "Leaking tanks, valves and connections are covered by our [[water heater repair and installation|/services/water-heater]] service, which also fits replacements.",
         "Apartment owners and tenants can combine plumbing repairs with AC and electrical work in one visit through our [[apartment maintenance|/services/apartment-maintenance]] service.",
+        "Washroom and leak repairs for offices and shops are covered by our [[commercial maintenance|/services/commercial-maintenance]] service, scheduled around trading hours.",
       ],
     },
   },
@@ -1362,6 +1365,7 @@ export const services: Service[] = [
       paragraphs: [
         "A renovation almost always touches more than one trade — painting, flooring, partitions and electrical work usually need to happen in a specific order, and projects slow down fast when different contractors aren't coordinated. Office fit-outs in particular tend to run against a lease deadline, so sequencing the work correctly matters as much as the quality of any single trade.",
         "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Services|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
+        "After a fit-out, our [[commercial maintenance|/services/commercial-maintenance]] team can look after the premises with scheduled visits.",
       ],
     },
   },
@@ -2120,6 +2124,56 @@ export const services: Service[] = [
         },
       ],
     },
+    quickAnswer:
+      "Commercial maintenance in Dubai is the upkeep and repair of an office, shop or business unit's AC, electrical, plumbing, painting and fittings, planned so the business keeps running. Top Tier Technical Services does it as scheduled visits or call-outs, outside business hours where needed, with one team across every unit or floor.",
+    extraSections: [
+      {
+        title: "Commercial Maintenance for Every Type of Premises",
+        paragraphs: [
+          "An office, a shop and a multi-floor building each fail in different ways, and each has different times when work can happen. We plan the arrangement around the premises, not the other way around.",
+        ],
+        points: [
+          { title: "Offices and Business Centres", text: "AC, lighting, power and washrooms kept running so staff stay comfortable, with servicing planned before the summer peak.", icon: Briefcase },
+          { title: "Retail Units and Showrooms", text: "Lighting, display power and finishes kept to a customer-facing standard, with work done before opening or after closing.", icon: Building },
+          { title: "Multi-Unit and Multi-Floor Buildings", text: "One team and one maintenance history across every unit or floor, with consolidated invoicing available.", icon: Building2 },
+          { title: "A Single Shop or Office", text: "No minimum portfolio size. A single unit can have the same planned service as a larger property.", icon: Home },
+        ],
+        images: [
+          { src: workPhotos.trackLights, alt: "Office with black track lighting along the ceiling and floor outlet boxes" },
+          { src: workPhotos.dbWiring, alt: "Open electrical distribution board with colour-coded wiring and breakers" },
+        ],
+      },
+      {
+        title: "Working Around Your Business Hours",
+        paragraphs: [
+          "Downtime costs a business more than a home, so when the work happens matters as much as what is done. These are the arrangements we use most often, agreed with you before the first visit.",
+        ],
+        points: [
+          { title: "Before Opening", text: "Early visits to finish routine jobs before staff or customers arrive.", icon: Clock3 },
+          { title: "After Closing and Weekends", text: "Evening or weekend visits for work that cannot happen while the premises are in use.", icon: Timer },
+          { title: "Building Management Coordination", text: "We coordinate access with the landlord or building management where the building has rules for contractors.", icon: FileText },
+          { title: "One Point of Contact", text: "A consistent team and a maintenance history, so recurring faults are easy to spot.", icon: Headphones },
+        ],
+      },
+      {
+        title: "Planned Preventive Maintenance Schedule",
+        paragraphs: [
+          "Planned preventive maintenance, or PPM, means servicing systems on a fixed schedule instead of waiting for them to fail. This is a typical outline for an office or retail unit. The right frequencies depend on the premises, how many hours it trades and the age of the equipment.",
+        ],
+        table: {
+          caption: "Typical planned preventive maintenance schedule for a Dubai office or retail unit",
+          headers: ["System", "Typical frequency", "What is checked"],
+          rows: [
+            ["AC units", "Every 3 to 4 months, with a service before summer", "Filters, coils, drains, gas pressure and thermostats"],
+            ["Electrical distribution board", "Once a year", "Breakers, wiring condition and loose connections"],
+            ["Lighting and sockets", "Twice a year", "Failed lamps, loose fittings and faulty sockets"],
+            ["Plumbing and washrooms", "Twice a year", "Taps, drains, flushing and signs of leaks"],
+            ["Water heaters", "Once a year", "Element, thermostat and relief valve"],
+            ["Paint and finishes", "As wear appears", "Scuffs, damaged walls, ceilings and flooring edges"],
+          ],
+        },
+      },
+    ],
     seoSection: {
       title: "Technical Maintenance for Dubai Offices and Retail Units",
       paragraphs: [
@@ -2256,6 +2310,7 @@ export const services: Service[] = [
         "Landlords and property managers can also add regular handyman visits to a [[maintenance contract|/maintenance-contracts]], or look at our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services for ongoing cover.",
         "Not sure who to hire? Our guide to [[choosing a reliable handyman in Dubai|/blog/how-to-choose-handyman-dubai]] explains how to check a licence, what to ask and which jobs need a specialist.",
         "Small fittings are handled by our handyman team, while heaters that need repair or replacement go to our [[water heater service|/services/water-heater]].",
+        "Offices and shops that want regular small repairs handled can add them to a [[commercial maintenance|/services/commercial-maintenance]] plan.",
       ],
     },
   },
@@ -4241,6 +4296,7 @@ export const services: Service[] = [
         "We pair painting with our [[office painting|/services/office-painting]] service for offices and with the [[fit-out team|/services/renovation-fit-out]] when new partitions or ceilings are going in.",
         "Exterior and shared areas usually need approval from the landlord or building management, which we can help you plan for.",
         "Commercial floors can be coated as well as painted. See our [[epoxy flooring|/services/epoxy-flooring]] page for seamless, easy-clean floors in shops, studios and showrooms.",
+        "For repairs and upkeep beyond painting, see our [[commercial maintenance|/services/commercial-maintenance]] service for offices, shops and showrooms.",
       ],
     },
   },
@@ -5249,6 +5305,7 @@ export const services: Service[] = [
         "An epoxy floor is only as good as the work beneath it. Most failures trace back to dust, oil, old coatings or damp in the slab, so we spend our time checking and preparing the floor before the first coat goes on.",
         "Epoxy is often chosen for studios, showrooms and offices that want a clean, uninterrupted floor, and for workshops, stores and garages that need something tougher than paint. For the walls, ceilings and doors in the same space, see our [[commercial painting|/services/commercial-painting]] and [[industrial painting|/services/industrial-painting]] pages, and for tiled floors our [[tiling team|/services/tiling]].",
         "Send photos and the floor size on WhatsApp and we will tell you whether epoxy is the right choice, what preparation it needs and what the job involves, before we start.",
+        "Epoxy floors in offices, studios and shops can be included in a planned [[commercial maintenance|/services/commercial-maintenance]] arrangement, so repairs and recoating are scheduled.",
       ],
     },
   },
