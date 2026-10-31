@@ -140,6 +140,7 @@ export const services: Service[] = [
         "Before the hot months, use our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]] to check the basics yourself and know what a proper service includes.",
         "If the problem is a blank display or a room that never reaches the set temperature, see our [[thermostat installation and replacement|/services/thermostat-installation]] page.",
         "Looking after the AC in a whole house? Our [[villa maintenance|/services/villa-maintenance]] service covers every AC unit in a villa alongside plumbing, electrical and painting, as one-off visits or an annual contract.",
+        "Tenants and owners of flats can book AC servicing together with plumbing and electrical checks through our [[apartment maintenance|/services/apartment-maintenance]] service.",
       ],
     },
   },
@@ -338,6 +339,7 @@ export const services: Service[] = [
         "A breaker that keeps tripping is a warning, not a nuisance. Our guide on [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] explains the common causes and when to call an electrician.",
         "Electrical safety checks can be part of a regular [[villa maintenance|/services/villa-maintenance]] schedule, alongside AC, plumbing and painting.",
         "If a water heater keeps tripping the breaker, our [[water heater repair|/services/water-heater]] team checks the heating element and wiring together with the electrical connection.",
+        "Socket, breaker and lighting repairs are part of our [[apartment maintenance|/services/apartment-maintenance]] service for tenants, owners and landlords.",
       ],
     },
   },
@@ -443,6 +445,7 @@ export const services: Service[] = [
         "White crust on taps, clogged showerheads and falling flow can be signs of hard water. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains what to look for and what you can do.",
         "Villa owners can bundle plumbing checks with AC, electrical and painting under one [[villa maintenance contract|/services/villa-maintenance]], with a single point of contact.",
         "Leaking tanks, valves and connections are covered by our [[water heater repair and installation|/services/water-heater]] service, which also fits replacements.",
+        "Apartment owners and tenants can combine plumbing repairs with AC and electrical work in one visit through our [[apartment maintenance|/services/apartment-maintenance]] service.",
       ],
     },
   },
@@ -742,6 +745,7 @@ export const services: Service[] = [
         "Doors that stick or drag in summer are often a humidity problem. Our guide on [[why doors stick and swell in Dubai|/blog/why-doors-stick-swell-dubai]] explains the causes and how a carpenter fixes them.",
         "Once a piece of furniture is repaired, our [[furniture painting|/services/furniture-painting]] service can give it a fresh finish.",
         "Doors, cabinets and joinery repairs can be handled in the same visit as other jobs through our [[villa maintenance|/services/villa-maintenance]] service.",
+        "Door, cabinet and fixture repairs in flats are handled through our [[apartment maintenance|/services/apartment-maintenance]] service.",
       ],
     },
   },
@@ -1778,6 +1782,7 @@ export const services: Service[] = [
         "For larger and luxury villas, home maintenance matters even more: bigger floor plans mean more AC units, more plumbing runs and more finishes to protect. We schedule visits around your household, protect floors and furniture throughout, and keep a record of what's been done, so a high-specification villa stays in the condition it was handed over in.",
         "Our [[villa maintenance checklist for Dubai|/blog/villa-maintenance-checklist-dubai]] lists what to check every month, every season and every year.",
         "Thinking about a yearly plan? Our guide to [[annual maintenance contracts in Dubai|/blog/annual-maintenance-contract-dubai]] explains what a contract should include and the red flags to avoid.",
+        "Looking after an apartment instead of a villa? See our [[apartment maintenance|/services/apartment-maintenance]] page for tenants, owners and landlords.",
       ],
     },
   },
@@ -1914,6 +1919,56 @@ export const services: Service[] = [
         { title: "Move-In & Move-Out Repairs", text: "Before handover we repaint walls, fix fittings, service the AC and check plumbing and electrics, so tenants get their deposit back and landlords can re-let the unit without delay." },
       ],
     },
+    quickAnswer:
+      "Apartment maintenance in Dubai is the upkeep and repair of an apartment's AC, plumbing, electrics, painting and fittings, arranged around building rules and tenants. Top Tier Technical Services handles it for tenants, owners and landlords, including owners abroad, with one team, access coordinated with building management and a written quotation before work starts.",
+    extraSections: [
+      {
+        title: "Apartment Maintenance for Every Situation",
+        paragraphs: [
+          "Who is asking for the repair changes how it should be handled. Here is how we work with each, so the job fits your situation and not just the fault.",
+        ],
+        points: [
+          { title: "Tenants", text: "Repairs booked around your day, with clear timing and respect for your privacy. We can send the invoice to whoever is responsible under the tenancy contract.", icon: Users },
+          { title: "Owners Abroad", text: "We inspect, quote and complete the work with photo updates, so you can approve it remotely.", icon: Globe },
+          { title: "Landlords Between Tenants", text: "Condition checks, repairs and repainting so the unit can be re-let without delay.", icon: Home },
+          { title: "Property Managers", text: "Several units, one team and one point of contact, with visits grouped to keep access requests down.", icon: Building2 },
+        ],
+        images: [
+          { src: workPhotos.thermostatSwitch, alt: "Digital thermostat mounted on a wall next to a light switch in an apartment" },
+          { src: workPhotos.bathroomFitOut, alt: "Bathroom with a toilet, bidet spray and shower fitted" },
+        ],
+      },
+      {
+        title: "Before the Technician Arrives: Building Rules",
+        paragraphs: [
+          "Most apartment towers have rules for contractors, and finding them out first avoids a wasted visit. We coordinate these with building management for you, but it helps to know what to expect.",
+        ],
+        points: [
+          { title: "Access and Registration", text: "Many towers ask contractors to register with building management before they come in.", icon: Building2 },
+          { title: "Working Hours", text: "Buildings often set the hours when repairs and noisy work are allowed.", icon: Clock3 },
+          { title: "Permits for Larger Jobs", text: "Bigger jobs, such as repainting or fit-out work, may need approval from the building before they start.", icon: FileText },
+          { title: "Lift and Parking", text: "Tell us if a service lift or visitor parking has to be booked, so we arrive with the right access.", icon: PhoneCall },
+        ],
+      },
+      {
+        title: "Apartment Maintenance Checklist",
+        paragraphs: [
+          "Small checks catch most apartment faults early. This is a typical routine for a Dubai apartment. Adjust it to the age of the unit and how often it is occupied.",
+        ],
+        table: {
+          caption: "Typical apartment maintenance routine in Dubai",
+          headers: ["Area", "Typical frequency", "What to check"],
+          rows: [
+            ["AC filters", "Monthly", "Clean or replace dirty filters so airflow stays strong"],
+            ["AC servicing", "Every 3 to 4 months", "Coils, drain, gas pressure and fan or fan coil unit"],
+            ["Water heater", "Once a year", "Heating element, thermostat and relief valve"],
+            ["Plumbing and drains", "Twice a year", "Taps, hoses under sinks, drains and signs of damp"],
+            ["Electrical", "Once a year", "Sockets, breakers and the distribution board"],
+            ["Paint and sealant", "When marks or gaps appear", "Scuffs, damp patches and cracked sealant around baths and sinks"],
+          ],
+        },
+      },
+    ],
     seoSection: {
       title: "Apartment Maintenance for Tenants, Owners and Landlords",
       paragraphs: [
@@ -2625,6 +2680,7 @@ export const services: Service[] = [
         "Once the leak is found, our [[plumbing team|/services/plumbing]] repairs pipes and fittings, and failed roofs, terraces or bathroom floors are treated by our [[waterproofing service|/services/waterproofing]]. Read our guide on [[what to do about a ceiling leak|/blog/ceiling-water-leak-dubai-apartment]].",
         "Landlords and property managers can add regular checks to a [[maintenance contract|/maintenance-contracts]].",
         "Want to test for a leak first? Our guide to [[finding hidden water leaks|/blog/water-leak-detection-hidden-leaks-dubai]] explains the meter test and how plumbers locate a leak without breaking walls.",
+        "Leaks in flats often affect the unit below, so our [[apartment maintenance|/services/apartment-maintenance]] team coordinates access with building management.",
       ],
     },
   },
