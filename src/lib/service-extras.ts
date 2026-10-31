@@ -26,7 +26,7 @@ import {
   Zap,
 } from "lucide-react";
 import type { Service } from "@/types";
-import { paintingPhotos, servicePhotos, workPhotos } from "./images";
+import { workPhotos } from "./images";
 
 // Direct answers, icon cards, photos and tables added to service pages. They are
 // merged into the matching service in services-data.ts. Page text is written for
