@@ -438,6 +438,56 @@ export const services: Service[] = [
     relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection", "villa-maintenance"],
     metaDescription:
       "Plumber in Dubai for leak repairs, drain unblocking, pipe replacement and sanitary fittings in homes and offices. Inspection first, quote before work.",
+    quickAnswer:
+      "A plumber in Dubai installs, repairs and maintains a property's water supply, drainage and fittings, from leaking pipes and blocked drains to mixers, toilets and low water pressure. Top Tier Technical Services inspects first, traces the cause of the problem and gives a clear quotation before any work starts.",
+    extraSections: [
+      {
+        title: "Plumbing Problem? What to Do First",
+        paragraphs: [
+          "A few quick steps limit the damage while you wait for a plumber. They are safe for most homes, but if water is near electrical sockets or a ceiling is sagging, keep clear and call us straight away.",
+        ],
+        points: [
+          { title: "Shut Off the Water", text: "Close the nearest isolation valve, or the main valve, to stop the flow. If a pipe is actively leaking, we prioritise it.", icon: Droplets },
+          { title: "Protect the Area", text: "Move furniture and rugs, and use towels or a bucket to catch water so floors and the unit below are not damaged.", icon: ShieldAlert },
+          { title: "Take a Photo", text: "Photograph the leak or fault. It helps us bring the right parts, and it is useful for your landlord or building management.", icon: FileText },
+          { title: "Call Us With the Details", text: "Send the photo and your area on WhatsApp or call us. We confirm the scope and price before work starts.", icon: Wrench },
+        ],
+      },
+      {
+        title: "Plumbing Services for Homes and Offices",
+        paragraphs: [
+          "Most calls fall into a few groups. We handle all of them with the same team, so one visit can often cover more than one fault.",
+        ],
+        points: [
+          { title: "Leaks and Pipework", text: "Leaking pipes, taps and valves traced to the source, then repaired or replaced.", icon: Droplets },
+          { title: "Blocked Drains", text: "Kitchen, bathroom and floor drains cleared so water runs away properly.", icon: Wrench },
+          { title: "Bathroom Fittings", text: "Mixers, toilets, basins, vanity units, showers and bidet sprays supplied and fitted, or fitted from your own supply.", icon: Sparkles },
+          { title: "Water Pressure", text: "Low or uneven pressure diagnosed and corrected, from clogged fittings to supply problems.", icon: ShieldAlert },
+        ],
+        images: [
+          { src: workPhotos.showerMixer, alt: "Chrome shower mixer with a rain head and hand shower on a tiled wall" },
+          { src: workPhotos.vanityBasin, alt: "Wall-hung vanity unit with a basin and mirror in a bathroom" },
+        ],
+      },
+      {
+        title: "Plumbing Check Routine for Dubai Homes",
+        paragraphs: [
+          "Small checks catch leaks before they stain ceilings or lift floors. This is a typical routine. Dubai's hard water leaves scale on fittings, so taps and heaters in busy households may need more attention.",
+        ],
+        table: {
+          caption: "Typical plumbing check routine for a Dubai home",
+          headers: ["Check", "Typical frequency", "What to look for"],
+          rows: [
+            ["Taps and mixers", "Twice a year", "Drips, scale build-up and loose handles"],
+            ["Hoses and pipes under sinks", "Twice a year", "Damp, corrosion and worn flexible hoses"],
+            ["Drains and floor drains", "Twice a year, or when slow", "Slow draining, smells and standing water"],
+            ["Toilets and flush fittings", "Twice a year", "Running cisterns, leaks at the base and loose seats"],
+            ["Water heater connections", "Once a year", "Leaks at valves and fittings"],
+            ["Water meter test", "If bills rise or damp appears", "Read the meter, leave all taps off for about two hours and read it again. Movement can mean a leak"],
+          ],
+        },
+      },
+    ],
     seoSection: {
       title: "Common Plumbing Issues in Dubai Homes",
       paragraphs: [
@@ -1081,6 +1131,7 @@ export const services: Service[] = [
         "Before the rainy months, read our guide to [[roof waterproofing in Dubai|/blog/roof-waterproofing-dubai]] for the signs to look for and what a proper repair involves.",
         "Stains below a bathroom or tiles coming loose? Our guide to [[bathroom waterproofing in Dubai|/blog/bathroom-waterproofing-dubai]] explains the signs of failure and what a repair involves.",
         "Roof, terrace and bathroom waterproofing checks can be included in a [[villa maintenance|/services/villa-maintenance]] schedule so leaks are caught before they stain ceilings.",
+        "If a leak turns out to come from a pipe and not the waterproofing, our [[plumbing team|/services/plumbing]] repairs it.",
       ],
     },
   },
@@ -1173,6 +1224,7 @@ export const services: Service[] = [
         "Grout is usually the first thing to show wear in a Dubai bathroom or kitchen — humidity and regular water contact cause it to discolour, crack and eventually let water through to the surface underneath. Cracked or loose floor tiles are a similar story, often caused by movement in the subfloor rather than the tile itself, which is why a proper repair addresses the cause, not just the visible crack.",
         "Because failed grout and damaged subfloors are a common source of hidden leaks, tiling work is closely linked to our [[Waterproofing|/services/waterproofing]] service, and we'll flag it if we spot signs of water damage during a tiling job. Take a look at some of our completed [[bathroom and flooring projects|/projects]] for examples of the finish we aim for.",
         "Not sure whether tired tiles need new grout or a full re-lay? Our guide to [[regrouting vs retiling|/blog/regrouting-vs-retiling-dubai]] explains how to tell.",
+        "When a bathroom needs new fittings after tiling, our [[plumbing team|/services/plumbing]] fits mixers, toilets, basins and showers.",
       ],
     },
   },
@@ -1366,6 +1418,7 @@ export const services: Service[] = [
         "A renovation almost always touches more than one trade — painting, flooring, partitions and electrical work usually need to happen in a specific order, and projects slow down fast when different contractors aren't coordinated. Office fit-outs in particular tend to run against a lease deadline, so sequencing the work correctly matters as much as the quality of any single trade.",
         "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Services|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
         "After a fit-out, our [[commercial maintenance|/services/commercial-maintenance]] team can look after the premises with scheduled visits.",
+        "New bathrooms and kitchens need pipework and fittings. Our [[plumbing team|/services/plumbing]] handles installation and connections.",
       ],
     },
   },
@@ -1787,6 +1840,7 @@ export const services: Service[] = [
         "Our [[villa maintenance checklist for Dubai|/blog/villa-maintenance-checklist-dubai]] lists what to check every month, every season and every year.",
         "Thinking about a yearly plan? Our guide to [[annual maintenance contracts in Dubai|/blog/annual-maintenance-contract-dubai]] explains what a contract should include and the red flags to avoid.",
         "Looking after an apartment instead of a villa? See our [[apartment maintenance|/services/apartment-maintenance]] page for tenants, owners and landlords.",
+        "For leaks, blocked drains and fittings in a villa, see our [[plumbing services|/services/plumbing]] page.",
       ],
     },
   },
@@ -2180,6 +2234,7 @@ export const services: Service[] = [
         "Commercial properties have less tolerance for downtime than a home — a broken AC unit or electrical fault during business hours affects staff and customers, not just comfort. Offices and retail units also tend to have more complex electrical loads and higher footfall wear on fittings, finishes and flooring than residential properties.",
         "We work around business hours where possible to minimise disruption, and our [[Electrical Works|/services/electrical]] team is often the first call for commercial clients dealing with tripping breakers or lighting faults. For businesses that can't afford unplanned downtime, a [[maintenance contract|/maintenance-contracts]] gives priority response times and scheduled checks across AC, electrical and plumbing systems.",
         "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs: scheduled AC servicing and electrical checks catch faults before opening hours are affected, and a single team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
+        "Washroom plumbing for offices and shops is handled by our [[plumbing team|/services/plumbing]], with visits outside business hours where needed.",
       ],
     },
   },
@@ -3019,6 +3074,7 @@ export const services: Service[] = [
         "If you also need furniture put together in the new home, our [[furniture assembly|/services/furniture-assembly]] service can be added to the same visit.",
         "Handing back or taking over a rental? Our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]] explains what the tenancy law says and what to clean and photograph.",
         "Check that the water heater works before you hand over or move in. Our [[water heater service|/services/water-heater]] can inspect, repair or replace it.",
+        "Check taps, drains, toilets and hoses before handover. Our [[plumbing team|/services/plumbing]] can repair what you find.",
       ],
     },
   },
@@ -3112,6 +3168,7 @@ export const services: Service[] = [
         "We also look after long-term rentals through our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services. For handovers between tenants, see [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]].",
         "For several units, a [[maintenance contract|/maintenance-contracts]] keeps visits scheduled across your portfolio, and [[AC cleaning|/services/ac-cleaning]] before peak season keeps guests comfortable.",
         "A water heater left switched off or unused between guests should be checked. See our [[water heater repair and maintenance|/services/water-heater]] page.",
+        "Leaks, blocked drains and dripping taps between guests are handled by our [[plumbing team|/services/plumbing]].",
       ],
     },
   },
