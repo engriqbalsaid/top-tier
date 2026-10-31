@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "@/i18n/link";
-import { Check, Home, Building, Briefcase, Landmark } from "lucide-react";
+import { Check, Home, Building, Briefcase, Landmark, FileText, Clock3, PhoneCall, ClipboardList } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { ServiceExtraSections } from "@/components/services/ServiceExtraSections";
 import { images, imageAlts } from "@/lib/images";
 import { getLocalized } from "@/i18n/server";
 import { isLocale } from "@/i18n/config";
@@ -21,10 +22,10 @@ export async function generateMetadata(props: PageProps<"/[lang]/maintenance-con
   return buildMetadata({
     locale: lang,
     path: "/maintenance-contracts",
-    title: translate(lang, "Annual Maintenance Contracts in Dubai"),
+    title: translate(lang, "Annual Maintenance Contract (AMC) in Dubai"),
     description: translate(
       lang,
-      "Annual maintenance contracts for villas, apartments, offices and commercial properties in Dubai — AC, plumbing, electrical and painting from one provider."
+      "Annual maintenance contract (AMC) for villas, apartments and offices in Dubai: AC, plumbing, electrical and painting from one team. Free written quote."
     ),
   });
 }
@@ -94,38 +95,66 @@ const propertyTypes = [
 const faqs = [
   {
     question: tx("What is an annual maintenance contract (AMC)?"),
-    answer:
-      "An annual maintenance contract is an ongoing arrangement where we look after the technical systems in your property — such as AC, plumbing and electrical — on a regular schedule, instead of only when something breaks.",
+    answer: tx("An annual maintenance contract is an ongoing arrangement where we look after the technical systems in your property — such as AC, plumbing and electrical — on a regular schedule, instead of only when something breaks."),
   },
   {
     question: tx("How much does a maintenance contract cost in Dubai?"),
-    answer:
-      "It depends on the property size, the number of AC units, which services you include and how often we visit, so we quote each property individually. Request a free quote and you will receive a clear written scope and price before anything starts.",
+    answer: tx("It depends on the property size, the number of AC units, which services you include and how often we visit, so we quote each property individually. Request a free quote and you will receive a clear written scope and price before anything starts."),
   },
   {
     question: tx("What can a maintenance contract include?"),
-    answer:
-      "You choose the scope. Common choices are AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs.",
+    answer: tx("You choose the scope. Common choices are AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs."),
   },
   {
     question: tx("Do you offer contracts for apartments and commercial properties?"),
-    answer:
-      "Yes. We offer maintenance contracts for villas, apartments, offices and commercial properties, and we work with landlords, property managers and real estate companies.",
+    answer: tx("Yes. We offer maintenance contracts for villas, apartments, offices and commercial properties, and we work with landlords, property managers and real estate companies."),
   },
   {
     question: tx("What is the difference between a contract and one-off visits?"),
-    answer:
-      "A one-off visit fixes a specific fault. A contract suits owners and landlords who want regular checks so small issues are caught early, and contract holders get faster response times.",
+    answer: tx("A one-off visit fixes a specific fault. A contract suits owners and landlords who want regular checks so small issues are caught early, and contract holders get faster response times."),
+  },
+  {
+    question: tx("Can I get a maintenance contract for AC only?"),
+    answer: tx("Yes. You choose the scope, so a contract can cover AC servicing alone or several trades together. Tell us the number of AC units and how often you want them serviced and we will quote it."),
+  },
+  {
+    question: tx("What should an annual maintenance contract include in writing?"),
+    answer: tx("It should list the services covered, how many visits you get and when, how quickly the provider responds, and what is charged extra. Our quotation sets out the scope and visit schedule before you commit."),
   },
   {
     question: tx("How do I get started?"),
-    answer:
-      "Send us a request through the form below or on WhatsApp with your property type and the services you want covered. We will assess the property and send a free written quote.",
+    answer: tx("Send us a request through the form below or on WhatsApp with your property type and the services you want covered. We will assess the property and send a free written quote."),
   },
 ];
 
 export default async function MaintenanceContractsPage() {
   const { t } = await getLocalized();
+  const extraSections = [
+    {
+      title: t("Questions to Ask Before You Sign a Maintenance Contract"),
+      paragraphs: [t("Contracts differ a lot in what they actually promise. These four questions help you compare them fairly.")],
+      points: [
+        { title: t("What Is Covered?"), text: t("Ask for the list of services in writing, so you know which trades and which systems are included."), icon: ClipboardList },
+        { title: t("How Often Are the Visits?"), text: t("The number and timing of visits should be set out in the contract, not left open."), icon: Clock3 },
+        { title: t("How Fast Is the Response?"), text: t("Ask what response contract holders get when something fails, and who you call."), icon: PhoneCall },
+        { title: t("Is There a Record of the Work?"), text: t("A record of each visit helps you and any landlord or manager track what has been done."), icon: FileText },
+      ],
+    },
+    {
+      title: t("Contract or One-Off Visits?"),
+      paragraphs: [t("Both are available from the same team. This table shows which suits which situation.")],
+      table: {
+        caption: t("Maintenance contract compared with one-off visits"),
+        headers: [t("Situation"), t("Better fit"), t("Why")],
+        rows: [
+          [t("A single fault such as a leak or a dead socket"), t("One-off visit"), t("You pay for the job you need")],
+          [t("A villa or apartment you want kept in good order"), t("Maintenance contract"), t("Regular checks catch small faults early")],
+          [t("Several units or a rental portfolio"), t("Maintenance contract"), t("One team, one record and grouped visits")],
+          [t("A property being handed over or let"), t("One-off checks"), t("A condition check and repairs before handover")],
+        ],
+      },
+    },
+  ];
   const localFaqs = faqs.map((faq) => ({ question: t(faq.question), answer: t(faq.answer) }));
   const faqSchema = {
     "@context": "https://schema.org",
@@ -147,6 +176,17 @@ export default async function MaintenanceContractsPage() {
           </h1>
         </Container>
       </div>
+
+      <section className="pt-12">
+        <Container>
+          <p
+            data-speakable
+            className="rounded-2xl border border-primary/20 bg-white p-6 text-base font-medium leading-relaxed text-ink-800 shadow-card sm:text-lg"
+          >
+            {t("An annual maintenance contract (AMC) in Dubai is an ongoing arrangement where one provider looks after a property's AC, plumbing, electrical systems, painting and repairs on a regular schedule. Top Tier Technical Services agrees the scope and visits in writing, gives contract holders faster response and quotes each property individually.")}
+          </p>
+        </Container>
+      </section>
 
       <section className="py-16 sm:py-20">
         <Container className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
@@ -289,6 +329,8 @@ export default async function MaintenanceContractsPage() {
           </div>
         </Container>
       </section>
+
+      <ServiceExtraSections sections={extraSections} />
 
       <section className="bg-surface py-16 sm:py-20">
         <Container className="flex flex-col gap-10">

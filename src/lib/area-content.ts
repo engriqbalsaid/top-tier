@@ -284,6 +284,173 @@ export const areaGuides: Record<string, AreaGuide> = {
       },
     ],
   },
+  "handyman:arabian-ranches": {
+    title: "Handyman in Arabian Ranches: Small Jobs, One Visit",
+    metaDescription:
+      "Handyman in Arabian Ranches for doors, shelves, TVs, taps, sockets and furniture assembly. Several small jobs in one visit. Free quote.",
+    quickAnswer:
+      "A handyman in Arabian Ranches takes care of small repair and fixing jobs in detached family villas: doors, handles, shelves, mirrors, TVs, taps, sockets and flat-pack furniture. Top Tier Technical Services groups a list of jobs into one visit and gives a clear quotation before work starts.",
+    paragraphs: [
+      "Detached villas with private gardens have more doors, fittings and fixtures than an apartment, so the list of small jobs builds up quickly. Handles loosen, hinges drop and shelves need moving, and no single fix justifies its own call-out.",
+      "Send a list and photos on WhatsApp and we group the work into one visit, so a single technician can go through the villa room by room. Jobs that need a specialist, such as a tripping breaker or a larger plumbing fault, go to our [[electrical team|/services/electrical]] or [[plumbing team|/services/plumbing]] without you starting again.",
+      "If you want regular checks as well, a handyman can be added to a [[villa maintenance|/services/villa-maintenance/arabian-ranches]] plan for the villa.",
+    ],
+    faqs: [
+      {
+        question: "Can I book a handyman in Arabian Ranches for one small job?",
+        answer:
+          "Yes. Many of our handyman jobs are single small repairs, such as a loose handle or a wall-mounted TV. Send a photo on WhatsApp and we quote before we visit.",
+      },
+      {
+        question: "Can you do several jobs in one visit in Arabian Ranches?",
+        answer:
+          "Yes. Send us the list and we group the jobs, so one visit can cover as many as possible.",
+      },
+    ],
+  },
+  "handyman:mirdif": {
+    title: "Handyman in Mirdif: One Technician for the Whole List",
+    metaDescription:
+      "Handyman in Mirdif for doors, locks, shelves, TVs, taps and sockets in villas. One visit for a list of small jobs. Free quote on WhatsApp.",
+    quickAnswer:
+      "A handyman in Mirdif handles small repair and fixing jobs in spacious independent villas: doors, handles, locks, shelves, mirrors, TVs, taps, sockets and light fittings. Top Tier Technical Services combines a list of small jobs into one visit and gives a clear quotation before any work starts.",
+    paragraphs: [
+      "Mirdif's independent villas have larger plots and more rooms to look after, so small faults appear in many places at once: a sticking door in one room, a loose socket in another, a shelf that never got hung. A handyman visit is the practical way to clear them together.",
+      "Tell us what needs doing and send photos, and we bring the right tools and parts for the whole list. If a job turns out to need a specialist, the same team handles it, so you do not have to book again. Our [[carpentry team|/services/carpentry]] covers bigger woodwork repairs.",
+      "Landlords with a villa to let can book the same service between tenancies, together with a [[move-in and move-out check|/services/move-in-move-out-maintenance]].",
+    ],
+    faqs: [
+      {
+        question: "Can I book a handyman in Mirdif for one small job?",
+        answer:
+          "Yes. Many of our handyman jobs are single small repairs, such as a loose handle or a wall-mounted TV. Send a photo on WhatsApp and we quote before we visit.",
+      },
+      {
+        question: "Can you do several jobs in one visit in Mirdif?",
+        answer:
+          "Yes. Send us the list and we group the jobs, so one visit can cover as many as possible.",
+      },
+    ],
+  },
+  "handyman:jumeirah-village-circle": {
+    title: "Handyman in JVC: Small Repairs for Flats and Townhouses",
+    metaDescription:
+      "Handyman in Jumeirah Village Circle for doors, shelves, TVs, taps, sockets and furniture assembly in flats and townhouses. Free quote.",
+    quickAnswer:
+      "A handyman in Jumeirah Village Circle takes care of small repair and fixing jobs in flats and townhouses: doors, handles, shelves, mirrors, TVs, taps, sockets and flat-pack furniture. Top Tier Technical Services groups jobs into one visit, coordinates access where needed and quotes before work starts.",
+    paragraphs: [
+      "Jumeirah Village Circle has mid-rise apartment buildings and townhouse clusters, and the small jobs are similar in both: furniture to assemble after a move, a TV or shelf to mount, a dripping tap or a loose socket. A handyman covers these without a separate trade for each.",
+      "In apartment buildings, we can coordinate access with building management where the building asks for it, and plan the visit so the whole list is done at once. Bigger faults go to our [[AC team|/services/ac-maintenance-repair]], [[electrical team|/services/electrical]] or [[plumbing team|/services/plumbing]].",
+      "Owners who rent a unit out can add regular handyman visits to an [[apartment maintenance|/services/apartment-maintenance]] arrangement.",
+    ],
+    faqs: [
+      {
+        question: "Can I book a handyman in Jumeirah Village Circle for one small job?",
+        answer:
+          "Yes. Many of our handyman jobs are single small repairs, such as a loose handle or a wall-mounted TV. Send a photo on WhatsApp and we quote before we visit.",
+      },
+      {
+        question: "Can you do several jobs in one visit in Jumeirah Village Circle?",
+        answer:
+          "Yes. Send us the list and we group the jobs, so one visit can cover as many as possible.",
+      },
+    ],
+  },
+  "handyman:dubai-marina": {
+    title: "Handyman in Dubai Marina: Apartment Repairs Done Neatly",
+    metaDescription:
+      "Handyman in Dubai Marina for TV and shelf mounting, doors, taps, sockets and furniture assembly in apartments. Free quote on WhatsApp.",
+    quickAnswer:
+      "A handyman in Dubai Marina handles small repair and fixing jobs in waterfront apartments: TV and shelf mounting, doors, handles, taps, sockets, light fittings and furniture assembly. Top Tier Technical Services coordinates access with building management where needed and gives a clear quotation before work starts.",
+    paragraphs: [
+      "Apartment towers along the marina promenade come with their own routines: lifts to book, access to arrange and neighbours to respect. A handyman who plans the visit around those rules gets the whole list done in one go, instead of several short call-outs.",
+      "Many towers ask contractors to register with building management and work within set hours, so tell us your tower and we arrange access before the visit. Mounting a TV, hanging mirrors and shelves, replacing a socket or fixing a mixer are typical jobs, and anything bigger goes to the right specialist in our team.",
+      "Owners who live abroad can ask for photo updates through our [[apartment maintenance|/services/apartment-maintenance/dubai-marina]] service.",
+    ],
+    faqs: [
+      {
+        question: "Can I book a handyman in Dubai Marina for one small job?",
+        answer:
+          "Yes. Many of our handyman jobs are single small repairs, such as a loose handle or a wall-mounted TV. Send a photo on WhatsApp and we quote before we visit.",
+      },
+      {
+        question: "Can you do several jobs in one visit in Dubai Marina?",
+        answer:
+          "Yes. Send us the list and we group the jobs, so one visit can cover as many as possible.",
+      },
+    ],
+  },
+  "handyman:al-barsha": {
+    title: "Handyman in Al Barsha: Villas and Apartments Covered",
+    metaDescription:
+      "Handyman in Al Barsha for doors, locks, shelves, TVs, taps and sockets in villas and apartments. Several jobs in one visit. Free quote.",
+    quickAnswer:
+      "A handyman in Al Barsha takes care of small repair and fixing jobs in both independent villas and low-rise apartments: doors, locks, shelves, mirrors, TVs, taps, sockets and furniture assembly. Top Tier Technical Services groups jobs into one visit and gives a clear quotation before work starts.",
+    paragraphs: [
+      "Al Barsha mixes independent villas with low-rise apartment buildings, so the jobs vary: a garden-side door that drags in one house, a TV to mount in a flat down the road. We plan the visit around the property you have and the list you send.",
+      "Send photos on WhatsApp and we arrive with the right tools and parts. If a job needs more than a handyman, such as a failing socket circuit or a leak behind a basin, our [[electrical|/services/electrical]] and [[plumbing|/services/plumbing]] teams take over, so the repair is not left half done.",
+      "For regular upkeep, a handyman can be combined with a [[maintenance contract|/maintenance-contracts]].",
+    ],
+    faqs: [
+      {
+        question: "Can I book a handyman in Al Barsha for one small job?",
+        answer:
+          "Yes. Many of our handyman jobs are single small repairs, such as a loose handle or a wall-mounted TV. Send a photo on WhatsApp and we quote before we visit.",
+      },
+      {
+        question: "Can you do several jobs in one visit in Al Barsha?",
+        answer:
+          "Yes. Send us the list and we group the jobs, so one visit can cover as many as possible.",
+      },
+    ],
+  },
+  "handyman:dubai-hills-estate": {
+    title: "Handyman in Dubai Hills Estate: Finishing the Small Jobs",
+    metaDescription:
+      "Handyman in Dubai Hills Estate for shelves, TVs, doors, taps, sockets and furniture assembly in villas and townhouses. Free quote.",
+    quickAnswer:
+      "A handyman in Dubai Hills Estate handles small repair and fixing jobs in modern villas and townhouses: shelves, mirrors, TVs, doors, handles, taps, sockets and flat-pack furniture. Top Tier Technical Services groups the list into one visit and gives a clear quotation before work starts.",
+    paragraphs: [
+      "Modern homes around the golf course still end up with a list of small jobs: shelves to hang, a TV to mount, furniture to assemble, a door that needs adjusting. A handyman clears the list in one visit, so you are not waiting on several tradespeople.",
+      "Send the list and photos on WhatsApp and we plan the visit, bringing the right tools and parts. Bigger jobs are passed to our own teams, for example [[carpentry|/services/carpentry]] for woodwork repairs, so the same company stays responsible.",
+      "Owners can also add handyman visits to a [[villa maintenance|/services/villa-maintenance/dubai-hills-estate]] plan.",
+    ],
+    faqs: [
+      {
+        question: "Can I book a handyman in Dubai Hills Estate for one small job?",
+        answer:
+          "Yes. Many of our handyman jobs are single small repairs, such as a loose handle or a wall-mounted TV. Send a photo on WhatsApp and we quote before we visit.",
+      },
+      {
+        question: "Can you do several jobs in one visit in Dubai Hills Estate?",
+        answer:
+          "Yes. Send us the list and we group the jobs, so one visit can cover as many as possible.",
+      },
+    ],
+  },
+  "ac-duct-cleaning:al-barsha": {
+    title: "AC Duct Cleaning in Al Barsha: What to Know",
+    metaDescription:
+      "AC duct cleaning in Al Barsha for ducted and central AC: ducts, vents and grilles cleaned and airflow checked. Free quote on WhatsApp.",
+    quickAnswer:
+      "AC duct cleaning in Al Barsha removes dust and debris from the ducts, vents, grilles and diffusers of a ducted or central AC system. Top Tier Technical Services cleans the ductwork and grilles, checks the filter and drain, and tests airflow room by room. We inspect first, so cleaning is recommended only when it helps.",
+    paragraphs: [
+      "Al Barsha has independent villas and low-rise apartment buildings. If your home has ducted or central AC, the ducts, vents, grilles and diffusers collect dust over time, and some of it is blown back into the rooms when the AC runs.",
+      "Dust or dark streaks around the vents, a stale smell when the AC starts, or one room that cools more slowly than the rest can point to dirty ducts, though a blocked filter or a faulty unit causes the same things. We look inside first, then clean the ducts, wash the grilles and diffusers, check the filter and drain, and test the airflow. See our full [[AC duct cleaning|/services/ac-duct-cleaning]] page for the details, or [[AC cleaning in Al Barsha|/services/ac-cleaning/al-barsha]] for units without ducts.",
+    ],
+    faqs: [
+      {
+        question: "Do you clean AC ducts in Al Barsha villas and apartments?",
+        answer:
+          "Yes, if the property has ducted or central AC. Send us a photo of a vent and the number of rooms on WhatsApp and we will confirm.",
+      },
+      {
+        question: "Is duct cleaning the same as AC cleaning?",
+        answer:
+          "No. AC cleaning washes the filters, coils, blower and drain of the unit. Duct cleaning cleans the ducts, vents, grilles and diffusers that carry the air. Many properties need both.",
+      },
+    ],
+  },
   "ac-maintenance-repair:arabian-ranches": {
     title: "AC Maintenance for Arabian Ranches Villas",
     paragraphs: [

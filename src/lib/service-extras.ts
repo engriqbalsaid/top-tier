@@ -347,6 +347,18 @@ export const serviceExtras: Record<string, Extras> = {
       "Swimming pool maintenance in Dubai includes skimming, brushing, vacuuming, testing and balancing the water, and checking the pump and filter. Top Tier Technical Services looks after private villa pools, helps restore neglected pools and can add pool care to a villa maintenance plan.",
     extraSections: [
       {
+        title: "Swimming Pool Repair: What We Fix",
+        paragraphs: [
+          "Most pool faults sit in the equipment that moves and filters the water. We repair what we can and tell you honestly when replacing a part is better value. Structural work such as building or resurfacing a pool is outside what we do.",
+        ],
+        points: [
+          { title: "Pumps", text: "Noisy, leaking or non-circulating pumps are checked, serviced and repaired, or replaced where repair is not worth it.", icon: Wrench },
+          { title: "Filters", text: "Filters are checked, backwashed and repaired so the water is cleaned as it circulates.", icon: Filter },
+          { title: "Circulation and Timers", text: "Weak flow is traced to the pump, filter or pipework. Timer and wiring faults go to our electrical team.", icon: Wind },
+          { title: "Leaks and Pipework", text: "Leaks in the pool's pipework are handled by our plumbing team, so you do not need another contractor.", icon: Droplets },
+        ],
+      },
+      {
         title: "Why Pool Water Turns Cloudy or Green",
         paragraphs: [
           "Pool water changes quickly in Dubai's heat. These are the usual reasons, and how regular care deals with them.",
