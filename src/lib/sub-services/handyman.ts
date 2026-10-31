@@ -14,7 +14,7 @@ export const handymanSubServices: SubServicePage[] = [
     title: "Door and Fittings Repair",
     seoTitle: "Door & Fittings Repair",
     metaDescription:
-      "Handyman door and fittings repair in Dubai: hinges, locks, handles and doors that stick or will not close fixed, with small jobs grouped into one visit. Free quote.",
+      "Handyman door and fittings repair in Dubai: hinges, locks, handles and doors that stick or will not close fixed, with small jobs grouped in one visit.",
     tagline: "Hinges, locks, handles and doors that stick or won't close",
     quickAnswer:
       "Door and fittings repair covers the small faults that make everyday doors awkward: loose handles, sagging hinges, doors that stick or will not latch, and worn locks. A handyman fixes them in one visit, and larger jobs go to the right specialist on the same team.",
@@ -160,7 +160,7 @@ export const handymanSubServices: SubServicePage[] = [
     title: "Sockets and Lights",
     seoTitle: "Sockets & Lights",
     metaDescription:
-      "Socket, switch and light fitting replacement in Dubai: worn sockets, switches and lights replaced by a handyman, with wiring faults passed to an electrician. Free quote.",
+      "Socket, switch and light fitting replacement in Dubai: worn sockets, switches and lights replaced, with wiring faults passed to an electrician. Free quote.",
     tagline: "Worn sockets, switches and light fittings replaced safely",
     quickAnswer:
       "Sockets and lights work replaces worn, cracked or loose sockets, switches and light fittings with new ones, with the circuit isolated first. Faults in the wiring itself, such as repeated tripping or burn marks, are passed to a qualified electrician.",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/lib/site-config";
+import { images } from "@/lib/images";
 import { languageAlternates, localeMeta, localizePath, type Locale } from "./config";
 
 interface PageMetadataInput {
@@ -40,7 +41,8 @@ export function buildMetadata({
       locale: localeMeta[locale].ogLocale,
       title,
       description,
-      ...(image && { images: [{ url: image }] }),
+      // Page-level openGraph replaces the layout's, so always set an image.
+      images: [{ url: image ?? images.heroHome }],
       ...(type === "article" && { publishedTime, modifiedTime }),
     },
   };
