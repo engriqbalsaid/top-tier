@@ -98,6 +98,10 @@ export interface Service {
     title: string;
     paragraphs: string[];
     table?: { caption: string; headers: string[]; rows: string[][] };
+    // Icon cards shown after the paragraphs.
+    points?: { title: string; text: string; icon: LucideIcon }[];
+    // Our own photos shown beside the copy, with alt text.
+    images?: { src: string; alt: string }[];
   }[];
 }
 
