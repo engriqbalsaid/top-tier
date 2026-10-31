@@ -23,7 +23,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/services">): Pr
     title: translate(lang, "Maintenance & Technical Services in Dubai"),
     description: translate(
       lang,
-      "AC, electrical, plumbing, painting, carpentry, waterproofing and renovation services across Dubai — one licensed team for homes and businesses."
+      "All our maintenance services in Dubai: AC, plumbing, electrical, painting, carpentry, cleaning and more. One team, free written quote."
     ),
   });
 }

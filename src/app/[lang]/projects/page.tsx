@@ -21,7 +21,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/projects">): Pr
     title: translate(lang, "Our Projects: Maintenance Work in Dubai"),
     description: translate(
       lang,
-      "Recent maintenance, repair and renovation projects by Top Tier Technical Services across Dubai villas, apartments and commercial properties."
+      "See examples of Top Tier maintenance, repair and renovation projects across Dubai villas, apartments and offices."
     ),
   });
 }

@@ -1593,8 +1593,8 @@ export const services: Service[] = [
     slug: "swimming-pool-maintenance",
     category: "trade",
     title: "Swimming Pool Maintenance",
-    seoTitle: "Swimming Pool Maintenance & Cleaning",
-    areaSeoTitle: "Pool Maintenance",
+    seoTitle: "Swimming Pool Repair & Maintenance",
+    areaSeoTitle: "Pool Repair & Maintenance",
     shortTitle: "Pool Maintenance",
     tagline: "Clear water, working equipment",
     ctaHeading: "Ready for a Cleaner Pool?",
@@ -1682,7 +1682,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["villa-maintenance", "plumbing", "electrical"],
     metaDescription:
-      "Swimming pool maintenance in Dubai for villas — cleaning, vacuuming, water balancing, and pump and filter checks, one-off or on a schedule.",
+      "Swimming pool repair and maintenance in Dubai for villas: pump and filter repairs, cleaning, water balancing and regular care. Free quote.",
     seoSection: {
       title: "Keeping a Pool Clear in Dubai's Climate",
       paragraphs: [
