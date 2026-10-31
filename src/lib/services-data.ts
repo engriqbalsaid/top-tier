@@ -138,6 +138,7 @@ export const services: Service[] = [
         "For AC-only jobs you can also book our dedicated air conditioning brand, [[AC Experts Dubai|https://acexpertsdubai.com]], run by the same Top Tier team — it focuses purely on AC repair, AC cleaning, gas refills and installation across Dubai.",
         "Before the hot months, use our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]] to check the basics yourself and know what a proper service includes.",
         "If the problem is a blank display or a room that never reaches the set temperature, see our [[thermostat installation and replacement|/services/thermostat-installation]] page.",
+        "Looking after the AC in a whole house? Our [[villa maintenance|/services/villa-maintenance]] service covers every AC unit in a villa alongside plumbing, electrical and painting, as one-off visits or an annual contract.",
       ],
     },
   },
@@ -334,6 +335,7 @@ export const services: Service[] = [
         "Many older villas and apartments in Dubai still run on distribution boards and wiring that were never upgraded to handle today's load — multiple AC units, kitchen appliances and EV chargers all drawing power from the same panel. Warm sockets, breakers that trip repeatedly or lights that flicker are early warning signs that shouldn't be left unresolved, since electrical faults are one of the more preventable causes of property damage.",
         "Because AC units are usually the single heaviest load on a home's electrical system, electrical faults and cooling problems often go hand in hand — our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team frequently works alongside our electricians on the same visit. For landlords managing several units, a [[maintenance contract|/maintenance-contracts]] keeps distribution boards and wiring checked before they become a bigger issue.",
         "A breaker that keeps tripping is a warning, not a nuisance. Our guide on [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] explains the common causes and when to call an electrician.",
+        "Electrical safety checks can be part of a regular [[villa maintenance|/services/villa-maintenance]] schedule, alongside AC, plumbing and painting.",
       ],
     },
   },
@@ -437,6 +439,7 @@ export const services: Service[] = [
         "Because a hidden leak can quietly damage flooring and paintwork before it's noticed, plumbing issues are often found alongside other repairs — see some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it in the same visit rather than sending a second technician out.",
         "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles emergency call-outs, leak repairs, drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
         "White crust on taps, clogged showerheads and falling flow can be signs of hard water. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains what to look for and what you can do.",
+        "Villa owners can bundle plumbing checks with AC, electrical and painting under one [[villa maintenance contract|/services/villa-maintenance]], with a single point of contact.",
       ],
     },
   },
@@ -587,6 +590,7 @@ export const services: Service[] = [
         "Dubai's climate creates a specific set of painting problems. Strong UV fades colour, humidity and condensation can cause blistering and mould, sandstorms leave fine dust that spoils a poor finish, and daily heat swings make walls expand and crack. Alkaline plaster and the wrong paint specification make it worse. Our answer is the same each time: repair cracks and damp patches, prime properly, then apply a paint suited to the surface and exposure.",
         "We carry out painting for apartments, villas, townhouses and offices across Dubai, from Dubai Marina, Downtown and Business Bay to JVC, Arabian Ranches and Dubai Hills. Whether it is a single feature wall, a boundary wall, doors and frames, or a full villa repaint, request a free quote and we will get back to you quickly.",
         "Wondering when it is time to repaint? Our guide on [[how long interior paint lasts in Dubai|/blog/how-long-does-interior-paint-last-dubai]] explains what shortens paint life and the signs to look for.",
+        "For a villa that needs repainting along with other repairs, our [[villa maintenance|/services/villa-maintenance]] team can plan the painting together with AC, plumbing and electrical work.",
       ],
     },
   },
@@ -734,6 +738,7 @@ export const services: Service[] = [
         "Carpentry repairs are often bundled with a wider refresh — new shelving alongside a repaint, or wardrobe fixes as part of preparing a unit for a new tenant, which is why it pairs well with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. If you're not sure whether a repair or full replacement makes more sense for your fittings, [[get in touch|/contact]] and we'll advise after a quick inspection.",
         "Doors that stick or drag in summer are often a humidity problem. Our guide on [[why doors stick and swell in Dubai|/blog/why-doors-stick-swell-dubai]] explains the causes and how a carpenter fixes them.",
         "Once a piece of furniture is repaired, our [[furniture painting|/services/furniture-painting]] service can give it a fresh finish.",
+        "Doors, cabinets and joinery repairs can be handled in the same visit as other jobs through our [[villa maintenance|/services/villa-maintenance]] service.",
       ],
     },
   },
@@ -1016,6 +1021,7 @@ export const services: Service[] = [
         "Waterproofing is easiest to get right before a leak appears rather than after, and it's often carried out alongside [[Tiling Works|/services/tiling]] when a bathroom or balcony floor needs to come up anyway. If you've noticed a damp patch or discoloured ceiling and aren't sure where the water is coming from, [[contact us|/contact]] for an inspection before it spreads further.",
         "Before the rainy months, read our guide to [[roof waterproofing in Dubai|/blog/roof-waterproofing-dubai]] for the signs to look for and what a proper repair involves.",
         "Stains below a bathroom or tiles coming loose? Our guide to [[bathroom waterproofing in Dubai|/blog/bathroom-waterproofing-dubai]] explains the signs of failure and what a repair involves.",
+        "Roof, terrace and bathroom waterproofing checks can be included in a [[villa maintenance|/services/villa-maintenance]] schedule so leaks are caught before they stain ceilings.",
       ],
     },
   },
@@ -1676,6 +1682,40 @@ export const services: Service[] = [
         },
       ],
     },
+    quickAnswer:
+      "Villa maintenance in Dubai is the regular upkeep and repair of a villa's AC, plumbing, electrical systems, painting and fittings. Top Tier Technical Services does it as one-off visits or an annual contract, with one team and one point of contact, and gives a written quotation before any work starts.",
+    extraSections: [
+      {
+        title: "Villa Maintenance Checklist: What to Check and How Often",
+        paragraphs: [
+          "Most villa problems start small and stay cheap to fix if they are caught early. The table below is a typical schedule for a Dubai villa. Adjust it to your property: a villa with a pool, a garden or many AC units will need more attention than a compact one.",
+        ],
+        table: {
+          caption: "Typical villa maintenance schedule in Dubai",
+          headers: ["Area", "Typical frequency", "What is checked"],
+          rows: [
+            ["AC units", "Every 3 to 4 months, plus a full clean before summer", "Filters, coils, drains, gas pressure and the outdoor condenser"],
+            ["Water heaters", "Once a year", "Thermostat, safety valve, descaling and leaks"],
+            ["Plumbing and water pump", "Twice a year", "Taps, pipes, drains, pump pressure and hidden leaks"],
+            ["Electrical board and sockets", "Once a year", "Breakers, wiring condition, earth leakage protection and loose fittings"],
+            ["Exterior paint and sealants", "Every few years", "Cracks, fading, peeling paint and gaps where moisture can enter"],
+          ],
+        },
+      },
+      {
+        title: "Luxury Villa Maintenance in Dubai",
+        paragraphs: [
+          "Larger and higher-specification villas have more to look after: more AC units, longer plumbing runs and finishes that are costly to replace. For these homes we work with a single point of contact, protect floors and furniture throughout each visit, and keep a record of what was done, so the villa stays in the condition it was handed over in.",
+          "A single team can cover AC, electrical, plumbing, painting, carpentry and general repairs in one visit, which means fewer separate contractors in the house. If you also want the AC ducts looked after, see our [[AC duct cleaning|/services/ac-duct-cleaning]] service, and for the water heaters see [[water heater repair and installation|/services/water-heater]].",
+        ],
+      },
+      {
+        title: "Villa Maintenance Across Dubai's Villa Communities",
+        paragraphs: [
+          "We maintain villas in communities across Dubai, including [[Arabian Ranches|/services/villa-maintenance/arabian-ranches]], [[Emirates Hills|/services/villa-maintenance/emirates-hills]], [[The Springs and The Meadows|/services/villa-maintenance/the-springs-and-the-meadows]], [[Damac Hills|/services/villa-maintenance/damac-hills]], [[Al Barari|/services/villa-maintenance/al-barari]], [[Mirdif|/services/villa-maintenance/mirdif]] and [[Dubai Hills Estate|/services/villa-maintenance/dubai-hills-estate]]. Tell us your community when you get in touch so we can confirm access rules before the visit.",
+        ],
+      },
+    ],
     seoSection: {
       title: "Keeping a Dubai Villa Running Smoothly",
       paragraphs: [
