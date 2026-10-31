@@ -11,7 +11,7 @@ export const renovationSubServices: SubServicePage[] = [
     title: "Partitions and Layout Changes",
     seoTitle: "Partitions & Layout Changes",
     metaDescription:
-      "Partitions and layout changes in Dubai: walls added, removed or moved in villas, apartments, offices and shops, with services, finishes and ceilings coordinated.",
+      "Partitions and layout changes in Dubai: walls added, removed or moved in villas, apartments, offices and shops, with services and finishes coordinated.",
     tagline: "Walls added, moved or removed, with the services and finishes coordinated",
     quickAnswer:
       "Partitions and layout changes mean altering how a space is divided: adding a wall to create a room, moving one, or opening two rooms into one. It touches electrics, plumbing, AC, ceilings and floors, so it is planned and sequenced as one job, with non-structural walls only unless a qualified professional confirms otherwise.",
@@ -82,7 +82,7 @@ export const renovationSubServices: SubServicePage[] = [
     slug: "workstation-and-fit-out-installation",
     cardTitle: "Workstation & Fit-Out Installation",
     title: "Workstation and Office Fit-Out Installation",
-    seoTitle: "Workstation & Office Fit-Out Installation",
+    seoTitle: "Workstation & Office Fit-Out",
     metaDescription:
       "Workstation and office fit-out installation in Dubai: partitions, ceilings, flooring, power points and furniture installed in offices and retail units.",
     tagline: "Office space fitted out and workstations installed, ready for your team",

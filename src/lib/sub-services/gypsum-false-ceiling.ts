@@ -155,7 +155,7 @@ export const gypsumSubServices: SubServicePage[] = [
     slug: "cove-and-recessed-lighting",
     cardTitle: "Cove & Recessed Lighting",
     title: "Cove and Recessed Lighting",
-    seoTitle: "Cove & Recessed Lighting in Gypsum Ceilings",
+    seoTitle: "Cove & Recessed Ceiling Lighting",
     metaDescription:
       "Cove and recessed lighting in Dubai gypsum ceilings: LED cove channels, downlights and feature lighting planned, cut in and wired. Free quote.",
     tagline: "Cove channels and recessed lights built neatly into the ceiling",

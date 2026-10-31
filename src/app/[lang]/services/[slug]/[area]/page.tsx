@@ -71,7 +71,9 @@ export async function generateMetadata(
   // Keep titles within ~60 characters once " | Top Tier" is appended: for long
   // area names drop ", Dubai" or use the short alias people search for (JBR, JLT, JVC).
   const shortArea = area.alias ?? area.shortName ?? area.name;
-  const titleNames = service.areaSeoTitle ? [serviceName, service.areaSeoTitle] : [serviceName];
+  // shortTitle is the last resort for long names ("Commercial Property Maintenance
+  // in International City" runs past 60 characters with the brand appended).
+  const titleNames = [serviceName, ...(service.areaSeoTitle ? [service.areaSeoTitle] : []), service.shortTitle];
   const titleOptions = titleNames.flatMap((name) => [
     t("{service} in {area}", { service: name, area: formatAreaWithCity(area, t(", Dubai")) }),
     t("{service} in {area}", { service: name, area: area.name }),

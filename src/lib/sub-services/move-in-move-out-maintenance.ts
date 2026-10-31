@@ -82,7 +82,7 @@ export const moveInMoveOutSubServices: SubServicePage[] = [
     slug: "ac-plumbing-checks",
     cardTitle: "AC & Plumbing Checks",
     title: "AC and Plumbing Checks",
-    seoTitle: "AC & Plumbing Checks for Move-In and Move-Out",
+    seoTitle: "AC & Plumbing Checks on Move-In/Out",
     metaDescription:
       "AC and plumbing checks for move-in and move-out in Dubai: systems checked and serviced before handover or a new tenancy, with faults reported. Free quote.",
     tagline: "Systems checked and serviced before handover",
@@ -155,7 +155,7 @@ export const moveInMoveOutSubServices: SubServicePage[] = [
     slug: "fittings-small-repairs",
     cardTitle: "Fittings & Small Repairs",
     title: "Fittings and Small Repairs",
-    seoTitle: "Fittings & Small Repairs for Move-In and Move-Out",
+    seoTitle: "Small Repairs for Move-In & Move-Out",
     metaDescription:
       "Fittings and small repairs for move-in and move-out in Dubai: doors, handles, sockets and fittings fixed before handover. Free quote.",
     tagline: "Doors, handles, sockets and fittings fixed",
