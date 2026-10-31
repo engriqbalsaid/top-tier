@@ -16,6 +16,7 @@ import { ServiceInfographic } from "@/components/services/ServiceInfographic";
 import { ServiceExtraSections } from "@/components/services/ServiceExtraSections";
 import { ServiceSeoContent } from "@/components/services/ServiceSeoContent";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
+import { ServiceVideos } from "@/components/services/ServiceVideos";
 import { RelatedServices } from "@/components/services/RelatedServices";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceAreas } from "@/components/services/ServiceAreas";
@@ -114,6 +115,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       {service.extraSections && <ServiceExtraSections sections={service.extraSections} />}
       {service.guide && <ServiceGuide guide={service.guide} />}
       {service.infographic && <ServiceInfographic infographic={service.infographic} />}
+      <ServiceVideos slug={service.slug} />
       <RelatedServices services={related} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
