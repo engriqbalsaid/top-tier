@@ -10,7 +10,7 @@ function unsplash(id: string, w = 1600, q = 80) {
 
 // Self-hosted painting photography with SEO-friendly filenames. Alt text is
 // looked up by src (see imageAlts) wherever the image is rendered.
-const paintingPhotos = {
+export const paintingPhotos = {
   beforeAfter: "/images/painting/painting-before-after-apartment-dubai.jpg",
   apartmentWall: "/images/painting/apartment-wall-painting-high-rise-dubai.jpg",
   moveOut: "/images/painting/move-out-painting-empty-apartment-dubai.jpg",
@@ -168,7 +168,7 @@ export const areaImageScenes: Record<string, string> = {
   "/images/areas/villa-community-golf-course-aerial-dubai.jpg": tx("aerial view of a villa community with a golf course and lakes"),
 };
 
-const servicePhotos = {
+export const servicePhotos = {
   "plumbing": "/images/services/dubai/plumber-repairing-sink-pipe-dubai.jpg",
   "ac-maintenance-repair": "/images/services/dubai/ac-technician-servicing-ceiling-cassette-unit-dubai.jpg",
   "ac-cleaning": "/images/services/dubai/ac-cleaning-technician-washing-split-unit-dubai.jpg",

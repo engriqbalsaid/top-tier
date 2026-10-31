@@ -39,6 +39,7 @@ import {
 import type { Service } from "@/types";
 import { images, workPhotos } from "./images";
 import { serviceProcess } from "./service-process";
+import { serviceExtras } from "./service-extras";
 
 export const services: Service[] = [
   {
@@ -5670,6 +5671,9 @@ export const services: Service[] = [
     },
   },
 ];
+
+// Direct answers, icon cards, photos and tables kept in service-extras.ts.
+for (const service of services) Object.assign(service, serviceExtras[service.slug]);
 
 export function getServiceBySlug(slug: string) {
   return services.find((service) => service.slug === slug);
