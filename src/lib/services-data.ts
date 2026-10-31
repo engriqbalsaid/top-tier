@@ -32,11 +32,12 @@ import {
   Headphones,
   TrendingUp,
   Thermometer,
+  AlertTriangle,
   Layers,
   Armchair,
 } from "lucide-react";
 import type { Service } from "@/types";
-import { images } from "./images";
+import { images, workPhotos } from "./images";
 import { serviceProcess } from "./service-process";
 
 export const services: Service[] = [
@@ -336,6 +337,7 @@ export const services: Service[] = [
         "Because AC units are usually the single heaviest load on a home's electrical system, electrical faults and cooling problems often go hand in hand — our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team frequently works alongside our electricians on the same visit. For landlords managing several units, a [[maintenance contract|/maintenance-contracts]] keeps distribution boards and wiring checked before they become a bigger issue.",
         "A breaker that keeps tripping is a warning, not a nuisance. Our guide on [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] explains the common causes and when to call an electrician.",
         "Electrical safety checks can be part of a regular [[villa maintenance|/services/villa-maintenance]] schedule, alongside AC, plumbing and painting.",
+        "If a water heater keeps tripping the breaker, our [[water heater repair|/services/water-heater]] team checks the heating element and wiring together with the electrical connection.",
       ],
     },
   },
@@ -440,6 +442,7 @@ export const services: Service[] = [
         "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles emergency call-outs, leak repairs, drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
         "White crust on taps, clogged showerheads and falling flow can be signs of hard water. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains what to look for and what you can do.",
         "Villa owners can bundle plumbing checks with AC, electrical and painting under one [[villa maintenance contract|/services/villa-maintenance]], with a single point of contact.",
+        "Leaking tanks, valves and connections are covered by our [[water heater repair and installation|/services/water-heater]] service, which also fits replacements.",
       ],
     },
   },
@@ -918,6 +921,55 @@ export const services: Service[] = [
         },
       ],
     },
+    quickAnswer:
+      "Water heater repair in Dubai starts with finding the fault: a failed heating element, a faulty thermostat or a tripped safety cut-out is the usual cause of no hot water. Top Tier Technical Services repairs, installs and replaces electric and gas water heaters, including geysers, and gives a clear quotation before any work starts.",
+    extraSections: [
+      {
+        title: "No Hot Water? What to Do First",
+        paragraphs: [
+          "If your water heater has failed or is leaking, a few quick steps keep the problem from getting worse while you wait for a technician. They are safe for most homes, but if you smell gas or see water near electrical fittings, leave the heater alone and call us.",
+        ],
+        points: [
+          { title: "Switch It Off", text: "Turn the heater off at its isolator. Do not keep resetting a breaker that trips each time the heater switches on.", icon: Zap },
+          { title: "Close the Isolation Valve", text: "If water is leaking, shut the heater's isolation valve to stop more water entering the tank.", icon: Droplets },
+          { title: "Note Where the Water Comes From", text: "A leak from the tank body usually means a replacement. A leak from a valve or fitting is normally a simple repair.", icon: AlertTriangle },
+          { title: "Call Us With a Photo", text: "Send the heater's label and a photo on WhatsApp. We arrange an emergency call-out, although we are closed on Sundays.", icon: PhoneCall },
+        ],
+        images: [
+          { src: workPhotos.heaterAccess, alt: "Water heater seen through a ceiling access opening with its mounting straps" },
+          { src: workPhotos.heaterNew, alt: "New vertical water heater standing in a marble bathroom" },
+        ],
+      },
+      {
+        title: "Water Heaters We Repair, Install and Replace",
+        paragraphs: [
+          "Dubai homes use several kinds of storage water heater, and the right fix depends on the type and where it is fitted. We work on all of the following, and we confirm the details when you send a photo of the heater's label.",
+        ],
+        points: [
+          { title: "Vertical Heaters", text: "Upright tanks, usually in a bathroom or utility space.", icon: Flame },
+          { title: "Horizontal Heaters", text: "Tanks that lie on their side and suit tight spaces such as ceiling voids.", icon: Home },
+          { title: "Electric and Gas Units", text: "Repairs and installation for both electric and gas water heaters.", icon: Zap },
+          { title: "Geysers Including Ariston", text: "A geyser is a storage water heater. We repair, service and replace the common brands used in Dubai.", icon: Wrench },
+        ],
+      },
+      {
+        title: "Water Heater Maintenance Schedule",
+        paragraphs: [
+          "A yearly service catches most faults before the heater stops working. Dubai's hard water leaves scale in the tank, so a heater in a busy household may need more attention than one used occasionally.",
+        ],
+        table: {
+          caption: "Typical yearly water heater service in Dubai",
+          headers: ["Check", "Typical frequency", "Why it matters"],
+          rows: [
+            ["Heating element and thermostat", "Once a year", "Faults are found before there is no hot water"],
+            ["Temperature and pressure relief valve", "Once a year", "The valve is tested, not assumed to be working"],
+            ["Anode and connections", "Once a year", "Corrosion and loose connections are caught early"],
+            ["Descaling the tank", "Once a year, more often with heavy scale", "Scale makes the heater less efficient and shortens its life"],
+            ["Thermostat setting", "Check once a year", "A very high setting raises the risk of scalding"],
+          ],
+        },
+      },
+    ],
     seoSection: {
       title: "Water Heater Care in Dubai Properties",
       paragraphs: [
@@ -2148,6 +2200,7 @@ export const services: Service[] = [
         "Because we are a full maintenance company, the handyman is backed by specialist trades. If a small fix turns out to be bigger, our [[Plumbing Works|/services/plumbing]], [[Electrical Works|/services/electrical]] or [[Carpentry Works|/services/carpentry]] teams can take it on without you starting again with a new contractor.",
         "Landlords and property managers can also add regular handyman visits to a [[maintenance contract|/maintenance-contracts]], or look at our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services for ongoing cover.",
         "Not sure who to hire? Our guide to [[choosing a reliable handyman in Dubai|/blog/how-to-choose-handyman-dubai]] explains how to check a licence, what to ask and which jobs need a specialist.",
+        "Small fittings are handled by our handyman team, while heaters that need repair or replacement go to our [[water heater service|/services/water-heater]].",
       ],
     },
   },
@@ -2854,6 +2907,7 @@ export const services: Service[] = [
         "For wall work, see our [[painting services|/services/painting]] and our guide to [[move-out painting in Dubai|/blog/move-out-painting-dubai]]. Landlords managing several units can look at [[apartment maintenance|/services/apartment-maintenance]] or [[villa maintenance|/services/villa-maintenance]] cover.",
         "If you also need furniture put together in the new home, our [[furniture assembly|/services/furniture-assembly]] service can be added to the same visit.",
         "Handing back or taking over a rental? Our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]] explains what the tenancy law says and what to clean and photograph.",
+        "Check that the water heater works before you hand over or move in. Our [[water heater service|/services/water-heater]] can inspect, repair or replace it.",
       ],
     },
   },
@@ -2946,6 +3000,7 @@ export const services: Service[] = [
         "A holiday home earns only when it is ready for guests. Regular servicing and quick repairs protect both your income and your reviews, and photo updates mean you can stay in control from anywhere.",
         "We also look after long-term rentals through our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services. For handovers between tenants, see [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]].",
         "For several units, a [[maintenance contract|/maintenance-contracts]] keeps visits scheduled across your portfolio, and [[AC cleaning|/services/ac-cleaning]] before peak season keeps guests comfortable.",
+        "A water heater left switched off or unused between guests should be checked. See our [[water heater repair and maintenance|/services/water-heater]] page.",
       ],
     },
   },
@@ -3039,6 +3094,7 @@ export const services: Service[] = [
         "In an emergency the priority is to make the situation safe, then fix the cause. Knowing where your main water valve and breaker board are before something goes wrong makes a real difference.",
         "Depending on the problem, our [[plumbing team|/services/plumbing]], [[electricians|/services/electrical]], [[AC technicians|/services/ac-maintenance-repair]] or [[water heater team|/services/water-heater]] will attend. Hidden or recurring leaks are traced by our [[leak detection|/services/leak-detection]] service.",
         "If you would rather avoid emergencies, a [[maintenance contract|/maintenance-contracts]] puts regular checks on a schedule and gives priority response if something fails.",
+        "If the problem is a failed or leaking geyser, see our [[water heater repair and replacement|/services/water-heater]] page for what to do while you wait.",
       ],
     },
   },
