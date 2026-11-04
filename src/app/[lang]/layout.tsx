@@ -41,7 +41,9 @@ export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
-export const dynamicParams = false;
+// Unknown locales are rejected by isLocale() below. Leaving this on lets blog posts
+// scheduled after the build render on their publish date instead of returning 404.
+export const dynamicParams = true;
 
 export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await props.params;
