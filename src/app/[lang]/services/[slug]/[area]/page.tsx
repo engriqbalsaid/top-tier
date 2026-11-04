@@ -50,7 +50,13 @@ export async function generateMetadata(
   const subPage = getSubServicePage(slug, areaSlug);
   if (subPage) {
     const localized = localize(lang, subPage);
-    const pageTitle = translate(lang, "{service} in Dubai", { service: localized.seoTitle ?? localized.title });
+    const subName = localized.seoTitle ?? localized.title;
+    const brandedLength = ` | ${translate(lang, siteConfig.shortName)}`.length;
+    let pageTitle = translate(lang, "{service} in Dubai", { service: subName });
+    // Very short names ("تنظيف الكنب في دبي") read as thin titles, so add "Services".
+    if (pageTitle.length + brandedLength < 30) {
+      pageTitle = translate(lang, "{service} Services in Dubai", { service: subName });
+    }
     const subBase = buildMetadata({
       locale: lang,
       path: `/services/${subPage.parent}/${subPage.slug}`,
@@ -74,12 +80,16 @@ export async function generateMetadata(
   // shortTitle is the last resort for long names ("Commercial Property Maintenance
   // in International City" runs past 60 characters with the brand appended).
   const titleNames = [serviceName, ...(service.areaSeoTitle ? [service.areaSeoTitle] : []), service.shortTitle];
-  const titleOptions = titleNames.flatMap((name) => [
-    t("{service} in {area}", { service: name, area: formatAreaWithCity(area, t(", Dubai")) }),
-    t("{service} in {area}", { service: name, area: area.name }),
-    t("{service} in {area}", { service: name, area: `${shortArea}${t(", Dubai")}` }),
-    t("{service} in {area}", { service: name, area: shortArea }),
-  ]);
+  // A bracketed gloss like "(هاندي مان)" is the first thing to go when a title runs long.
+  const withoutBrackets = (text: string) => text.replace(/\s*\([^)]*\)/g, "");
+  const titleOptions = titleNames
+    .flatMap((name) => [
+      t("{service} in {area}", { service: name, area: formatAreaWithCity(area, t(", Dubai")) }),
+      t("{service} in {area}", { service: name, area: area.name }),
+      t("{service} in {area}", { service: name, area: `${shortArea}${t(", Dubai")}` }),
+      t("{service} in {area}", { service: name, area: shortArea }),
+    ])
+    .flatMap((option) => (withoutBrackets(option) !== option ? [option, withoutBrackets(option)] : [option]));
   const title =
     titleOptions.find((option) => option.length <= 49) ??
     titleOptions.reduce((shortest, option) => (option.length < shortest.length ? option : shortest));
