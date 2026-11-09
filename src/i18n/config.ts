@@ -1,4 +1,4 @@
-import { toArabicPath, toEnglishPath } from "./slugs";
+import { toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "./slugs";
 
 // Locale configuration. English is the source language and lives at the root
 // URLs (so existing rankings are untouched); Arabic lives under /ar.
@@ -21,7 +21,8 @@ export const localeMeta: Record<Locale, { dir: "ltr" | "rtl"; ogLocale: string; 
 export function localizePath(path: string, locale: Locale): string {
   if (!path.startsWith("/") || path.startsWith("//")) return path;
   const stripped = stripLocale(path);
-  if (locale === defaultLocale) return stripped;
+  // English service URLs end in "-dubai" (see toPublicServicePath).
+  if (locale === defaultLocale) return toPublicServicePath(stripped);
   // Keep any ?query / #hash out of the slug mapping.
   const match = stripped.match(/^([^?#]*)(.*)$/)!;
   const arabic = encodeURI(toArabicPath(match[1]));
@@ -37,7 +38,7 @@ export function stripLocale(path: string): string {
     if (base === prefix) base = "/";
     else if (base.startsWith(`${prefix}/`)) base = base.slice(prefix.length);
   }
-  return `${toEnglishPath(base)}${match[2]}`;
+  return `${toInternalServicePath(toEnglishPath(base))}${match[2]}`;
 }
 
 // hreflang alternates for a locale-neutral path.

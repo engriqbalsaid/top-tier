@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { toArabicPath, toEnglishPath } from "@/i18n/slugs";
+import { toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "@/i18n/slugs";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 
 // Agents that ask for Markdown (Accept: text/markdown) get the Markdown homepage
@@ -44,6 +44,8 @@ function homepage(request: NextRequest, locale: "en" | "ar"): NextResponse {
 // Arabic lives under /ar with Arabic slugs. Both are served by the app/[lang]
 // route tree, which routes by the English slugs:
 //   /about            -> rewritten to /en/about
+//   /services/x-dubai -> rewritten to /en/services/x (English service URLs end in -dubai)
+//   /services/x       -> 301 to /services/x-dubai (the old URL)
 //   /ar/من-نحن        -> rewritten to /ar/about
 //   /en/...           -> 308 to the clean English URL
 //   /ar/about         -> 308 to the Arabic URL (one canonical URL per page)
@@ -54,7 +56,7 @@ export function proxy(request: NextRequest) {
   if (pathname === "/ar" || pathname === "/ar/") return homepage(request, "ar");
 
   if (pathname === "/ar" || pathname.startsWith("/ar/")) {
-    const rest = pathname.slice(3) || "/";
+    const rest = toInternalServicePath(pathname.slice(3) || "/");
     let decoded = rest;
     try {
       decoded = decodeURIComponent(rest);
@@ -83,12 +85,21 @@ export function proxy(request: NextRequest) {
 
   if (pathname === "/en" || pathname.startsWith("/en/")) {
     const url = request.nextUrl.clone();
-    url.pathname = pathname.slice(3) || "/";
+    url.pathname = toPublicServicePath(pathname.slice(3) || "/");
     return NextResponse.redirect(url, 308);
   }
 
+  // Old service URLs (/services/villa-maintenance/...) move permanently to the
+  // -dubai URLs. Every old URL has exactly one new URL, so rankings carry over.
+  const publicPath = toPublicServicePath(pathname);
+  if (publicPath !== pathname) {
+    const url = request.nextUrl.clone();
+    url.pathname = publicPath;
+    return NextResponse.redirect(url, 301);
+  }
+
   const url = request.nextUrl.clone();
-  url.pathname = `/en${pathname}`;
+  url.pathname = `/en${toInternalServicePath(pathname)}`;
   return NextResponse.rewrite(url);
 }
 

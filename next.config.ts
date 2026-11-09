@@ -45,15 +45,27 @@ const nextConfig: NextConfig = {
         destination: "https://www.toptiertechservices.com/:path*",
         permanent: true,
       },
-      // Service + area pages that were removed — send them to the service page.
+      // Service + area pages that were removed — send them to the service page
+      // (its -dubai URL, so there is a single hop). English services end in
+      // "-dubai"; both the old and the new source URL are covered.
       ...Object.entries(excludedServiceAreas).flatMap(([service, areas]) =>
-        areas.flatMap((area) =>
-          ["", "/ar"].map((prefix) => ({
-            source: `${prefix}/services/${service}/${area}`,
-            destination: `${prefix}/services/${service}`,
+        areas.flatMap((area) => [
+          {
+            source: `/services/${service}/${area}`,
+            destination: `/services/${service}-dubai`,
             permanent: true,
-          }))
-        )
+          },
+          {
+            source: `/services/${service}-dubai/${area}`,
+            destination: `/services/${service}-dubai`,
+            permanent: true,
+          },
+          {
+            source: `/ar/services/${service}/${area}`,
+            destination: `/ar/services/${service}`,
+            permanent: true,
+          },
+        ])
       ),
     ];
   },
