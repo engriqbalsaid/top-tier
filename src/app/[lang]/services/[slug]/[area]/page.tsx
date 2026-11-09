@@ -17,7 +17,6 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
-import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
@@ -193,7 +192,6 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
               { label: area.name },
             ]}
           />
-          <IconBox icon={service.icon} size="lg" tone="light" />
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
               {t("{service} in {area}", { service: service.title, area: area.name })}

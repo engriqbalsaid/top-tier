@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { IconBox } from "@/components/ui/IconBox";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
@@ -31,7 +30,6 @@ export async function ServiceHero({ service }: { service: Service }) {
           tone="dark"
           items={[{ label: t("Services"), href: "/services" }, { label: service.shortTitle }]}
         />
-        <IconBox icon={service.icon} size="lg" tone="light" />
         <div className="flex flex-col gap-4">
           <h1 className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
             {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
