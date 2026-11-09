@@ -317,3 +317,27 @@ export function toEnglishPath(path: string): string {
   const mapped = parts.map((p) => englishFromArabic[p] ?? p);
   return path.endsWith("/") && path !== "/" ? `/${mapped.join("/")}/` : `/${mapped.join("/")}`;
 }
+
+// English service URLs carry a "-dubai" suffix on the service segment:
+// /services/villa-maintenance-dubai, /services/villa-maintenance-dubai/jumeirah.
+// The app itself keeps the plain service slug ("villa-maintenance") as its ID,
+// so data files, image maps and Arabic slugs are untouched; the suffix is added
+// when a URL is built (localizePath) and removed again by src/proxy.ts.
+// Arabic URLs are not affected. Applies to every first segment under /services/.
+export const SERVICE_URL_SUFFIX = "-dubai";
+
+const SERVICE_SEGMENT = /^(\/services\/)([^/?#]+)([\s\S]*)$/;
+
+// "/services/villa-maintenance/jumeirah" -> "/services/villa-maintenance-dubai/jumeirah"
+export function toPublicServicePath(path: string): string {
+  const match = path.match(SERVICE_SEGMENT);
+  if (!match || match[2].endsWith(SERVICE_URL_SUFFIX)) return path;
+  return `${match[1]}${match[2]}${SERVICE_URL_SUFFIX}${match[3]}`;
+}
+
+// "/services/villa-maintenance-dubai/jumeirah" -> "/services/villa-maintenance/jumeirah"
+export function toInternalServicePath(path: string): string {
+  const match = path.match(SERVICE_SEGMENT);
+  if (!match || !match[2].endsWith(SERVICE_URL_SUFFIX)) return path;
+  return `${match[1]}${match[2].slice(0, -SERVICE_URL_SUFFIX.length)}${match[3]}`;
+}
