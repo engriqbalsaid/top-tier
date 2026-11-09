@@ -9,7 +9,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     slug: "warehouse-wall-ceiling-painting",
     cardTitle: "Warehouse Wall & Ceiling Painting",
     title: "Warehouse Wall and Ceiling Painting",
-    seoTitle: "Warehouse Wall & Ceiling Painting",
+    seoTitle: "Warehouse Painting Services",
     metaDescription:
       "Warehouse wall and ceiling painting in Dubai: large interior surfaces repainted, with access for heights and phased scheduling around operations. Free quote.",
     tagline: "Large interior surfaces repainted",
