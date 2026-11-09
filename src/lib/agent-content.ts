@@ -1,0 +1,131 @@
+import { siteConfig } from "@/lib/site-config";
+import { services } from "@/lib/services-data";
+import { generalFaqs } from "@/lib/faq-data";
+import { getPublishedPosts } from "@/lib/blog-data";
+import { localizePath, type Locale } from "@/i18n/config";
+import { localize, translate, type TParams } from "@/i18n/translate";
+
+// Plain-text / Markdown versions of the site for AI agents and answer engines.
+// Shared by /llms.txt, the Markdown homepage (served for Accept: text/markdown)
+// and the MCP server, so they all say the same thing.
+
+function helpers(locale: Locale) {
+  const t = (text: string, params?: TParams) => translate(locale, text, params);
+  const url = (path: string) => `${siteConfig.url}${localizePath(path, locale)}`;
+  return { t, url };
+}
+
+export function businessSummary(locale: Locale): string {
+  const { t } = helpers(locale);
+  return t(
+    "{name} is a Dubai property maintenance company covering AC, electrical, plumbing, painting, carpentry, waterproofing, tiling, renovation and maintenance contracts for villas, apartments and offices across Dubai. Phone: {phone}.",
+    { name: t(siteConfig.legalName), phone: siteConfig.phoneDisplay }
+  );
+}
+
+export function serviceList(locale: Locale) {
+  const { url } = helpers(locale);
+  return localize(locale, services).map((service) => ({
+    slug: service.slug,
+    title: service.title,
+    description: service.description,
+    url: url(`/services/${service.slug}`),
+  }));
+}
+
+export function contactInfo(locale: Locale) {
+  const { t, url } = helpers(locale);
+  return {
+    name: t(siteConfig.legalName),
+    phone: siteConfig.phoneDisplay,
+    whatsapp: siteConfig.whatsappHref(),
+    email: siteConfig.email,
+    address: `${t(siteConfig.address.street)}, ${t(siteConfig.address.area)}, ${t(siteConfig.address.locality)}`,
+    hours: siteConfig.hours.map((h) => `${t(h.days)}: ${t(h.time)}`),
+    tradeLicenceNumber: siteConfig.tradeLicenceNumber,
+    contactPage: url("/contact"),
+  };
+}
+
+function contactLines(locale: Locale): string[] {
+  const { t } = helpers(locale);
+  const contact = contactInfo(locale);
+  return [
+    `- ${t("Phone")}: ${contact.phone}`,
+    `- WhatsApp: ${contact.whatsapp}`,
+    `- ${t("Email")}: ${contact.email}`,
+    `- ${t("Address")}: ${contact.address}`,
+    ...contact.hours.map((line) => `- ${line}`),
+  ];
+}
+
+// The llms.txt section for one language (https://llmstxt.org).
+export function llmsSection(locale: Locale): string[] {
+  const { t, url } = helpers(locale);
+  const posts = localize(locale, getPublishedPosts());
+  return [
+    `# ${t(siteConfig.name)}`,
+    "",
+    `> ${businessSummary(locale)}`,
+    "",
+    `## ${t("Services")}`,
+    ...serviceList(locale).map((service) => `- [${service.title}](${service.url}): ${service.description}`),
+    "",
+    `## ${t("Guides")}`,
+    ...posts.map((post) => `- [${post.title}](${url(`/blog/${post.slug}`)}): ${post.description}`),
+    "",
+    `## ${t("Company")}`,
+    `- [${t("About us")}](${url("/about")})`,
+    `- [${t("Maintenance contracts")}](${url("/maintenance-contracts")})`,
+    `- [${t("Contact")}](${url("/contact")})`,
+  ];
+}
+
+// Markdown version of the homepage.
+export function homeMarkdown(locale: Locale): string {
+  const { t, url } = helpers(locale);
+  const faqs = localize(locale, generalFaqs);
+  const lines = [
+    `# ${t("Property Maintenance & Technical Services Dubai")}`,
+    "",
+    `> ${businessSummary(locale)}`,
+    "",
+    `## ${t("What Is Top Tier Technical Services?")}`,
+    "",
+    t(
+      "Top Tier Technical Services is a Dubai-based company that maintains and repairs properties. One team covers AC, electrical, plumbing, painting, carpentry and general repairs for villas, apartments, offices and shops, as one-off jobs or on a regular schedule, with a written quotation before any work starts."
+    ),
+    "",
+    `## ${t("How Do I Book a Service?")}`,
+    "",
+    t(
+      "Send us a message on WhatsApp, call us or fill in the quote form with your area, the type of property and a photo of the problem. We confirm the scope and price before work starts, then agree a visit time that suits you."
+    ),
+    "",
+    `## ${t("Services")}`,
+    "",
+    ...serviceList(locale).map((service) => `- [${service.title}](${service.url}): ${service.description}`),
+    "",
+    `## ${t("Contact")}`,
+    "",
+    ...contactLines(locale),
+    "",
+    `## ${t("Frequently Asked Questions")}`,
+    "",
+    ...faqs.flatMap((faq) => [`### ${faq.question}`, "", faq.answer, ""]),
+    `## ${t("Company")}`,
+    "",
+    `- [${t("About us")}](${url("/about")})`,
+    `- [${t("Maintenance contracts")}](${url("/maintenance-contracts")})`,
+    `- [${t("Projects")}](${url("/projects")})`,
+    `- [${t("Blog")}](${url("/blog")})`,
+  ];
+  return lines.join("\n") + "\n";
+}
+
+export const markdownHeaders = (locale: Locale): HeadersInit => ({
+  "Content-Type": "text/markdown; charset=utf-8",
+  "Content-Language": locale === "ar" ? "ar-AE" : "en-AE",
+  Vary: "Accept",
+  Link: `<${siteConfig.url}${localizePath("/", locale)}>; rel="canonical"; type="text/html"`,
+});

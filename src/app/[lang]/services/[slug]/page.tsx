@@ -80,7 +80,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
     url: `${siteConfig.url}${localizePath(`/services/${service.slug}`, locale)}`,
     provider: {
       "@id": `${siteConfig.url}/#organization`,
-      "@type": "HomeAndConstructionBusiness",
+      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
       name: t(siteConfig.legalName),
       telephone: siteConfig.phoneDisplay,
     },
