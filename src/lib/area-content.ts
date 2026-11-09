@@ -616,6 +616,126 @@ export const areaGuides: Record<string, AreaGuide> = {
       },
     ],
   },
+  "villa-maintenance:jumeirah": {
+    title: "Villa Maintenance in Jumeirah",
+    metaDescription:
+      "Villa maintenance in Jumeirah: AC, plumbing, electrical and painting for coastal villas, with salt-air checks. Contracts or one-off visits. Free quote.",
+    quickAnswer:
+      "Villa maintenance in Jumeirah covers AC, plumbing, electrical, painting and general repairs for standalone coastal villas. Salt air and humidity wear outdoor AC units, exterior paint and fittings faster, so regular checks matter. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your villa.",
+    paragraphs: [
+      "Jumeirah is a coastal area of standalone villas, many of them older homes with larger plots. Salt in the air and high humidity are harder on outdoor AC condensers, metal fittings, gates and exterior paint than inland, so these are the first things we check.",
+      "Older Jumeirah villas also tend to have ageing plumbing runs, water heaters and electrical boards that were never upgraded. A single walk-through of the whole villa shows what needs attention now and what can wait, so you can plan the work instead of reacting to breakdowns.",
+      "We cover AC, plumbing, electrical, painting, carpentry and general repairs in one visit where possible. For the full scope, packages and typical prices, see our main [[villa maintenance in Dubai|/services/villa-maintenance]] page, or ask for a yearly contract for your Jumeirah villa.",
+    ],
+    faqs: [
+      {
+        question: "Does salt air affect villa maintenance in Jumeirah?",
+        answer:
+          "Yes. Coastal air and humidity corrode outdoor AC units, metal fixtures and gates faster and wear exterior paint, so we check these more closely on Jumeirah villas.",
+      },
+      {
+        question: "Can you maintain older Jumeirah villas?",
+        answer:
+          "Yes. We service ageing AC, plumbing and electrical systems and tell you when a repair makes sense and when replacement will cost less over time.",
+      },
+    ],
+  },
+  "villa-maintenance:al-barari": {
+    title: "Villa Maintenance in Al Barari",
+    metaDescription:
+      "Villa maintenance in Al Barari: careful AC, plumbing, electrical and finishing care for gated garden villas. One point of contact. Free quote.",
+    quickAnswer:
+      "Villa maintenance in Al Barari covers AC, plumbing, electrical, painting and general repairs for low-density gated villas set among landscaped gardens. Garden moisture, large floor plans and high-specification finishes mean careful, planned upkeep. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your villa.",
+    paragraphs: [
+      "Al Barari is a low-density community of gated villas set among landscaped gardens. Garden irrigation and extra moisture around the property make it worth checking exterior walls, sealants, drainage and outdoor fittings more often than in a drier setting.",
+      "Many villas here are large and finished to a high specification, with several AC zones, long plumbing runs and finishes that are costly to replace. We protect floors and furniture throughout each visit and keep a record of the work done.",
+      "One team can cover AC, plumbing, electrical, painting and joinery together. See our main [[villa maintenance in Dubai|/services/villa-maintenance]] page for what is included and typical contract prices, or ask for a yearly plan for your Al Barari villa.",
+    ],
+    faqs: [
+      {
+        question: "Do you maintain large villas in Al Barari?",
+        answer:
+          "Yes. We look after larger, high-specification villas with protected floors and furniture, one point of contact and a written record of every visit.",
+      },
+      {
+        question: "Can you set up a yearly contract for an Al Barari villa?",
+        answer:
+          "Yes. We agree the trades, visit schedule and price in a written quotation before you commit.",
+      },
+    ],
+  },
+  "villa-maintenance:motor-city": {
+    title: "Villa Maintenance in Motor City",
+    metaDescription:
+      "Villa and townhouse maintenance in Motor City: AC, plumbing, electrical and painting by one team. Contracts or one-off visits. Free quote.",
+    quickAnswer:
+      "Villa and townhouse maintenance in Motor City covers AC, plumbing, electrical, painting and general repairs. Homes here often have several AC units and outdoor condensers exposed to dust and sun, so servicing is the usual starting point. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your home.",
+    paragraphs: [
+      "Motor City is a community around the Dubai Autodrome, with townhouses and villa-style homes as well as apartment buildings. Multi-storey homes usually run hotter upstairs, so maintenance here often starts with the AC: filters, ducts, thermostats and outdoor condensers.",
+      "Outdoor units and exterior walls collect dust and take the full sun, and plumbing, water heaters and electrical boards are easier and cheaper to look after before small faults appear.",
+      "We cover AC, plumbing, electrical, painting and general repairs in one visit where possible, for owners, tenants and landlords. For packages and typical prices, see our main [[villa maintenance in Dubai|/services/villa-maintenance]] page.",
+    ],
+    faqs: [
+      {
+        question: "Do you maintain townhouses as well as villas in Motor City?",
+        answer:
+          "Yes. We maintain villas and townhouses across Motor City, either as one-off visits or on a regular schedule.",
+      },
+      {
+        question: "Why is the upstairs of my Motor City home so hot?",
+        answer:
+          "Upper floors in multi-storey homes run hotter, and a dirty filter, blocked drain or weak condenser makes it worse. We check the whole AC system before suggesting any repair.",
+      },
+    ],
+  },
+  "villa-maintenance:damac-hills": {
+    title: "Villa Maintenance in Damac Hills",
+    metaDescription:
+      "Villa maintenance in Damac Hills: AC, plumbing, electrical and painting for villas and townhouses by one team. Contracts or one-off visits. Free quote.",
+    quickAnswer:
+      "Villa maintenance in Damac Hills covers AC, plumbing, electrical, painting and general repairs for villas and townhouses around the golf course. Several AC units, outdoor condensers and exterior paint are the usual focus. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your home.",
+    paragraphs: [
+      "Damac Hills is a community of villas, townhouses and apartments around a golf course. Larger villas here often run more than one AC system and more than one water heater, so a single inspection across the whole home is the quickest way to see what needs attention first.",
+      "Outdoor AC units and exterior paint are exposed to sun and dust, and gardens and terraces add drainage and fittings to check. We cover AC, plumbing, electrical, painting and general repairs in one visit where possible.",
+      "See our main [[villa maintenance in Dubai|/services/villa-maintenance]] page for what a contract includes and typical prices, or ask us for a yearly plan for your Damac Hills home.",
+    ],
+    faqs: [
+      {
+        question: "Do you offer villa maintenance contracts in Damac Hills?",
+        answer:
+          "Yes. We offer yearly contracts with scheduled visits for AC, plumbing, electrical and general repairs, plus one-off visits when needed.",
+      },
+      {
+        question: "Can you check the whole villa in one visit?",
+        answer:
+          "Yes. We walk the villa room by room and outside, list what needs repair now and what can wait, and quote it together.",
+      },
+    ],
+  },
+  "villa-maintenance:palm-jumeirah": {
+    title: "Villa Maintenance on Palm Jumeirah",
+    metaDescription:
+      "Villa maintenance on Palm Jumeirah: AC, plumbing, electrical and painting for beachfront villas, with salt-air checks. Contracts or one-off visits. Free quote.",
+    quickAnswer:
+      "Villa maintenance on Palm Jumeirah covers AC, plumbing, electrical, painting and general repairs for beachfront villas. Sea air and humidity wear outdoor AC units, metal fittings and exterior paint faster, so regular checks matter. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your villa.",
+    paragraphs: [
+      "Palm Jumeirah villas sit on a palm-shaped island, so sea air, salt and humidity are part of everyday upkeep. Outdoor AC condensers, metal fittings, sliding doors and exterior paint are the first things to show wear, and the ones we check most closely.",
+      "Many villas here are large, with several AC zones and long plumbing runs. A planned schedule catches small leaks and ageing units before a summer breakdown, and we keep a record of every visit.",
+      "We cover AC, plumbing, electrical, painting and general repairs in one visit where possible. For packages and typical prices, see our main [[villa maintenance in Dubai|/services/villa-maintenance]] page, or ask for a yearly contract for your Palm Jumeirah villa.",
+    ],
+    faqs: [
+      {
+        question: "Does sea air affect villas on Palm Jumeirah?",
+        answer:
+          "Yes. Salt and humidity corrode outdoor AC units and metal fittings faster and wear exterior paint, so we check these more closely on Palm Jumeirah villas.",
+      },
+      {
+        question: "Can you set up a yearly contract for a Palm Jumeirah villa?",
+        answer:
+          "Yes. We agree the trades, visit schedule and price in a written quotation before you commit.",
+      },
+    ],
+  },
   "villa-maintenance:mirdif": {
     title: "Villa Maintenance in Mirdif",
     paragraphs: [

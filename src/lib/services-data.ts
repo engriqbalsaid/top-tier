@@ -1751,7 +1751,7 @@ export const services: Service[] = [
       {
         question: "How much does villa maintenance cost in Dubai?",
         answer:
-          "It depends on the size of the villa, the number of AC units, which services are included and how often we visit, so we quote each villa individually after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
+          "As a guide, villa maintenance contracts in Dubai typically run about AED 3,000–7,500 a year for a basic 3–4 bedroom villa covering AC, plumbing and electrical checks, AED 8,000–12,000 a year for a standard or premium contract on a 4–5 bedroom villa with more trades and visits, and AED 18,000–25,000 or more when pool and garden care are included. These are market ranges, not fixed prices: the real figure depends on the villa size, the number of AC units, the trades included and how often we visit, so we quote each villa after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
       },
       {
         question: "What does a villa maintenance contract include?",
@@ -1841,7 +1841,7 @@ export const services: Service[] = [
         },
         {
           title: "Why Prices Vary",
-          text: "Villa size, the number of AC units, the trades included and the visit frequency all change the scope, so we quote each villa individually instead of publishing a fixed price.",
+          text: "Villa size, the number of AC units, the trades included, whether the pool and garden are covered and the visit frequency all change the scope, so we confirm the exact price in a written quotation after assessing your villa.",
         },
         {
           title: "One-Off or Contract?",
@@ -1866,6 +1866,23 @@ export const services: Service[] = [
             ["Plumbing and water pump", "Twice a year", "Taps, pipes, drains, pump pressure and hidden leaks"],
             ["Electrical board and sockets", "Once a year", "Breakers, wiring condition, earth leakage protection and loose fittings"],
             ["Exterior paint and sealants", "Every few years", "Cracks, fading, peeling paint and gaps where moisture can enter"],
+          ],
+        },
+      },
+      {
+        title: "Villa Maintenance Prices in Dubai",
+        paragraphs: [
+          "Villa maintenance contract prices in Dubai depend mainly on the size of the villa and whether the pool and garden are covered. The ranges below are typical market figures for a yearly contract, not fixed Top Tier prices. We give you an exact written quotation after assessing your villa.",
+        ],
+        table: {
+          caption: "Typical yearly villa maintenance contract prices in Dubai (market guide)",
+          headers: ["Package", "Typical villa", "Typical yearly price"],
+          rows: [
+            ["Basic: AC, plumbing and electrical checks", "3 to 4 bedrooms", "AED 3,000 to 7,500"],
+            ["Standard: more trades and visits", "4 to 5 bedrooms", "AED 8,000 to 10,000"],
+            ["Premium: full coverage and priority response", "4 to 5 bedrooms", "AED 10,000 to 12,000+"],
+            ["Full contract with pool and garden care", "Larger villas", "AED 18,000 to 25,000+"],
+            ["AC-only service, four visits a year", "4 bedrooms", "AED 2,200 to 4,400"],
           ],
         },
       },
