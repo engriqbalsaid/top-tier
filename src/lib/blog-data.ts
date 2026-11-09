@@ -816,13 +816,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "water-heater-leaking-from-bottom",
-    title: "Water Heater Leaking From the Bottom: Repair or Replace?",
-    metaTitle: "Water Heater Leaking From the Bottom: What to Do",
+    title: "Water Heater Leaking From the Bottom in Dubai? Causes and Fixes",
+    metaTitle: "Water Heater Leaking From Bottom? Causes & Fixes",
     description:
-      "Water heater leaking from the bottom? What to do first, how to tell a fitting or relief valve leak from a failed tank, and when to repair or replace.",
+      "Water heater leaking from the bottom in Dubai? What to do first, the common causes, how to tell a fitting or relief valve leak from a failed tank, and when to repair or replace.",
     keyword: "water heater leak",
     published: "2026-10-30",
-    updated: "2026-10-30",
+    updated: "2026-11-09",
     readingMinutes: 6,
     image: {
       src: "/images/water-heater/repair.jpg",
@@ -851,6 +851,10 @@ export const blogPosts: BlogPost[] = [
               "Don't open the heater's cover or touch the wiring.",
               "Book a plumber or water heater technician.",
             ],
+          },
+          {
+            type: "p",
+            text: "Need it fixed now? Our [[water heater repair and replacement service|/services/water-heater]] covers electric and gas heaters across Dubai.",
           },
         ],
       },
@@ -915,6 +919,11 @@ export const blogPosts: BlogPost[] = [
         question: "Is a leaking water heater dangerous?",
         answer:
           "The water itself can damage floors, walls and ceilings below, and water near electrical connections is a safety risk. A pressure relief valve that keeps discharging can mean the pressure or temperature is too high. Switch the heater off and have it checked.",
+      },
+      {
+        question: "Why is my water heater leaking from the bottom?",
+        answer:
+          "The most common causes are a loose or corroded pipe fitting, a leaking pressure relief valve, a worn drain valve or a corroded tank. Dry the heater and pipes, then see where fresh water appears. Fitting, valve and drain leaks can usually be repaired, but a leak from the tank body means the heater needs replacing.",
       },
       {
         question: "Can a leaking water heater tank be repaired?",
