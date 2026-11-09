@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { toArabicPath, toEnglishPath } from "@/i18n/slugs";
+import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 
 // English lives at the root URLs (unchanged, so existing rankings stay put);
 // Arabic lives under /ar with Arabic slugs. Both are served by the app/[lang]
@@ -26,6 +27,14 @@ export function proxy(request: NextRequest) {
       return NextResponse.redirect(url, 308);
     }
     const english = toEnglishPath(rest);
+    // Removed service + area pages: next.config.ts redirects the English URLs,
+    // and the Arabic ones (Arabic slugs) go to the Arabic service page here.
+    const [, section, service, area] = english.split("/");
+    if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
+      const url = request.nextUrl.clone();
+      url.pathname = encodeURI(`/ar${toArabicPath(`/services/${service}`)}`);
+      return NextResponse.redirect(url, 308);
+    }
     if (english === decoded) return NextResponse.next();
     const url = request.nextUrl.clone();
     url.pathname = `/ar${english}`;

@@ -436,7 +436,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "AC duct cleaning in Al Barsha removes dust and debris from the ducts, vents, grilles and diffusers of a ducted or central AC system. Top Tier Technical Services cleans the ductwork and grilles, checks the filter and drain, and tests airflow room by room. We inspect first, so cleaning is recommended only when it helps.",
     paragraphs: [
       "Al Barsha has independent villas and low-rise apartment buildings. If your home has ducted or central AC, the ducts, vents, grilles and diffusers collect dust over time, and some of it is blown back into the rooms when the AC runs.",
-      "Dust or dark streaks around the vents, a stale smell when the AC starts, or one room that cools more slowly than the rest can point to dirty ducts, though a blocked filter or a faulty unit causes the same things. We look inside first, then clean the ducts, wash the grilles and diffusers, check the filter and drain, and test the airflow. See our full [[AC duct cleaning|/services/ac-duct-cleaning]] page for the details, or [[AC cleaning in Al Barsha|/services/ac-cleaning/al-barsha]] for units without ducts.",
+      "Dust or dark streaks around the vents, a stale smell when the AC starts, or one room that cools more slowly than the rest can point to dirty ducts, though a blocked filter or a faulty unit causes the same things. We look inside first, then clean the ducts, wash the grilles and diffusers, check the filter and drain, and test the airflow. See our full [[AC duct cleaning|/services/ac-duct-cleaning]] page for the details, or [[AC cleaning|/services/ac-cleaning]] for units without ducts.",
     ],
     faqs: [
       {
