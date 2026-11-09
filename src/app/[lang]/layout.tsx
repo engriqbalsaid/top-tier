@@ -206,17 +206,20 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <LocaleProvider locale={lang}>
           {/* Only load GTM on the live site so local dev visits don't pollute GA4.
-            lazyOnload keeps GTM off the critical path (it loads once the page is idle);
-            phone_click / form_submit events pushed earlier wait in dataLayer and are
-            processed when it arrives. */}
+            GTM (and the GA4 / Ads tags inside it) costs ~350 KiB and ~400 ms of main-thread
+            time, so it loads on the visitor's first interaction, or 5 s after the page has
+            loaded if there is none. phone_click / form_submit events pushed earlier wait in
+            dataLayer and are processed when it arrives. */}
           {process.env.NODE_ENV === "production" && (
             <>
-              <Script id="google-tag-manager" strategy="lazyOnload">
-                {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','${siteConfig.googleTagManagerId}');`}
+              <Script id="google-tag-manager" strategy="afterInteractive">
+                {`(function(w,d,l,i){w[l]=w[l]||[];var loaded=false,events=['pointerdown','keydown','touchstart','scroll'];
+function load(){if(loaded)return;loaded=true;events.forEach(function(e){w.removeEventListener(e,load)});
+w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+(l!='dataLayer'?'&l='+l:'');d.head.appendChild(j);}
+events.forEach(function(e){w.addEventListener(e,load,{passive:true})});
+function later(){setTimeout(load,5000)}if(d.readyState==='complete')later();else w.addEventListener('load',later);
+})(window,document,'dataLayer','${siteConfig.googleTagManagerId}');`}
               </Script>
               <noscript>
                 <iframe
