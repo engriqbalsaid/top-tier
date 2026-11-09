@@ -17,7 +17,6 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
-import { IconBox } from "@/components/ui/IconBox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
@@ -74,8 +73,10 @@ export async function generateMetadata(
   const t = (text: string, params?: Record<string, string | number>) => translate(lang, text, params);
 
   const serviceName = service.seoTitle ?? service.title;
+  // Area pages target "[service] [area]" searches, so the title names the area
+  // without ", Dubai" and leaves "[service] in Dubai" to the main service page.
   // Keep titles within ~60 characters once " | Top Tier" is appended: for long
-  // area names drop ", Dubai" or use the short alias people search for (JBR, JLT, JVC).
+  // area names use the short alias people search for (JBR, JLT, JVC).
   const shortArea = area.alias ?? area.shortName ?? area.name;
   // shortTitle is the last resort for long names ("Commercial Property Maintenance
   // in International City" runs past 60 characters with the brand appended).
@@ -84,9 +85,7 @@ export async function generateMetadata(
   const withoutBrackets = (text: string) => text.replace(/\s*\([^)]*\)/g, "");
   const titleOptions = titleNames
     .flatMap((name) => [
-      t("{service} in {area}", { service: name, area: formatAreaWithCity(area, t(", Dubai")) }),
       t("{service} in {area}", { service: name, area: area.name }),
-      t("{service} in {area}", { service: name, area: `${shortArea}${t(", Dubai")}` }),
       t("{service} in {area}", { service: name, area: shortArea }),
     ])
     .flatMap((option) => (withoutBrackets(option) !== option ? [option, withoutBrackets(option)] : [option]));
@@ -150,7 +149,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
     url: `${siteConfig.url}${localizePath(`/services/${service.slug}/${area.slug}`, locale)}`,
     provider: {
       "@id": `${siteConfig.url}/#organization`,
-      "@type": "HomeAndConstructionBusiness",
+      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
       name: t(siteConfig.legalName),
       telephone: siteConfig.phoneDisplay,
     },
@@ -193,10 +192,9 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
               { label: area.name },
             ]}
           />
-          <IconBox icon={service.icon} size="lg" tone="light" />
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
-              {t("{service} in {area}", { service: service.title, area: areaWithCity })}
+              {t("{service} in {area}", { service: service.title, area: area.name })}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
               {t("{tagline} for villas, apartments and businesses in {area}.", { tagline: service.tagline, area: area.name })}
@@ -204,6 +202,14 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
             <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
           </div>
           <HeroContactButtons />
+          {/* Link the main service page with its own title, so Google treats it as the page for "[service] in Dubai". */}
+          <Link
+            href={`/services/${service.slug}`}
+            className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+          >
+            {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
+            <ChevronRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+          </Link>
         </Container>
       </section>
 
@@ -281,8 +287,8 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
               </Link>
             ))}
           </div>
-          <Button href={`/services/${service.slug}`} variant="outline" icon={ChevronRight} className="w-fit">
-            {t("View Full {service} Details", { service: service.shortTitle })}
+          <Button href={`/services/${service.slug}`} variant="outline" icon={ChevronRight} className="w-fit max-w-full whitespace-normal! text-start">
+            {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
           </Button>
         </Container>
       </section>

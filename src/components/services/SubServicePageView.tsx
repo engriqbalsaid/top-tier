@@ -47,7 +47,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
       url: `${siteConfig.url}${localizePath(path, locale)}`,
       provider: {
         "@id": `${siteConfig.url}/#organization`,
-      "@type": "HomeAndConstructionBusiness",
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
         name: t(siteConfig.legalName),
         telephone: siteConfig.phoneDisplay,
       },

@@ -32,6 +32,10 @@ const ALL_AREAS = [
   ]),
 ];
 
+// Every area except the ones listed: for trades that keep only the area pages
+// with a hand-written local guide (area-content.ts).
+const allAreasExcept = (...keep: string[]) => ALL_AREAS.filter((area) => !keep.includes(area));
+
 export const excludedServiceAreas: Record<string, string[]> = {
   // Umbrella page: the villa / apartment / commercial pages carry the area-level detail.
   "property-maintenance": ALL_AREAS,
@@ -64,9 +68,25 @@ export const excludedServiceAreas: Record<string, string[]> = {
   "epoxy-flooring": ALL_AREAS,
   "furniture-painting": ALL_AREAS,
   "thermostat-installation": ALL_AREAS,
+  // Trades people search for city-wide ("plumber in dubai"), not by community.
+  // Their area pages only competed with the main service page for "[service] dubai",
+  // so they redirect to it; the few with a hand-written local guide stay.
+  electrical: ALL_AREAS,
+  plumbing: ALL_AREAS,
+  painting: allAreasExcept("dubai-marina"),
+  carpentry: ALL_AREAS,
+  "water-heater": ALL_AREAS,
+  waterproofing: ALL_AREAS,
+  tiling: ALL_AREAS,
+  "gypsum-false-ceiling": ALL_AREAS,
+  "renovation-fit-out": ALL_AREAS,
+  "water-tank-cleaning": ALL_AREAS,
+  handyman: allAreasExcept("arabian-ranches", "mirdif", "jumeirah-village-circle", "dubai-marina", "al-barsha", "dubai-hills-estate"),
+  "ac-cleaning": ALL_AREAS,
+  "leak-detection": allAreasExcept("jumeirah", "palm-jumeirah"),
+  "commercial-maintenance": ALL_AREAS,
   "villa-maintenance": APARTMENT_ONLY_AREAS,
   "apartment-maintenance": VILLA_ONLY_AREAS,
-  "commercial-maintenance": VILLA_ONLY_AREAS,
   "swimming-pool-maintenance": APARTMENT_ONLY_AREAS,
 };
 
