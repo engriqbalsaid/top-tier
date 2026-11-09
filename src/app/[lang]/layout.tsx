@@ -7,6 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
 import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
+import { WebMcpTools } from "@/components/layout/WebMcpTools";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
@@ -77,6 +78,8 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
     alternates: {
       canonical: localizePath("/", lang),
       languages: languageAlternates("/", siteConfig.url),
+      // Markdown version of the homepage for AI agents.
+      types: { "text/markdown": lang === "ar" ? "/index.ar.md" : "/index.md" },
     },
     openGraph: {
       type: "website",
@@ -113,9 +116,11 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
+    "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
     "@id": `${siteConfig.url}/#organization`,
     name: t(siteConfig.legalName),
+    legalName: siteConfig.legalName,
+    description: t(siteConfig.description),
     alternateName: lang === "ar" ? [siteConfig.legalName] : [t(siteConfig.legalName)],
     image: `${siteConfig.url}/brand/logo.png`,
     logo: {
@@ -256,6 +261,7 @@ function later(){setTimeout(load,5000)}if(d.readyState==='complete')later();else
           <Footer />
           <WhatsAppFloatingButton />
           <PhoneClickTracker />
+          <WebMcpTools />
         </LocaleProvider>
       </body>
     </html>

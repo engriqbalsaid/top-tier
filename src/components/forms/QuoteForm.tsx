@@ -17,6 +17,14 @@ const iconClasses = "pointer-events-none absolute start-3.5 h-5 w-5 text-ink-400
 
 const labelClasses = "mb-1.5 block text-base font-bold text-ink-800";
 
+// WebMCP attributes (not in React's types yet, so they are spread in).
+const webMcpForm = {
+  toolname: "fill_quote_form",
+  tooldescription:
+    "Fill in and send the quote request form for Top Tier Technical Services (Dubai property maintenance). Needs the visitor's name, phone number, the service and a description of the job.",
+} as Record<string, string>;
+const paramDescription = (description: string) => ({ toolparamdescription: description }) as Record<string, string>;
+
 declare global {
   interface Window {
     dataLayer?: Record<string, unknown>[];
@@ -117,6 +125,8 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
   return (
     <form
       id="quote-form"
+      // WebMCP declarative tool: lets in-browser AI agents fill in and send this form.
+      {...webMcpForm}
       onSubmit={handleSubmit}
       className="flex flex-col gap-5 rounded-2xl border border-ink-100 bg-white p-6 shadow-card sm:p-8"
       noValidate
@@ -131,6 +141,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
           <input
             id={`${formId}-name`}
             name="name"
+            {...paramDescription("Visitor's full name.")}
             type="text"
             required
             autoComplete="name"
@@ -148,6 +159,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
           <input
             id={`${formId}-phone`}
             name="phone"
+            {...paramDescription("Visitor's phone or WhatsApp number, ideally with country code.")}
             type="tel"
             required
             autoComplete="tel"
@@ -183,6 +195,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
         <textarea
           id={`${formId}-description`}
           name="description"
+            {...paramDescription("What needs doing, the property type and the area in Dubai.")}
           required
           rows={4}
           placeholder={text.detailsPlaceholder}
