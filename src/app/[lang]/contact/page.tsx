@@ -5,11 +5,12 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { getQuoteFormText } from "@/components/forms/quote-form-text";
 import { siteConfig } from "@/lib/site-config";
+import { organizationRef, websiteId } from "@/lib/schema";
 import { workPhotos } from "@/lib/images";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { renderRichText } from "@/lib/rich-text";
 import { getLocalized } from "@/i18n/server";
-import { isLocale } from "@/i18n/config";
+import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { translate, tx } from "@/i18n/translate";
 
@@ -50,10 +51,22 @@ const contactMethods = [
 ];
 
 export default async function ContactPage() {
-  const { t } = await getLocalized();
+  const { t, locale } = await getLocalized();
   const formText = await getQuoteFormText();
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${siteConfig.url}${localizePath("/contact", locale)}#webpage`,
+    url: `${siteConfig.url}${localizePath("/contact", locale)}`,
+    name: t("Contact Top Tier Technical Services"),
+    inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
+    isPartOf: { "@id": websiteId(locale) },
+    about: organizationRef(locale),
+    mainEntity: organizationRef(locale),
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
       <div className="border-b border-ink-100 bg-surface py-10">
         <Container className="flex flex-col gap-4">
           <Breadcrumbs items={[{ label: t("Contact Us") }]} />

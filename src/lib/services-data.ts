@@ -1811,7 +1811,7 @@ export const services: Service[] = [
       {
         question: "Do you offer villa maintenance packages?",
         answer:
-          "Yes. Rather than fixed one-size packages, we build a villa maintenance contract around your property: choose the systems to cover, how many scheduled visits you need each year and whether you want priority emergency response. You get a clear yearly price before signing.",
+          "Yes. Typical Dubai villa packages run from a basic contract to a premium one, with market ranges in the price table above. We also build a contract around your property: choose the systems to cover, how many scheduled visits you need each year and whether you want priority response. You get a clear written yearly price before signing.",
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
