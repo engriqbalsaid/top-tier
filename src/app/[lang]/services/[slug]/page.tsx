@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
+import { absoluteUrl, organizationRef } from "@/lib/schema";
 import { ServiceHero } from "@/components/services/ServiceHero";
 import { ServiceHeroSplit } from "@/components/services/ServiceHeroSplit";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
@@ -71,19 +72,18 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
   const subServiceHrefs = found.subServices.map((sub) => getSubServiceHref(found.slug, sub.title));
   const processLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
 
+  const pageUrl = `${siteConfig.url}${localizePath(`/services/${service.slug}`, locale)}`;
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${pageUrl}#service`,
     name: service.title,
+    serviceType: service.title,
     description: service.metaDescription,
     inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
-    url: `${siteConfig.url}${localizePath(`/services/${service.slug}`, locale)}`,
-    provider: {
-      "@id": `${siteConfig.url}/#organization`,
-      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-      name: t(siteConfig.legalName),
-      telephone: siteConfig.phoneDisplay,
-    },
+    url: pageUrl,
+    image: absoluteUrl(service.heroImage),
+    provider: organizationRef(locale),
     areaServed: { "@type": "City", name: t("Dubai") },
   };
 

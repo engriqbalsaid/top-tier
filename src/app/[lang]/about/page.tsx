@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/lib/site-config";
+import { organizationRef, websiteId } from "@/lib/schema";
 import Image from "next/image";
 import { Target, HeartHandshake, ShieldCheck, Building2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -10,7 +11,7 @@ import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { EmergencyCTA } from "@/components/home/EmergencyCTA";
 import { images } from "@/lib/images";
 import { getLocalized } from "@/i18n/server";
-import { isLocale } from "@/i18n/config";
+import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { translate, tx } from "@/i18n/translate";
 import { renderRichText } from "@/lib/rich-text";
@@ -54,9 +55,21 @@ const values = [
 ];
 
 export default async function AboutPage() {
-  const { t } = await getLocalized();
+  const { t, locale } = await getLocalized();
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": `${siteConfig.url}${localizePath("/about", locale)}#webpage`,
+    url: `${siteConfig.url}${localizePath("/about", locale)}`,
+    name: t("About Top Tier Technical Services"),
+    inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
+    isPartOf: { "@id": websiteId(locale) },
+    about: organizationRef(locale),
+    mainEntity: organizationRef(locale),
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
       <div className="border-b border-ink-100 bg-surface py-10">
         <Container className="flex flex-col gap-4">
           <Breadcrumbs items={[{ label: t("About Us") }]} />

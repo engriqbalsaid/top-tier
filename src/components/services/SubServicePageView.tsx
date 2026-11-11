@@ -14,6 +14,7 @@ import { renderRichText, stripRichText } from "@/lib/rich-text";
 import { getServiceBySlug } from "@/lib/services-data";
 import { getSubServicePagesFor } from "@/lib/sub-service-pages";
 import { siteConfig } from "@/lib/site-config";
+import { absoluteUrl, organizationRef } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { localizePath } from "@/i18n/config";
 import type { Service, SubServicePage } from "@/types";
@@ -40,17 +41,14 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
     {
       "@context": "https://schema.org",
       "@type": "Service",
+      "@id": `${siteConfig.url}${localizePath(path, locale)}#service`,
       name: p.title,
       serviceType: parentService.title,
       description: p.metaDescription,
       inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
       url: `${siteConfig.url}${localizePath(path, locale)}`,
-      provider: {
-        "@id": `${siteConfig.url}/#organization`,
-        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-        name: t(siteConfig.legalName),
-        telephone: siteConfig.phoneDisplay,
-      },
+      image: absoluteUrl(page.image),
+      provider: organizationRef(locale),
       areaServed: { "@type": "City", name: t("Dubai") },
     },
     {

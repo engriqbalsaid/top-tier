@@ -3,6 +3,8 @@ import path from "path";
 import { excludedServiceAreas } from "./src/lib/service-area-rules";
 
 const nextConfig: NextConfig = {
+  // Don't advertise the framework in an x-powered-by header.
+  poweredByHeader: false,
   turbopack: {
     root: path.join(__dirname),
   },

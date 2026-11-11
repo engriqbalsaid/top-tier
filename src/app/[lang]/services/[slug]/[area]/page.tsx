@@ -8,6 +8,8 @@ import { services, getServiceContentImages, getServiceBySlug, getRelatedServices
 import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getAreaGuide, getAreaIntroParagraphs, pickForArea } from "@/lib/area-content";
+import { areaMetaDescription } from "@/lib/area-description";
+import { absoluteUrl, organizationRef } from "@/lib/schema";
 import { subServicePages, getSubServicePage } from "@/lib/sub-service-pages";
 import { SubServicePageView } from "@/components/services/SubServicePageView";
 import { siteConfig } from "@/lib/site-config";
@@ -92,17 +94,7 @@ export async function generateMetadata(
   const title =
     titleOptions.find((option) => option.length <= 49) ??
     titleOptions.reduce((shortest, option) => (option.length < shortest.length ? option : shortest));
-  const descriptionBase = t("{service} in {area}: {tagline}.", {
-    service: serviceName,
-    area: area.name,
-    tagline: lang === "en" ? service.tagline.toLowerCase() : service.tagline,
-  });
-  const handWritten = getAreaGuide(foundService.slug, foundArea.slug)?.metaDescription;
-  const description = handWritten ? t(handWritten) : [
-    `${descriptionBase} ${t("Licensed technicians, free quotes and fast scheduling.")}`,
-    `${descriptionBase} ${t("Free quotes and fast scheduling.")}`,
-    descriptionBase,
-  ].find((option) => option.length <= 155) ?? descriptionBase;
+  const description = areaMetaDescription(lang, service, area);
   const areaHeroImage = areaPhotos[area.slug]?.[0].src ?? images.areas[area.slug] ?? service.heroImage;
 
   const base = buildMetadata({
@@ -140,20 +132,20 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
     .map((related) => loc(related));
   const areaHeroImage = images.areas[area.slug] ?? service.heroImage;
 
+  const pageUrl = `${siteConfig.url}${localizePath(`/services/${service.slug}/${area.slug}`, locale)}`;
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${pageUrl}#service`,
     name: t("{service} in {area}", { service: service.title, area: area.name }),
-    description: service.metaDescription,
+    serviceType: service.title,
+    // The page's own description (area-specific), not the parent service's.
+    description: areaMetaDescription(locale, service, area),
     inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
-    url: `${siteConfig.url}${localizePath(`/services/${service.slug}/${area.slug}`, locale)}`,
-    provider: {
-      "@id": `${siteConfig.url}/#organization`,
-      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-      name: t(siteConfig.legalName),
-      telephone: siteConfig.phoneDisplay,
-    },
-    areaServed: { "@type": "Place", name: areaWithCity },
+    url: pageUrl,
+    image: absoluteUrl(areaHeroImage),
+    provider: organizationRef(locale),
+    areaServed: { "@type": "Place", name: areaWithCity, containedInPlace: { "@type": "City", name: t("Dubai") } },
   };
 
   return (
@@ -197,7 +189,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
               {t("{service} in {area}", { service: service.title, area: area.name })}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
-              {t("{tagline} for villas, apartments and businesses in {area}.", { tagline: service.tagline, area: area.name })}
+              {t("{tagline} in {area}.", { tagline: service.tagline, area: area.name })}
             </p>
             <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
           </div>

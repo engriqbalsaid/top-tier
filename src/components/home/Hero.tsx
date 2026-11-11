@@ -1,11 +1,12 @@
 import Image from "next/image";
-import { ShieldCheck, Clock3, Star } from "lucide-react";
+import { ShieldCheck, Clock3, Star, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { HeroLocationBadge } from "@/components/home/HeroLocationBadge";
 import { images } from "@/lib/images";
 import { getT } from "@/i18n/server";
 import { dubaiAreaShortNames } from "@/lib/dubai-areas";
+import { siteConfig } from "@/lib/site-config";
 
 export async function Hero() {
   const t = await getT();
@@ -31,7 +32,7 @@ export async function Hero() {
           <HeroLocationBadge prefix={t("Now Serving")} areas={dubaiAreaShortNames.map((name) => t(name))} />
 
           <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
-            {t("Reliable Technical Services for Homes & Businesses in Dubai")}
+            {t("Property Maintenance & Technical Services in Dubai")}
           </h1>
 
           <p className="max-w-xl text-lg leading-relaxed text-ink-200 text-pretty">
@@ -41,6 +42,9 @@ export async function Hero() {
           <div className="flex flex-col items-start gap-3 sm:flex-row">
             <Button href="/contact" size="lg">
               {t("Get a Free Quote")}
+            </Button>
+            <Button href={siteConfig.phoneHref} external target="_self" variant="outlineLight" size="lg" icon={Phone} iconPosition="left">
+              <span dir="ltr">{siteConfig.phoneDisplay}</span>
             </Button>
           </div>
 

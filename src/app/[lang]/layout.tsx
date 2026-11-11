@@ -13,7 +13,8 @@ import { images } from "@/lib/images";
 import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
 import { translate } from "@/i18n/translate";
 import { LocaleProvider } from "@/i18n/context";
-import { services } from "@/lib/services-data";
+import { dubaiAreaList, formatAreaWithCity } from "@/lib/dubai-areas";
+import { organizationId, websiteId } from "@/lib/schema";
 
 const bodyFont = Lato({
   variable: "--font-body",
@@ -59,7 +60,7 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
     metadataBase: new URL(siteConfig.url),
     applicationName: brand,
     title: {
-      default: `${brand} | ${t("Maintenance & Repairs in Dubai")}`,
+      default: `${t("Property Maintenance & Repairs in Dubai")} | ${shortBrand}`,
       template: `%s | ${shortBrand}`,
     },
     description,
@@ -117,7 +118,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-    "@id": `${siteConfig.url}/#organization`,
+    "@id": organizationId(lang),
     name: t(siteConfig.legalName),
     legalName: siteConfig.legalName,
     description: t(siteConfig.description),
@@ -144,10 +145,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       addressRegion: t(siteConfig.address.region),
       addressCountry: siteConfig.address.countryCode,
     },
-    areaServed: {
-      "@type": "City",
-      name: t("Dubai"),
-    },
+    // Dubai plus every community we have service pages for.
+    areaServed: [
+      { "@type": "City", name: t("Dubai") },
+      ...dubaiAreaList.map((area) => ({
+        "@type": "Place",
+        name: formatAreaWithCity({ ...area, name: t(area.name) }, t(", Dubai")),
+        containedInPlace: { "@type": "City", name: t("Dubai") },
+      })),
+    ],
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer service",
@@ -169,34 +175,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const webSiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": `${siteConfig.url}/#website`,
-    publisher: { "@id": `${siteConfig.url}/#organization` },
+    "@id": websiteId(lang),
+    publisher: { "@id": organizationId(lang) },
     name: t(siteConfig.name),
     alternateName: [t("Top Tier"), t("Top Tier Technical Services Dubai")],
-    url: `${siteConfig.url}/`,
-    inLanguage: ["en-AE", "ar-AE"],
-  };
-
-  // Names and URLs of the main pages. Google picks sitelinks itself, but a clear
-  // navigation list like this helps it understand which pages matter most.
-  const navPaths: { name: string; path: string }[] = [
-    { name: t("About Us"), path: "/about" },
-    { name: t("Our Services"), path: "/services" },
-    ...services.slice(0, 8).map((service) => ({ name: t(service.shortTitle), path: `/services/${service.slug}` })),
-    { name: t("Projects"), path: "/projects" },
-    { name: t("Maintenance Contracts"), path: "/maintenance-contracts" },
-    { name: t("Blog"), path: "/blog" },
-    { name: t("Contact Us"), path: "/contact" },
-  ];
-  const siteNavigationSchema = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    itemListElement: navPaths.map((item, index) => ({
-      "@type": "SiteNavigationElement",
-      position: index + 1,
-      name: item.name,
-      url: `${siteConfig.url}${localizePath(item.path, lang)}`,
-    })),
+    url: `${siteConfig.url}${localizePath("/", lang)}`,
+    inLanguage: lang === "ar" ? "ar-AE" : "en-AE",
   };
 
   return (
@@ -243,10 +227,6 @@ function later(){setTimeout(load,5000)}if(d.readyState==='complete')later();else
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }}
           />
           <a
             href="#main-content"

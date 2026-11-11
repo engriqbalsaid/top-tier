@@ -715,7 +715,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "villa-maintenance:palm-jumeirah": {
     title: "Villa Maintenance on Palm Jumeirah",
     metaDescription:
-      "Villa maintenance on Palm Jumeirah: AC, plumbing, electrical and painting for beachfront villas, with salt-air checks. Contracts or one-off visits. Free quote.",
+      "Villa maintenance on Palm Jumeirah: AC, plumbing, electrical and painting for beachfront villas, with salt-air checks. Contracts or one-off. Free quote.",
     quickAnswer:
       "Villa maintenance on Palm Jumeirah covers AC, plumbing, electrical, painting and general repairs for beachfront villas. Sea air and humidity wear outdoor AC units, metal fittings and exterior paint faster, so regular checks matter. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your villa.",
     paragraphs: [
