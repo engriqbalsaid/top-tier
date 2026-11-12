@@ -25,9 +25,16 @@ export async function ServiceVideos({ slug }: { slug: string }) {
     <section className="bg-surface py-16 sm:py-20">
       <Container className="mx-auto flex max-w-4xl flex-col gap-8">
         <SectionHeading align="left" title={t(entry.heading)} description={t(entry.intro)} compact />
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div className={entry.videos.length > 1 ? "grid grid-cols-1 gap-6 sm:grid-cols-2" : "grid grid-cols-1 gap-6"}>
           {entry.videos.map((video) => (
-            <figure key={video.src} className="flex flex-col gap-3">
+            <figure
+              key={video.src}
+              className={
+                video.orientation === "landscape"
+                  ? "flex flex-col gap-3"
+                  : "mx-auto flex w-full max-w-sm flex-col gap-3"
+              }
+            >
               <video
                 controls
                 muted
@@ -35,7 +42,11 @@ export async function ServiceVideos({ slug }: { slug: string }) {
                 preload="none"
                 poster={video.poster}
                 aria-label={t(video.title)}
-                className="mx-auto aspect-[9/16] max-h-[540px] w-full rounded-2xl bg-ink-900 object-cover shadow-card"
+                className={`mx-auto w-full rounded-2xl bg-ink-900 shadow-card ${
+                  video.orientation === "landscape"
+                    ? "aspect-video object-contain"
+                    : "aspect-[9/16] max-h-[540px] object-cover"
+                }`}
               >
                 <source src={video.src} type="video/mp4" />
               </video>

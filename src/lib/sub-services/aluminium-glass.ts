@@ -1,5 +1,5 @@
 import type { SubServicePage } from "@/types";
-import { images } from "@/lib/images";
+import { images, workPhotos } from "@/lib/images";
 
 const sp = images.subServices["aluminium-glass"];
 
@@ -221,6 +221,7 @@ export const aluminiumGlassSubServices: SubServicePage[] = [
       },
     ],
     image: sp[2],
+    contentImage: workPhotos.mirrorLed,
     related: ["tiling", "waterproofing", "plumbing"],
   },
   {
