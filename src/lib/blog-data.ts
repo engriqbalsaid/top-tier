@@ -537,9 +537,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ceiling-water-leak-dubai-apartment",
     title: "Water Leaking From the Ceiling in a Dubai Apartment: What to Do First",
-    metaTitle: "Ceiling Water Leak in a Dubai Apartment? Act Fast",
+    metaTitle: "Ceiling Water Leak in Dubai: What to Do & Who Pays",
     description:
-      "Water dripping from your ceiling? What to do first, the usual sources in Dubai apartments, who is responsible under Dubai tenancy law and how it gets fixed.",
+      "Water dripping from your ceiling? 5 steps to take now, the usual sources in Dubai apartments, who pays under Dubai tenancy law and how it's fixed.",
     keyword: "ceiling water leakage",
     published: "2026-10-28",
     updated: "2026-10-28",
@@ -819,11 +819,11 @@ export const blogPosts: BlogPost[] = [
     title: "Water Heater Leaking From the Bottom in Dubai? Causes and Fixes",
     metaTitle: "Water Heater Leaking From Bottom? Causes & Fixes",
     description:
-      "Water heater leaking from the bottom in Dubai? What to do first, the common causes, how to tell a fitting or relief valve leak from a failed tank, and when to repair or replace.",
+      "Water heater leaking from the bottom? What to do first, how to find the source, repair or replace, and what to do if a geyser leaks through the ceiling.",
     keyword: "water heater leak",
     published: "2026-10-30",
-    updated: "2026-11-09",
-    readingMinutes: 6,
+    updated: "2026-11-12",
+    readingMinutes: 8,
     image: {
       src: "/images/water-heater/repair.jpg",
       alt: "Technician repairing the pipe connections under a wall-mounted water heater",
@@ -888,6 +888,44 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "What if the water heater is above a false ceiling?",
+        blocks: [
+          {
+            type: "p",
+            text: "In many Dubai apartments the water heater sits above the bathroom's false ceiling, so you may never see it leak. Instead, water shows up as a damp patch or stain on the bathroom ceiling, drips from the access panel or a light fitting, or a ceiling board that starts to sag.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Switch off the water heater at its isolator switch, which is often just outside the bathroom, or at the breaker.",
+              "Close the cold water supply valve to the heater if you can reach it safely, or the apartment's main water valve.",
+              "Keep people away from a sagging or bulging ceiling board. It may be holding water.",
+              "Don't open the access panel if water is pooling on it. Leave that to the technician.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the water could be coming from somewhere else, such as the apartment above or an AC drain, our guide to [[water leaking from the ceiling in a Dubai apartment|/blog/ceiling-water-leak-dubai-apartment]] covers the other common sources. In a rented home, Dubai's tenancy law makes the landlord responsible for maintenance and repairs unless the tenancy contract says otherwise, so report the leak to your landlord or building management in writing.",
+          },
+        ],
+      },
+      {
+        heading: "How does a technician fix a leaking water heater?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Isolate the power and water, and dry the heater and pipework.",
+              "Trace the leak to its source: a fitting, a hose, a valve, the drain valve or the tank body.",
+              "Tighten or replace the leaking fitting, hose or valve, using new washers and seals.",
+              "Check that the pressure relief valve works and that its outlet drains safely.",
+              "If the tank body has failed, drain and disconnect the heater and fit a replacement.",
+              "Refill the heater, restore the power and check every joint for leaks once the water is hot.",
+            ],
+          },
+        ],
+      },
+      {
         heading: "Should you repair or replace a leaking water heater?",
         blocks: [
           {
@@ -941,6 +979,16 @@ export const blogPosts: BlogPost[] = [
           "It's better not to. Small leaks usually get worse, and water near the heater's electrics is a risk. Switch it off and have the source found.",
       },
       {
+        question: "Why is water dripping from my bathroom ceiling where the geyser is?",
+        answer:
+          "If your water heater is installed above the bathroom's false ceiling, a leak from its fittings, relief valve or tank will drip through the ceiling or the access panel. Switch the heater off at its isolator, close the water supply to it and have it checked before the ceiling board is damaged.",
+      },
+      {
+        question: "Who pays for a leaking water heater in a rented apartment in Dubai?",
+        answer:
+          "Under Dubai's tenancy law, Law No. 26 of 2007, the landlord is responsible for maintenance and for repairing defects unless the landlord and tenant have agreed otherwise. Check your tenancy contract and report the leak to your landlord in writing. This is general information, not legal advice.",
+      },
+      {
         question: "How can I make my next water heater last longer?",
         answer:
           "Have it descaled regularly, keep the temperature at a sensible setting, have the relief valve checked, and fix small leaks at the fittings as soon as they appear.",
@@ -950,6 +998,10 @@ export const blogPosts: BlogPost[] = [
       {
         label: "U.S. Department of Energy, Building America: Strategy Guideline: Proper Water Heater Selection (2015)",
         url: "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/strategy-guideline-water-heater-selection.pdf",
+      },
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
       },
     ],
     relatedServiceSlugs: ["water-heater", "plumbing", "water-tank-cleaning"],
@@ -1589,9 +1641,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "50-or-80-litre-water-heater",
     title: "50 or 80 Litre Water Heater: Which Size Does Your Home Need?",
-    metaTitle: "50 or 80 Litre Water Heater: Which Size?",
+    metaTitle: "50 vs 80 Litre Water Heater: Which Size Do You Need?",
     description:
-      "How to choose between a 50 and an 80 litre water heater: first-hour rating, how much hot water you use at peak, and what to check before you buy.",
+      "50 or 80 litre water heater? Which size suits a studio, an apartment or a villa, how first-hour rating works and what to check before you buy.",
     keyword: "50 litre water heater",
     published: "2026-11-05",
     updated: "2026-11-05",
