@@ -4,7 +4,7 @@ import { Phone, MessageCircle, Mail, MapPin, Clock } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/site-config";
-import { tradeServices } from "@/lib/services-data";
+import { tradeServices, getServiceBySlug } from "@/lib/services-data";
 import { getT } from "@/i18n/server";
 import { tx } from "@/i18n/translate";
 
@@ -21,6 +21,19 @@ const companyLinks = [
   { label: tx("Blog"), href: "/blog" },
   { label: tx("Contact"), href: "/contact" },
 ];
+
+// Service pages that are not in the trade list above but should be reachable
+// from every page (and from the homepage HTML) so Google can discover them.
+const extraFooterServices = [
+  "leak-detection",
+  "water-heater",
+  "drain-cleaning",
+  "move-in-move-out-maintenance",
+  "deep-cleaning",
+  "property-maintenance",
+]
+  .map((slug) => getServiceBySlug(slug))
+  .filter((service): service is NonNullable<ReturnType<typeof getServiceBySlug>> => Boolean(service));
 
 export async function Footer() {
   const t = await getT();
@@ -93,7 +106,7 @@ export async function Footer() {
           <div className="min-w-0">
             <h2 className="mb-4 text-sm font-bold uppercase tracking-wide text-white">{t("Services")}</h2>
             <ul className="flex flex-col gap-2.5">
-              {tradeServices.slice(0, 6).map((service) => (
+              {[...tradeServices.slice(0, 6), ...extraFooterServices].map((service) => (
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
