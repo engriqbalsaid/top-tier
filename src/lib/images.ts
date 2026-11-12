@@ -148,6 +148,9 @@ export const workPhotos = {
   tankPumpInside: "/images/work/water-tank-cleaning/water-tank-pump-inside-tank-chamber-dubai.jpg",
   lockCylinder: "/images/work/locksmith/door-lock-cylinder-replacement-dubai.jpg",
   lockCylinderOut: "/images/work/locksmith/euro-cylinder-lock-removed-dubai.jpg",
+  tileFloorGrout: "/images/work/tiling/bathroom-floor-tiles-regrouted-brown-dubai.jpg",
+  tileWallGrout: "/images/work/tiling/bathroom-wall-tiles-clean-grout-lines-dubai.jpg",
+  mirrorLed: "/images/work/aluminium-glass/backlit-led-mirrors-hotel-bathroom-vanity-dubai.jpg",
   dbWiring: "/images/work/electrical/distribution-board-wiring-dubai.jpg",
   dbBreakers: "/images/work/electrical/db-panel-breakers-rewiring-dubai.jpg",
   trackLights: "/images/work/electrical/office-track-lighting-installed-dubai.jpg",
@@ -1025,8 +1028,13 @@ Object.assign(images.galleryOverrides, {
     wp.acFilterDusty,
   ],
   "ac-maintenance-repair": withWork("ac-maintenance-repair", wp.acCondenserTech, wp.acCondenser, wp.acPipeInsulation),
+  tiling: withWork("tiling", wp.tileFloorGrout, wp.tileWallGrout),
+  "aluminium-glass": withWork("aluminium-glass", wp.mirrorLed),
 });
 Object.assign(imageAlts, {
+  [wp.tileFloorGrout]: tx("Bathroom floor of brown tiles with clean, even light grout lines beside a bath, toilet and basin"),
+  [wp.tileWallGrout]: tx("Bathroom wall of large beige tiles with neat, even grout lines above a bath and toilet"),
+  [wp.mirrorLed]: tx("Two backlit LED mirrors fitted above a double vanity in a marble bathroom"),
   [wp.epoxyStudio]: tx("Glossy white epoxy-coated floor in a studio with a curved white wall and LED strip"),
   [wp.epoxyEdge]: tx("Edge of a white epoxy floor coating on site with paint tins and tools beside it"),
   [wp.epoxyRoller]: tx("Worker rolling white epoxy coating across a floor with a long-handled roller"),
