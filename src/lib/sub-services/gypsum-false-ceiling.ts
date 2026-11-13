@@ -1,5 +1,5 @@
 import type { SubServicePage } from "@/types";
-import { images } from "@/lib/images";
+import { images, workPhotos } from "@/lib/images";
 
 const sp = images.subServices["gypsum-false-ceiling"];
 
@@ -221,6 +221,7 @@ export const gypsumSubServices: SubServicePage[] = [
       },
     ],
     image: sp[2],
+    contentImage: workPhotos.ceilingCove,
     related: ["electrical", "painting", "renovation-fit-out"],
   },
   {

@@ -75,6 +75,7 @@ export const tilingSubServices: SubServicePage[] = [
       },
     ],
     image: sp[0],
+    contentImage: workPhotos.seaViewLounge,
     related: ["waterproofing", "renovation-fit-out", "villa-maintenance"],
   },
   {
@@ -148,6 +149,7 @@ export const tilingSubServices: SubServicePage[] = [
       },
     ],
     image: sp[1],
+    contentImage: workPhotos.stoneBath,
     related: ["waterproofing", "renovation-fit-out", "painting"],
   },
   {
