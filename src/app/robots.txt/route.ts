@@ -15,6 +15,18 @@ export function GET() {
     "Content-Signal: search=yes, ai-input=yes, ai-train=no",
     "Allow: /",
     "",
+    // AI search and assistant bots that fetch a page to answer a user's question (not to
+    // train models). Named explicitly so they are clearly welcome; the signal keeps the
+    // training opt-out. Training crawlers (GPTBot, ClaudeBot, CCBot...) fall under "*".
+    "User-agent: OAI-SearchBot",
+    "User-agent: ChatGPT-User",
+    "User-agent: PerplexityBot",
+    "User-agent: Perplexity-User",
+    "User-agent: Claude-SearchBot",
+    "User-agent: Claude-User",
+    "Content-Signal: search=yes, ai-input=yes, ai-train=no",
+    "Allow: /",
+    "",
     `Sitemap: ${siteConfig.url}/sitemap.xml`,
     "",
   ].join("\n");
