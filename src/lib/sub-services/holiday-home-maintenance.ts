@@ -230,7 +230,7 @@ export const holidayHomeSubServices: SubServicePage[] = [
     title: "Villa and Apartment Care for Rentals",
     seoTitle: "Villa & Apartment Care for Rentals",
     metaDescription:
-      "Villa and apartment care for holiday rentals in Dubai: ongoing upkeep of AC, plumbing, electrical and fittings for rental villas and apartments. Free quote.",
+      "Villa and apartment care for holiday rentals in Dubai: ongoing upkeep of AC, plumbing, electrical and fittings for rental properties. Free quote.",
     tagline: "Ongoing upkeep for villas and apartments used as rentals",
     quickAnswer:
       "Villa and apartment care for rentals is ongoing upkeep of a holiday home's AC, plumbing, electrical systems, paintwork and fittings. One team looks after it on a schedule, coordinating with owners, managers and building management, so the property is ready for the next guest.",

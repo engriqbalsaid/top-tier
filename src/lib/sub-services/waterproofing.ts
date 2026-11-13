@@ -11,7 +11,7 @@ export const waterproofingSubServices: SubServicePage[] = [
     title: "Roof Waterproofing",
     seoTitle: "Roof Waterproofing & Leak Repair",
     metaDescription:
-      "Roof waterproofing in Dubai: flat roofs and terraces prepared, repaired and treated with a membrane or coating, with drains and upstands detailed. Free quote.",
+      "Roof waterproofing in Dubai: flat roofs and terraces prepared, repaired and treated with a membrane or coating, with drains detailed. Free quote.",
     tagline: "Flat roofs prepared, sealed and tested before they are handed back",
     quickAnswer:
       "Roof waterproofing is applying a membrane or coating to a flat roof so that rain and wash-down water cannot get into the building. The surface is cleaned, repaired and dried, then treated, with upstands, drains and joints detailed carefully, because those are where most roof leaks start.",

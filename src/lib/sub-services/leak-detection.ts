@@ -157,7 +157,7 @@ export const leakDetectionSubServices: SubServicePage[] = [
     title: "Roof and Balcony Leak Detection",
     seoTitle: "Roof & Balcony Leak Detection",
     metaDescription:
-      "Roof and balcony leak detection in Dubai: sources of water ingress traced on roofs, terraces and balconies, with repair or waterproofing advice. Free quote.",
+      "Roof and balcony leak detection in Dubai: water ingress traced on roofs, terraces and balconies, with repair or waterproofing advice. Free quote.",
     tagline: "Water coming in from above or outside, traced to its entry point",
     quickAnswer:
       "Roof and balcony leak detection is finding where rain or water enters through a roof, terrace or balcony into the rooms below. Common causes are cracked surfaces, failed joints, blocked drains and worn waterproofing, and the point where water shows inside is often not where it gets in.",

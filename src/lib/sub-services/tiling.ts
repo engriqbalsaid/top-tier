@@ -157,7 +157,7 @@ export const tilingSubServices: SubServicePage[] = [
     title: "Grouting and Re-Grouting",
     seoTitle: "Grouting & Re-Grouting",
     metaDescription:
-      "Grouting and re-grouting in Dubai: old, cracked or mouldy grout removed and tile joints refilled for a clean finish and better water resistance. Free quote.",
+      "Grouting and re-grouting in Dubai: old, cracked or mouldy grout removed and joints refilled for a clean finish and better water resistance. Free quote.",
     tagline: "Tired, cracked or mouldy grout removed and renewed",
     quickAnswer:
       "Grouting is filling the joints between tiles, and re-grouting is removing old, cracked, stained or mouldy grout and replacing it. Fresh grout makes tiles look cleaner, helps keep water out of the joints and holds the edges of the tiles in place. It is often the quickest way to refresh a tiled bathroom or kitchen.",

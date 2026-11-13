@@ -230,7 +230,7 @@ export const pestControlSubServices: SubServicePage[] = [
     title: "Office and Commercial Pest Control",
     seoTitle: "Office & Commercial Pest Control",
     metaDescription:
-      "Office and commercial pest control in Dubai: inspection and treatment planned around your working hours, for offices, shops and similar premises. Free quote.",
+      "Office and commercial pest control in Dubai: inspection and treatment planned around your working hours, for offices, shops and similar sites. Free quote.",
     tagline: "Treatment planned around your working hours",
     quickAnswer:
       "Office and commercial pest control inspects and treats offices, shops and similar premises for pests such as cockroaches, ants and rodents, planned around your working hours so the business is disturbed as little as possible.",

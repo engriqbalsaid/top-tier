@@ -39,7 +39,7 @@ export const blogPosts: BlogPost[] = [
     title: "Signs Your Water Tank Needs Cleaning and What to Do Next",
     metaTitle: "Signs Your Water Tank Needs Cleaning in Dubai",
     description:
-      "Musty smell, cloudy water, sludge or low flow? The signs your water tank needs cleaning, how often Dubai Municipality advises it and what cleaning involves.",
+      "Musty smell, cloudy water, sludge or low flow? Signs your water tank needs cleaning, how often Dubai Municipality advises it and what cleaning involves.",
     keyword: "water tank cleaning",
     published: "2026-10-22",
     updated: "2026-10-22",
@@ -537,7 +537,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ceiling-water-leak-dubai-apartment",
     title: "Water Leaking From the Ceiling in a Dubai Apartment: What to Do First",
-    metaTitle: "Ceiling Water Leak in Dubai: What to Do & Who Pays",
+    metaTitle: "Ceiling Leak in Dubai: What to Do & Who Pays",
     description:
       "Water dripping from your ceiling? 5 steps to take now, the usual sources in Dubai apartments, who pays under Dubai tenancy law and how it's fixed.",
     keyword: "ceiling water leakage",
@@ -1641,7 +1641,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "50-or-80-litre-water-heater",
     title: "50 or 80 Litre Water Heater: Which Size Does Your Home Need?",
-    metaTitle: "50 vs 80 Litre Water Heater: Which Size Do You Need?",
+    metaTitle: "50 vs 80 Litre Water Heater: Which Size to Buy?",
     description:
       "50 or 80 litre water heater? Which size suits a studio, an apartment or a villa, how first-hour rating works and what to check before you buy.",
     keyword: "50 litre water heater",
