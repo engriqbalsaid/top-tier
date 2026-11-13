@@ -2,17 +2,22 @@
 
 import { useEffect } from "react";
 
-// Pushes a `phone_click` event to the GTM dataLayer whenever any tel: link on
-// the site is tapped, so calls can be tracked as a GA4 key event.
+// Pushes a `phone_click` event to the GTM dataLayer whenever a tel: link on the
+// site is tapped, and a `whatsapp_click` event for any wa.me link (floating
+// button, footer, contact page), so both can be tracked as GA4 key events.
+// One delegated listener covers every link, including server-rendered ones.
+const TRACKED_LINKS = 'a[href^="tel:"], a[href^="https://wa.me/"]';
+
 export function PhoneClickTracker() {
   useEffect(() => {
     function handleClick(event: MouseEvent) {
-      const link = (event.target as Element | null)?.closest?.('a[href^="tel:"]');
+      const link = (event.target as Element | null)?.closest?.(TRACKED_LINKS);
       if (!link) return;
+      const href = link.getAttribute("href") ?? "";
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
-        event: "phone_click",
-        link_url: link.getAttribute("href"),
+        event: href.startsWith("tel:") ? "phone_click" : "whatsapp_click",
+        link_url: href,
         page_path: window.location.pathname,
       });
     }
