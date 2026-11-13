@@ -44,9 +44,9 @@ const paintingApartments = (note = true): Section =>
     "Typical apartment painting prices in Dubai (AED)",
     ["Apartment size", "Colour paint (AED)", "White paint (AED)"],
     [
-      ["Studio", "500", "449"],
-      ["1 bedroom", "800", "799"],
-      ["2 bedroom", "1,300", "1,299"],
+      ["Studio", "600", "499"],
+      ["1 bedroom", "950", "800"],
+      ["2 bedroom", "1,500", "1,300"],
       ["3 bedroom", "1,950", "1,399"],
       ["4 bedroom", "2,500", "1,699"],
     ],
