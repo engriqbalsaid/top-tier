@@ -174,9 +174,6 @@ export async function Footer() {
             <Link href="/terms" className="hover:text-white">
               {t("Terms & Conditions")}
             </Link>
-            <a href="/sitemap.xml" className="hover:text-white">
-              {t("Sitemap")}
-            </a>
           </div>
         </div>
       </Container>
