@@ -38,6 +38,7 @@ import {
 } from "lucide-react";
 import type { Service } from "@/types";
 import { images, workPhotos } from "./images";
+import { priceGuides } from "./price-guides";
 import { serviceProcess } from "./service-process";
 import { serviceExtras } from "./service-extras";
 
@@ -5753,3 +5754,9 @@ export const featuredServiceSlugs = [
 
 export const tradeServices = services.filter((s) => s.category === "trade");
 export const propertyServices = services.filter((s) => s.category === "property");
+
+// Price guides (src/lib/price-guides.ts) go after each service's own extra sections.
+for (const service of services) {
+  const guides = priceGuides[service.slug];
+  if (guides) service.extraSections = [...(service.extraSections ?? []), ...guides];
+}
