@@ -11,7 +11,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
     title: "Water Heater Installation",
     seoTitle: "Water Heater Installation",
     metaDescription:
-      "Water heater installation and replacement in Dubai: right-sized unit, safe electrical and plumbing connections, pressure relief valve fitted, old unit removed.",
+      "Water heater installation and replacement in Dubai: right-sized unit, safe electrical and plumbing connections, pressure relief valve, old unit removed.",
     tagline: "A new water heater sized for your home and connected safely",
     quickAnswer:
       "Water heater installation is fitting a new storage or instant water heater, or replacing an old one, with the water supply, a pressure relief valve and the electrical connection done safely. We help choose a size that matches your hot water demand, remove the old unit and test the new one before we leave.",

@@ -11,7 +11,7 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
     title: "Office AC and Electrical Maintenance",
     seoTitle: "Office AC & Electrical Maintenance",
     metaDescription:
-      "Office AC and electrical maintenance in Dubai: cooling and electrical systems serviced and checked on a schedule, with out-of-hours work available. Free quote.",
+      "Office AC and electrical maintenance in Dubai: cooling and electrical systems serviced on a schedule, with out-of-hours work available. Free quote.",
     tagline: "Keeping office cooling and electrical systems running reliably",
     quickAnswer:
       "Office AC and electrical maintenance services the cooling and electrical systems of an office on a schedule, so faults are found before they stop work. Visits can be planned outside business hours, and we keep a history of what was done so recurring issues are easy to spot.",

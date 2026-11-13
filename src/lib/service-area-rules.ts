@@ -85,9 +85,50 @@ export const excludedServiceAreas: Record<string, string[]> = {
   "ac-cleaning": ALL_AREAS,
   "leak-detection": allAreasExcept("jumeirah", "palm-jumeirah"),
   "commercial-maintenance": ALL_AREAS,
-  "villa-maintenance": APARTMENT_ONLY_AREAS,
-  "apartment-maintenance": VILLA_ONLY_AREAS,
-  "swimming-pool-maintenance": APARTMENT_ONLY_AREAS,
+  // Template-only area pages (no hand-written guide in area-content.ts) competed with
+  // each other and with the main service page for the same "[service] dubai" query.
+  // Kept: every page with a hand-written local guide, plus any page that earned a click
+  // in Search Console between Aug 14 and Nov 14 2026. The rest 301 to the service page
+  // (Arabic URLs are handled in src/proxy.ts). Apartment-only areas never get villa or
+  // pool pages, and villa-only areas never get apartment pages.
+  "ac-duct-cleaning": allAreasExcept("arabian-ranches", "al-barsha"),
+  "ac-maintenance-repair": allAreasExcept(
+    "downtown-dubai",
+    "dubai-marina",
+    "jumeirah-beach-residence",
+    "business-bay",
+    "jumeirah-lake-towers",
+    "arabian-ranches",
+    "the-springs-and-the-meadows",
+    "emirates-hills",
+    "jumeirah-village-circle",
+    "dubai-hills-estate",
+    "al-barsha",
+    "mirdif",
+    "dubai-silicon-oasis"
+  ),
+  "villa-maintenance": allAreasExcept(
+    "arabian-ranches",
+    "the-springs-and-the-meadows",
+    "emirates-hills",
+    "al-barari",
+    "dubai-hills-estate",
+    "mirdif",
+    "palm-jumeirah",
+    "motor-city",
+    "damac-hills",
+    "jumeirah"
+  ),
+  "apartment-maintenance": allAreasExcept("dubai-marina", "al-barsha", "damac-hills"),
+  "swimming-pool-maintenance": allAreasExcept(
+    "the-springs-and-the-meadows",
+    "emirates-hills",
+    "jumeirah-village-circle",
+    "dubai-hills-estate",
+    "al-barsha",
+    "mirdif",
+    "jumeirah"
+  ),
 };
 
 export function isServiceOfferedInArea(serviceSlug: string, areaSlug: string): boolean {

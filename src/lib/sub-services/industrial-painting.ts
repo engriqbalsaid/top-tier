@@ -11,7 +11,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     title: "Warehouse Wall and Ceiling Painting",
     seoTitle: "Warehouse Painting Services",
     metaDescription:
-      "Warehouse wall and ceiling painting in Dubai: large interior surfaces repainted, with access for heights and phased scheduling around operations. Free quote.",
+      "Warehouse wall and ceiling painting in Dubai: large interior surfaces repainted, with access for heights and phased work around operations. Free quote.",
     tagline: "Large interior surfaces repainted",
     quickAnswer:
       "Warehouse wall and ceiling painting repaints the large interior surfaces of warehouses, storage units and similar buildings. We survey the site, plan access for the heights involved, phase the work around operations and clean and clear the area after the work.",

@@ -11,7 +11,7 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
     title: "Villa AC and Electrical Checks",
     seoTitle: "Villa AC & Electrical Checks",
     metaDescription:
-      "Villa AC and electrical checks in Dubai: cooling systems and electrical circuits checked across the whole villa in one visit, with faults reported. Free quote.",
+      "Villa AC and electrical checks in Dubai: cooling systems and circuits checked across the whole villa in one visit, with faults reported. Free quote.",
     tagline: "Combined AC and electrical checks across the whole villa",
     quickAnswer:
       "A villa AC and electrical check inspects the cooling systems and the electrical installation together in one visit, so one technician can spot faults in both, report them and fix what can be fixed on the day. It suits owners, tenants and landlords who want a clear picture of the villa.",

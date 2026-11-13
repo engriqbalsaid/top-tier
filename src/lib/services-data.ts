@@ -2033,7 +2033,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "electrical", "holiday-home-maintenance"],
     metaDescription:
-      "Apartment maintenance and repair services in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, incl. luxury apartments.",
+      "Apartment maintenance and repair in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handover repairs, incl. luxury apartments.",
     guide: {
       eyebrow: "Apartment Maintenance Guide",
       title: "Common Apartment Repairs in Dubai",
@@ -2397,7 +2397,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["carpentry", "plumbing", "electrical"],
     metaDescription:
-      "Handyman services in Dubai for homes and offices: door and fitting repairs, furniture assembly, wall mounting, small plumbing and electrical fixes. Free quotes.",
+      "Handyman services in Dubai for homes and offices: door repairs, furniture assembly, wall mounting, small plumbing and electrical fixes. Free quotes.",
     guide: {
       eyebrow: "Handyman Guide",
       title: "What a Handyman Can Fix in Your Dubai Home or Office",

@@ -11,7 +11,7 @@ export const officePaintingSubServices: SubServicePage[] = [
     title: "Reception and Meeting Room Painting",
     seoTitle: "Reception & Meeting Room Painting",
     metaDescription:
-      "Reception and meeting room painting in Dubai: client-facing rooms repainted to a clean, professional finish, scheduled around your working hours. Free quote.",
+      "Reception and meeting room painting in Dubai: client-facing rooms repainted to a clean, professional finish around your working hours. Free quote.",
     tagline: "Client-facing rooms repainted to a clean, professional finish",
     quickAnswer:
       "Reception and meeting room painting repaints the rooms your clients and visitors see first, with careful preparation and clean lines so the finish looks professional. We plan around meetings and working hours, protect furniture and equipment and clear the area at the end of each session.",

@@ -3,13 +3,13 @@ import { MapPin } from "lucide-react";
 import { renderRichText } from "@/lib/rich-text";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { getAreasForService } from "@/lib/dubai-areas";
+import { dubaiAreaList, getAreasForService } from "@/lib/dubai-areas";
+import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getT } from "@/i18n/server";
 
 export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: string }) {
-  const areas = getAreasForService(slug);
   // Umbrella pages (such as property maintenance) have no area pages of their own.
-  if (areas.length === 0) return null;
+  if (getAreasForService(slug).length === 0) return null;
   const t = await getT();
   return (
     <section className="bg-surface py-16 sm:py-20">
@@ -20,16 +20,27 @@ export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTi
           description={t("Our technicians cover villas, apartments and commercial properties across Dubai, including:")}
         />
         <div className="mx-auto flex max-w-3xl flex-wrap justify-center gap-3">
-          {areas.map((area) => (
-            <Link
-              key={area.slug}
-              href={`/services/${slug}/${area.slug}`}
-              className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-primary hover:text-primary"
-            >
-              <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />
-              {t("{service} in {area}", { service: shortTitle, area: t(area.name) })}
-            </Link>
-          ))}
+          {/* Every area is listed as coverage; only areas with their own page are links. */}
+          {dubaiAreaList.map((area) => {
+            const label = t("{service} in {area}", { service: shortTitle, area: t(area.name) });
+            const chip = "inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700";
+            const pin = <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />;
+            return isServiceOfferedInArea(slug, area.slug) ? (
+              <Link
+                key={area.slug}
+                href={`/services/${slug}/${area.slug}`}
+                className={`${chip} transition-colors hover:border-primary hover:text-primary`}
+              >
+                {pin}
+                {label}
+              </Link>
+            ) : (
+              <span key={area.slug} className={chip}>
+                {pin}
+                {label}
+              </span>
+            );
+          })}
         </div>
         <p className="mx-auto max-w-2xl text-center text-sm text-ink-500">
           {renderRichText(t("Don't see your area listed? [[Contact us|/contact]] to confirm coverage for your location."))}
