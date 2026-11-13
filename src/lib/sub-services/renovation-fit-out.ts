@@ -1,5 +1,5 @@
 import type { SubServicePage } from "@/types";
-import { images } from "@/lib/images";
+import { images, workPhotos } from "@/lib/images";
 
 const sp = images.subServices["renovation-fit-out"];
 
@@ -221,6 +221,7 @@ export const renovationSubServices: SubServicePage[] = [
       },
     ],
     image: sp[2],
+    contentImage: workPhotos.diningOrange,
     related: ["tiling", "painting", "carpentry"],
   },
   {
@@ -294,6 +295,7 @@ export const renovationSubServices: SubServicePage[] = [
       },
     ],
     image: sp[3],
+    contentImage: workPhotos.diningFeatureWall,
     related: ["carpentry", "gypsum-false-ceiling", "commercial-maintenance"],
   },
 ];
