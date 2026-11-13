@@ -59,7 +59,8 @@ function contactLines(locale: Locale): string[] {
   ];
 }
 
-// The llms.txt section for one language (https://llmstxt.org).
+// The llms.txt file for one language (https://llmstxt.org): one H1, a summary
+// blockquote, then H2 sections of links.
 export function llmsSection(locale: Locale): string[] {
   const { t, url } = helpers(locale);
   const posts = localize(locale, getPublishedPosts());
@@ -78,6 +79,15 @@ export function llmsSection(locale: Locale): string[] {
     `- [${t("About us")}](${url("/about")})`,
     `- [${t("Maintenance contracts")}](${url("/maintenance-contracts")})`,
     `- [${t("Contact")}](${url("/contact")})`,
+    "",
+    `## ${t("Contact")}`,
+    ...contactLines(locale),
+    "",
+    // llms.txt allows one H1 per file, so each language has its own file and links to the other.
+    `## ${t("Optional")}`,
+    locale === "en"
+      ? `- [العربية (Arabic)](${siteConfig.url}/llms.ar.txt): ${t("The same site map in Arabic.")}`
+      : `- [English](${siteConfig.url}/llms.txt): ${t("The same site map in English.")}`,
   ];
 }
 
