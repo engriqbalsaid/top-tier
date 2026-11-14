@@ -5,7 +5,7 @@ import { getT } from "@/i18n/server";
 export async function WhatsAppFloatingButton() {
   const t = await getT();
   return (
-    // Sticky call + WhatsApp buttons on every page. Taps on the tel: and wa.me links are
+    // Sticky call + WhatsApp buttons on every page. Taps on the tel: and WhatsApp links are
     // reported to GTM by PhoneClickTracker (phone_click / whatsapp_click).
     <div className="fixed bottom-5 end-5 z-40 flex flex-col gap-3 sm:bottom-6 sm:end-6">
       <a

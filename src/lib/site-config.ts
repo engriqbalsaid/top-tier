@@ -1,7 +1,7 @@
 // Centralized business/contact configuration.
 // Update values here to change contact info sitewide.
 
-const WHATSAPP_NUMBER = "971528277836"; // international format, no + or spaces (for wa.me links)
+const WHATSAPP_NUMBER = "971528277836"; // international format, no + or spaces (for WhatsApp click-to-chat links)
 
 export const siteConfig = {
   name: "Top Tier Technical Services",
@@ -16,9 +16,11 @@ export const siteConfig = {
   phoneHref: "tel:+971528277836",
 
   whatsappNumber: WHATSAPP_NUMBER,
+  // WhatsApp's documented click-to-chat link. wa.me answers with a 302 to this same
+  // address, so linking to it directly saves a hop for visitors and link checkers.
   whatsappHref: (message?: string) =>
-    `https://wa.me/${WHATSAPP_NUMBER}${
-      message ? `?text=${encodeURIComponent(message)}` : ""
+    `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}${
+      message ? `&text=${encodeURIComponent(message)}` : ""
     }`,
   whatsappDefaultMessage:
     "Hi Top Tier Technical Services, I'd like to request a quote for a maintenance service in Dubai.",
