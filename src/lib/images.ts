@@ -163,6 +163,12 @@ export const workPhotos = {
   glassCornerScreen: "/images/work/aluminium-glass/corner-glass-shower-screen-towel-rail-bathroom-vanity-dubai.jpg",
   hallCeiling: "/images/work/renovation-fit-out/entrance-hall-gypsum-ceiling-cove-lighting-polished-floor-dubai.jpg",
   ceilingCove: "/images/work/gypsum-false-ceiling/layered-gypsum-ceiling-cove-lighting-entrance-hall-dubai.jpg",
+  // Licensed stock photography (Shutterstock Standard licence) for the false ceiling page.
+  ceilingCurvedCove: "/images/work/gypsum-false-ceiling/false-ceiling-curved-cove-lighting-living-room-dubai.jpg",
+  ceilingCoffered: "/images/work/gypsum-false-ceiling/false-ceiling-coffered-cove-lighting-moulding-dubai.jpg",
+  ceilingTrayLiving: "/images/work/gypsum-false-ceiling/false-ceiling-recessed-tray-cove-lighting-living-room-dubai.jpg",
+  ceilingFrameBoarding: "/images/work/gypsum-false-ceiling/gypsum-ceiling-metal-frame-boarding-installation-dubai.jpg",
+  ceilingJointsFilled: "/images/work/gypsum-false-ceiling/gypsum-ceiling-board-joints-filled-before-painting-dubai.jpg",
   seaViewLounge: "/images/work/renovation-fit-out/sea-view-lounge-polished-large-format-floor-tiles-dubai.jpg",
   diningFeatureWall: "/images/work/renovation-fit-out/dining-room-marble-feature-wall-black-joinery-fit-out-dubai.jpg",
   diningOrange: "/images/work/renovation-fit-out/dining-room-marble-wall-orange-chairs-pendant-light-dubai.jpg",
@@ -1047,7 +1053,8 @@ Object.assign(images.galleryOverrides, {
   // Real project photos lead; the stock images these galleries used before are dropped.
   tiling: [wp.goldMarbleBath, wp.marbleBathBlack, wp.stoneBath, wp.seaViewLounge, wp.onyxBedroom, wp.marbleBathMirror, wp.stoneDoubleBasin, wp.bookmatchedWall, wp.tileFloorGrout, wp.tileWallGrout],
   "renovation-fit-out": [wp.diningFeatureWall, wp.hallCeiling, wp.seaViewLounge, wp.diningOrange, wp.bookmatchedWall, wp.onyxBedroom],
-  "gypsum-false-ceiling": withWork("gypsum-false-ceiling", wp.ceilingCove, wp.hallCeiling),
+  // Top Tier's own photos lead, then licensed stock; the Unsplash stock this gallery used before is dropped.
+  "gypsum-false-ceiling": [wp.ceilingCove, wp.hallCeiling, wp.ceilingCurvedCove, wp.ceilingCoffered, wp.ceilingTrayLiving, wp.ceilingFrameBoarding, wp.ceilingJointsFilled],
   "aluminium-glass": withWork("aluminium-glass", wp.mirrorLed, wp.glassEnclosureGold, wp.glassCornerScreen, wp.marbleBathShowerScreen),
 });
 Object.assign(imageAlts, {
@@ -1065,6 +1072,11 @@ Object.assign(imageAlts, {
   [wp.glassCornerScreen]: tx("Corner glass shower screen with a polished towel-rail handle beside a floating vanity and oval mirror"),
   [wp.hallCeiling]: tx("Entrance hall with a layered gypsum ceiling, LED cove lighting, panelled walls and a polished large-format floor"),
   [wp.ceilingCove]: tx("Layered gypsum ceiling with recessed spotlights and LED cove lighting above a polished entrance hall floor"),
+  [wp.ceilingCurvedCove]: tx("Living room with a curved gypsum false ceiling edged with warm LED cove lighting"),
+  [wp.ceilingCoffered]: tx("White coffered false ceiling with moulded edges and a warm cove light above a room with curtained windows"),
+  [wp.ceilingTrayLiving]: tx("Living room with a recessed tray false ceiling lit by cove lighting and recessed spotlights"),
+  [wp.ceilingFrameBoarding]: tx("Installer on a scaffold fixing a metal frame and gypsum boards for a new false ceiling in a bright room"),
+  [wp.ceilingJointsFilled]: tx("Gypsum false ceiling boards with taped and filled joints and screw heads, ready for sanding and painting"),
   [wp.seaViewLounge]: tx("High-floor lounge with two cream sofas on a polished large-format marble-look floor and floor-to-ceiling sea views"),
   [wp.diningFeatureWall]: tx("Dining room with a bookmatched marble feature wall, black floating joinery, orange chairs and a long dark stone table"),
   [wp.diningOrange]: tx("Dining room with a marble feature wall, a copper-toned pendant light, orange chairs and large windows"),

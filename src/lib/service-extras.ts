@@ -467,8 +467,21 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "gypsum-false-ceiling": {
     quickAnswer:
-      "A false ceiling is a lowered ceiling built from gypsum board that hides wiring and ductwork and can hold recessed lighting. Top Tier Technical Services installs and repairs gypsum ceilings and partitions, adds cove and lighting detail, patches ceilings after leaks and paints the finished surface.",
+      "A false ceiling in Dubai is a lowered ceiling, usually gypsum board on a metal frame, that hides wiring and AC ducts and holds cove and recessed lighting. Indicative prices start from AED 100 per sq ft for plain gypsum and AED 120 to 150 for designs with cove lighting. Top Tier Technical Services confirms the price in a written quote before work starts.",
     extraSections: [
+      {
+        title: "False Ceiling Designs for Every Room",
+        paragraphs: [
+          "The right false ceiling depends on the room, the ceiling height and how the space is used. These are the designs we are asked for most often in Dubai homes and offices. We agree the design, the lighting layout and the finish with you before any material is ordered, so the ceiling suits the room and your budget.",
+        ],
+        points: [
+          { title: "Bedroom", text: "A cove-lit edge and a few recessed lights give calm, even light.", icon: Home },
+          { title: "Living Room and Hall", text: "Multi-level designs with cove lighting and a central feature suit larger rooms.", icon: Armchair },
+          { title: "Kitchen and Bathroom", text: "Moisture-resistant board or PVC panels cope better with steam and humidity.", icon: Droplets },
+          { title: "Office and Shop", text: "Plain gypsum or grid ceilings with spotlights stay clean and easy to look after.", icon: Briefcase },
+        ],
+        images: [{ src: workPhotos.ceilingTrayLiving, alt: "False Ceiling Designs for Every Room" }],
+      },
       {
         title: "What a Gypsum False Ceiling Can Do",
         paragraphs: [
@@ -484,6 +497,21 @@ export const serviceExtras: Record<string, Extras> = {
           { src: workPhotos.wallGreyPendant, alt: "What a Gypsum False Ceiling Can Do" },
           { src: workPhotos.wallCornice, alt: "What a Gypsum False Ceiling Can Do" },
         ],
+      },
+      {
+        title: "Gypsum, POP and PVC False Ceilings Compared",
+        paragraphs: [
+          "Gypsum board is the most common choice, but it is not the only one. This table shows how the main materials compare, so you can ask for the right one.",
+        ],
+        table: {
+          caption: "False ceiling materials compared",
+          headers: ["Material", "Best for", "Worth knowing"],
+          rows: [
+            ["Gypsum board", "Bedrooms, living rooms and offices, and any design with curves, levels or cove lighting", "Smooth, paintable finish; moisture-resistant board is available for wetter areas"],
+            ["POP (plaster of Paris)", "Classic and decorative detail such as cornices and mouldings", "Suits moulded and ornate profiles"],
+            ["PVC panels", "Kitchens, bathrooms and utility areas", "Resistant to moisture and easy to wipe clean"],
+          ],
+        },
       },
       {
         title: "Ceiling Problems and How They Are Fixed",

@@ -315,6 +315,27 @@ export const priceGuides: Record<string, Section[]> = {
   "villa-painting": [paintingVillas()],
   "wall-painting": [paintingRooms()],
 
+  // Indicative per sq ft rates supplied by the owner on 15 Nov 2026, taken from another Dubai
+  // contractor's published page. Confirm they match Top Tier's own costs.
+  "gypsum-false-ceiling": [
+    guide(
+      "False Ceiling Cost in Dubai",
+      "Indicative false ceiling rates in Dubai (AED per sq ft)",
+      ["Ceiling type", "Indicative rate (AED per sq ft)"],
+      [
+        ["Plain gypsum board ceiling", "From 100"],
+        ["Designed gypsum ceiling with cove and LED lighting", "120 to 150"],
+        ["POP decorative ceiling", "110 to 170"],
+        ["PVC ceiling", "130 to 170"],
+        ["Ceiling repair", "Quoted per job"],
+      ],
+      [
+        "False ceiling cost in Dubai depends mainly on the design. A flat ceiling costs less than one with several levels, curves and built-in lighting. These are indicative rates per square foot.",
+        "The final price also depends on the room size, the lighting and any repair work, so we confirm the scope and the price in a written quote before work starts. Ceiling repairs are quoted per job once we have seen the damage and found the cause of the leak.",
+      ]
+    ),
+  ],
+
   "swimming-pool-maintenance": [
     guide(
       "Swimming Pool Cleaning Prices in Dubai",
