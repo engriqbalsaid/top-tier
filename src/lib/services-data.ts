@@ -238,8 +238,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "villa-maintenance", "apartment-maintenance", "ac-cleaning"],
+    metaTitle: "AC Vent & Duct Cleaning in Dubai: Free Quote",
     metaDescription:
-      "AC duct cleaning in Dubai for villas, apartments and offices — ducts, vents, grilles and diffusers cleaned for cleaner air and better airflow.",
+      "AC vent and duct cleaning in Dubai for villas, apartments and offices: ducts, vents, grilles and diffusers cleaned for better airflow. Free quote.",
     seoSection: {
       title: "AC Duct Cleaning in Dubai's Dusty Climate",
       paragraphs: [
@@ -860,6 +861,7 @@ export const services: Service[] = [
     category: "trade",
     title: "Water Heater Services",
     seoTitle: "Water Heater Repair & Installation",
+    pageSeoTitle: "Water Heater Repair, Replacement & Installation",
     areaSeoTitle: "Water Heater Repair",
     shortTitle: "Water Heater",
     tagline: "Hot water, whenever you need it",
@@ -997,8 +999,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
+    metaTitle: "Water Heater Repair & Replacement in Dubai",
     metaDescription:
-      "Water heater repair, installation and replacement in Dubai for villas, apartments and offices, including emergency call-outs for failed or leaking geysers.",
+      "Water heater repair, replacement and installation in Dubai, including emergency call-outs for leaking or failed geysers. Free written quote.",
     guide: {
       eyebrow: "Troubleshooting",
       title: "Water Heater Problems: Repair or Replace?",
@@ -1269,8 +1272,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["waterproofing", "renovation-fit-out", "plumbing"],
+    metaTitle: "Tiling & Grouting Contractors in Dubai",
     metaDescription:
-      "Tiling contractors in Dubai for bathrooms, kitchens and living areas: tile laying, replacement, re-grouting and floor repairs. Free quote.",
+      "Tiling and grouting contractors in Dubai for bathrooms, kitchens and living areas: tile laying, re-grouting, replacement and floor repairs. Free quote.",
     seoSection: {
       title: "Tiling and Grouting in Dubai Homes",
       paragraphs: [
@@ -1604,7 +1608,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["plumbing", "water-heater", "villa-maintenance"],
     metaDescription:
-      "Water tank cleaning in Dubai for villas, apartments and buildings — draining, sludge removal, scrubbing, disinfection and refilling.",
+      "Water tank cleaning in Dubai for villas and buildings, including rooftop and underground tanks: draining, sludge removal, disinfection and refilling.",
     infographic: {
       eyebrow: "Warning Signs",
       title: "Is Your Water Tank Hinting for Help?",
@@ -1850,8 +1854,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
+    metaTitle: "Villa Maintenance Company in Dubai: Contracts",
     metaDescription:
-      "Villa maintenance company in Dubai for family and luxury villas. Annual contracts or one-off visits for AC, electrical, plumbing and painting. Free quote.",
+      "Villa maintenance in Dubai from one team: AC, electrical, plumbing, painting and pool care. Annual contract or one-off visit, quote first.",
     guide: {
       eyebrow: "Contracts",
       title: "Villa Maintenance Contracts: How They Work",
@@ -2251,7 +2256,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["electrical", "ac-maintenance-repair", "renovation-fit-out"],
     metaDescription:
-      "Commercial maintenance in Dubai for offices, retail units and business properties: AC, electrical, plumbing, painting and repairs. Free quote.",
+      "Commercial property maintenance services in Dubai for offices, retail units and business premises: AC, electrical, plumbing, painting and planned visits.",
     guide: {
       eyebrow: "Commercial Maintenance Guide",
       title: "Commercial Property Maintenance Services in Dubai",
@@ -3571,8 +3576,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["move-in-move-out-maintenance", "sofa-carpet-cleaning", "pest-control"],
+    metaTitle: "Deep Cleaning Dubai: Move-In/Out & Kitchen",
     metaDescription:
-      "Deep cleaning in Dubai for villas, apartments and offices, including move-in, move-out and post-renovation cleaning. Free quotes.",
+      "Deep cleaning in Dubai for villas and apartments: move-in and move-out cleans, kitchens, bathrooms and post-renovation cleaning. Free quote.",
     seoSection: {
       title: "Deep Cleaning for Dubai Villas, Apartments and Offices",
       paragraphs: [
@@ -3664,8 +3670,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["deep-cleaning", "move-in-move-out-maintenance", "curtains-blinds"],
+    metaTitle: "Sofa, Carpet & Upholstery Cleaning in Dubai",
     metaDescription:
-      "Sofa, carpet, rug and mattress cleaning in Dubai for homes and offices: stains, dust and odours removed. Free quotes.",
+      "Sofa, carpet, rug, mattress and upholstery cleaning in Dubai for homes and offices: stains, dust and odours removed. Free quote.",
     seoSection: {
       title: "Sofa and Carpet Cleaning for Dubai Homes and Offices",
       paragraphs: [
@@ -3752,8 +3759,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["handyman", "carpentry", "emergency-maintenance"],
+    metaTitle: "Locksmith in Dubai: Lock Repair & Lock Change",
     metaDescription:
-      "Locksmith services in Dubai: door lock repair, replacement and lock changes for homes and offices. Free quotes.",
+      "Locksmith in Dubai for door lock repair, lock change and replacement at homes and offices. Written quote before work starts.",
     guide: {
       eyebrow: "Lock Guide",
       title: "Common Lock and Door Problems and What Causes Them",

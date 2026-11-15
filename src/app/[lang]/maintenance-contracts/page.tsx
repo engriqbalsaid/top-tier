@@ -25,7 +25,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/maintenance-con
     title: translate(lang, "Annual Maintenance Contract (AMC) in Dubai"),
     description: translate(
       lang,
-      "Annual maintenance contract (AMC) for villas, apartments and offices in Dubai: AC, plumbing, electrical and painting from one team. Free written quote."
+      "Annual maintenance contract (AMC) in Dubai for villas, apartments and offices: AC, plumbing, electrical and painting on one schedule. Free quote."
     ),
   });
 }
@@ -78,16 +78,19 @@ const propertyTypes = [
   {
     label: tx("Villas"),
     href: "/services/villa-maintenance",
+    linkText: tx("Villa maintenance in Dubai"),
     text: tx("Villas have more systems to look after — several AC units, a bigger electrical load and exterior surfaces. A contract puts them all on one schedule."),
   },
   {
     label: tx("Apartments"),
     href: "/services/apartment-maintenance",
+    linkText: tx("Apartment maintenance in Dubai"),
     text: tx("Regular AC, plumbing and electrical checks for apartment owners and landlords, planned around building access rules."),
   },
   {
     label: tx("Offices & commercial"),
     href: "/services/commercial-maintenance",
+    linkText: tx("Commercial property maintenance in Dubai"),
     text: tx("Planned maintenance for offices, shops and commercial units, scheduled to keep disruption to your business low."),
   },
 ];
@@ -321,7 +324,7 @@ export default async function MaintenanceContractsPage() {
                 <h3 className="text-lg font-extrabold text-ink-900">{t(type.label)}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink-600">{t(type.text)}</p>
                 <Link href={type.href} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
-                  {t("Learn more about {type}", { type: t(type.label) })}
+                  {t(type.linkText)}
                 </Link>
                 </div>
               </article>
