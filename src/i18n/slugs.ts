@@ -277,6 +277,7 @@ export const arabicSegments: Record<string, string> = {
   "villa-deep-cleaning-checklist-dubai": "قائمة-التنظيف-العميق-للفلل-في-دبي",
   "move-in-move-out-cleaning-dubai": "تنظيف-الانتقال-الى-السكن-والخروج-منه-في-دبي",
   "sofa-cleaning-dubai-methods-fabrics": "تنظيف-الكنب-في-دبي-الطرق-والاقمشة",
+  "change-locks-moving-into-new-home-dubai": "تغيير-الاقفال-عند-الانتقال-الى-منزل-جديد-في-دبي",
   "kitchen-deep-cleaning-dubai": "التنظيف-العميق-للمطبخ-في-دبي",
   "ac-vents-vs-ac-ducts-cleaning-dubai": "فتحات-المكيف-ام-مجاري-المكيف-ماذا-تنظف",
 };
