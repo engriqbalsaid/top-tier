@@ -395,7 +395,7 @@ export const blogPosts: BlogPost[] = [
         url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
       },
     ],
-    relatedServiceSlugs: ["ac-maintenance-repair", "ac-duct-cleaning", "villa-maintenance"],
+    relatedServiceSlugs: ["ac-maintenance-repair", "ac-duct-cleaning", "villa-maintenance", "ac-cleaning"],
   },
   {
     slug: "split-ac-leaking-water-indoor-unit",
@@ -532,7 +532,7 @@ export const blogPosts: BlogPost[] = [
         url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
       },
     ],
-    relatedServiceSlugs: ["ac-maintenance-repair", "apartment-maintenance", "painting"],
+    relatedServiceSlugs: ["ac-maintenance-repair", "apartment-maintenance", "painting", "ac-cleaning"],
   },
   {
     slug: "ceiling-water-leak-dubai-apartment",
@@ -993,6 +993,21 @@ export const blogPosts: BlogPost[] = [
         answer:
           "Have it descaled regularly, keep the temperature at a sensible setting, have the relief valve checked, and fix small leaks at the fittings as soon as they appear.",
       },
+      {
+        question: "Why is my gas water heater leaking from the bottom?",
+        answer:
+          "The usual causes are the same as for an electric heater: a loose fitting, a dripping relief valve or a tank that has corroded through. A little condensation can also collect near the flue on some gas heaters. If you can smell gas, close the gas supply, open windows, keep flames and switches away and call a technician straight away. Do not use the heater until it has been checked.",
+      },
+      {
+        question: "Why is water leaking from the drip tube, drain valve or cold water inlet?",
+        answer:
+          "Water from the drip tube means the pressure relief valve is discharging, often because pressure or temperature is too high or the valve is worn. A drain valve that is not fully closed or has a worn seat drips at the bottom, and a loose cold water inlet connection drips where the pipe meets the heater. All three are fittings, so they can usually be repaired without replacing the heater.",
+      },
+      {
+        question: "How long can a leaking water heater keep running before it fails?",
+        answer:
+          "There is no safe time to count on. A weeping fitting can run for weeks and be repaired, but a leak from the tank body means the tank has failed and the heater should be replaced. Either way, switch off the power and close the cold water supply until a technician has found the source, because water near the electrics and a failing tank are both risks.",
+      },
     ],
     sources: [
       {
@@ -1136,7 +1151,7 @@ export const blogPosts: BlogPost[] = [
         url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
       },
     ],
-    relatedServiceSlugs: ["ac-maintenance-repair", "electrical", "villa-maintenance"],
+    relatedServiceSlugs: ["ac-maintenance-repair", "electrical", "villa-maintenance", "ac-cleaning"],
   },
   {
     slug: "roof-waterproofing-dubai",
