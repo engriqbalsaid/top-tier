@@ -21,6 +21,8 @@ import { ServiceVideos } from "@/components/services/ServiceVideos";
 import { RelatedServices } from "@/components/services/RelatedServices";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceAreas } from "@/components/services/ServiceAreas";
+import { ServiceGuides } from "@/components/services/ServiceGuides";
+import { getGuidesForService } from "@/lib/service-guides";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { getLocalized } from "@/i18n/server";
@@ -42,9 +44,11 @@ export async function generateMetadata(props: PageProps<"/[lang]/services/[slug]
   if (!found) return {};
   const service = localize(lang, found);
 
-  const pageTitle = translate(lang, "{service} in Dubai", {
-    service: service.pageSeoTitle ?? service.seoTitle ?? service.title,
-  });
+  const pageTitle =
+    service.metaTitle ??
+    translate(lang, "{service} in Dubai", {
+      service: service.pageSeoTitle ?? service.seoTitle ?? service.title,
+    });
   const base = buildMetadata({
     locale: lang,
     path: `/services/${service.slug}`,
@@ -66,6 +70,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
   const service = loc(found);
 
   const related = getRelatedServices(found).map((item) => loc(item));
+  const guides = loc(getGuidesForService(found.slug));
   // Painting is piloting a new page style (split hero + showcase sub-services).
   const useSplitStyle = service.slug === "painting";
   // Linked from the English titles so the lookup works in both languages.
@@ -116,6 +121,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       {service.guide && <ServiceGuide guide={service.guide} />}
       {service.infographic && <ServiceInfographic infographic={service.infographic} />}
       <ServiceVideos slug={service.slug} />
+      <ServiceGuides guides={guides} shortTitle={service.shortTitle} />
       <RelatedServices services={related} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
