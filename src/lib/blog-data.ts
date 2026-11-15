@@ -5064,6 +5064,159 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["ac-duct-cleaning", "ac-cleaning", "ac-maintenance-repair"],
   },
+  {
+    slug: "change-locks-moving-into-new-home-dubai",
+    title: "Should You Change the Locks When You Move Into a New Home in Dubai?",
+    metaTitle: "Change Locks When Moving In? Dubai Guide",
+    description:
+      "When to change or re-key your locks after moving into a Dubai home, what the tenancy law says about getting permission, and what to check first.",
+    keyword: "lock change dubai",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/new-apartment-door-key-lock-dubai.jpg",
+      alt: "Key in the door lock of a new apartment",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Yes, it is a sensible precaution. You cannot know how many keys exist for the previous occupant's lock. You can change the whole lock or just the cylinder. If you rent, get your landlord's permission first: Dubai's tenancy law says a tenant may not make changes to the property unless the landlord allows it.",
+    keyTakeaways: [
+      "You cannot know who still holds a key to a lock you did not fit, so changing it when you move in means only the keys you hold will work.",
+      "There are three options: re-key the lock, replace the cylinder, or replace the whole lock and handle. The right one depends on the lock and the door.",
+      "Tenants should ask the landlord first. Dubai Law No. 26 of 2007 says the tenant may not make changes unless the landlord permits them, and must hand the property back in the condition received, apart from ordinary wear and tear.",
+      "Keep the old lock or cylinder and the receipt, so you can show what was changed and refit the original if the landlord asks.",
+    ],
+    sections: [
+      {
+        heading: "Why change the locks when you move into a new home?",
+        blocks: [
+          {
+            type: "p",
+            text: "A lock tells you nothing about who has a key to it. Previous tenants, the owner, a former agent, a cleaner or a contractor may each have had a copy cut, and nobody will necessarily have collected them. Changing the lock when you move in means the only working keys are the ones you hold.",
+          },
+          {
+            type: "p",
+            text: "It is also a good moment to check the lock is in good condition. A lock that sticks, a loose handle or a latch that doesn't line up with the door frame are easier to sort out before you have unpacked.",
+          },
+          {
+            type: "image",
+            src: "/images/services/dubai/lock-cylinder-replacement-handyman-dubai.jpg",
+            alt: "Changing the cylinder of a door lock",
+            width: 1920,
+            height: 1280,
+          },
+        ],
+      },
+      {
+        heading: "Do you need to change the whole lock, or just the cylinder?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Re-keying: the lock body stays and the internal pins are changed so the old keys no longer work. It suits a lock that is in good condition. Not every lock can be re-keyed.",
+              "Replacing the cylinder: the part the key goes into is swapped for a new one with new keys. The existing lock body and handle stay on the door, so it is often the neater option when the rest of the lock is fine.",
+              "Replacing the whole lock: the right choice if the lock is worn, damaged, loose or of poor quality, or if you want a different type of lock, such as one with a deadbolt.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A locksmith can tell you which of these suits your door once they see it. Send a photo of the lock and the door edge, and the cylinder if it is visible. Our [[locksmith service|/services/locksmith]] checks whether the problem is the lock or the door before quoting, and our page on [[lock changes after moving in|/services/locksmith/lock-change-after-moving-in]] explains what is involved.",
+          },
+        ],
+      },
+      {
+        heading: "Can a tenant change the locks in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Ask your landlord first. Dubai Law No. 26 of 2007, which regulates the relationship between landlords and tenants, says in Article 19 that the tenant may not make changes or carry out restoration or maintenance works on the property unless the landlord permits it. Whether swapping a lock counts as a change is something your tenancy contract and landlord can settle, which is why the simplest step is to ask and keep the answer in writing.",
+          },
+          {
+            type: "p",
+            text: "Article 16 says that, unless otherwise agreed, the landlord is responsible for maintenance and for repairing any defect that affects the tenant's intended use of the property. A lock that doesn't work properly is a reasonable thing to raise with them. Article 21 says the tenant must return the property in the condition in which it was received, except for ordinary wear and tear, so keeping the original lock or cylinder makes it easy to put things back if the landlord asks.",
+          },
+          {
+            type: "p",
+            text: "Your tenancy contract may also say who pays for lock changes, so read it before you book anyone. If you are unsure, ask your landlord or property manager. This guide is general information, not legal advice.",
+          },
+        ],
+      },
+      {
+        heading: "What should you check before the locksmith arrives?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Get the landlord's or owner's permission in writing if the property is rented.",
+              "Ask whether the building management keeps spare or master keys for your door, and whether it has rules about which locks can be fitted.",
+              "Count the keys you were given and note which doors they open, including the main door, balcony, storeroom, gate and mailbox.",
+              "Check the door itself. If it has dropped, swollen or doesn't close squarely, a new lock will still struggle, so have the door looked at too.",
+              "Photograph the existing lock before anything is removed.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the door needs adjusting or rehanging, our [[carpentry team|/services/carpentry]] can handle that along with the lock.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do after the lock is changed?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Test the new lock from inside and outside several times with the door open and closed.",
+              "Check every key works smoothly and ask for spares to be cut now rather than when you are locked out.",
+              "Keep the old lock or cylinder and the receipt somewhere safe.",
+              "Tell your landlord or property manager what was changed and give them a key if your contract says they should hold one.",
+              "Lock the door whenever you leave, even for a short time.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Lock changes fit naturally into a move. If you are moving in and want the property ready, see our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] and our guide to [[move-in and move-out cleaning|/blog/move-in-move-out-cleaning-dubai]]. To ask about a lock change, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I change the locks when I move into a rented apartment in Dubai?",
+        answer:
+          "It is a sensible precaution, because you cannot know how many keys exist for the old lock. Ask your landlord first, since Dubai's tenancy law says a tenant may not make changes to the property unless the landlord permits it.",
+      },
+      {
+        question: "Is re-keying cheaper than replacing the lock?",
+        answer:
+          "It depends on the lock. Re-keying keeps the existing lock body, and replacing the cylinder keeps the lock and handle, while replacing the whole lock suits worn or damaged hardware. A locksmith can advise once they see the lock.",
+      },
+      {
+        question: "Who pays for changing the locks, the tenant or the landlord?",
+        answer:
+          "Check your tenancy contract. Under Article 16 of Dubai Law No. 26 of 2007 the landlord is responsible for maintenance and repairing defects unless the parties agree otherwise, but a lock change you choose to make is best agreed with the landlord beforehand.",
+      },
+      {
+        question: "Do I have to give the landlord a key to the new lock?",
+        answer:
+          "That is a matter for your tenancy contract and landlord. Tell them what was changed, and ask whether the contract expects them to hold a key.",
+      },
+      {
+        question: "What should I do with the old lock?",
+        answer:
+          "Keep the old lock or cylinder and the receipt. The law says the property must be handed back in the condition received apart from ordinary wear and tear, so having the original makes it easy to refit if the landlord asks.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Legislation Portal: Law No. 26 of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai (Articles 16, 19 and 21)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["locksmith", "carpentry", "move-in-move-out-maintenance"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
