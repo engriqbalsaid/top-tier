@@ -1285,13 +1285,16 @@ export const services: Service[] = [
     slug: "gypsum-false-ceiling",
     category: "trade",
     title: "Gypsum & False Ceiling",
+    // Targets "false ceiling Dubai": the page title and H1 read "{seoTitle} in Dubai".
+    seoTitle: "False Ceiling & Gypsum Services",
+    pageSeoTitle: "False Ceiling & Gypsum Services",
     shortTitle: "Gypsum & Ceiling",
     tagline: "Clean ceiling finishes and partitions",
     ctaHeading: "Ready to Elevate Your Ceilings?",
     description:
-      "Gypsum ceiling installation, repairs, partitions and finishing for a clean, modern interior look.",
+      "False ceiling design, installation and repair in Dubai: gypsum ceilings, cove lighting, partitions and leak repairs.",
     overview:
-      "Gypsum ceilings and partitions are one of the fastest ways to modernise an interior, concealing wiring and ductwork while creating space for feature lighting. We install new false ceilings and partitions and repair existing gypsum surfaces damaged by leaks, cracking or age, matching the finish to the surrounding area. Our team can also incorporate cove lighting and recessed detailing into new designs.",
+      "A false ceiling is one of the fastest ways to modernise a room in Dubai. It hides wiring, AC ducts and pipework and creates space for the cove and recessed lighting a flat ceiling cannot hold. We design, build and finish gypsum false ceilings and partitions for villas, apartments and offices, and we repair existing ceilings damaged by leaks, cracking or age, matching the finish to the surrounding area.",
     icon: PanelsTopLeft,
     image: images.services["gypsum-false-ceiling"],
     heroImage: images.services["gypsum-false-ceiling"],
@@ -1359,17 +1362,48 @@ export const services: Service[] = [
         answer:
           "We take care to minimise dust and protect the surrounding area, though some dust is normal with this type of work.",
       },
+      {
+        question: "How much does a false ceiling cost in Dubai?",
+        answer:
+          "Indicative rates start from AED 100 per sq ft for a plain gypsum ceiling. A designed ceiling with cove and LED lighting is about AED 120 to 150 per sq ft, a POP decorative ceiling about AED 110 to 170 and a PVC ceiling about AED 130 to 170. Repairs are quoted per job. We confirm the final price in a written quote before work starts.",
+      },
+      {
+        question: "What is the difference between a gypsum and a POP false ceiling?",
+        answer:
+          "Gypsum board is fixed in sheets to a metal frame and finished smooth, which suits most modern designs, including curves, several levels and cove lighting. POP (plaster of Paris) is usually chosen for moulded, decorative profiles such as cornices. We help you choose based on the room and the look you want.",
+      },
+      {
+        question: "Which false ceiling design is best for a bedroom?",
+        answer:
+          "Simple designs usually work best in a bedroom: a cove-lit edge with a few recessed lights gives soft, even light. If the ceiling is high enough, a second level adds depth. We agree the layout and lighting with you before any work starts.",
+      },
+      {
+        question: "Which false ceiling is best for a kitchen or bathroom?",
+        answer:
+          "Moisture-resistant gypsum board or PVC panels are the usual choices, because they cope better with steam and humidity than standard board. Access panels are added where valves, junction boxes or AC units need to be reached later.",
+      },
+      {
+        question: "Can a false ceiling be added to an existing room?",
+        answer:
+          "Yes, in most rooms. We check the ceiling height and what runs above it, such as AC ducts, wiring and pipes, so the new ceiling leaves enough headroom and every service stays reachable.",
+      },
+      {
+        question: "How do I choose a false ceiling contractor in Dubai?",
+        answer:
+          "Ask for an itemised written quote, check that the price covers framing, boarding, finishing and painting, and ask who does the electrical work for the lights. Check the company's trade licence too; ours is shown in the footer of every page.",
+      },
     ],
     relatedSlugs: ["electrical", "renovation-fit-out", "painting"],
     metaDescription:
-      "False ceiling and gypsum partition installation and repair in Dubai for homes and offices, including cove lighting and ceiling repairs. Free quote.",
+      "False ceiling in Dubai: gypsum design, installation and repair with cove lighting for homes and offices. Rates from AED 100 per sq ft. Free quote.",
     seoSection: {
-      title: "Gypsum Ceilings in Dubai Villas and Offices",
+      title: "False Ceilings in Dubai Villas, Apartments and Offices",
       paragraphs: [
         "False ceilings are one of the most common ways to modernise a room in Dubai — they neatly hide wiring, AC ducting and pipework while creating space for recessed and cove lighting that a flat ceiling can't offer. They're also one of the first places water damage shows up after a roof or pipe leak, appearing as a brown stain or a sagging section long before the source of the leak is obvious.",
         "A water-damaged section can usually be repaired without redoing the whole ceiling, provided the underlying leak — often electrical conduit or plumbing running above — is fixed first, which is why this work is frequently paired with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. Read more [[about our team|/about]] and how we sequence ceiling, electrical and plumbing work on the same job.",
         "Cracks in a false ceiling are not always harmless. Our guide to [[gypsum false ceiling cracks|/blog/gypsum-false-ceiling-cracks-dubai]] explains which cracks are cosmetic and which point to water or sagging.",
         "Doors, frames and shelving around a new ceiling or partition are handled by our [[carpentry team|/services/carpentry]].",
+        "For the detail behind each part of the work, see [[false ceiling design and installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]], [[gypsum partitions|/services/gypsum-false-ceiling/gypsum-partitions]], [[cove and recessed lighting|/services/gypsum-false-ceiling/cove-and-recessed-lighting]] and [[ceiling repair after leaks|/services/gypsum-false-ceiling/ceiling-repair-after-leaks]]. The lights and wiring for a new ceiling are done by our [[electrical team|/services/electrical]], and the finished surface is painted by our [[painting team|/services/painting]].",
       ],
     },
   },

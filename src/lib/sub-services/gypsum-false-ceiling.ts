@@ -75,6 +75,7 @@ export const gypsumSubServices: SubServicePage[] = [
       },
     ],
     image: sp[0],
+    contentImage: workPhotos.ceilingFrameBoarding,
     related: ["painting", "electrical", "renovation-fit-out"],
   },
   {
@@ -295,6 +296,7 @@ export const gypsumSubServices: SubServicePage[] = [
       },
     ],
     image: sp[3],
+    contentImage: workPhotos.ceilingJointsFilled,
     related: ["leak-detection", "painting", "waterproofing"],
   },
 ];
