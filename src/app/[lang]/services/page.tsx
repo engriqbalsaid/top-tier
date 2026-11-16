@@ -59,6 +59,7 @@ export default async function ServicesPage() {
               placeholder: t("Search services, e.g. AC repair, plumbing, painting"),
               clear: t("Clear search"),
               empty: t("No services match your search. Try a different word, or send us the job on WhatsApp and we will point you to the right team."),
+              result: t("1 service found"),
               results: t("{count} services found"),
             }}
             groups={[

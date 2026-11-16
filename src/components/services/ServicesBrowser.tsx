@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 export type ServiceBrowserItem = { slug: string; searchText: string; card: ReactNode };
 export type ServiceBrowserGroup = { id: string; eyebrow: string; title: string; items: ServiceBrowserItem[] };
 
-type Labels = { label: string; placeholder: string; clear: string; empty: string; results: string };
+type Labels = { label: string; placeholder: string; clear: string; empty: string; result: string; results: string };
 
 const normalise = (value: string) =>
   value
@@ -59,7 +59,7 @@ export function ServicesBrowser({ groups, labels }: { groups: ServiceBrowserGrou
           )}
         </div>
         <p className="sr-only" role="status" aria-live="polite">
-          {normalisedQuery ? labels.results.replace("{count}", String(total)) : ""}
+          {normalisedQuery ? (total === 1 ? labels.result : labels.results.replace("{count}", String(total))) : ""}
         </p>
       </div>
 
