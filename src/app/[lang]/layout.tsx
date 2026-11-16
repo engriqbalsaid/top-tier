@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Lato, Cairo } from "next/font/google";
+import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import "../globals.css";
@@ -16,27 +16,43 @@ import { LocaleProvider } from "@/i18n/context";
 import { dubaiAreaList, formatAreaWithCity } from "@/lib/dubai-areas";
 import { organizationId, websiteId } from "@/lib/schema";
 
-const bodyFont = Lato({
+// Fonts are bundled from src/app/fonts (the same files Google Fonts serves) so
+// the build never has to download them: a failed Google Fonts request used to
+// fail the whole build on the host.
+const bodyFont = localFont({
   variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "700"],
+  src: [
+    { path: "../fonts/lato-latin-400.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/lato-latin-700.woff2", weight: "700", style: "normal" },
+  ],
   display: "swap",
 });
 
-const headingFont = Lato({
+const headingFont = localFont({
   variable: "--font-heading",
-  subsets: ["latin"],
-  weight: ["700"],
+  src: [{ path: "../fonts/lato-latin-700.woff2", weight: "700", style: "normal" }],
   display: "swap",
 });
 
-// Arabic typeface. Not preloaded, so English pages pay nothing for it.
-const arabicFont = Cairo({
+// Arabic typeface (Cairo, variable weight), in two files like Google Fonts
+// serves it: Arabic letters, then Latin letters and digits. globals.css lists
+// both. Not preloaded, so English pages pay nothing for it.
+const arabicFont = localFont({
   variable: "--font-arabic",
-  subsets: ["arabic", "latin"],
-  weight: ["400", "700", "800"],
+  src: "../fonts/cairo-arabic-variable.woff2",
+  weight: "200 1000",
   display: "swap",
   preload: false,
+  adjustFontFallback: false,
+});
+
+const arabicLatinFont = localFont({
+  variable: "--font-arabic-latin",
+  src: "../fonts/cairo-latin-variable.woff2",
+  weight: "200 1000",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
 });
 
 export function generateStaticParams() {
@@ -187,7 +203,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html
       lang={htmlLang}
       dir={dir}
-      className={`${bodyFont.variable} ${headingFont.variable} ${arabicFont.variable} h-full antialiased`}
+      className={`${bodyFont.variable} ${headingFont.variable} ${arabicFont.variable} ${arabicLatinFont.variable} h-full antialiased`}
     >
       <head>
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />

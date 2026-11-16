@@ -146,7 +146,7 @@ html[lang="ar"] h3,
 html[lang="ar"] h4,
 html[lang="ar"] h5,
 html[lang="ar"] h6 {
-  font-family: var(--font-arabic), "Segoe UI", Tahoma, Arial, sans-serif;
+  font-family: var(--font-arabic), var(--font-arabic-latin), "Segoe UI", Tahoma, Arial, sans-serif;
 }
 
 /* Arabic needs more line height and no letter-spacing. */
