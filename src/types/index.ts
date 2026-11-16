@@ -34,6 +34,8 @@ export interface SubServicePage {
   faqs: { question: string; answer: string }[];
   image: string;
   contentImage?: string;
+  // Show contentImage in portrait (3:4) instead of the default 4:3 crop.
+  contentImagePortrait?: boolean;
   // Slugs of other services worth linking to from this page.
   related: string[];
 }

@@ -113,7 +113,13 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
               </p>
             ))}
           </div>
-          {figure && <ContentFigure src={figure} fallbackAlt={heading} />}
+          {figure && (
+            <ContentFigure
+              src={figure}
+              fallbackAlt={heading}
+              className={page.contentImage && page.contentImagePortrait ? "aspect-[3/4]! lg:sticky lg:top-28" : ""}
+            />
+          )}
         </Container>
       </section>
 

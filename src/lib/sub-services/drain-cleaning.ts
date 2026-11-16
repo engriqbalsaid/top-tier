@@ -1,5 +1,5 @@
 import type { SubServicePage } from "@/types";
-import { images } from "@/lib/images";
+import { images, workPhotos } from "@/lib/images";
 
 const sp = images.subServices["drain-cleaning"];
 
@@ -148,6 +148,7 @@ export const drainCleaningSubServices: SubServicePage[] = [
       },
     ],
     image: sp[1],
+    contentImage: workPhotos.linearShowerDrain,
     related: ["leak-detection", "plumbing", "apartment-maintenance"],
   },
   {
