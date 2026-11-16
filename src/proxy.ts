@@ -91,7 +91,9 @@ export function proxy(request: NextRequest) {
 
   // Old service URLs (/services/villa-maintenance/...) move permanently to the
   // -dubai URLs. Every old URL has exactly one new URL, so rankings carry over.
-  const publicPath = toPublicServicePath(pathname);
+  // Pages with a standalone URL (see publicPathAliases in src/i18n/slugs.ts)
+  // also 301 from their earlier -dubai URL.
+  const publicPath = toPublicServicePath(toInternalServicePath(pathname));
   if (publicPath !== pathname) {
     const url = request.nextUrl.clone();
     url.pathname = publicPath;

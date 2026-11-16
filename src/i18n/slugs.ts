@@ -296,11 +296,35 @@ function decode(segment: string) {
   }
 }
 
+// Pages with their own standalone URL instead of the generated one, so each
+// targets its own keyword (/services/water-heater-installation-dubai rather
+// than /services/water-heater-dubai/water-heater-installation). Keys are the
+// app's internal paths. The old URLs 301/308 to these (src/proxy.ts).
+const publicPathAliases: Record<string, string> = {
+  "/services/water-heater": "/services/water-heater-repair-dubai",
+  "/services/water-heater/water-heater-installation": "/services/water-heater-installation-dubai",
+  "/services/water-heater/thermostat-and-element-replacement":
+    "/services/water-heater-thermostat-and-element-replacement-dubai",
+  "/services/water-heater/descaling-and-maintenance": "/services/water-heater-descaling-and-maintenance-dubai",
+};
+const arabicPathAliases: Record<string, string> = {
+  "/services/water-heater": `/${arabicSegments["water-heater-repair"]}/${arabicSegments.services}`,
+  "/services/water-heater/water-heater-installation": `/${arabicSegments["water-heater-installation"]}/${arabicSegments.services}`,
+  "/services/water-heater/thermostat-and-element-replacement": `/${arabicSegments["thermostat-and-element-replacement"]}/${arabicSegments.services}`,
+  "/services/water-heater/descaling-and-maintenance": `/${arabicSegments["descaling-and-maintenance"]}/${arabicSegments.services}`,
+};
+const invert = (map: Record<string, string>) =>
+  Object.fromEntries(Object.entries(map).map(([internal, alias]) => [alias, internal]));
+const internalFromPublicAlias = invert(publicPathAliases);
+const internalFromArabicAlias = invert(arabicPathAliases);
+
 // "/services/painting" -> "/خدمات-الدهانات/خدمات" and
 // "/services/painting/dubai-marina" -> "/خدمات-الدهانات/دبي-مارينا/خدمات"
 // (service pages put the "services" word last in Arabic URLs).
 // Other paths map segment by segment; unmapped segments stay as they are.
 export function toArabicPath(path: string): string {
+  const aliased = arabicPathAliases[path.replace(/(.)\/$/, "$1")];
+  if (aliased) return aliased;
   const parts = path.split("/").filter(Boolean);
   const mapped = parts.map((segment) => arabicSegments[segment] ?? segment);
   if (parts[0] === "services" && parts.length > 1) {
@@ -312,6 +336,8 @@ export function toArabicPath(path: string): string {
 // Reverse of toArabicPath; accepts raw or percent-encoded Arabic.
 export function toEnglishPath(path: string): string {
   const parts = path.split("/").filter(Boolean).map(decode);
+  const aliased = internalFromArabicAlias[`/${parts.join("/")}`];
+  if (aliased) return aliased;
   if (parts.length > 1 && parts[parts.length - 1] === SERVICES_AR) {
     return `/${["services", ...parts.slice(0, -1).map((p) => englishFromArabic[p] ?? p)].join("/")}`;
   }
@@ -331,6 +357,10 @@ const SERVICE_SEGMENT = /^(\/services\/)([^/?#]+)([\s\S]*)$/;
 
 // "/services/villa-maintenance/jumeirah" -> "/services/villa-maintenance-dubai/jumeirah"
 export function toPublicServicePath(path: string): string {
+  const [, base, rest] = path.match(/^([^?#]*)([\s\S]*)$/)!;
+  const internal = internalFromPublicAlias[base] ?? base;
+  const aliased = publicPathAliases[internal.replace(/(.)\/$/, "$1")];
+  if (aliased) return `${aliased}${rest}`;
   const match = path.match(SERVICE_SEGMENT);
   if (!match || match[2].endsWith(SERVICE_URL_SUFFIX)) return path;
   return `${match[1]}${match[2]}${SERVICE_URL_SUFFIX}${match[3]}`;
@@ -338,6 +368,9 @@ export function toPublicServicePath(path: string): string {
 
 // "/services/villa-maintenance-dubai/jumeirah" -> "/services/villa-maintenance/jumeirah"
 export function toInternalServicePath(path: string): string {
+  const [, base, rest] = path.match(/^([^?#]*)([\s\S]*)$/)!;
+  const aliased = internalFromPublicAlias[base.replace(/(.)\/$/, "$1")];
+  if (aliased) return `${aliased}${rest}`;
   const match = path.match(SERVICE_SEGMENT);
   if (!match || !match[2].endsWith(SERVICE_URL_SUFFIX)) return path;
   return `${match[1]}${match[2].slice(0, -SERVICE_URL_SUFFIX.length)}${match[3]}`;

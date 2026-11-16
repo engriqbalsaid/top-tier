@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import path from "path";
 import { excludedServiceAreas, retiredSubServices } from "./src/lib/service-area-rules";
+import { toPublicServicePath } from "./src/i18n/slugs";
 
 // Removed service + area pages and retired sub-service pages, by service.
 const removedServicePages: Record<string, string[]> = { ...excludedServiceAreas };
@@ -60,12 +61,12 @@ const nextConfig: NextConfig = {
         areas.flatMap((area) => [
           {
             source: `/services/${service}/${area}`,
-            destination: `/services/${service}-dubai`,
+            destination: toPublicServicePath(`/services/${service}`),
             permanent: true,
           },
           {
             source: `/services/${service}-dubai/${area}`,
-            destination: `/services/${service}-dubai`,
+            destination: toPublicServicePath(`/services/${service}`),
             permanent: true,
           },
           {

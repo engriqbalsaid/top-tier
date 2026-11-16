@@ -859,7 +859,7 @@ export const services: Service[] = [
   {
     slug: "water-heater",
     category: "trade",
-    title: "Water Heater Services",
+    title: "Water Heater Repair",
     seoTitle: "Water Heater Repair",
     pageSeoTitle: "Water Heater Repair",
     areaSeoTitle: "Water Heater Repair",
