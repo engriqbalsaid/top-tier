@@ -19,16 +19,15 @@ const normalise = (value: string) =>
 
 export function ServicesBrowser({ groups, labels }: { groups: ServiceBrowserGroup[]; labels: Labels }) {
   const [query, setQuery] = useState("");
-  const terms = normalise(query).split(" ").filter(Boolean);
+  const normalisedQuery = normalise(query);
 
-  const visible = useMemo(
-    () =>
-      groups.map((group) => ({
-        ...group,
-        items: terms.length ? group.items.filter((item) => terms.every((term) => normalise(item.searchText).includes(term))) : group.items,
-      })),
-    [groups, terms.join(" ")] // eslint-disable-line react-hooks/exhaustive-deps
-  );
+  const visible = useMemo(() => {
+    const terms = normalisedQuery.split(" ").filter(Boolean);
+    return groups.map((group) => ({
+      ...group,
+      items: terms.length ? group.items.filter((item) => terms.every((term) => normalise(item.searchText).includes(term))) : group.items,
+    }));
+  }, [groups, normalisedQuery]);
   const total = visible.reduce((sum, group) => sum + group.items.length, 0);
 
   return (
@@ -60,7 +59,7 @@ export function ServicesBrowser({ groups, labels }: { groups: ServiceBrowserGrou
           )}
         </div>
         <p className="sr-only" role="status" aria-live="polite">
-          {terms.length ? labels.results.replace("{count}", String(total)) : ""}
+          {normalisedQuery ? labels.results.replace("{count}", String(total)) : ""}
         </p>
       </div>
 

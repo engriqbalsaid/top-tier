@@ -16,7 +16,7 @@ interface ServiceSubServicesProps {
   text: { eyebrow: string; title: string; previous: string; next: string; getQuote: string; getQuoteFor: string[]; learnMore: string[]; imageAlts: string[] };
 }
 
-export function ServiceSubServicesCarousel({ shortTitle, subServices, hrefs, text }: ServiceSubServicesProps) {
+export function ServiceSubServicesCarousel({ subServices, hrefs, text }: ServiceSubServicesProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const rtl = useLocale() === "ar";
 
