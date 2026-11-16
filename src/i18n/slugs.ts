@@ -1,3 +1,6 @@
+import { publicServiceSlugs } from "./public-paths";
+import { ALL_AREAS } from "../lib/service-area-rules";
+
 // Arabic URL segments. Arabic pages live at /ar/<arabic-path>; internally the
 // app still routes by the English slugs, and src/proxy.ts rewrites between the
 // two. Anything without an entry here keeps its English slug (so a new page
@@ -297,29 +300,56 @@ function decode(segment: string) {
 }
 
 // Pages with their own standalone URL instead of the generated one, so each
-// targets its own keyword (/services/water-heater-installation-dubai rather
-// than /services/water-heater-dubai/water-heater-installation). Keys are the
-// app's internal paths. The old URLs 301/308 to these (src/proxy.ts).
-const publicPathAliases: Record<string, string> = {
-  "/services/water-heater": "/services/water-heater-repair-dubai",
-  "/services/water-heater/water-heater-installation": "/services/water-heater-installation-dubai",
-  "/services/water-heater/thermostat-and-element-replacement":
-    "/services/water-heater-thermostat-and-element-replacement-dubai",
-  "/services/water-heater/descaling-and-maintenance": "/services/water-heater-descaling-and-maintenance-dubai",
-};
-const arabicPathAliases: Record<string, string> = {
-  "/services/water-heater": `/${arabicSegments["water-heater-repair"]}/${arabicSegments.services}`,
-  "/services/water-heater/water-heater-installation": `/${arabicSegments["water-heater-installation"]}/${arabicSegments.services}`,
-  "/services/water-heater/thermostat-and-element-replacement": `/${arabicSegments["thermostat-and-element-replacement"]}/${arabicSegments.services}`,
-  "/services/water-heater/descaling-and-maintenance": `/${arabicSegments["descaling-and-maintenance"]}/${arabicSegments.services}`,
-};
+// targets its own keyword (/services/split-ac-cleaning-dubai rather than
+// /services/ac-cleaning-dubai/split-ac-cleaning). The list lives in
+// src/i18n/public-paths.ts; keys here are the app's internal paths. The old
+// URLs 301/308 to these (src/proxy.ts).
+const publicPathAliases: Record<string, string> = Object.fromEntries(
+  Object.entries(publicServiceSlugs).map(([key, slug]) => [`/services/${key}`, `/services/${slug}`])
+);
+// Arabic: the page's own Arabic slug, as a one-level service URL. A renamed
+// service uses the Arabic slug of its new English name when there is one.
+const arabicPathAliases: Record<string, string> = Object.fromEntries(
+  Object.entries(publicServiceSlugs).map(([key, slug]) => {
+    const segment = key.includes("/")
+      ? arabicSegments[key.split("/")[1]]
+      : (arabicSegments[slug.replace(/-dubai$/, "")] ?? arabicSegments[key]);
+    return [`/services/${key}`, `/${segment ?? key.split("/").pop()}/${arabicSegments.services}`];
+  })
+);
 const invert = (map: Record<string, string>) =>
   Object.fromEntries(Object.entries(map).map(([internal, alias]) => [alias, internal]));
 const internalFromPublicAlias = invert(publicPathAliases);
 const internalFromArabicAlias = invert(arabicPathAliases);
 
+// Service + area pages also get a one-level URL with the area in it:
+//   English /services/ac-cleaning-jumeirah-dubai, /services/ac-cleaning-dubai-marina
+//   Arabic  /ar/<service>-في-<area>/خدمات
+// (they used to be /services/ac-cleaning-dubai/jumeirah). Longest area first,
+// so "palm-jumeirah" wins over "jumeirah" when a URL is read back.
+const AREAS = [...ALL_AREAS].sort((a, b) => b.length - a.length);
+const areaUrlPart = (area: string) => (area.includes("dubai") ? area : `${area}-dubai`);
+const AREA_JOIN_AR = "-في-";
+
+function areaFromPublicSlug(slug: string): [service: string, area: string] | undefined {
+  for (const area of AREAS) {
+    const part = `-${areaUrlPart(area)}`;
+    if (slug.endsWith(part) && slug.length > part.length) return [slug.slice(0, -part.length), area];
+  }
+}
+
+function areaFromArabicSegment(segment: string): [service: string, area: string] | undefined {
+  for (const area of AREAS) {
+    const part = `${AREA_JOIN_AR}${arabicSegments[area]}`;
+    if (segment.endsWith(part) && segment.length > part.length) {
+      const service = englishFromArabic[segment.slice(0, -part.length)];
+      if (service) return [service, area];
+    }
+  }
+}
+
 // "/services/painting" -> "/خدمات-الدهانات/خدمات" and
-// "/services/painting/dubai-marina" -> "/خدمات-الدهانات/دبي-مارينا/خدمات"
+// "/services/painting/dubai-marina" -> "/خدمات-الدهانات-في-دبي-مارينا/خدمات"
 // (service pages put the "services" word last in Arabic URLs).
 // Other paths map segment by segment; unmapped segments stay as they are.
 export function toArabicPath(path: string): string {
@@ -327,6 +357,9 @@ export function toArabicPath(path: string): string {
   if (aliased) return aliased;
   const parts = path.split("/").filter(Boolean);
   const mapped = parts.map((segment) => arabicSegments[segment] ?? segment);
+  if (parts[0] === "services" && parts.length === 3 && ALL_AREAS.includes(parts[2])) {
+    return `/${mapped[1]}${AREA_JOIN_AR}${mapped[2]}/${SERVICES_AR}`;
+  }
   if (parts[0] === "services" && parts.length > 1) {
     return `/${[...mapped.slice(1), SERVICES_AR].join("/")}`;
   }
@@ -338,6 +371,10 @@ export function toEnglishPath(path: string): string {
   const parts = path.split("/").filter(Boolean).map(decode);
   const aliased = internalFromArabicAlias[`/${parts.join("/")}`];
   if (aliased) return aliased;
+  if (parts.length === 2 && parts[1] === SERVICES_AR) {
+    const serviceArea = areaFromArabicSegment(parts[0]);
+    if (serviceArea) return `/services/${serviceArea.join("/")}`;
+  }
   if (parts.length > 1 && parts[parts.length - 1] === SERVICES_AR) {
     return `/${["services", ...parts.slice(0, -1).map((p) => englishFromArabic[p] ?? p)].join("/")}`;
   }
@@ -346,31 +383,43 @@ export function toEnglishPath(path: string): string {
 }
 
 // English service URLs carry a "-dubai" suffix on the service segment:
-// /services/villa-maintenance-dubai, /services/villa-maintenance-dubai/jumeirah.
-// The app itself keeps the plain service slug ("villa-maintenance") as its ID,
-// so data files, image maps and Arabic slugs are untouched; the suffix is added
-// when a URL is built (localizePath) and removed again by src/proxy.ts.
-// Arabic URLs are not affected. Applies to every first segment under /services/.
+// /services/villa-maintenance-dubai. The app itself keeps the plain service
+// slug ("villa-maintenance") as its ID, so data files, image maps and Arabic
+// slugs are untouched; public URLs are built here (localizePath) and read back
+// by src/proxy.ts. Sub-service pages (src/i18n/public-paths.ts) and service +
+// area pages get one-level URLs of their own (see above).
 export const SERVICE_URL_SUFFIX = "-dubai";
 
 const SERVICE_SEGMENT = /^(\/services\/)([^/?#]+)([\s\S]*)$/;
+const SERVICE_AREA_PATH = /^\/services\/([^/?#]+)\/([^/?#]+)\/?$/;
 
-// "/services/villa-maintenance/jumeirah" -> "/services/villa-maintenance-dubai/jumeirah"
+// "/services/villa-maintenance" -> "/services/villa-maintenance-dubai"
+// "/services/villa-maintenance/jumeirah" -> "/services/villa-maintenance-jumeirah-dubai"
 export function toPublicServicePath(path: string): string {
   const [, base, rest] = path.match(/^([^?#]*)([\s\S]*)$/)!;
   const internal = internalFromPublicAlias[base] ?? base;
   const aliased = publicPathAliases[internal.replace(/(.)\/$/, "$1")];
   if (aliased) return `${aliased}${rest}`;
+  const serviceArea = base.match(SERVICE_AREA_PATH);
+  if (serviceArea && !serviceArea[1].endsWith(SERVICE_URL_SUFFIX) && ALL_AREAS.includes(serviceArea[2])) {
+    return `/services/${serviceArea[1]}-${areaUrlPart(serviceArea[2])}${rest}`;
+  }
   const match = path.match(SERVICE_SEGMENT);
   if (!match || match[2].endsWith(SERVICE_URL_SUFFIX)) return path;
   return `${match[1]}${match[2]}${SERVICE_URL_SUFFIX}${match[3]}`;
 }
 
-// "/services/villa-maintenance-dubai/jumeirah" -> "/services/villa-maintenance/jumeirah"
+// Reverse of toPublicServicePath. Also accepts the older two-level URLs
+// ("/services/villa-maintenance-dubai/jumeirah") so src/proxy.ts can redirect them.
 export function toInternalServicePath(path: string): string {
   const [, base, rest] = path.match(/^([^?#]*)([\s\S]*)$/)!;
   const aliased = internalFromPublicAlias[base.replace(/(.)\/$/, "$1")];
   if (aliased) return `${aliased}${rest}`;
+  const single = base.match(/^\/services\/([^/?#]+?)\/?$/);
+  if (single) {
+    const serviceArea = areaFromPublicSlug(single[1]);
+    if (serviceArea) return `/services/${serviceArea.join("/")}${rest}`;
+  }
   const match = path.match(SERVICE_SEGMENT);
   if (!match || !match[2].endsWith(SERVICE_URL_SUFFIX)) return path;
   return `${match[1]}${match[2].slice(0, -SERVICE_URL_SUFFIX.length)}${match[3]}`;

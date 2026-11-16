@@ -16,7 +16,7 @@ const APARTMENT_ONLY_AREAS = [
 
 const VILLA_ONLY_AREAS = ["arabian-ranches", "the-springs-and-the-meadows", "emirates-hills", "al-barari"];
 
-const ALL_AREAS = [
+export const ALL_AREAS = [
   ...new Set([
     ...APARTMENT_ONLY_AREAS,
     ...VILLA_ONLY_AREAS,

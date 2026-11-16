@@ -14,7 +14,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { hashText } from "../src/i18n/hash";
 import { collectStrings } from "../src/i18n/translate";
-import { arabicSegments } from "../src/i18n/slugs";
+import { arabicSegments, toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "../src/i18n/slugs";
+import { isServiceOfferedInArea } from "../src/lib/service-area-rules";
+import { publicServiceSlugs } from "../src/i18n/public-paths";
 
 const root = path.resolve(import.meta.dirname, "..");
 const srcDir = path.join(root, "src");
@@ -105,6 +107,48 @@ async function extract() {
   const noSlug = slugs.filter((slug) => !(slug in arabicSegments));
   if (noSlug.length) {
     console.log(`Missing Arabic URL slug in src/i18n/slugs.ts: ${noSlug.join(", ")}`);
+    process.exitCode = 1;
+  }
+
+  // Every sub-service page needs its own standalone URL (src/i18n/public-paths.ts),
+  // and no two pages may share a URL in either language.
+  const noUrl = subServicePages
+    .map((x: { parent: string; slug: string }) => `${x.parent}/${x.slug}`)
+    .filter((key: string) => !(key in publicServiceSlugs));
+  if (noUrl.length) {
+    console.log(`Missing standalone URL in src/i18n/public-paths.ts: ${noUrl.join(", ")}`);
+    process.exitCode = 1;
+  }
+  // Every page's public URL must be unique and read back to the same page, in
+  // both languages (src/i18n/slugs.ts builds them; src/proxy.ts reads them).
+  const internalPaths = [
+    ...services.map((x: { slug: string }) => `/services/${x.slug}`),
+    ...subServicePages.map((x: { parent: string; slug: string }) => `/services/${x.parent}/${x.slug}`),
+    ...services.flatMap((x: { slug: string }) =>
+      dubaiAreaList.filter((a: { slug: string }) => isServiceOfferedInArea(x.slug, a.slug)).map((a: { slug: string }) => `/services/${x.slug}/${a.slug}`)
+    ),
+  ];
+  for (const [label, toPublic, toInternal] of [
+    ["English", toPublicServicePath, toInternalServicePath],
+    ["Arabic", toArabicPath, toEnglishPath],
+  ] as const) {
+    const seen = new Map<string, string>();
+    for (const internal of internalPaths) {
+      const url = toPublic(internal);
+      if (seen.has(url)) {
+        console.log(`${label} URL ${url} is used by both ${seen.get(url)} and ${internal}`);
+        process.exitCode = 1;
+      }
+      seen.set(url, internal);
+      if (toInternal(url) !== internal) {
+        console.log(`${label} URL ${url} for ${internal} reads back as ${toInternal(url)}`);
+        process.exitCode = 1;
+      }
+    }
+  }
+  const badSuffix = Object.values(publicServiceSlugs).filter((slug) => !slug.endsWith("-dubai"));
+  if (badSuffix.length) {
+    console.log(`Standalone URLs must end in -dubai: ${badSuffix.join(", ")}`);
     process.exitCode = 1;
   }
 
