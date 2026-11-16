@@ -7,7 +7,7 @@ import { MapPin, ChevronRight } from "lucide-react";
 import { services, getServiceContentImages, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dubai-areas";
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
-import { getAreaGuide, getAreaIntroParagraphs, pickForArea } from "@/lib/area-content";
+import { getAreaGuide } from "@/lib/area-content";
 import { areaMetaDescription } from "@/lib/area-description";
 import { absoluteUrl, organizationRef } from "@/lib/schema";
 import { subServicePages, getSubServicePage } from "@/lib/sub-service-pages";
@@ -22,7 +22,6 @@ import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
-import { AreaServiceFocus } from "@/components/services/AreaServiceFocus";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
@@ -124,9 +123,10 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
   const otherAreas = getAreasForService(foundService.slug)
     .filter((a) => a.slug !== foundArea.slug)
     .map((a) => loc(a));
-  const introParagraphs = getAreaIntroParagraphs(service, area, t);
   const foundGuide = getAreaGuide(foundService.slug, foundArea.slug);
-  const areaGuide = foundGuide ? loc(foundGuide) : undefined;
+  // Area pages exist only with a hand-written local guide (npm run i18n:check enforces it).
+  if (!foundGuide) notFound();
+  const areaGuide = loc(foundGuide);
   const relatedServices = getRelatedServices(foundService)
     .filter((related) => isServiceOfferedInArea(related.slug, foundArea.slug))
     .map((related) => loc(related));
@@ -191,7 +191,6 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
             <p className="max-w-xl text-lg text-ink-200">
               {t("{tagline} in {area}.", { tagline: service.tagline, area: area.name })}
             </p>
-            <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>
           </div>
           <HeroContactButtons />
           {/* Link the main service page with its own title, so Google treats it as the page for "[service] in Dubai". */}
@@ -206,32 +205,16 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
       </section>
 
 
+      {/* Each area page is its own hand-written local guide (area-content.ts), so it
+          does not repeat the main service page or other area pages. */}
       <section className="py-16 sm:py-20">
         <Container className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-14">
           <div className="flex flex-col gap-6">
-            {introParagraphs.map((paragraph, index) => (
-              <p key={index} className="text-base leading-relaxed text-ink-600">
-                {paragraph}
-              </p>
-            ))}
-          </div>
-          <ContentFigure
-            src={getServiceContentImages(foundService)[0]}
-            fallbackAlt={t("{service} in {area}", { service: service.title, area: areaWithCity })}
-          />
-        </Container>
-      </section>
-
-      <AreaPhotos areaSlug={area.slug} areaName={area.name} />
-
-      {areaGuide && (
-        <section className="bg-surface py-16 sm:py-20">
-          <Container className="mx-auto flex max-w-3xl flex-col gap-6">
             <SectionHeading align="left" eyebrow={t("Local Guide")} title={areaGuide.title} compact />
             {areaGuide.quickAnswer && (
               <p
                 data-speakable
-                className="rounded-2xl border border-primary/20 bg-white p-5 text-base font-medium leading-relaxed text-ink-800 shadow-card"
+                className="rounded-2xl border border-primary/20 bg-surface p-5 text-base font-medium leading-relaxed text-ink-800"
               >
                 {areaGuide.quickAnswer}
               </p>
@@ -249,15 +232,18 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
                   ))}
               </Fragment>
             ))}
-          </Container>
-        </section>
-      )}
-
-      <AreaServiceFocus service={service} area={area} />
+          </div>
+          <ContentFigure
+            src={getServiceContentImages(foundService)[0]}
+            fallbackAlt={t("{service} in {area}", { service: service.title, area: areaWithCity })}
+          />
+        </Container>
+      </section>
+      <AreaPhotos areaSlug={area.slug} areaName={area.name} />
       <ServiceFAQ
-        service={{ ...service, faqs: pickForArea(service.faqs, 4, service, area) }}
+        service={{ ...service, faqs: [] }}
         areaName={area.name}
-        extraFaqs={areaGuide?.faqs}
+        extraFaqs={areaGuide.faqs}
       />
 
       <section className="py-16 sm:py-20">

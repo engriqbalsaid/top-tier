@@ -73,25 +73,28 @@ export const excludedServiceAreas: Record<string, string[]> = {
   // so they redirect to it; the few with a hand-written local guide stay.
   electrical: ALL_AREAS,
   plumbing: ALL_AREAS,
-  painting: allAreasExcept("dubai-marina"),
+  painting: allAreasExcept("dubai-marina", "dubai-hills-estate"),
   carpentry: ALL_AREAS,
   "water-heater": ALL_AREAS,
   waterproofing: ALL_AREAS,
   tiling: ALL_AREAS,
   "gypsum-false-ceiling": ALL_AREAS,
   "renovation-fit-out": ALL_AREAS,
-  "water-tank-cleaning": ALL_AREAS,
+  "water-tank-cleaning": allAreasExcept("mirdif", "arabian-ranches"),
   handyman: allAreasExcept("arabian-ranches", "mirdif", "jumeirah-village-circle", "dubai-marina", "al-barsha", "dubai-hills-estate"),
   "ac-cleaning": ALL_AREAS,
   "leak-detection": allAreasExcept("jumeirah", "palm-jumeirah"),
   "commercial-maintenance": ALL_AREAS,
+  // Every area page must have a hand-written local guide in area-content.ts
+  // (npm run i18n:check enforces it); to add one, write the guide, then remove
+  // the area from the exclusions here.
   // Template-only area pages (no hand-written guide in area-content.ts) competed with
   // each other and with the main service page for the same "[service] dubai" query.
   // Kept: every page with a hand-written local guide, plus any page that earned a click
   // in Search Console between Aug 14 and Nov 14 2026. The rest 301 to the service page
   // (Arabic URLs are handled in src/proxy.ts). Apartment-only areas never get villa or
   // pool pages, and villa-only areas never get apartment pages.
-  "ac-duct-cleaning": allAreasExcept("arabian-ranches", "al-barsha"),
+  "ac-duct-cleaning": allAreasExcept("arabian-ranches", "al-barsha", "motor-city", "al-barari", "dubai-hills-estate"),
   "ac-maintenance-repair": allAreasExcept(
     "downtown-dubai",
     "dubai-marina",
@@ -119,8 +122,18 @@ export const excludedServiceAreas: Record<string, string[]> = {
     "damac-hills",
     "jumeirah"
   ),
-  "apartment-maintenance": allAreasExcept("dubai-marina", "al-barsha", "damac-hills"),
+  "apartment-maintenance": allAreasExcept(
+    "dubai-marina",
+    "al-barsha",
+    "damac-hills",
+    "downtown-dubai",
+    "business-bay",
+    "jumeirah-village-circle",
+    "jumeirah-lake-towers"
+  ),
   "swimming-pool-maintenance": allAreasExcept(
+    "palm-jumeirah",
+    "arabian-ranches",
     "the-springs-and-the-meadows",
     "emirates-hills",
     "jumeirah-village-circle",

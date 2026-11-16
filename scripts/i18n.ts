@@ -68,7 +68,7 @@ async function extract() {
   const { services } = await import("../src/lib/services-data");
   const { subServicePages } = await import("../src/lib/sub-service-pages");
   const { dubaiAreaList } = await import("../src/lib/dubai-areas");
-  const { areaGuides, getAreaIntroParagraphs } = await import("../src/lib/area-content");
+  const { areaGuides } = await import("../src/lib/area-content");
   const { generalFaqs } = await import("../src/lib/faq-data");
   const { projects, projectCategories } = await import("../src/lib/projects-data");
   const { testimonials } = await import("../src/lib/testimonials-data");
@@ -93,10 +93,6 @@ async function extract() {
   ];
   for (const item of data) collectStrings(item, strings);
 
-  // Area intro paragraphs are templates, already covered by their t() call; the
-  // service/area values that fill them are covered by the data above.
-  void getAreaIntroParagraphs;
-
   // Every page slug needs an Arabic URL segment (src/i18n/slugs.ts).
   const slugs = [
     ...services.map((x: { slug: string }) => x.slug),
@@ -119,6 +115,23 @@ async function extract() {
     console.log(`Missing standalone URL in src/i18n/public-paths.ts: ${noUrl.join(", ")}`);
     process.exitCode = 1;
   }
+  // Every service + area page must be a hand-written local guide (area-content.ts),
+  // so area pages never repeat the main service page or each other.
+  for (const x of services as { slug: string }[]) {
+    for (const a of dubaiAreaList as { slug: string }[]) {
+      const offered = isServiceOfferedInArea(x.slug, a.slug);
+      const guide = areaGuides[`${x.slug}:${a.slug}`];
+      if (offered && !guide) {
+        console.log(`Area page /services/${x.slug}/${a.slug} has no local guide in src/lib/area-content.ts`);
+        process.exitCode = 1;
+      }
+      if (!offered && guide) {
+        console.log(`Local guide ${x.slug}:${a.slug} is not published: remove the area from excludedServiceAreas`);
+        process.exitCode = 1;
+      }
+    }
+  }
+
   // Every page's public URL must be unique and read back to the same page, in
   // both languages (src/i18n/slugs.ts builds them; src/proxy.ts reads them).
   const internalPaths = [
