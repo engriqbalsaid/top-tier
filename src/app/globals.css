@@ -102,6 +102,10 @@
 
 html {
   scroll-behavior: smooth;
+  /* Keep page tops and #anchors clear of the sticky header (h-20 plus its 1px border). Next.js
+     scrolls a newly opened page into view with scrollIntoView(), which
+     respects this, so the hero is not hidden under the menu. */
+  scroll-padding-top: calc(5rem + 1px);
 }
 
 body {

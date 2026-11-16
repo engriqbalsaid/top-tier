@@ -8,7 +8,7 @@ export async function QuoteSection() {
   const t = await getT();
   const formText = await getQuoteFormText();
   return (
-    <section className="scroll-mt-24 bg-surface py-20 sm:py-24" id="quote">
+    <section className="scroll-mt-4 bg-surface py-20 sm:py-24" id="quote">
       <Container className="flex flex-col gap-10">
         <SectionHeading
           eyebrow={t("Get Started")}

@@ -159,14 +159,14 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
                 className="aspect-[2/1] h-auto w-full rounded-2xl object-cover"
               />
             )}
-            <section aria-labelledby="quick-answer" className="scroll-mt-28 rounded-2xl border border-primary/20 bg-primary/5 p-6">
+            <section aria-labelledby="quick-answer" className="scroll-mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-6">
               <h2 id="quick-answer" className="text-sm font-bold uppercase tracking-wide text-primary">
                 {t("Quick answer")}
               </h2>
               <p className="mt-3 text-base leading-relaxed text-ink-800 sm:text-lg">{post.quickAnswer}</p>
             </section>
 
-            <section aria-labelledby="key-takeaways" className="flex scroll-mt-28 flex-col gap-3">
+            <section aria-labelledby="key-takeaways" className="flex scroll-mt-8 flex-col gap-3">
               <h2 id="key-takeaways" className="text-2xl font-extrabold leading-tight text-ink-900">
                 {t("Key takeaways")}
               </h2>
@@ -179,12 +179,12 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
 
             {post.sections.map((section, index) => (
               <section key={section.heading} className="flex flex-col gap-4">
-                <h2 id={tocItems[index + 2].id} className="scroll-mt-28 text-2xl font-extrabold leading-tight text-ink-900">{section.heading}</h2>
+                <h2 id={tocItems[index + 2].id} className="scroll-mt-8 text-2xl font-extrabold leading-tight text-ink-900">{section.heading}</h2>
                 <BlogBlocks blocks={section.blocks} />
               </section>
             ))}
 
-            <section aria-labelledby="faq" className="flex scroll-mt-28 flex-col gap-4">
+            <section aria-labelledby="faq" className="flex scroll-mt-8 flex-col gap-4">
               <h2 id="faq" className="text-2xl font-extrabold leading-tight text-ink-900">
                 {t("Frequently asked questions")}
               </h2>
@@ -196,7 +196,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               ))}
             </section>
 
-            <section aria-labelledby="sources" className="flex scroll-mt-28 flex-col gap-3 border-t border-ink-100 pt-8">
+            <section aria-labelledby="sources" className="flex scroll-mt-8 flex-col gap-3 border-t border-ink-100 pt-8">
               <h2 id="sources" className="text-lg font-extrabold text-ink-900">
                 {t("Sources")}
               </h2>
