@@ -789,7 +789,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "wall-painting": {
     quickAnswer:
-      "Wall painting in Dubai covers single walls, feature walls and whole rooms, with cracks filled, repairs primed and edges masked for a clean finish. Top Tier Technical Services can match an existing colour on request and gives a clear quotation before work starts.",
+      "Interior wall painting in Dubai covers single walls, feature walls and whole rooms, with cracks filled, repairs primed and edges masked for a clean finish. Top Tier Technical Services can match an existing colour on request and gives a clear quotation before work starts.",
     extraSections: [
       {
         title: "One Wall, a Feature Wall or the Whole Room?",
@@ -980,7 +980,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "office-painting": {
     quickAnswer:
-      "Office painting in Dubai covers repainting walls, ceilings, doors and trims in offices and reception areas around your working hours. Top Tier Technical Services protects desks, equipment and flooring, can work out of hours or in phases and gives a clear quotation before work starts.",
+      "Office painting in Dubai covers repainting walls, ceilings, doors and trims in offices and reception areas around your working hours. As an office painting company, Top Tier Technical Services protects desks, equipment and flooring, can work out of hours or in phases and gives a clear quotation before work starts.",
     extraSections: [
       {
         title: "Office Areas We Repaint",
@@ -1018,7 +1018,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "commercial-painting": {
     quickAnswer:
-      "Commercial painting in Dubai covers repainting shops, showrooms, restaurants, offices and other business premises, inside and on the frontage, planned around trading hours. Top Tier Technical Services protects stock, fittings and flooring, prepares surfaces first and gives a clear quotation before work starts.",
+      "Commercial wall painting in Dubai covers repainting the walls and ceilings of shops, showrooms, restaurants and other business premises, planned around trading hours. Top Tier Technical Services protects stock, fittings and flooring, prepares surfaces first and gives a clear quotation before work starts.",
     extraSections: [
       {
         title: "Premises We Paint",
@@ -1095,7 +1095,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "industrial-painting": {
     quickAnswer:
-      "Industrial painting in Dubai covers repainting warehouses, workshops and factory units, including walls, ceilings, doors, steel frames and railings. Top Tier Technical Services surveys the site, plans access for height, treats rust before painting and agrees a schedule around your operations, with a clear quotation first.",
+      "Industrial painting services in Dubai cover repainting warehouses, workshops and factory units, including walls, ceilings, doors, steel frames and railings. Top Tier Technical Services surveys the site, plans access for height, treats rust before painting and agrees a schedule around your operations, with a clear quotation first.",
     extraSections: [
       {
         title: "Industrial Spaces We Paint",

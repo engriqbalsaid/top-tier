@@ -1,4 +1,4 @@
-import { publicServiceSlugs } from "./public-paths";
+import { previousPublicSlugs, publicServiceSlugs } from "./public-paths";
 import { ALL_AREAS } from "../lib/service-area-rules";
 
 // Arabic URL segments. Arabic pages live at /ar/<arabic-path>; internally the
@@ -319,7 +319,11 @@ const arabicPathAliases: Record<string, string> = Object.fromEntries(
 );
 const invert = (map: Record<string, string>) =>
   Object.fromEntries(Object.entries(map).map(([internal, alias]) => [alias, internal]));
-const internalFromPublicAlias = invert(publicPathAliases);
+// Renamed standalone URLs read back to their page too, so src/proxy.ts can 301 them.
+const internalFromPublicAlias: Record<string, string> = {
+  ...Object.fromEntries(Object.entries(previousPublicSlugs).map(([slug, key]) => [`/services/${slug}`, `/services/${key}`])),
+  ...invert(publicPathAliases),
+};
 const internalFromArabicAlias = invert(arabicPathAliases);
 
 // Service + area pages also get a one-level URL with the area in it:

@@ -73,7 +73,7 @@ export const excludedServiceAreas: Record<string, string[]> = {
   // so they redirect to it; the few with a hand-written local guide stay.
   electrical: ALL_AREAS,
   plumbing: ALL_AREAS,
-  painting: allAreasExcept("dubai-marina", "dubai-hills-estate"),
+  painting: allAreasExcept("dubai-marina", "dubai-hills-estate", "palm-jumeirah", "al-barsha", "jumeirah"),
   carpentry: ALL_AREAS,
   "water-heater": ALL_AREAS,
   waterproofing: ALL_AREAS,

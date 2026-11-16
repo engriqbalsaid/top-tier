@@ -4248,6 +4248,7 @@ export const services: Service[] = [
     title: "Office Painting Services",
     shortTitle: "Office Painting",
     seoTitle: "Office Painting Services",
+    pageSeoTitle: "Office Painting Company",
     tagline: "Offices repainted with minimal disruption to your team",
     ctaHeading: "Need Your Office Repainted?",
     description:
@@ -4319,7 +4320,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["commercial-maintenance", "painting", "gypsum-false-ceiling"],
     metaDescription:
-      "Office painting in Dubai: walls, ceilings and doors repainted around your working hours. Free quote.",
+      "Office painting company in Dubai: walls, ceilings and doors repainted around your working hours, out of hours or in phases. Free quote.",
     guide: {
       eyebrow: "Office Guide",
       title: "Planning an Office Repaint Around Your Team",
@@ -4358,12 +4359,13 @@ export const services: Service[] = [
     title: "Commercial Painting Services",
     shortTitle: "Commercial Painting",
     seoTitle: "Commercial Painting Services",
+    pageSeoTitle: "Commercial Wall Painting Services",
     tagline: "Painting for shops, offices and commercial units",
     ctaHeading: "Planning a Commercial Paint Job?",
     description:
       "Commercial painting in Dubai for shops, showrooms, restaurants, offices and commercial units, planned around trading hours.",
     overview:
-      "Commercial painting covers shops, showrooms, restaurants, clinics, offices and other business premises. The difference from home painting is scale and timing: larger surfaces, higher ceilings and a business that cannot stay closed for long. We survey the premises, agree a schedule around your trading hours, and coordinate the work so the space reopens as soon as possible. Send photos and the size of the premises on WhatsApp for a free quote.",
+      "Commercial wall painting covers the walls and ceilings of shops, showrooms, restaurants, clinics and other business premises. The difference from home painting is scale and timing: larger surfaces, higher ceilings and a business that cannot stay closed for long. We survey the premises, agree a schedule around your trading hours, and coordinate the work so the space reopens as soon as possible. Send photos and the size of the premises on WhatsApp for a free quote.",
     icon: Building2,
     image: images.services["commercial-painting"],
     heroImage: images.services["commercial-painting"],
@@ -4394,10 +4396,10 @@ export const services: Service[] = [
       "We inspect the finish with you before the space reopens.",
     ],
     subServices: [
-      { title: "Shop & Showroom Painting", description: "Retail interiors repainted to a clean, consistent finish.", image: images.subServices["commercial-painting"][0] },
+      { title: "Retail Shop & Showroom Painting", description: "Retail interiors repainted to a clean, consistent finish.", image: images.subServices["commercial-painting"][0] },
       { title: "Restaurant & Cafe Painting", description: "Dining areas painted around service hours.", image: images.subServices["commercial-painting"][1] },
-      { title: "Clinic & Office Painting", description: "Quiet, clean finishes for professional spaces.", image: images.subServices["commercial-painting"][2] },
-      { title: "Frontage & Exterior Walls", description: "Exterior walls and shopfronts refreshed.", image: images.subServices["commercial-painting"][3] },
+      { title: "Clinic & Practice Painting", description: "Quiet, clean finishes for clinics and practices.", image: images.subServices["commercial-painting"][2] },
+      { title: "Commercial Exterior Painting", description: "Exterior walls and shopfronts refreshed.", image: images.subServices["commercial-painting"][3] },
     ],
     process: serviceProcess["commercial-painting"],
     faqs: [
@@ -4429,7 +4431,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["office-painting", "commercial-maintenance", "renovation-fit-out"],
     metaDescription:
-      "Commercial painting in Dubai for shops, showrooms, restaurants and offices. Planned around trading hours. Free quote.",
+      "Commercial wall painting in Dubai for shops, showrooms, restaurants and business premises, repainted around your trading hours. Free quote.",
     guide: {
       eyebrow: "Commercial Guide",
       title: "What Affects a Commercial Painting Job",
@@ -4581,12 +4583,13 @@ export const services: Service[] = [
     title: "Industrial Painting Services",
     shortTitle: "Industrial Painting",
     seoTitle: "Industrial Painting Services",
+    pageSeoTitle: "Industrial Painting Services",
     tagline: "Painting for warehouses, workshops and factory units",
     ctaHeading: "Planning an Industrial Paint Job?",
     description:
       "Industrial painting in Dubai for warehouses, workshops and factory units: walls, ceilings, doors, steel frames and railings.",
     overview:
-      "Industrial painting covers warehouses, workshops, storage units and factory buildings. These spaces have large walls, high ceilings and surfaces such as steel frames, doors and railings that take heavy wear. We survey the site, agree what can be painted while operations continue, and plan access for the heights involved. Send photos and the size of the unit on WhatsApp and we will tell you what we recommend and quote before we visit.",
+      "Our industrial painting contractors work on warehouses, workshops, storage units and factory buildings across Dubai. These spaces have large walls, high ceilings and surfaces such as steel frames, doors and railings that take heavy wear. We survey the site, agree what can be painted while operations continue, and plan access for the heights involved. Send photos and the size of the unit on WhatsApp and we will tell you what we recommend and quote before we visit.",
     icon: Building,
     image: images.services["industrial-painting"],
     heroImage: images.services["industrial-painting"],
@@ -4617,7 +4620,7 @@ export const services: Service[] = [
       "We walk the finished unit with you before we leave.",
     ],
     subServices: [
-      { title: "Warehouse Wall & Ceiling Painting", description: "Large interior surfaces repainted.", image: images.subServices["industrial-painting"][0] },
+      { title: "Warehouse Painting", description: "Warehouse walls and ceilings repainted.", image: images.subServices["industrial-painting"][0] },
       { title: "Steel Frame & Railing Painting", description: "Steel structures and railings prepared and repainted.", image: images.subServices["industrial-painting"][1] },
       { title: "Workshop & Unit Repaint", description: "Smaller industrial units refreshed.", image: images.subServices["industrial-painting"][2] },
       { title: "Handover Repaint", description: "Units repainted before a lease handover.", image: images.subServices["industrial-painting"][3] },
@@ -4652,7 +4655,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["commercial-painting", "waterproofing", "commercial-maintenance"],
     metaDescription:
-      "Industrial painting in Dubai for warehouses, workshops and factory units. Site survey and written quote.",
+      "Industrial painting services in Dubai by experienced contractors: warehouses, workshops, steel structures and factory units. Site survey and written quote.",
     guide: {
       eyebrow: "Industrial Guide",
       title: "What Affects Industrial Painting",
@@ -5132,12 +5135,13 @@ export const services: Service[] = [
     title: "Wall Painting Services",
     shortTitle: "Wall Painting",
     seoTitle: "Wall Painting Services",
+    pageSeoTitle: "Interior Wall Painting Services",
     tagline: "Single walls and whole rooms painted cleanly",
     ctaHeading: "Need a Wall Repainted?",
     description:
       "Wall painting in Dubai for single walls, feature walls and whole rooms, with crack filling, priming and clean edges.",
     overview:
-      "Not every job needs a full repaint. Wall painting covers a single wall, a feature wall or a room, with the preparation that makes the new paint look even: filling cracks and dents, sanding, priming and masking clean edges. We match the existing colour where you want the wall to blend in, or help you choose a new one. Send a photo of the wall on WhatsApp for a free quote.",
+      "Not every job needs a full repaint. Interior wall painting covers a single wall, a feature wall or a whole room, with the preparation that makes the new paint look even: filling cracks and dents, sanding, priming and masking clean edges. We match the existing colour where you want the wall to blend in, or help you choose a new one. Send a photo of the wall on WhatsApp for a free quote.",
     icon: PaintRoller,
     image: images.services["wall-painting"],
     heroImage: images.services["wall-painting"],
@@ -5203,7 +5207,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "door-painting", "apartment-painting"],
     metaDescription:
-      "Wall painting in Dubai for single walls, feature walls and whole rooms. Crack filling, priming and a free quote.",
+      "Interior painting services in Dubai for single walls, feature walls and whole rooms, with cracks filled, walls primed and clean edges. Free quote.",
     guide: {
       eyebrow: "Wall Guide",
       title: "Getting an Even Finish on a Painted Wall",

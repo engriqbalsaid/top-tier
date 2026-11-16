@@ -7,14 +7,14 @@ export const industrialPaintingSubServices: SubServicePage[] = [
   {
     parent: "industrial-painting",
     slug: "warehouse-wall-ceiling-painting",
-    cardTitle: "Warehouse Wall & Ceiling Painting",
-    title: "Warehouse Wall and Ceiling Painting",
+    cardTitle: "Warehouse Painting",
+    title: "Warehouse Painting Services",
     seoTitle: "Warehouse Painting Services",
     metaDescription:
-      "Warehouse wall and ceiling painting in Dubai: large interior surfaces repainted, with access for heights and phased work around operations. Free quote.",
+      "Warehouse painting services in Dubai: walls and ceilings repainted, with access planned for heights and work phased around operations. Free quote.",
     tagline: "Large interior surfaces repainted",
     quickAnswer:
-      "Warehouse wall and ceiling painting repaints the large interior surfaces of warehouses, storage units and similar buildings. We survey the site, plan access for the heights involved, phase the work around operations and clean and clear the area after the work.",
+      "Warehouse painting services repaint the large interior walls and ceilings of warehouses, storage units and similar buildings. We survey the site, plan access for the heights involved, phase the work around operations and clean and clear the area after the work.",
     intro: [
       "A warehouse has acres of wall and a ceiling far out of reach. Dust, forklift marks, stains and fading are normal, and a repaint can make the space brighter and easier to keep clean, but the work has to be planned around stock, racking and operations.",
       "We survey the unit and note surfaces, heights and access, agree which areas can be painted while operations continue and which need to be cleared, treat rust and loose coatings before new paint is applied and build the schedule around operations and any restricted areas. We walk the finished unit with you before we leave. See [[workshop and unit repaint|/services/industrial-painting/workshop-unit-repaint]] for smaller units. The full service is on our [[industrial painting|/services/industrial-painting]] page.",

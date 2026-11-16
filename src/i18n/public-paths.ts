@@ -15,6 +15,8 @@
 export const publicServiceSlugs: Record<string, string> = {
   // Services with a keyword URL of their own
   "water-heater": "water-heater-repair-dubai",
+  "commercial-painting": "commercial-wall-painting-dubai",
+  "wall-painting": "interior-wall-painting-dubai",
 
   "cctv-installation/home-cctv-installation": "home-cctv-installation-dubai",
   "cctv-installation/shop-and-office-cctv": "shop-office-cctv-installation-dubai",
@@ -193,10 +195,10 @@ export const publicServiceSlugs: Record<string, string> = {
   "office-painting/private-office-corridor-painting": "private-office-corridor-painting-dubai",
   "office-painting/pre-handover-office-repaint": "pre-handover-office-repaint-dubai",
 
-  "commercial-painting/shop-showroom-painting": "shop-showroom-painting-dubai",
+  "commercial-painting/shop-showroom-painting": "retail-shop-painting-dubai",
   "commercial-painting/restaurant-cafe-painting": "restaurant-cafe-painting-dubai",
-  "commercial-painting/clinic-office-painting": "clinic-office-painting-dubai",
-  "commercial-painting/frontage-exterior-walls-painting": "frontage-exterior-wall-painting-dubai",
+  "commercial-painting/clinic-office-painting": "clinic-practice-painting-dubai",
+  "commercial-painting/frontage-exterior-walls-painting": "commercial-exterior-painting-dubai",
 
   "spray-painting/door-cabinet-spraying": "door-cabinet-spray-painting-dubai",
   "spray-painting/wall-ceiling-spraying": "wall-ceiling-spray-painting-dubai",
@@ -217,4 +219,12 @@ export const publicServiceSlugs: Record<string, string> = {
   "door-painting/entrance-door-painting": "entrance-door-painting-dubai",
   "door-painting/frames-skirting-painting": "door-frame-skirting-painting-dubai",
   "door-painting/cabinet-front-painting": "cabinet-front-painting-dubai",
+};
+
+// Earlier standalone URLs that were renamed: they 301 to the current URL of the
+// same page. Keep entries here for as long as the old URLs may be linked.
+export const previousPublicSlugs: Record<string, string> = {
+  "shop-showroom-painting-dubai": "commercial-painting/shop-showroom-painting",
+  "clinic-office-painting-dubai": "commercial-painting/clinic-office-painting",
+  "frontage-exterior-wall-painting-dubai": "commercial-painting/frontage-exterior-walls-painting",
 };

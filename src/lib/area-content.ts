@@ -785,6 +785,10 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "painting:dubai-marina": {
     title: "Painting a Dubai Marina Apartment: What to Know",
+    metaDescription:
+      "Painting services in Dubai Marina for apartments: walls, ceilings and doors repainted within tower rules, with moisture-resistant finishes. Free quote.",
+    quickAnswer:
+      "Painting services in Dubai Marina are mostly apartment interiors: walls, ceilings, doors and skirting repainted within each tower's working hours and approval rules. Waterfront humidity makes preparation and moisture-resistant finishes important, and many jobs are timed around a tenancy change.",
     paragraphs: [
       "Most Marina towers ask owners and tenants to notify building management before painting or maintenance work starts, and set permitted working hours and lift-booking rules. Requirements differ from tower to tower, so it is worth checking yours before you book — we plan the job around whatever your building requires.",
       "Sea air, humidity and strong sun are hard on paint in waterfront towers. Good preparation matters more than the paint itself: filling cracks, sanding and priming before the first coat is what stops paint bubbling or peeling, and moisture-resistant finishes suit bathrooms and humid rooms.",
@@ -1365,9 +1369,9 @@ export const areaGuides: Record<string, AreaGuide> = {
   "painting:dubai-hills-estate": {
     title: "Painting Services in Dubai Hills Estate",
     metaDescription:
-      "Interior and exterior painting for Dubai Hills Estate villas, townhouses and apartments: move-in repaints, feature walls and sun-faded walls.",
+      "Painting services in Dubai Hills Estate for villas, townhouses and apartments: move-in repaints, feature walls and sun-faded exterior walls. Free quote.",
     quickAnswer:
-      "Painting in Dubai Hills Estate covers interior repaints for villas, townhouses and apartments, feature walls, and exterior touch-ups where community rules allow. Common jobs are repainting before moving in or out, refreshing walls marked by everyday life, and restoring sun-faded exterior surfaces, using the same or an approved colour.",
+      "Painting services in Dubai Hills Estate cover interior repaints for villas, townhouses and apartments, feature walls, and exterior touch-ups where community rules allow. Common jobs are repainting before moving in or out, refreshing walls marked by everyday life, and restoring sun-faded exterior surfaces, using the same or an approved colour.",
     paragraphs: [
       "Many Dubai Hills homes were handed over in the last few years with the developer's standard neutral paint. Owners often repaint before moving in to choose their own colours, add a feature wall or cover marks left by the move. Interior work in a new home is usually straightforward, as the walls are in good condition and need only light preparation.",
       "Exterior walls, boundary walls and garden features face the full afternoon sun, and some colours fade or chalk within a few years. Communities like Dubai Hills usually set rules for exterior colours, so check with the community before changing a colour; repainting in the original colour is normally simpler.",
@@ -1383,6 +1387,79 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Do you repaint Dubai Hills apartments when tenants move out?",
         answer:
           "Yes. We fill holes and marks and repaint in the original colour so the apartment is ready for handover.",
+      },
+    ],
+  },
+  // ---- Painting (more areas) ----
+  "painting:palm-jumeirah": {
+    title: "Painting a Palm Jumeirah Home: What to Know",
+    metaDescription:
+      "Painting services on Palm Jumeirah for frond villas and shoreline apartments: salt-air exteriors, metal railings and holiday home repaints. Free quote.",
+    quickAnswer:
+      "Painting services on Palm Jumeirah cover frond villas and the island's apartments: interior repaints, exterior walls, and the metal railings, gates and pergolas that salt air attacks first. Coastal conditions make preparation and the right coating more important here than almost anywhere else in Dubai.",
+    paragraphs: [
+      "Every Palm home is close to the sea, and salt carried on the breeze settles on walls and metalwork. On exterior walls it shows as chalky, faded paint; on railings, gates and balcony fittings it shows as rust bleeding through the paint. Painting over rust only hides it for a season, so we remove loose rust, treat the metal and prime it before the topcoat.",
+      "Inside, humidity is the main enemy, especially in rooms that are closed up while the owner is away. Damp-prone walls in bathrooms and wardrobes need the cause fixed and a mould-resistant finish, otherwise the stains come back.",
+      "Many Palm villas and apartments are holiday homes or short-term rentals, where walls take more knocks than in a family home. We can repaint between bookings to a fixed date, and for villa exteriors we check with you whether the community requires approval before the work starts.",
+    ],
+    faqs: [
+      {
+        question: "Why does the paint on my Palm Jumeirah railings keep rusting?",
+        answer:
+          "Salt air corrodes steel quickly, and paint applied over rust lets it carry on underneath. Railings need the rust removed, the metal treated and primed, then a coating suited to coastal conditions.",
+      },
+      {
+        question: "Can you repaint my Palm holiday home between guests?",
+        answer:
+          "Yes. Give us the gap between bookings and we plan the work to finish in time, with furniture protected and the property cleaned afterwards.",
+      },
+    ],
+  },
+  "painting:al-barsha": {
+    title: "Painting Villas and Apartments in Al Barsha",
+    metaDescription:
+      "Painting services in Al Barsha for villas and apartments: crack repair, damp patches, move-out repaints and villa exteriors. Free quote.",
+    quickAnswer:
+      "Painting services in Al Barsha cover the area's independent villas and low-rise apartment buildings: interior repaints, crack and damp repair before painting, move-in and move-out repaints, and villa exterior and boundary walls. Many properties here are well established, so preparation is a bigger part of the job than in newer communities.",
+    paragraphs: [
+      "Walls in an older Al Barsha villa or apartment have usually been painted several times, sometimes with different types of paint. Hairline cracks, flaking patches and old repairs that were never sanded flat show through a new coat, so we scrape, fill, sand and prime the problem areas before painting rather than rolling straight over them.",
+      "Damp patches near bathrooms, AC units and external walls are common in older buildings. Painting over them without finding the cause means the stain comes back, so we tell you if the source needs a plumbing or AC repair first.",
+      "Al Barsha has a steady turnover of tenants, and move-out repaints are one of our most frequent jobs here: holes filled, marks removed and walls returned to their original colour before the handover inspection. For villa owners, we also repaint exterior and boundary walls faded by the sun.",
+    ],
+    faqs: [
+      {
+        question: "My Al Barsha apartment has damp patches. Can you just paint over them?",
+        answer:
+          "Not if the cause is still there. We check where the damp comes from first; once a leak or AC drain is fixed and the wall has dried, we treat and repaint it.",
+      },
+      {
+        question: "Do you repaint Al Barsha villas outside as well as inside?",
+        answer:
+          "Yes. We repaint villa exteriors and boundary walls, with cracks repaired and surfaces primed so the new coat lasts in the sun.",
+      },
+    ],
+  },
+  "painting:jumeirah": {
+    title: "Painting Jumeirah Villas: What to Know",
+    metaDescription:
+      "Painting services in Jumeirah for older villas and their extensions: crack and render repair, coastal exteriors and full interior repaints. Free quote.",
+    quickAnswer:
+      "Painting services in Jumeirah are mostly for the area's established villas, many of them decades old and extended over the years: interior repaints, exterior walls exposed to coastal sun and humidity, and the crack and render repairs these older walls need before any paint goes on.",
+    paragraphs: [
+      "Jumeirah villas were built over several decades, and many have been extended or remodelled, so one house can have walls of different ages and materials. Where an extension meets the original structure, cracks often open along the joint. We open up and fill these properly before painting, because a crack that is only painted over reappears within months.",
+      "Villas near the beach take both strong sun and humid, salty air. Exterior paint fades and chalks faster on sun-facing walls, and render can blister where moisture is trapped. A coastal exterior job starts with washing the walls, repairing loose render and priming, then a coating suited to the conditions.",
+      "Large Jumeirah villas often have high ceilings, staircases and decorative details such as cornices and arches. We plan safe access for double-height areas and paint detailed work by hand, so a full interior repaint can be finished room by room while you live in the house.",
+    ],
+    faqs: [
+      {
+        question: "Why does my Jumeirah villa keep cracking where the extension joins?",
+        answer:
+          "Old and new parts of a building move slightly differently, so the joint between them tends to crack. We open and fill the crack with a flexible filler before painting, which holds far better than paint alone.",
+      },
+      {
+        question: "Can you paint high ceilings and staircases in a Jumeirah villa?",
+        answer:
+          "Yes. We set up safe access for double-height walls and stairwells and paint cornices and other details by hand.",
       },
     ],
   },

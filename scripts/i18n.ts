@@ -16,7 +16,7 @@ import { hashText } from "../src/i18n/hash";
 import { collectStrings } from "../src/i18n/translate";
 import { arabicSegments, toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "../src/i18n/slugs";
 import { isServiceOfferedInArea } from "../src/lib/service-area-rules";
-import { publicServiceSlugs } from "../src/i18n/public-paths";
+import { previousPublicSlugs, publicServiceSlugs } from "../src/i18n/public-paths";
 
 const root = path.resolve(import.meta.dirname, "..");
 const srcDir = path.join(root, "src");
@@ -158,6 +158,13 @@ async function extract() {
         process.exitCode = 1;
       }
     }
+  }
+  // A renamed URL must not be reused by a live page, or the redirect would hijack it.
+  const liveEnglish = new Set(internalPaths.map((x) => toPublicServicePath(x)));
+  const reused = Object.keys(previousPublicSlugs).filter((slug) => liveEnglish.has(`/services/${slug}`));
+  if (reused.length) {
+    console.log(`Old URLs in previousPublicSlugs are used by live pages: ${reused.join(", ")}`);
+    process.exitCode = 1;
   }
   const badSuffix = Object.values(publicServiceSlugs).filter((slug) => !slug.endsWith("-dubai"));
   if (badSuffix.length) {

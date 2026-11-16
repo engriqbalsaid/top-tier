@@ -7,14 +7,14 @@ export const commercialPaintingSubServices: SubServicePage[] = [
   {
     parent: "commercial-painting",
     slug: "shop-showroom-painting",
-    cardTitle: "Shop & Showroom Painting",
-    title: "Shop and Showroom Painting",
-    seoTitle: "Shop & Showroom Painting",
+    cardTitle: "Retail Shop & Showroom Painting",
+    title: "Retail Shop and Showroom Painting",
+    seoTitle: "Retail Shop Painting Services",
     metaDescription:
-      "Shop and showroom painting in Dubai: retail interiors repainted to a clean, consistent finish, planned around trading hours. Free quote.",
+      "Retail shop painting services in Dubai: shop and showroom interiors repainted to a clean, consistent finish around trading hours. Free quote.",
     tagline: "Retail interiors repainted to a clean, consistent finish",
     quickAnswer:
-      "Shop and showroom painting repaints retail interiors to a clean, consistent finish, with the work planned around trading hours so the space is closed for as short a time as possible. We protect stock, fittings and flooring and inspect the finish with you before reopening.",
+      "Retail shop painting repaints shop and showroom interiors to a clean, consistent finish, with the work planned around trading hours so the space is closed for as short a time as possible. We protect stock, fittings and flooring and inspect the finish with you before reopening.",
     intro: [
       "A shop's walls are part of its brand. Scuffed paint near shelving, marks left by removed displays and uneven patches show under retail lighting, and a tired space affects how customers see the products. But a shop cannot stay closed for long, so the work has to be quick and well planned.",
       "We survey the premises and note access, ceiling heights and trading hours, agree a schedule that keeps closure short, such as out-of-hours or phased work, and protect stock, fittings and flooring before painting starts. Walls are prepared and painted evenly, and we inspect the finish with you before the shop reopens. For fit-out work see [[renovation and fit-out|/services/renovation-fit-out]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
@@ -153,17 +153,17 @@ export const commercialPaintingSubServices: SubServicePage[] = [
   {
     parent: "commercial-painting",
     slug: "clinic-office-painting",
-    cardTitle: "Clinic & Office Painting",
-    title: "Clinic and Office Painting",
-    seoTitle: "Clinic & Office Painting",
+    cardTitle: "Clinic & Practice Painting",
+    title: "Clinic and Practice Painting",
+    seoTitle: "Clinic & Practice Painting",
     metaDescription:
-      "Clinic and office painting in Dubai: quiet, clean finishes for professional spaces, planned around appointments and working hours. Free quote.",
+      "Clinic and practice painting in Dubai: low-odour, washable finishes for clinics and dental practices, planned around appointments. Free quote.",
     tagline: "Quiet, clean finishes for professional spaces",
     quickAnswer:
-      "Clinic and office painting gives professional spaces a quiet, clean finish, with the work planned around appointments and working hours. We use low-odour, washable paint where suitable, protect equipment and furniture and hand each room back clean.",
+      "Clinic and practice painting gives clinics, dental practices and treatment rooms a quiet, clean finish, with the work planned around appointments and working hours. We use low-odour, washable paint where suitable, protect equipment and furniture and hand each room back clean.",
     intro: [
-      "Clinics, dental practices and professional offices need walls that look calm and clean and that stay that way. People are in the space for appointments, so the work has to avoid noise, strong smells and dust, and it must not disturb patients or clients.",
-      "We plan around your hours, working in sections or out of hours, and recommend washable, low-odour emulsions that resist scuffs. Equipment, furniture and flooring are protected, walls are prepared properly and each room is cleaned and checked before handing back. If your premises have specific requirements for treatment areas, tell us and we confirm what we can do. See [[office painting|/services/office-painting]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "Clinics, dental practices and other treatment spaces need walls that look calm and clean and that stay that way. People are in the space for appointments, so the work has to avoid noise, strong smells and dust, and it must not disturb patients or clients.",
+      "We plan around your hours, working in sections or out of hours, and recommend washable, low-odour emulsions that resist scuffs. Equipment, furniture and flooring are protected, walls are prepared properly and each room is cleaned and checked before handing back. If your premises have specific requirements for treatment areas, tell us and we confirm what we can do. For offices and workplaces, see our [[office painting company|/services/office-painting]] page. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
     ],
     signs: [
       "Scuffed or marked walls in waiting areas and consulting rooms",
@@ -215,7 +215,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
           "Tell us the room and any requirements, and we confirm what we can do before quoting.",
       },
       {
-        question: "How much does clinic and office painting cost?",
+        question: "How much does clinic and practice painting cost?",
         answer:
           "It depends on the size, condition and timing. We confirm the scope and price before work starts.",
       },
@@ -226,14 +226,14 @@ export const commercialPaintingSubServices: SubServicePage[] = [
   {
     parent: "commercial-painting",
     slug: "frontage-exterior-walls-painting",
-    cardTitle: "Frontage & Exterior Walls",
-    title: "Frontage and Exterior Wall Painting",
-    seoTitle: "Frontage & Exterior Wall Painting",
+    cardTitle: "Commercial Exterior Painting",
+    title: "Commercial Exterior Painting",
+    seoTitle: "Commercial Exterior Painting Services",
     metaDescription:
-      "Frontage and exterior wall painting in Dubai: shopfronts and commercial exterior walls refreshed, subject to building permissions. Free quote.",
+      "Commercial exterior painting services in Dubai: shopfronts, frontages and outside walls cleaned, repaired and repainted, subject to building permissions.",
     tagline: "Exterior walls and shopfronts refreshed",
     quickAnswer:
-      "Frontage and exterior wall painting refreshes shopfronts and the outside walls of commercial premises. We clean and repair the surface first, then paint with weather-resistant coatings, subject to building permissions, and plan the work around trading hours.",
+      "Commercial exterior painting refreshes shopfronts and the outside walls of commercial premises. We clean and repair the surface first, then paint with weather-resistant coatings, subject to building permissions, and plan the work around trading hours.",
     intro: [
       "The frontage is a business's first impression, and it takes the sun, dust and humidity. Faded, stained or peeling paint outside signals neglect before a customer has stepped in.",
       "We inspect the walls, clean them, repair cracks and loose paint, prime where needed and apply weather-resistant coatings suited to UV, heat and humidity. Exterior work on commercial buildings is usually subject to permissions from the landlord, the building owner or authorities, so tell us what applies and we plan around it. See [[exterior painting|/services/exterior-painting]] for the full exterior service. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
