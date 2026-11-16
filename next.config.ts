@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 import path from "path";
-import { excludedServiceAreas } from "./src/lib/service-area-rules";
+import { excludedServiceAreas, retiredSubServices } from "./src/lib/service-area-rules";
+
+// Removed service + area pages and retired sub-service pages, by service.
+const removedServicePages: Record<string, string[]> = { ...excludedServiceAreas };
+for (const [service, slugs] of Object.entries(retiredSubServices)) {
+  removedServicePages[service] = [...(removedServicePages[service] ?? []), ...slugs];
+}
 
 const nextConfig: NextConfig = {
   // Don't advertise the framework in an x-powered-by header.
@@ -47,10 +53,10 @@ const nextConfig: NextConfig = {
         destination: "https://www.toptiertechservices.com/:path*",
         permanent: true,
       },
-      // Service + area pages that were removed — send them to the service page
+      // Service + area pages (and retired sub-service pages) that were removed — send them to the service page
       // (its -dubai URL, so there is a single hop). English services end in
       // "-dubai"; both the old and the new source URL are covered.
-      ...Object.entries(excludedServiceAreas).flatMap(([service, areas]) =>
+      ...Object.entries(removedServicePages).flatMap(([service, areas]) =>
         areas.flatMap((area) => [
           {
             source: `/services/${service}/${area}`,

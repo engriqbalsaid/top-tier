@@ -860,33 +860,34 @@ export const services: Service[] = [
     slug: "water-heater",
     category: "trade",
     title: "Water Heater Services",
-    seoTitle: "Water Heater Repair & Installation",
-    pageSeoTitle: "Water Heater Repair, Replacement & Installation",
+    seoTitle: "Water Heater Repair",
+    pageSeoTitle: "Water Heater Repair",
     areaSeoTitle: "Water Heater Repair",
     shortTitle: "Water Heater",
     tagline: "Hot water, whenever you need it",
     ctaHeading: "Ready for Reliable Hot Water?",
     description:
-      "Water heater installation, repair, replacement and maintenance for electric and gas systems.",
+      "Water heater repair in Dubai for electric and gas units: no hot water, leaks and tripping heaters diagnosed and fixed.",
     overview:
-      "Hot water is easy to take for granted until it stops working, and water heater issues in Dubai properties range from inconsistent temperature to full unit failure. We install, repair and maintain both electric and gas water heaters, checking the electrical connection, pressure relief valve and heating element as part of every job. Where a unit is beyond economical repair, we can supply and fit a suitable replacement.",
+      "Hot water is easy to take for granted until it stops working, and water heater faults in Dubai properties range from lukewarm water to a heater that trips the breaker or leaks. Our water heater repair in Dubai covers electric and gas units: we find the fault first, checking the power supply, heating element, thermostat, safety cut-out and pressure relief valve, then repair it with matched parts. Where a unit is beyond economical repair, we tell you honestly and arrange a replacement.",
     icon: Flame,
     image: images.services["water-heater"],
     heroImage: images.services["water-heater"],
     problems: [
       "No hot water or inconsistent temperature",
       "Water heater leaking or making noise",
-      "Old unit due for replacement",
-      "New water heater installation for a fit-out",
+      "Lukewarm water, or hot water that runs out fast",
+      "Relief valve dripping or water around the heater",
       "Tripping breaker linked to the water heater",
     ],
     included: [
       "Water heater installation and replacement",
-      "Fault diagnosis and repairs",
-      "Thermostat and heating element replacement",
+      "Water heater fault diagnosis and repair",
       "Leak repairs and pressure relief valve checks",
+      "Thermostat and heating element replacement",
+      "Tripping breaker and safety cut-out faults",
       "Descaling and maintenance",
-      "Safety and electrical connection checks",
+      "Water heater installation and replacement",
     ],
     benefits: [
       { title: "Consistent Hot Water", description: "Correctly sized and maintained units deliver reliable performance.", icon: Flame },
@@ -895,22 +896,22 @@ export const services: Service[] = [
     ],
     approach: [
       "Electrical and gas connections are checked as part of every job, not just the tank.",
-      "We size replacement units to match your actual hot water demand.",
+      "Parts are tested before they are replaced, so you only pay for what has failed.",
       "Pressure relief valves are tested, not assumed to be working.",
       "Old units are removed and disposed of responsibly.",
     ],
     subServices: [
-      { title: "Water Heater Installation", description: "Supply and installation of electric or gas water heaters.", image: images.subServices["water-heater"][0] },
+      { title: "Water Heater Installation", description: "Water heater installation and replacement for electric or gas units.", image: images.subServices["water-heater"][0] },
       { title: "Water Heater Repair", description: "Diagnosing and fixing units with no or inconsistent hot water.", image: images.subServices["water-heater"][1] },
-      { title: "Thermostat & Element Replacement", description: "Replacing faulty thermostats and heating elements.", image: images.subServices["water-heater"][2] },
-      { title: "Descaling & Maintenance", description: "Routine descaling to extend the life of your water heater.", image: images.subServices["water-heater"][3] },
+      { title: "Thermostat & Element Replacement", description: "Thermostat and element replacement with parts matched to your heater.", image: images.subServices["water-heater"][2] },
+      { title: "Descaling & Maintenance", description: "Descaling and maintenance to clear hard-water scale and keep heaters efficient.", image: images.subServices["water-heater"][3] },
     ],
     process: serviceProcess["water-heater"],
     faqs: [
       {
-        question: "Do you offer water heater repair and installation service in Dubai?",
+        question: "Do you offer water heater repair in Dubai?",
         answer:
-          "Yes. We provide water heater installation and repair across Dubai for villas, apartments and offices, covering electric and gas units of all brands. We inspect first, tell you honestly whether repair or replacement makes sense, and fit a new unit in the same visit where we can. Failed or leaking heaters are treated as priority call-outs.",
+          "Yes. We provide water heater repair across Dubai for villas, apartments and offices, covering electric and gas units of all brands. We inspect first, tell you honestly whether repair or replacement makes sense, and treat failed or leaking heaters as priority call-outs.",
       },
       {
         question: "How much does water heater repair cost in Dubai?",
@@ -935,7 +936,7 @@ export const services: Service[] = [
       {
         question: "Can you install a new water heater?",
         answer:
-          "Yes, we supply and install or fit customer-supplied water heaters, including the necessary plumbing and electrical connections.",
+          "Yes. When a heater is beyond repair, or you need one for a fit-out, see our [[water heater installation in Dubai|/services/water-heater/water-heater-installation]] page for sizing, connections and what the job involves.",
       },
       {
         question: "Why does my water heater keep tripping the breaker?",
@@ -948,32 +949,22 @@ export const services: Service[] = [
           "Yes, our team works on both electric and gas water heater systems.",
       },
       {
-        question: "How long does a water heater installation take?",
+        question: "How long does a water heater repair take?",
         answer:
-          "A straightforward replacement usually takes a few hours; new installations may take longer depending on the plumbing and electrical work required.",
+          "Most repairs, such as a thermostat or element swap or a valve replacement, are finished on the first visit once the fault is found. A repair that needs a part ordered in takes longer, and we tell you before we start.",
       },
       {
-        question: "What size water heater do I need?",
+        question: "Can you repair the heater and replace it in the same visit if needed?",
         answer:
-          "This depends on your household size and usage — we can recommend a suitable size during the inspection.",
-      },
-      {
-        question: "Do you offer water heater replacement in Dubai?",
-        answer:
-          "Yes — where a unit is beyond economical repair, we provide full water heater replacement, sized to match your property's actual hot water demand.",
-      },
-      {
-        question: "Can you handle both water heater repair and installation in one visit?",
-        answer:
-          "Yes, our water heater repair and installation service covers diagnosis, repair, and full installation or replacement for both electric and gas systems across Dubai.",
+          "Often, yes. If the diagnosis shows the tank has failed, we confirm the price of a replacement and can fit the new unit in the same visit where one is available.",
       },
       {
         question: "Will a qualified water heater technician handle the job?",
         answer:
-          "Yes, every visit is carried out by an experienced water heater technician who can diagnose, repair, install or replace both electric and gas units.",
+          "Yes, every water heater repair is carried out by an experienced technician who works on both electric and gas units.",
       },
       {
-        question: "Do you offer emergency water heater replacement?",
+        question: "Do you offer emergency water heater repair?",
         answer:
           "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out, and we respond as quickly as we can, although we are closed on Sundays. Switch the heater off at the isolator and close its isolation valve while you wait.",
       },
@@ -990,18 +981,17 @@ export const services: Service[] = [
       {
         question: "What does a yearly water heater service include?",
         answer:
-          "We check the heating element and thermostat, test the temperature and pressure relief valve, inspect the anode and connections, and descale the tank where Dubai's hard water has left sediment. It keeps the heater efficient and catches faults before the tank fails.",
+          "We check the heating element and thermostat, test the temperature and pressure relief valve, inspect the anode and connections, and descale the tank where Dubai's hard water has left sediment. See [[water heater descaling and maintenance|/services/water-heater/descaling-and-maintenance]] for the full visit.",
       },
       {
         question: "Do you offer a hot water repair service when there is no hot water at all?",
         answer:
-          "Yes. No hot water is usually a failed element, thermostat or tripped safety cut-out. Our water heater technician diagnoses the fault on the first visit and repairs it, or replaces the heater if the tank itself has failed.",
+          "Yes. No hot water is usually a failed element, thermostat or tripped safety cut-out. Our water heater technician diagnoses the fault on the first visit and repairs it, often with a [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]], or replaces the heater if the tank itself has failed.",
       },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
-    metaTitle: "Water Heater Repair & Replacement in Dubai",
     metaDescription:
-      "Water heater repair, replacement and installation in Dubai, including emergency call-outs for leaking or failed geysers. Free written quote.",
+      "Water heater repair in Dubai for no hot water, leaks, tripping breakers and noisy geysers. Electric and gas units diagnosed and fixed. Free written quote.",
     guide: {
       eyebrow: "Troubleshooting",
       title: "Water Heater Problems: Repair or Replace?",
@@ -1054,21 +1044,21 @@ export const services: Service[] = [
         ],
       },
       {
-        title: "Water Heaters We Repair, Install and Replace",
+        title: "Water Heaters We Repair",
         paragraphs: [
-          "Dubai homes use several kinds of storage water heater, and the right fix depends on the type and where it is fitted. We work on all of the following, and we confirm the details when you send a photo of the heater's label.",
+          "Dubai homes use several kinds of storage water heater, and the right repair depends on the type and where it is fitted. We repair all of the following, and we confirm the details when you send a photo of the heater's label.",
         ],
         points: [
           { title: "Vertical Heaters", text: "Upright tanks, usually in a bathroom or utility space.", icon: Flame },
           { title: "Horizontal Heaters", text: "Tanks that lie on their side and suit tight spaces such as ceiling voids.", icon: Home },
-          { title: "Electric and Gas Units", text: "Repairs and installation for both electric and gas water heaters.", icon: Zap },
-          { title: "Geysers Including Ariston", text: "A geyser is a storage water heater. We repair, service and replace the common brands used in Dubai.", icon: Wrench },
+          { title: "Electric and Gas Units", text: "Water heater repair for both electric and gas units.", icon: Zap },
+          { title: "Geysers Including Ariston", text: "A geyser is a storage water heater. We repair the common brands used in Dubai, including Ariston.", icon: Wrench },
         ],
       },
       {
-        title: "Water Heater Maintenance Schedule",
+        title: "Yearly Checks That Prevent Water Heater Repairs",
         paragraphs: [
-          "A yearly service catches most faults before the heater stops working. Dubai's hard water leaves scale in the tank, so a heater in a busy household may need more attention than one used occasionally.",
+          "A yearly service catches most faults before the heater stops working. Dubai's hard water leaves scale in the tank, so a heater in a busy household may need more attention than one used occasionally. Our [[descaling and maintenance|/services/water-heater/descaling-and-maintenance]] visit covers each check below.",
         ],
         table: {
           caption: "Typical yearly water heater service in Dubai",
@@ -1084,12 +1074,12 @@ export const services: Service[] = [
       },
     ],
     seoSection: {
-      title: "Water Heater Care in Dubai Properties",
+      title: "Why Water Heaters Need Repair in Dubai",
       paragraphs: [
         "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement. Sediment from a dirty storage tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps too.",
-        "A failed or leaking water heater can leave a household without hot water and risk water damage, so we handle emergency water heater replacement as a priority call-out. Whether it is a geyser in a villa bathroom or a unit serving an office kitchen, we diagnose first, tell you honestly whether repair or replacement makes sense, and fit the new unit in the same visit where we can.",
+        "A failed or leaking water heater can leave a household without hot water and risk water damage, so we handle emergency water heater repair as a priority call-out. Whether it is a geyser in a villa bathroom or a unit serving an office kitchen, we diagnose first and tell you honestly whether repair or replacement makes sense. Most repairs are a failed part, handled through [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]]; where the tank has failed, see [[water heater installation in Dubai|/services/water-heater/water-heater-installation]].",
         "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
-        "If you need water heater repair, installation or replacement across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
+        "If you need water heater repair across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
         "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
         "Choosing a new heater? See our guide to [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]], and read how [[hard water affects water heaters|/blog/hard-water-dubai-taps-heaters]].",
         "No hot water or a tripping heater? See our guide to the [[six most common water heater faults|/blog/water-heater-repair-dubai-common-faults]] for what to check before you call.",

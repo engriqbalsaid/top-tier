@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "@/i18n/slugs";
-import { isServiceOfferedInArea } from "@/lib/service-area-rules";
+import { isRetiredSubService, isServiceOfferedInArea } from "@/lib/service-area-rules";
 
 // Agents that ask for Markdown (Accept: text/markdown) get the Markdown homepage
 // instead of HTML; browsers never send text/markdown, so they are unaffected.
@@ -72,7 +72,7 @@ export function proxy(request: NextRequest) {
     // Removed service + area pages: next.config.ts redirects the English URLs,
     // and the Arabic ones (Arabic slugs) go to the Arabic service page here.
     const [, section, service, area] = english.split("/");
-    if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
+    if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
       const url = request.nextUrl.clone();
       url.pathname = encodeURI(`/ar${toArabicPath(`/services/${service}`)}`);
       return NextResponse.redirect(url, 308);

@@ -134,3 +134,15 @@ export const excludedServiceAreas: Record<string, string[]> = {
 export function isServiceOfferedInArea(serviceSlug: string, areaSlug: string): boolean {
   return !excludedServiceAreas[serviceSlug]?.includes(areaSlug);
 }
+
+// Sub-service pages that were merged into their service page (they targeted the
+// same query). next.config.ts 301s the English URLs and src/proxy.ts the Arabic
+// ones to the service page. Keep their Arabic slugs in src/i18n/slugs.ts.
+export const retiredSubServices: Record<string, string[]> = {
+  // The water heater page itself targets "water heater repair in Dubai".
+  "water-heater": ["water-heater-repair"],
+};
+
+export function isRetiredSubService(serviceSlug: string, slug: string): boolean {
+  return retiredSubServices[serviceSlug]?.includes(slug) ?? false;
+}
