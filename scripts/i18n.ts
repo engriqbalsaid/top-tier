@@ -132,6 +132,17 @@ async function extract() {
     }
   }
 
+  // Content links ([[text|/services/x/area]]) must not point at a removed area page.
+  const areaSlugs = new Set((dubaiAreaList as { slug: string }[]).map((a) => a.slug));
+  for (const text of strings) {
+    for (const [, service, area] of text.matchAll(/\|\/services\/([a-z0-9-]+)\/([a-z0-9-]+)\]\]/g)) {
+      if (areaSlugs.has(area) && !isServiceOfferedInArea(service, area)) {
+        console.log(`Link to removed area page /services/${service}/${area} in: ${text.slice(0, 80)}`);
+        process.exitCode = 1;
+      }
+    }
+  }
+
   // Every page's public URL must be unique and read back to the same page, in
   // both languages (src/i18n/slugs.ts builds them; src/proxy.ts reads them).
   const internalPaths = [

@@ -100,8 +100,18 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
+  // Removed service + area pages: their one-level URL (/services/ac-cleaning-deira-dubai)
+  // 301s to the service page, like the older two-level URLs do in next.config.ts.
+  const internalPath = toInternalServicePath(pathname);
+  const [, section, service, area] = internalPath.split("/");
+  if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
+    const url = request.nextUrl.clone();
+    url.pathname = toPublicServicePath(`/services/${service}`);
+    return NextResponse.redirect(url, 301);
+  }
+
   const url = request.nextUrl.clone();
-  url.pathname = `/en${toInternalServicePath(pathname)}`;
+  url.pathname = `/en${internalPath}`;
   return NextResponse.rewrite(url);
 }
 

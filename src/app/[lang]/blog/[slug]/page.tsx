@@ -8,6 +8,7 @@ import { BlogBlocks } from "@/components/blog/BlogBlocks";
 import { BlogSidebar } from "@/components/blog/BlogSidebar";
 import { RelatedServices } from "@/components/services/RelatedServices";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { BlogContactCTA } from "@/components/blog/BlogContactCTA";
 import { absoluteImageUrl, getPostBySlug, getPublishedPosts, getRelatedPosts, headingAnchor } from "@/lib/blog-data";
 import { getServiceBySlug } from "@/lib/services-data";
 import { getLocalized } from "@/i18n/server";
@@ -165,6 +166,8 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               </h2>
               <p className="mt-3 text-base leading-relaxed text-ink-800 sm:text-lg">{post.quickAnswer}</p>
             </section>
+
+            <BlogContactCTA callLabel={post.callLabel} />
 
             <section aria-labelledby="key-takeaways" className="flex scroll-mt-8 flex-col gap-3">
               <h2 id="key-takeaways" className="text-2xl font-extrabold leading-tight text-ink-900">

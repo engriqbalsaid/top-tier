@@ -186,7 +186,8 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
           />
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
-              {t("{service} in {area}", { service: service.title, area: area.name })}
+              {/* Same service name as the page title ("Swimming Pool Repair & Maintenance"), so the H1 carries its keyword. */}
+              {t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name })}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
               {t("{tagline} in {area}.", { tagline: service.tagline, area: area.name })}

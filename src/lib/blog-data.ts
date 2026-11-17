@@ -18,6 +18,8 @@ export interface BlogPost {
   title: string;
   // Shorter <title> when the headline would run past ~60 characters with " | Top Tier".
   metaTitle?: string;
+  // Label for the call button under the quick answer, e.g. "Call a Plumber". Default "Call Now".
+  callLabel?: string;
   description: string;
   keyword: string;
   published: string;
@@ -816,10 +818,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "water-heater-leaking-from-bottom",
-    title: "Water Heater Leaking From the Bottom in Dubai? Causes and Fixes",
-    metaTitle: "Water Heater Leaking From Bottom? Causes & Fixes",
+    title: "Water Heater Leaking From the Bottom? 5 Causes and Fixes in Dubai",
+    metaTitle: "Water Heater Leaking From the Bottom? 5 Causes & Fixes",
+    callLabel: "Call a Plumber",
     description:
-      "Water heater leaking from the bottom? What to do first, how to find the source, repair or replace, and what to do if a geyser leaks through the ceiling.",
+      "Water heater leaking from the bottom? The 5 most common causes, what to do first and when to repair or replace. Need help in Dubai? Call or WhatsApp us.",
     keyword: "water heater leak",
     published: "2026-10-30",
     updated: "2026-11-12",
@@ -831,7 +834,7 @@ export const blogPosts: BlogPost[] = [
       height: 800,
     },
     quickAnswer:
-      "Water at the bottom of a water heater often comes from a leaking fitting or valve above it, or from the pressure relief valve. These can usually be repaired. If the water is coming from the tank body itself, the inner tank has corroded through and the heater needs replacing.",
+      "Water at the bottom of a water heater usually comes from one of five places: a leaking fitting or valve above it, the pressure relief valve, the drain valve, water dripping onto it from above, or the tank body itself. The first four can usually be fixed. If the tank body is leaking, the inner tank has corroded through and the heater needs replacing. Switch off the power and close the cold water valve first.",
     keyTakeaways: [
       "Switch off the power to the heater and close the cold water supply valve as soon as you see a leak.",
       "Leaks from pipe connections, valves and the drain valve can usually be repaired.",
@@ -859,31 +862,36 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Where is the water from a leaking water heater actually coming from?",
+        heading: "5 common causes of a water heater leaking from the bottom",
         blocks: [
           {
             type: "p",
             text: "Water collects at the bottom of the heater, but that isn't always where it starts. Dry the outside of the heater and the pipes with a cloth, then watch where fresh water appears.",
           },
-          { type: "h3", text: "Pipe connections and valves above the heater" },
+          { type: "h3", text: "1. Pipe connections and valves above the heater" },
           {
             type: "p",
-            text: "A loose or corroded fitting, a worn hose or a leaking isolation valve can drip down the side of the heater and collect underneath. This is usually a simple repair.",
+            text: "A loose or corroded fitting, a worn hose or a leaking isolation valve can drip down the side of the heater and collect underneath. This is usually a simple [[plumbing|/services/plumbing]] repair.",
           },
-          { type: "h3", text: "The pressure relief valve" },
+          { type: "h3", text: "2. The pressure relief valve" },
           {
             type: "p",
             text: "Every storage water heater should have a temperature and pressure relief valve. It releases water if the temperature or pressure inside gets too high. Occasional drips can be normal as the water expands during heating, but a constant drip or flow means the pressure or temperature is too high, or the valve itself is faulty. Never plug, cap or remove this valve, because it is a key safety device.",
           },
-          { type: "h3", text: "The drain valve" },
+          { type: "h3", text: "3. The drain valve" },
           {
             type: "p",
             text: "Many heaters have a drain valve near the bottom. If it isn't fully closed or its washer has worn, it will drip. It can usually be tightened or replaced.",
           },
-          { type: "h3", text: "The tank body" },
+          { type: "h3", text: "4. Water dripping onto the heater from above" },
           {
             type: "p",
-            text: "If water is seeping from the tank's casing or the seams, with no leaking fitting or valve above, the inner tank has corroded. A leaking tank can't be repaired reliably, so the heater needs replacing.",
+            text: "Not every puddle under a water heater comes from the heater. A leaking pipe, an AC drain line or the bathroom of the flat above can drip onto it, and in humid weather a cold supply pipe can sweat and drip. If the heater is dry when you wipe it and water keeps arriving from above, the source is elsewhere, and [[leak detection|/services/leak-detection]] will find it.",
+          },
+          { type: "h3", text: "5. The tank body" },
+          {
+            type: "p",
+            text: "If water is seeping from the tank's casing or the seams, with no leaking fitting or valve above, the inner tank has corroded. A leaking tank can't be repaired reliably, so the heater needs replacing; see [[water heater installation|/services/water-heater/water-heater-installation]] for what that involves.",
           },
         ],
       },

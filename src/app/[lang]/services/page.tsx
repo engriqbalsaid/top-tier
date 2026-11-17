@@ -1,3 +1,4 @@
+import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import Link from "@/i18n/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
@@ -100,9 +101,14 @@ export default async function ServicesPage() {
             {t("Our technicians work across Dubai, including")}{" "}
             {dubaiAreaList.map((area, index) => (
               <span key={area.slug}>
-                <Link href={`/services/ac-maintenance-repair/${area.slug}`} className="font-semibold text-primary hover:underline">
-                  {t(area.name)}
-                </Link>
+                {/* Link only to area pages that exist (each has its own local guide). */}
+                {isServiceOfferedInArea("ac-maintenance-repair", area.slug) ? (
+                  <Link href={`/services/ac-maintenance-repair/${area.slug}`} className="font-semibold text-primary hover:underline">
+                    {t(area.name)}
+                  </Link>
+                ) : (
+                  t(area.name)
+                )}
                 {index < dubaiAreaList.length - 2 ? t(", ") : index === dubaiAreaList.length - 2 ? ` ${t("and")} ` : ""}
               </span>
             ))}

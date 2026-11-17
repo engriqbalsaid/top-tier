@@ -1727,7 +1727,7 @@ export const services: Service[] = [
     category: "property",
     title: "Villa Maintenance",
     seoTitle: "Villa Maintenance Company",
-    pageSeoTitle: "Villa Maintenance Company & Contracts",
+    pageSeoTitle: "Villa Maintenance Services & Contracts",
     shortTitle: "Villa Maintenance",
     tagline: "Complete technical care for your villa",
     ctaHeading: "Ready to Maintain Your Villa?",
@@ -1844,9 +1844,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
-    metaTitle: "Villa Maintenance Company in Dubai: Contracts",
+    metaTitle: "Villa Maintenance in Dubai: Repairs & Annual Contracts",
     metaDescription:
-      "Villa maintenance in Dubai from one team: AC, electrical, plumbing, painting and pool care. Annual contract or one-off visit, quote first.",
+      "Villa maintenance in Dubai from one team: AC, plumbing, electrical, painting, pool care and annual maintenance contracts. Inspection first, free written quote.",
     guide: {
       eyebrow: "Contracts",
       title: "Villa Maintenance Contracts: How They Work",

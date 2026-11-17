@@ -227,16 +227,17 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     parent: "exterior-painting",
     slug: "crack-render-repair",
     cardTitle: "Crack & Render Repair",
-    title: "Crack and Render Repair",
-    seoTitle: "Crack & Render Repair Before Painting",
+    title: "Exterior Crack Repair and Crack-Bridging Paint",
+    seoTitle: "Crack Repair & Crack-Bridging Paint",
     metaDescription:
-      "Exterior crack and render repair in Dubai: cracks and damaged render repaired before painting, so exterior paint holds. Free quote.",
+      "Exterior crack repair and crack-bridging wall paint in Dubai: cracks filled, render repaired and walls coated to resist hairline cracks. Free quote.",
     tagline: "Cracks and damaged render repaired before painting",
     quickAnswer:
-      "Crack and render repair fills exterior cracks and repairs damaged render before painting, because paint will not hold over them. We inspect the cause as far as we can, repair, prime and repaint, and tell you if cracks look like movement or water entry that needs other work.",
+      "Exterior crack repair fills cracks and repairs damaged render before painting, because paint will not hold over them, and a crack-bridging paint can then help the finish ride over new hairline cracks. We inspect the cause as far as we can, repair, prime and repaint, and tell you if cracks look like movement or water entry that needs other work.",
     intro: [
       "Exterior render cracks as the building heats, cools and settles, and hairline cracks let in water and dust, which loosen paint and can damage the wall behind. Painting over them hides them for a few weeks, then they reappear through the new paint.",
       "We inspect the cracks and the render, fill and repair them, prime the repairs and then paint. Wide, repeating or growing cracks may point to movement or moisture, and we tell you if we see signs of this so it can be checked. See [[villa exterior repaint|/services/exterior-painting/villa-exterior-repaint]] for the full repaint and [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] for interior walls. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
+      "Crack-bridging paint is a flexible, elastomeric exterior coating that stretches with the wall, so fine hairline cracks that open and close with Dubai's heat stay covered instead of splitting the paint. Some come as a fine-texture finish, which also hides small surface marks. It is not a fix for wide or growing cracks, which have to be repaired first, but over a properly repaired wall it helps the paint stay sound for longer. Where it suits your wall, we can recommend and apply a crack-bridging system from a recognised paint manufacturer.",
     ],
     signs: [
       "Hairline cracks across exterior render",
@@ -291,6 +292,16 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
         question: "How much does crack and render repair cost?",
         answer:
           "It depends on the amount and extent of the damage. We confirm the scope and price before work starts.",
+      },
+      {
+        question: "What is crack-bridging wall paint?",
+        answer:
+          "It is a flexible exterior paint that stays elastic after it dries, so it can stretch over fine hairline cracks that open and close as the wall heats and cools. It does not repair cracks; wide or growing cracks still need to be filled and checked first.",
+      },
+      {
+        question: "Is a fine-texture crack-bridging finish worth it in Dubai?",
+        answer:
+          "On walls that keep developing hairline cracks in the sun, it often is: the flexible coat covers fine cracks and the light texture hides small surface marks. On smooth, sound walls a standard exterior paint may be enough. We recommend one or the other after seeing the wall.",
       },
     ],
     image: sp[3],
