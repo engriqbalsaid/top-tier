@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
   },
   experimental: {
     inlineCss: true,
+    agentUpgrade: "security",
   },
   // Production builds use webpack (`next build --webpack`). Swap Next's bundled
   // polyfill module for an empty file in the browser bundle: every browser Next
