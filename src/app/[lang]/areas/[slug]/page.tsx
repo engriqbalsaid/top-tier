@@ -9,7 +9,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { areaHubs, getAreaHub } from "@/lib/area-hubs";
-import { images } from "@/lib/images";
+import { imageAlts, images } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
 import { absoluteUrl, organizationRef } from "@/lib/schema";
 import { renderRichText } from "@/lib/rich-text";
@@ -143,13 +143,25 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
       <section className="bg-surface py-16 sm:py-20">
         <Container className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {hub.services.map((service) => (
-            <article key={service.heading} className="flex flex-col gap-3 rounded-2xl border border-ink-100 bg-white p-6 shadow-card">
-              <h2 className="text-xl font-extrabold text-ink-900 sm:text-2xl">{service.heading}</h2>
-              <p className="text-base leading-relaxed text-ink-600">{renderRichText(service.body)}</p>
-              <Link href={service.href} className="mt-auto inline-flex w-fit items-center gap-1 font-semibold text-primary hover:underline">
-                {t("{service} in Dubai", { service: service.linkText })}
-                <ChevronRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
-              </Link>
+            <article key={service.heading} className="flex flex-col overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card">
+              <div className="relative aspect-[16/9] w-full">
+                <Image
+                  src={service.image}
+                  alt={imageAlts[service.image] ? t(imageAlts[service.image]) : service.heading}
+                  fill
+                  sizes="(min-width: 768px) 45vw, 100vw"
+                  quality={70}
+                  className="object-cover"
+                />
+              </div>
+              <div className="flex flex-1 flex-col gap-3 p-6">
+                <h2 className="text-xl font-extrabold text-ink-900 sm:text-2xl">{service.heading}</h2>
+                <p className="text-base leading-relaxed text-ink-600">{renderRichText(service.body)}</p>
+                <Link href={service.href} className="mt-auto inline-flex w-fit items-center gap-1 font-semibold text-primary hover:underline">
+                  {t("{service} in Dubai", { service: service.linkText })}
+                  <ChevronRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+                </Link>
+              </div>
             </article>
           ))}
         </Container>

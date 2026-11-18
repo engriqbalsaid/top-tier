@@ -1,4 +1,5 @@
 import type { FAQItem } from "@/types";
+import { servicePhotos } from "./images";
 
 // Area hub pages (/areas/<slug>): one page per community covering every service
 // we offer there, linking to the service pages and, where they exist, to the
@@ -12,6 +13,7 @@ export interface AreaHubService {
   body: string; // may contain [[text|/path]] links
   href: string; // internal path of the service page
   linkText: string;
+  image: string; // card photo (licensed stock or our own job photos; alt text in images.ts)
 }
 
 export interface AreaHub {
@@ -59,48 +61,56 @@ export const areaHubs: AreaHub[] = [
         body: "AC repair in Meydan for split, ducted and central systems: units not cooling, water leaks, noise and thermostat faults. We also offer AC maintenance and AC service in Meydan, including coil and filter cleaning and duct checks, to keep your villa cool and your bills down.",
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
+        image: servicePhotos["ac-maintenance-repair"],
       },
       {
         heading: "Plumber in Meydan",
         body: "Need a plumber in Meydan? Our plumbing services in Meydan cover leaks, blocked drains, water heaters, pumps, mixers, toilets and bathroom fittings, with careful work that protects your finishes.",
         href: "/services/plumbing",
         linkText: "Plumbing works",
+        image: servicePhotos["plumbing"],
       },
       {
         heading: "Electrician in Meydan",
         body: "An electrician in Meydan for tripping breakers, faulty sockets and switches, lighting installation and DB checks. Our electrical works in Meydan are carried out safely and tested before we leave.",
         href: "/services/electrical",
         linkText: "Electrical works",
+        image: servicePhotos["electrical"],
       },
       {
         heading: "Painting Services in Meydan",
         body: "Interior and exterior painting services in Meydan, from a single room to complete villa painting in Meydan before you move in or hand back a rental. We prepare surfaces properly, protect floors and furniture, and leave a clean finish.",
         href: "/services/painting",
         linkText: "Painting services",
+        image: "/images/painting/villa-exterior-painting-dubai.jpg",
       },
       {
         heading: "Waterproofing in Meydan",
         body: "Roof, terrace, balcony and wet-area waterproofing in Meydan to stop leaks and damp before they damage ceilings and walls.",
         href: "/services/waterproofing",
         linkText: "Waterproofing",
+        image: "/images/services/dubai/balcony-terrace-waterproofing-membrane-dubai.jpg",
       },
       {
         heading: "Tiling Works in Meydan",
         body: "Tiling works in Meydan for floors, walls, bathrooms and kitchens, including regrouting, replacing cracked tiles and large-format tiling.",
         href: "/services/tiling",
         linkText: "Tiling works",
+        image: servicePhotos["tiling"],
       },
       {
         heading: "Carpentry in Meydan",
         body: "Carpentry in Meydan for doors, wardrobes, kitchen cabinets, skirting and custom joinery, including repairs and adjustments.",
         href: "/services/carpentry",
         linkText: "Carpentry works",
+        image: servicePhotos["carpentry"],
       },
       {
         heading: "Villa Renovation in Meydan",
         body: "Villa renovation in Meydan, from bathroom and kitchen upgrades to complete fit-outs, managed by one team from quotation to handover.",
         href: "/services/renovation-fit-out",
         linkText: "Renovation & fit-out",
+        image: "/images/services/dubai/room-prepared-for-renovation-dubai.jpg",
       },
     ],
     contractHeading: "Maintenance Contracts in Meydan",
@@ -157,42 +167,49 @@ export const areaHubs: AreaHub[] = [
         body: "AC repair in Downtown Dubai for fan coil units, split units and thermostats: weak cooling, leaks, bad smells and noise. Most Downtown towers are on district cooling, so the fault is usually in the apartment's fan coil unit, its drain or thermostat, which we can fix in the apartment. Regular AC maintenance, including coil and filter cleaning, keeps it comfortable through the summer.",
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
+        image: servicePhotos["ac-maintenance-repair"],
       },
       {
         heading: "Plumber in Downtown Dubai",
         body: "A plumber in Downtown Dubai for leaks, blocked drains, water heaters, mixers and bathroom fittings. Leaks in a tower can quickly reach the apartment below, so we arrange a visit as soon as we can and fix the cause, not just the symptom.",
         href: "/services/plumbing",
         linkText: "Plumbing works",
+        image: servicePhotos["plumbing"],
       },
       {
         heading: "Electrician in Downtown Dubai",
         body: "An electrician in Downtown Dubai for tripping breakers, sockets, switches, lighting and fault finding, tested before we leave.",
         href: "/services/electrical",
         linkText: "Electrical works",
+        image: servicePhotos["electrical"],
       },
       {
         heading: "Apartment Painting in Downtown Dubai",
         body: "Apartment painting in Downtown Dubai for move-in, move-out and refresh work, with floors and furniture fully protected and a clean handover.",
         href: "/services/apartment-painting",
         linkText: "Apartment painting",
+        image: "/images/painting/apartment-painting-living-room-dubai.jpg",
       },
       {
         heading: "Apartment Renovation in Downtown Dubai",
         body: "Apartment renovation in Downtown Dubai, from kitchen updates to complete refits. We also handle bathroom renovation in Downtown Dubai, including new tiling, fixtures and waterproofing.",
         href: "/services/renovation-fit-out",
         linkText: "Renovation & fit-out",
+        image: servicePhotos["renovation-fit-out"],
       },
       {
         heading: "Tiling Works in Downtown Dubai",
         body: "Tiling works in Downtown Dubai for floors, walls, bathrooms and kitchens, including regrouting and replacing damaged tiles.",
         href: "/services/tiling",
         linkText: "Tiling works",
+        image: "/images/services/dubai/tile-grout-float-marble-joints-dubai.jpg",
       },
       {
         heading: "Waterproofing in Downtown Dubai",
         body: "Waterproofing in Downtown Dubai for bathrooms, balconies and wet areas, so a small leak doesn't become damage to your ceiling or your neighbour's.",
         href: "/services/waterproofing",
         linkText: "Waterproofing",
+        image: "/images/services/dubai/bathroom-wet-area-new-shower-build-dubai.jpg",
       },
     ],
     contractHeading: "Annual Maintenance Contract in Downtown Dubai",
