@@ -1,3 +1,21 @@
+import type { LucideIcon } from "lucide-react";
+import {
+  Building2,
+  Clock,
+  Droplets,
+  FileCheck,
+  Hammer,
+  Home,
+  Layers,
+  Paintbrush,
+  ShieldCheck,
+  Snowflake,
+  Sun,
+  Users,
+  VolumeX,
+  Wrench,
+  Zap,
+} from "lucide-react";
 import type { FAQItem } from "@/types";
 import { servicePhotos } from "./images";
 
@@ -9,11 +27,19 @@ import { servicePhotos } from "./images";
 // hub is the one page for that community.
 
 export interface AreaHubService {
-  heading: string; // H2
-  body: string; // may contain [[text|/path]] links
+  heading: string; // H3 on the card
+  icon: LucideIcon;
+  summary: string; // one short sentence
+  points: string[]; // two or three short bullet points
   href: string; // internal path of the service page
   linkText: string;
   image: string; // card photo (licensed stock or our own job photos; alt text in images.ts)
+}
+
+export interface AreaHubHighlight {
+  icon: LucideIcon;
+  title: string;
+  text: string;
 }
 
 export interface AreaHub {
@@ -22,13 +48,15 @@ export interface AreaHub {
   metaTitle: string; // "| Top Tier" is appended
   metaDescription: string;
   h1: string;
-  intro: string[];
-  image?: string;
+  intro: string; // one short paragraph under the H1
   propertyHeading: string;
-  propertyBody: string[];
+  propertyIntro: string;
+  highlights: AreaHubHighlight[]; // what is different about maintenance here
+  servicesHeading: string;
   services: AreaHubService[];
   contractHeading: string;
   contractBody: string;
+  contractPoints: string[];
   coverHeading: string;
   coverIntro: string;
   communities: string[];
@@ -46,76 +74,99 @@ export const areaHubs: AreaHub[] = [
     metaDescription:
       "Villa maintenance in Meydan for villas and townhouses: AC repair, plumbing, electrical, painting, waterproofing and maintenance contracts. Free quote.",
     h1: "Villa Maintenance in Meydan",
-    intro: [
-      "Top Tier Technical Services provides property maintenance in Meydan for villa owners, tenants and landlords. From AC repair and plumbing to painting, tiling and full villa renovation, one team handles the technical work that keeps your home running.",
-      "Whether you need a single repair or regular upkeep under a maintenance contract, we inspect first, give you a clear written quotation, and schedule the work at a time that suits you.",
-    ],
+    intro:
+      "Property maintenance in Meydan for villa owners, tenants and landlords. AC, plumbing, electrical, painting, tiling and renovation, handled by one team.",
     propertyHeading: "Maintenance Built for Meydan Villas",
-    propertyBody: [
-      "Meydan is home to some of Dubai's newest villa communities. Newer homes still need care: AC systems work hard through the summer, roof and balcony waterproofing is exposed to the heat, and wet areas, joints and fittings wear with daily use.",
-      "Our handyman and technical teams work on villas and townhouses of every size, so you can call one company in Meydan for AC, electrical, plumbing and finishing work instead of managing several contractors.",
+    propertyIntro: "Meydan has some of Dubai's newest villa communities, and newer homes still need regular care.",
+    highlights: [
+      { icon: Snowflake, title: "AC Works Hard", text: "AC systems run long hours through the summer heat." },
+      { icon: Sun, title: "Exposed Waterproofing", text: "Roof and balcony waterproofing takes the full sun." },
+      { icon: Droplets, title: "Daily Wear", text: "Wet areas, joints and fittings wear with everyday use." },
+      { icon: Users, title: "One Company", text: "One team for AC, electrical, plumbing and finishing work." },
     ],
+    servicesHeading: "Our Services in Meydan",
     services: [
       {
         heading: "AC Repair in Meydan",
-        body: "AC repair in Meydan for split, ducted and central systems: units not cooling, water leaks, noise and thermostat faults. We also offer AC maintenance and AC service in Meydan, including coil and filter cleaning and duct checks, to keep your villa cool and your bills down.",
+        icon: Snowflake,
+        summary: "Split, ducted and central AC systems repaired and serviced.",
+        points: ["Units not cooling, leaks and noise", "Thermostat faults fixed", "Coil, filter and duct checks"],
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
         image: servicePhotos["ac-maintenance-repair"],
       },
       {
         heading: "Plumber in Meydan",
-        body: "Need a plumber in Meydan? Our plumbing services in Meydan cover leaks, blocked drains, water heaters, pumps, mixers, toilets and bathroom fittings, with careful work that protects your finishes.",
+        icon: Wrench,
+        summary: "Plumbing work done carefully to protect your finishes.",
+        points: ["Leaks and blocked drains", "Water heaters and pumps", "Mixers, toilets and bathroom fittings"],
         href: "/services/plumbing",
         linkText: "Plumbing works",
         image: servicePhotos["plumbing"],
       },
       {
         heading: "Electrician in Meydan",
-        body: "An electrician in Meydan for tripping breakers, faulty sockets and switches, lighting installation and DB checks. Our electrical works in Meydan are carried out safely and tested before we leave.",
+        icon: Zap,
+        summary: "Electrical faults found safely and tested before we leave.",
+        points: ["Tripping breakers", "Sockets, switches and lighting", "DB checks"],
         href: "/services/electrical",
         linkText: "Electrical works",
         image: servicePhotos["electrical"],
       },
       {
         heading: "Painting Services in Meydan",
-        body: "Interior and exterior painting services in Meydan, from a single room to complete villa painting in Meydan before you move in or hand back a rental. We prepare surfaces properly, protect floors and furniture, and leave a clean finish.",
+        icon: Paintbrush,
+        summary: "Interior and exterior painting, from one room to the whole villa.",
+        points: ["Move-in and move-out repaints", "Surfaces prepared properly", "Floors and furniture protected"],
         href: "/services/painting",
         linkText: "Painting services",
         image: "/images/painting/villa-exterior-painting-dubai.jpg",
       },
       {
         heading: "Waterproofing in Meydan",
-        body: "Roof, terrace, balcony and wet-area waterproofing in Meydan to stop leaks and damp before they damage ceilings and walls.",
+        icon: ShieldCheck,
+        summary: "Leaks and damp stopped before they reach ceilings and walls.",
+        points: ["Roofs and terraces", "Balconies", "Bathrooms and wet areas"],
         href: "/services/waterproofing",
         linkText: "Waterproofing",
         image: "/images/services/dubai/balcony-terrace-waterproofing-membrane-dubai.jpg",
       },
       {
         heading: "Tiling Works in Meydan",
-        body: "Tiling works in Meydan for floors, walls, bathrooms and kitchens, including regrouting, replacing cracked tiles and large-format tiling.",
+        icon: Layers,
+        summary: "Floor and wall tiling for bathrooms, kitchens and living areas.",
+        points: ["Regrouting", "Cracked tile replacement", "Large-format tiling"],
         href: "/services/tiling",
         linkText: "Tiling works",
         image: servicePhotos["tiling"],
       },
       {
         heading: "Carpentry in Meydan",
-        body: "Carpentry in Meydan for doors, wardrobes, kitchen cabinets, skirting and custom joinery, including repairs and adjustments.",
+        icon: Hammer,
+        summary: "Doors, wardrobes, cabinets and custom joinery.",
+        points: ["Repairs and adjustments", "Kitchen cabinets and wardrobes", "Skirting and custom joinery"],
         href: "/services/carpentry",
         linkText: "Carpentry works",
         image: servicePhotos["carpentry"],
       },
       {
         heading: "Villa Renovation in Meydan",
-        body: "Villa renovation in Meydan, from bathroom and kitchen upgrades to complete fit-outs, managed by one team from quotation to handover.",
+        icon: Home,
+        summary: "From bathroom upgrades to complete fit-outs, managed by one team.",
+        points: ["Bathroom and kitchen upgrades", "Complete fit-outs", "One team from quote to handover"],
         href: "/services/renovation-fit-out",
         linkText: "Renovation & fit-out",
         image: "/images/services/dubai/room-prepared-for-renovation-dubai.jpg",
       },
     ],
     contractHeading: "Maintenance Contracts in Meydan",
-    contractBody:
-      "A maintenance contract in Meydan covers your villa with scheduled preventive visits for AC, plumbing and electrical systems, plus priority response when something goes wrong. It suits owners, landlords and tenants who want one point of contact for their property.",
+    contractBody: "Planned care for your villa, with one point of contact.",
+    contractPoints: [
+      "Scheduled preventive visits",
+      "AC, plumbing and electrical systems covered",
+      "Priority response when something goes wrong",
+      "Suits owners, landlords and tenants",
+    ],
     coverHeading: "Areas We Cover in Meydan",
     coverIntro: "We provide villa maintenance across Meydan and MBR City, including:",
     communities: ["District One (MBR City)", "Meydan Heights", "Meydan South", "Sobha Hartland", "Meydan One"],
@@ -151,70 +202,90 @@ export const areaHubs: AreaHub[] = [
     metaDescription:
       "Apartment maintenance in Downtown Dubai for apartments and offices: AC repair, plumbers, electricians, painting, renovation and annual contracts. Free quote.",
     h1: "Apartment Maintenance in Downtown Dubai",
-    intro: [
-      "Top Tier Technical Services provides property maintenance in Downtown Dubai for apartment owners, tenants, landlords and property managers. AC repair, plumbing, electrical, painting and renovation are handled by one team, working to building rules and around your schedule.",
-      "We inspect first, give you a clear written quotation, and coordinate with your building management for access and work permits where needed.",
-    ],
+    intro:
+      "Apartment maintenance in Downtown Dubai for owners, tenants, landlords and property managers. One team for AC, plumbing, electrical, painting and renovation, working to your building's rules.",
     propertyHeading: "Maintenance Built for Downtown Apartments",
-    propertyBody: [
-      "Downtown Dubai is mostly high-rise apartments, where maintenance comes with its own rules: work permits, set working hours, service lifts and neighbours close by. Our technicians are used to working in towers and keep noise, dust and disruption to a minimum.",
-      "From an AC that stops cooling to a full apartment refresh before a new tenancy, our handyman and technical teams cover the work so you only deal with one company.",
-      "Landlords and property managers with several units in Downtown can group their requests, so inspections, quotations and work are planned together rather than one call at a time.",
+    propertyIntro: "Downtown Dubai is mostly high-rise apartments, where maintenance comes with its own rules.",
+    highlights: [
+      { icon: FileCheck, title: "Permits Handled", text: "We coordinate access and work permits with building management." },
+      { icon: Clock, title: "Set Working Hours", text: "Work is planned within your tower's permitted hours." },
+      { icon: VolumeX, title: "Minimal Disruption", text: "Noise, dust and disruption kept to a minimum." },
+      { icon: Building2, title: "Several Units", text: "Landlords can group requests across units into one plan." },
     ],
+    servicesHeading: "Our Services in Downtown Dubai",
     services: [
       {
         heading: "AC Repair in Downtown Dubai",
-        body: "AC repair in Downtown Dubai for fan coil units, split units and thermostats: weak cooling, leaks, bad smells and noise. Most Downtown towers are on district cooling, so the fault is usually in the apartment's fan coil unit, its drain or thermostat, which we can fix in the apartment. Regular AC maintenance, including coil and filter cleaning, keeps it comfortable through the summer.",
+        icon: Snowflake,
+        summary: "Fan coil units, split units and thermostats repaired in the apartment.",
+        points: ["Weak cooling, leaks and smells", "District-cooled fan coil units", "Coil and filter cleaning"],
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
         image: servicePhotos["ac-maintenance-repair"],
       },
       {
         heading: "Plumber in Downtown Dubai",
-        body: "A plumber in Downtown Dubai for leaks, blocked drains, water heaters, mixers and bathroom fittings. Leaks in a tower can quickly reach the apartment below, so we arrange a visit as soon as we can and fix the cause, not just the symptom.",
+        icon: Wrench,
+        summary: "Leaks fixed at the cause before they reach the flat below.",
+        points: ["Leaks and blocked drains", "Water heaters and mixers", "Bathroom fittings"],
         href: "/services/plumbing",
         linkText: "Plumbing works",
         image: servicePhotos["plumbing"],
       },
       {
         heading: "Electrician in Downtown Dubai",
-        body: "An electrician in Downtown Dubai for tripping breakers, sockets, switches, lighting and fault finding, tested before we leave.",
+        icon: Zap,
+        summary: "Electrical faults found and fixed, tested before we leave.",
+        points: ["Tripping breakers", "Sockets and switches", "Lighting and fault finding"],
         href: "/services/electrical",
         linkText: "Electrical works",
         image: servicePhotos["electrical"],
       },
       {
         heading: "Apartment Painting in Downtown Dubai",
-        body: "Apartment painting in Downtown Dubai for move-in, move-out and refresh work, with floors and furniture fully protected and a clean handover.",
+        icon: Paintbrush,
+        summary: "Move-in, move-out and refresh painting with a clean handover.",
+        points: ["Floors and furniture protected", "Move-in and move-out repaints", "Clean handover"],
         href: "/services/apartment-painting",
         linkText: "Apartment painting",
         image: "/images/painting/apartment-painting-living-room-dubai.jpg",
       },
       {
         heading: "Apartment Renovation in Downtown Dubai",
-        body: "Apartment renovation in Downtown Dubai, from kitchen updates to complete refits. We also handle bathroom renovation in Downtown Dubai, including new tiling, fixtures and waterproofing.",
+        icon: Home,
+        summary: "From kitchen updates to complete apartment refits.",
+        points: ["Kitchen updates", "Bathroom renovation", "New tiling and fixtures"],
         href: "/services/renovation-fit-out",
         linkText: "Renovation & fit-out",
         image: servicePhotos["renovation-fit-out"],
       },
       {
         heading: "Tiling Works in Downtown Dubai",
-        body: "Tiling works in Downtown Dubai for floors, walls, bathrooms and kitchens, including regrouting and replacing damaged tiles.",
+        icon: Layers,
+        summary: "Floor and wall tiling for bathrooms and kitchens.",
+        points: ["Regrouting", "Damaged tile replacement", "Bathroom and kitchen tiling"],
         href: "/services/tiling",
         linkText: "Tiling works",
         image: "/images/services/dubai/tile-grout-float-marble-joints-dubai.jpg",
       },
       {
         heading: "Waterproofing in Downtown Dubai",
-        body: "Waterproofing in Downtown Dubai for bathrooms, balconies and wet areas, so a small leak doesn't become damage to your ceiling or your neighbour's.",
+        icon: ShieldCheck,
+        summary: "Wet areas sealed so a small leak doesn't damage the flat below.",
+        points: ["Bathrooms", "Balconies", "Wet areas"],
         href: "/services/waterproofing",
         linkText: "Waterproofing",
         image: "/images/services/dubai/bathroom-wet-area-new-shower-build-dubai.jpg",
       },
     ],
     contractHeading: "Annual Maintenance Contract in Downtown Dubai",
-    contractBody:
-      "An annual maintenance contract in Downtown Dubai gives your apartment scheduled AC, plumbing and electrical checks plus priority response for breakdowns. It works well for landlords and property managers looking after one unit or several.",
+    contractBody: "Planned care for one apartment or a whole portfolio.",
+    contractPoints: [
+      "Scheduled AC, plumbing and electrical checks",
+      "Priority response for breakdowns",
+      "Suits landlords and property managers",
+      "One unit or several",
+    ],
     coverHeading: "Areas We Cover in and Around Downtown Dubai",
     coverIntro: "We provide apartment maintenance across Downtown Dubai and nearby, including:",
     communities: [
@@ -245,11 +316,30 @@ export const areaHubs: AreaHub[] = [
         answer:
           "We work with your building management on access and work permits. Some buildings need the owner or tenant to submit the request, and we'll tell you what's needed.",
       },
+      {
+        question: "Is the AC in my Downtown apartment district cooled?",
+        answer:
+          "Most Downtown towers are. The fan coil unit, its drain and thermostat inside the apartment are usually yours to maintain, and that is where most faults are, so we can fix them in the apartment.",
+      },
     ],
     ctaHeading: "Need Maintenance in Downtown Dubai?",
     ctaBody: "Tell us your building and what needs fixing, and we'll arrange an inspection and quotation.",
     otherArea: { href: "/areas/meydan-maintenance-services", label: "Villa maintenance in Meydan" },
   },
+];
+
+// Shared by every hub: the three promises under the hero and the four booking steps.
+export const areaHubPromises: AreaHubHighlight[] = [
+  { icon: FileCheck, title: "Inspection First", text: "We check the job before we quote." },
+  { icon: ShieldCheck, title: "Written Quote", text: "You approve the price before work starts." },
+  { icon: Users, title: "One Team", text: "Every trade from one company." },
+];
+
+export const areaHubSteps: AreaHubHighlight[] = [
+  { icon: Wrench, title: "Tell Us What You Need", text: "Call, WhatsApp or send the form, ideally with a photo." },
+  { icon: FileCheck, title: "We Inspect", text: "A technician checks the job and finds the cause." },
+  { icon: ShieldCheck, title: "Approve the Quote", text: "You get a written price before any work starts." },
+  { icon: Clock, title: "Work Done and Tested", text: "We finish, test the work and leave the area clean." },
 ];
 
 export function getAreaHub(slug: string): AreaHub | undefined {

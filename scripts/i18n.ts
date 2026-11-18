@@ -69,7 +69,7 @@ async function extract() {
   const { subServicePages } = await import("../src/lib/sub-service-pages");
   const { dubaiAreaList } = await import("../src/lib/dubai-areas");
   const { areaGuides } = await import("../src/lib/area-content");
-  const { areaHubs } = await import("../src/lib/area-hubs");
+  const { areaHubs, areaHubPromises, areaHubSteps } = await import("../src/lib/area-hubs");
   const { generalFaqs } = await import("../src/lib/faq-data");
   const { projects, projectCategories } = await import("../src/lib/projects-data");
   const { testimonials } = await import("../src/lib/testimonials-data");
@@ -83,6 +83,8 @@ async function extract() {
     dubaiAreaList,
     Object.values(areaGuides),
     areaHubs,
+    areaHubPromises,
+    areaHubSteps,
     generalFaqs,
     projects,
     projectCategories,
