@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { CheckCircle2, ChevronRight, MapPin, MessageCircle } from "lucide-react";
+import { Building2, CheckCircle2, ChevronRight, MapPin, MessageCircle } from "lucide-react";
 import Link from "@/i18n/link";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -72,7 +72,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
       url: pageUrl,
       ...(heroImage && { image: absoluteUrl(heroImage) }),
       provider: organizationRef(locale),
-      areaServed: [hub.name, ...hub.communities].map((name) => ({ "@type": "Place", name })),
+      areaServed: [hub.name, ...hub.communities, ...(hub.buildings?.names ?? [])].map((name) => ({ "@type": "Place", name })),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: hub.h1,
@@ -187,6 +187,10 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
                 <div className="flex flex-1 flex-col gap-3 p-6 pt-9">
                   <h3 className="text-xl font-extrabold text-ink-900">{service.heading}</h3>
                   <p className="text-sm leading-relaxed text-ink-600">{service.summary}</p>
+                  <p className="flex items-start gap-1.5 text-xs font-medium text-ink-500">
+                    <MapPin className="mt-px h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
+                    {t("Serving {places}", { places: service.places.join(t(", ")) })}
+                  </p>
                   <ul className="flex flex-col gap-2">
                     {service.points.map((point) => (
                       <li key={point} className="flex items-start gap-2 text-sm text-ink-700">
@@ -274,6 +278,25 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
           </div>
         </Container>
       </section>
+
+      {hub.buildings && (
+        <section className="pt-16 sm:pt-20">
+          <Container className="flex flex-col gap-6">
+            <div className="flex max-w-2xl flex-col gap-3">
+              <h2 className="text-2xl font-extrabold tracking-tight text-ink-900 sm:text-3xl">{hub.buildings.heading}</h2>
+              <p className="text-base text-ink-600 sm:text-lg">{hub.buildings.intro}</p>
+            </div>
+            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+              {hub.buildings.names.map((name) => (
+                <li key={name} className="flex items-center gap-2 rounded-xl border border-ink-100 bg-surface px-4 py-3 text-sm font-semibold text-ink-800">
+                  <Building2 className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                  {name}
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
 
       <section className="py-16 sm:py-20">
         <Container className="mx-auto flex max-w-3xl flex-col gap-8">

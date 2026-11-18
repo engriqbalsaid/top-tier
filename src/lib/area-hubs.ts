@@ -1,6 +1,8 @@
 import type { LucideIcon } from "lucide-react";
 import {
+  Bath,
   Building2,
+  Fan,
   Clock,
   Droplets,
   FileCheck,
@@ -31,6 +33,7 @@ export interface AreaHubService {
   icon: LucideIcon;
   summary: string; // one short sentence
   points: string[]; // two or three short bullet points
+  places: string[]; // communities or buildings named on this card (vary them across cards)
   href: string; // internal path of the service page
   linkText: string;
   image: string; // card photo (licensed stock or our own job photos; alt text in images.ts)
@@ -60,6 +63,7 @@ export interface AreaHub {
   coverHeading: string;
   coverIntro: string;
   communities: string[];
+  buildings?: { heading: string; intro: string; names: string[] };
   faqs: FAQItem[];
   ctaHeading: string;
   ctaBody: string;
@@ -72,10 +76,10 @@ export const areaHubs: AreaHub[] = [
     name: "Meydan, Dubai",
     metaTitle: "Villa Maintenance in Meydan | AC, Plumbing & Repairs",
     metaDescription:
-      "Villa maintenance in Meydan for villas and townhouses: AC repair, plumbing, electrical, painting, waterproofing and maintenance contracts. Free quote.",
+      "Villa maintenance in Meydan, District One and Meydan Heights: AC, plumbing, electrical, painting, waterproofing and maintenance contracts. Free quote.",
     h1: "Villa Maintenance in Meydan",
     intro:
-      "Property maintenance in Meydan for villa owners, tenants and landlords. AC, plumbing, electrical, painting, tiling and renovation, handled by one team.",
+      "Property maintenance in Meydan for villa owners, tenants and landlords, from District One and Meydan Heights to Meydan South. AC, plumbing, electrical, painting and renovation, handled by one team.",
     propertyHeading: "Maintenance Built for Meydan Villas",
     propertyIntro: "Meydan has some of Dubai's newest villa communities, and newer homes still need regular care.",
     highlights: [
@@ -87,10 +91,11 @@ export const areaHubs: AreaHub[] = [
     servicesHeading: "Our Services in Meydan",
     services: [
       {
-        heading: "AC Repair in Meydan",
+        heading: "AC Maintenance & Repair in Meydan",
         icon: Snowflake,
-        summary: "Split, ducted and central AC systems repaired and serviced.",
+        summary: "AC maintenance and repair for split, ducted and central systems.",
         points: ["Units not cooling, leaks and noise", "Thermostat faults fixed", "Coil, filter and duct checks"],
+        places: ["District One", "Meydan Heights", "District 11"],
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
         image: servicePhotos["ac-maintenance-repair"],
@@ -100,6 +105,7 @@ export const areaHubs: AreaHub[] = [
         icon: Wrench,
         summary: "Plumbing work done carefully to protect your finishes.",
         points: ["Leaks and blocked drains", "Water heaters and pumps", "Mixers, toilets and bathroom fittings"],
+        places: ["Meydan South", "Millennium Estates", "Polo Residence"],
         href: "/services/plumbing",
         linkText: "Plumbing works",
         image: servicePhotos["plumbing"],
@@ -109,17 +115,19 @@ export const areaHubs: AreaHub[] = [
         icon: Zap,
         summary: "Electrical faults found safely and tested before we leave.",
         points: ["Tripping breakers", "Sockets, switches and lighting", "DB checks"],
+        places: ["Meydan Horizon", "Meydan Avenue", "District One"],
         href: "/services/electrical",
         linkText: "Electrical works",
         image: servicePhotos["electrical"],
       },
       {
-        heading: "Painting Services in Meydan",
+        heading: "Villa Painting in Meydan",
         icon: Paintbrush,
         summary: "Interior and exterior painting, from one room to the whole villa.",
         points: ["Move-in and move-out repaints", "Surfaces prepared properly", "Floors and furniture protected"],
-        href: "/services/painting",
-        linkText: "Painting services",
+        places: ["Meydan Heights", "Meydan South", "District 11"],
+        href: "/services/villa-painting",
+        linkText: "Villa painting",
         image: "/images/painting/villa-exterior-painting-dubai.jpg",
       },
       {
@@ -127,15 +135,27 @@ export const areaHubs: AreaHub[] = [
         icon: ShieldCheck,
         summary: "Leaks and damp stopped before they reach ceilings and walls.",
         points: ["Roofs and terraces", "Balconies", "Bathrooms and wet areas"],
+        places: ["Millennium Estates", "Meydan Horizon", "District One"],
         href: "/services/waterproofing",
         linkText: "Waterproofing",
         image: "/images/services/dubai/balcony-terrace-waterproofing-membrane-dubai.jpg",
+      },
+      {
+        heading: "Handyman in Meydan",
+        icon: Hammer,
+        summary: "Small repairs, fixtures and mounting, several jobs in one visit.",
+        points: ["Doors, handles and fittings", "TV, shelf and mirror mounting", "Sealing and small repairs"],
+        places: ["Azizi Riviera", "Polo Residence", "Meydan One"],
+        href: "/services/handyman",
+        linkText: "Handyman services",
+        image: servicePhotos["apartment-handyman"],
       },
       {
         heading: "Tiling Works in Meydan",
         icon: Layers,
         summary: "Floor and wall tiling for bathrooms, kitchens and living areas.",
         points: ["Regrouting", "Cracked tile replacement", "Large-format tiling"],
+        places: ["Meydan One", "Sobha Hartland", "Meydan Horizon"],
         href: "/services/tiling",
         linkText: "Tiling works",
         image: servicePhotos["tiling"],
@@ -145,6 +165,7 @@ export const areaHubs: AreaHub[] = [
         icon: Hammer,
         summary: "Doors, wardrobes, cabinets and custom joinery.",
         points: ["Repairs and adjustments", "Kitchen cabinets and wardrobes", "Skirting and custom joinery"],
+        places: ["Meydan Avenue", "Sobha Hartland", "Meydan Heights"],
         href: "/services/carpentry",
         linkText: "Carpentry works",
         image: servicePhotos["carpentry"],
@@ -154,6 +175,7 @@ export const areaHubs: AreaHub[] = [
         icon: Home,
         summary: "From bathroom upgrades to complete fit-outs, managed by one team.",
         points: ["Bathroom and kitchen upgrades", "Complete fit-outs", "One team from quote to handover"],
+        places: ["District One", "Millennium Estates", "Meydan South"],
         href: "/services/renovation-fit-out",
         linkText: "Renovation & fit-out",
         image: "/images/services/dubai/room-prepared-for-renovation-dubai.jpg",
@@ -168,8 +190,20 @@ export const areaHubs: AreaHub[] = [
       "Suits owners, landlords and tenants",
     ],
     coverHeading: "Areas We Cover in Meydan",
-    coverIntro: "We provide villa maintenance across Meydan and MBR City, including:",
-    communities: ["District One (MBR City)", "Meydan Heights", "Meydan South", "Sobha Hartland", "Meydan One"],
+    coverIntro: "We maintain villas and apartments across Meydan and MBR City, including:",
+    communities: [
+      "Meydan Heights",
+      "District One (MBR City)",
+      "District 11",
+      "Meydan South villas",
+      "Millennium Estates",
+      "Meydan Horizon",
+      "Meydan Avenue",
+      "Polo Residence",
+      "Azizi Riviera",
+      "Meydan One",
+      "Sobha Hartland",
+    ],
     faqs: [
       {
         question: "Do you have a handyman in Meydan?",
@@ -186,6 +220,11 @@ export const areaHubs: AreaHub[] = [
         answer: "Yes. We carry out AC repair in Meydan Heights and across Meydan for split, ducted and central systems.",
       },
       {
+        question: "Do you maintain apartments in Polo Residence and Azizi Riviera?",
+        answer:
+          "Yes. As well as villas, we look after apartments in Meydan, including Polo Residence, Azizi Riviera and Meydan One: AC, plumbing, electrical, painting and handyman work.",
+      },
+      {
         question: "How do I book property maintenance in Meydan?",
         answer:
           "Call or WhatsApp us with your location and the work you need. We confirm an inspection time, give you a written quotation, and schedule the work once you approve it.",
@@ -200,7 +239,7 @@ export const areaHubs: AreaHub[] = [
     name: "Downtown Dubai",
     metaTitle: "Apartment Maintenance in Downtown Dubai | AC & Plumbing",
     metaDescription:
-      "Apartment maintenance in Downtown Dubai for apartments and offices: AC repair, plumbers, electricians, painting, renovation and annual contracts. Free quote.",
+      "Apartment maintenance in Downtown Dubai: AC repair, plumbers, electricians, handyman, painting and fit-out in Boulevard Point, Burj Vista and more.",
     h1: "Apartment Maintenance in Downtown Dubai",
     intro:
       "Apartment maintenance in Downtown Dubai for owners, tenants, landlords and property managers. One team for AC, plumbing, electrical, painting and renovation, working to your building's rules.",
@@ -215,19 +254,31 @@ export const areaHubs: AreaHub[] = [
     servicesHeading: "Our Services in Downtown Dubai",
     services: [
       {
-        heading: "AC Repair in Downtown Dubai",
+        heading: "AC Repair & Maintenance in Downtown Dubai",
         icon: Snowflake,
-        summary: "Fan coil units, split units and thermostats repaired in the apartment.",
+        summary: "Apartment AC service and repair for fan coil, split and ducted units.",
         points: ["Weak cooling, leaks and smells", "District-cooled fan coil units", "Coil and filter cleaning"],
+        places: ["Boulevard Point", "South Ridge", "Burj Views"],
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
         image: servicePhotos["ac-maintenance-repair"],
       },
       {
+        heading: "AC Duct Cleaning in Downtown Dubai",
+        icon: Fan,
+        summary: "Dust cleared from ducts, grilles and diffusers in apartments and offices.",
+        points: ["Ducts and grilles cleaned", "Filters and drains checked", "Airflow tested room by room"],
+        places: ["Mada Residences", "8 Boulevard Walk", "Upper Crest"],
+        href: "/services/ac-duct-cleaning",
+        linkText: "AC duct cleaning",
+        image: servicePhotos["ac-duct-cleaning"],
+      },
+      {
         heading: "Plumber in Downtown Dubai",
         icon: Wrench,
         summary: "Leaks fixed at the cause before they reach the flat below.",
-        points: ["Leaks and blocked drains", "Water heaters and mixers", "Bathroom fittings"],
+        points: ["Emergency leaks and blocked drains", "Water heaters and mixers", "Bathroom fittings"],
+        places: ["Boulevard Central", "Burj Residences", "RP Heights"],
         href: "/services/plumbing",
         linkText: "Plumbing works",
         image: servicePhotos["plumbing"],
@@ -237,45 +288,60 @@ export const areaHubs: AreaHub[] = [
         icon: Zap,
         summary: "Electrical faults found and fixed, tested before we leave.",
         points: ["Tripping breakers", "Sockets and switches", "Lighting and fault finding"],
+        places: ["Emaar Square offices", "Standard Chartered Tower", "Claren Towers"],
         href: "/services/electrical",
         linkText: "Electrical works",
         image: servicePhotos["electrical"],
       },
       {
+        heading: "Handyman in Downtown Dubai",
+        icon: Hammer,
+        summary: "Small apartment repairs and fixtures, grouped into one visit.",
+        points: ["Doors, handles and fittings", "TV, shelf and mirror mounting", "Sealing and small repairs"],
+        places: ["Burj Vista", "The Signature", "South Ridge"],
+        href: "/services/handyman",
+        linkText: "Handyman services",
+        image: servicePhotos["apartment-handyman"],
+      },
+      {
         heading: "Apartment Painting in Downtown Dubai",
         icon: Paintbrush,
         summary: "Move-in, move-out and refresh painting with a clean handover.",
-        points: ["Floors and furniture protected", "Move-in and move-out repaints", "Clean handover"],
+        points: ["Move-out painting before handover", "Floors and furniture protected", "Clean handover"],
+        places: ["Claren Towers", "Burj Views", "Boulevard Point"],
         href: "/services/apartment-painting",
         linkText: "Apartment painting",
         image: "/images/painting/apartment-painting-living-room-dubai.jpg",
       },
       {
-        heading: "Apartment Renovation in Downtown Dubai",
-        icon: Home,
-        summary: "From kitchen updates to complete apartment refits.",
-        points: ["Kitchen updates", "Bathroom renovation", "New tiling and fixtures"],
-        href: "/services/renovation-fit-out",
-        linkText: "Renovation & fit-out",
-        image: servicePhotos["renovation-fit-out"],
+        heading: "Bathroom Waterproofing in Downtown Dubai",
+        icon: Bath,
+        summary: "Wet areas sealed so a small leak doesn't damage the flat below.",
+        points: ["Bathrooms and showers", "Balconies", "Wet areas"],
+        places: ["Burj Residences", "Mada Residences", "Upper Crest"],
+        href: "/services/waterproofing",
+        linkText: "Waterproofing",
+        image: "/images/services/dubai/bathroom-wet-area-new-shower-build-dubai.jpg",
       },
       {
-        heading: "Tiling Works in Downtown Dubai",
+        heading: "Tiling Repair & Carpentry in Downtown Dubai",
         icon: Layers,
-        summary: "Floor and wall tiling for bathrooms and kitchens.",
-        points: ["Regrouting", "Damaged tile replacement", "Bathroom and kitchen tiling"],
+        summary: "Tile, door and cabinet repairs for apartments and offices.",
+        points: ["Regrouting and damaged tiles", "Door and cabinet repairs", "Wardrobes and joinery"],
+        places: ["The Signature", "8 Boulevard Walk", "RP Heights"],
         href: "/services/tiling",
         linkText: "Tiling works",
         image: "/images/services/dubai/tile-grout-float-marble-joints-dubai.jpg",
       },
       {
-        heading: "Waterproofing in Downtown Dubai",
-        icon: ShieldCheck,
-        summary: "Wet areas sealed so a small leak doesn't damage the flat below.",
-        points: ["Bathrooms", "Balconies", "Wet areas"],
-        href: "/services/waterproofing",
-        linkText: "Waterproofing",
-        image: "/images/services/dubai/bathroom-wet-area-new-shower-build-dubai.jpg",
+        heading: "Apartment Renovation & Office Fit-Out in Downtown Dubai",
+        icon: Home,
+        summary: "From apartment refits to office fit-outs, managed by one team.",
+        points: ["Kitchen and bathroom renovation", "Office fit-out and partitions", "New tiling and fixtures"],
+        places: ["Burj Vista", "Emaar Square", "Standard Chartered Tower"],
+        href: "/services/renovation-fit-out",
+        linkText: "Renovation & fit-out",
+        image: servicePhotos["renovation-fit-out"],
       },
     ],
     contractHeading: "Annual Maintenance Contract in Downtown Dubai",
@@ -287,7 +353,7 @@ export const areaHubs: AreaHub[] = [
       "One unit or several",
     ],
     coverHeading: "Areas We Cover in and Around Downtown Dubai",
-    coverIntro: "We provide apartment maintenance across Downtown Dubai and nearby, including:",
+    coverIntro: "We provide apartment and office maintenance across Downtown Dubai and nearby, including:",
     communities: [
       "Burj Khalifa area and Mohammed Bin Rashid Boulevard",
       "Opera District",
@@ -295,6 +361,26 @@ export const areaHubs: AreaHub[] = [
       "DIFC",
       "Business Bay",
     ],
+    buildings: {
+      heading: "Downtown Buildings We Serve",
+      intro: "We work in residential towers and office buildings across Downtown Dubai, including:",
+      names: [
+        "Boulevard Point",
+        "Burj Vista",
+        "South Ridge",
+        "Claren Towers",
+        "Burj Views",
+        "Mada Residences",
+        "Boulevard Central",
+        "8 Boulevard Walk",
+        "Burj Residences",
+        "Upper Crest",
+        "The Signature",
+        "RP Heights",
+        "Emaar Square",
+        "Standard Chartered Tower",
+      ],
+    },
     faqs: [
       {
         question: "Do you have a handyman in Downtown Dubai?",
@@ -315,6 +401,16 @@ export const areaHubs: AreaHub[] = [
         question: "Can you handle building permits for work in my apartment?",
         answer:
           "We work with your building management on access and work permits. Some buildings need the owner or tenant to submit the request, and we'll tell you what's needed.",
+      },
+      {
+        question: "Do you work in Boulevard Point, Burj Vista and South Ridge?",
+        answer:
+          "Yes. We work in towers across Downtown Dubai, including Boulevard Point, Burj Vista, South Ridge and Claren Towers. Tell us your building and we arrange access with its management.",
+      },
+      {
+        question: "Do you maintain offices in Emaar Square?",
+        answer:
+          "Yes. We handle office AC, electrical, painting and fit-out work in Emaar Square and Standard Chartered Tower, planned around your working hours.",
       },
       {
         question: "Is the AC in my Downtown apartment district cooled?",
