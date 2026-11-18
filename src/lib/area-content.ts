@@ -1387,30 +1387,6 @@ export const areaGuides: Record<string, AreaGuide> = {
     ],
   },
   // ---- Painting (more areas) ----
-  "painting:palm-jumeirah": {
-    title: "Painting a Palm Jumeirah Home: What to Know",
-    metaDescription:
-      "Painting services on Palm Jumeirah for frond villas and shoreline apartments: salt-air exteriors, metal railings and holiday home repaints. Free quote.",
-    quickAnswer:
-      "Painting services on Palm Jumeirah cover frond villas and the island's apartments: interior repaints, exterior walls, and the metal railings, gates and pergolas that salt air attacks first. Coastal conditions make preparation and the right coating more important here than almost anywhere else in Dubai.",
-    paragraphs: [
-      "Every Palm home is close to the sea, and salt carried on the breeze settles on walls and metalwork. On exterior walls it shows as chalky, faded paint; on railings, gates and balcony fittings it shows as rust bleeding through the paint. Painting over rust only hides it for a season, so we remove loose rust, treat the metal and prime it before the topcoat.",
-      "Inside, humidity is the main enemy, especially in rooms that are closed up while the owner is away. Damp-prone walls in bathrooms and wardrobes need the cause fixed and a mould-resistant finish, otherwise the stains come back.",
-      "Many Palm villas and apartments are holiday homes or short-term rentals, where walls take more knocks than in a family home. We can repaint between bookings to a fixed date, and for villa exteriors we check with you whether the community requires approval before the work starts.",
-    ],
-    faqs: [
-      {
-        question: "Why does the paint on my Palm Jumeirah railings keep rusting?",
-        answer:
-          "Salt air corrodes steel quickly, and paint applied over rust lets it carry on underneath. Railings need the rust removed, the metal treated and primed, then a coating suited to coastal conditions.",
-      },
-      {
-        question: "Can you repaint my Palm holiday home between guests?",
-        answer:
-          "Yes. Give us the gap between bookings and we plan the work to finish in time, with furniture protected and the property cleaned afterwards.",
-      },
-    ],
-  },
   "painting:al-barsha": {
     title: "Painting Villas and Apartments in Al Barsha",
     metaDescription:

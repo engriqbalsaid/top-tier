@@ -4,7 +4,7 @@ import { renderRichText } from "@/lib/rich-text";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { dubaiAreaList, getAreasForService } from "@/lib/dubai-areas";
-import { isServiceOfferedInArea } from "@/lib/service-area-rules";
+import { isServiceOfferedInArea, movedAreaPage } from "@/lib/service-area-rules";
 import { getT } from "@/i18n/server";
 
 export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTitle: string }) {
@@ -20,15 +20,17 @@ export async function ServiceAreas({ slug, shortTitle }: { slug: string; shortTi
           description={t("Our technicians cover villas, apartments and commercial properties across Dubai, including:")}
         />
         <div className="mx-auto flex max-w-3xl flex-wrap justify-center gap-3">
-          {/* Every area is listed as coverage; only areas with their own page are links. */}
+          {/* Every area is listed as coverage; only areas with their own page (or hub) are links. */}
           {dubaiAreaList.map((area) => {
             const label = t("{service} in {area}", { service: shortTitle, area: t(area.name) });
             const chip = "inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700";
             const pin = <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />;
-            return isServiceOfferedInArea(slug, area.slug) ? (
+            // An area page replaced by an area hub links to the hub instead.
+            const href = isServiceOfferedInArea(slug, area.slug) ? `/services/${slug}/${area.slug}` : movedAreaPage(slug, area.slug);
+            return href ? (
               <Link
                 key={area.slug}
-                href={`/services/${slug}/${area.slug}`}
+                href={href}
                 className={`${chip} transition-colors hover:border-primary hover:text-primary`}
               >
                 {pin}

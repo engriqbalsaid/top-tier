@@ -73,7 +73,8 @@ export const excludedServiceAreas: Record<string, string[]> = {
   // so they redirect to it; the few with a hand-written local guide stay.
   electrical: ALL_AREAS,
   plumbing: ALL_AREAS,
-  painting: allAreasExcept("dubai-marina", "dubai-hills-estate", "palm-jumeirah", "al-barsha", "jumeirah"),
+  // Palm Jumeirah painting has its own area hub page instead (movedAreaPages below).
+  painting: allAreasExcept("dubai-marina", "dubai-hills-estate", "al-barsha", "jumeirah"),
   carpentry: ALL_AREAS,
   "water-heater": ALL_AREAS,
   waterproofing: ALL_AREAS,
@@ -164,6 +165,8 @@ export function isRetiredSubService(serviceSlug: string, slug: string): boolean 
 export const movedAreaPages: Record<string, string> = {
   "apartment-maintenance:downtown-dubai": "/areas/downtown-dubai-maintenance-services",
   "ac-maintenance-repair:downtown-dubai": "/areas/downtown-dubai-maintenance-services",
+  // Painting on Palm Jumeirah: one painting page for the island, designed like the area hubs.
+  "painting:palm-jumeirah": "/areas/painting-services-palm-jumeirah",
 };
 
 export function movedAreaPage(serviceSlug: string, areaSlug: string): string | undefined {

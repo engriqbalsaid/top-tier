@@ -4,6 +4,7 @@ import {
   Building2,
   Fan,
   Clock,
+  DoorOpen,
   Droplets,
   FileCheck,
   Hammer,
@@ -15,11 +16,12 @@ import {
   Sun,
   Users,
   VolumeX,
+  Waves,
   Wrench,
   Zap,
 } from "lucide-react";
 import type { FAQItem } from "@/types";
-import { servicePhotos } from "./images";
+import { paintingPhotos, servicePhotos } from "./images";
 
 // Area hub pages (/areas/<slug>): one page per community covering every service
 // we offer there, linking to the service pages and, where they exist, to the
@@ -48,6 +50,7 @@ export interface AreaHubHighlight {
 export interface AreaHub {
   slug: string;
   name: string; // schema areaServed
+  serviceType?: string; // schema serviceType; defaults to property maintenance
   metaTitle: string; // "| Top Tier" is appended
   metaDescription: string;
   h1: string;
@@ -60,6 +63,8 @@ export interface AreaHub {
   contractHeading: string;
   contractBody: string;
   contractPoints: string[];
+  contractLink?: { href: string; label: string }; // defaults to the maintenance contracts page
+  stepsImage?: string; // photo beside "How it works"; defaults to the apartment maintenance photo
   coverHeading: string;
   coverIntro: string;
   communities: string[];
@@ -420,6 +425,199 @@ export const areaHubs: AreaHub[] = [
     ],
     ctaHeading: "Need Maintenance in Downtown Dubai?",
     ctaBody: "Tell us your building and what needs fixing, and we'll arrange an inspection and quotation.",
+    otherArea: { href: "/areas/meydan-maintenance-services", label: "Villa maintenance in Meydan" },
+  },
+  {
+    // Single-trade hub: painting is the one service, so the cards are the kinds of
+    // painting work on the island. Replaces /services/painting-palm-jumeirah-dubai
+    // (movedAreaPages in service-area-rules.ts).
+    slug: "painting-services-palm-jumeirah",
+    name: "Palm Jumeirah, Dubai",
+    serviceType: "Painting services",
+    metaTitle: "Painting Services in Palm Jumeirah | Villas & Apartments",
+    metaDescription:
+      "Painting services in Palm Jumeirah for frond villas and Shoreline, Golden Mile and tower apartments: interiors, exteriors, railings and holiday home repaints.",
+    h1: "Painting Services in Palm Jumeirah",
+    intro:
+      "Interior and exterior painting on Palm Jumeirah for frond villas, trunk apartments and holiday homes. Surfaces prepared for sea air, furniture protected, and the work finished on the date we agree.",
+    propertyHeading: "Why Painting on the Palm Is Different",
+    propertyIntro: "Every home on the island sits close to the sea, so paint ages faster here than it does inland.",
+    highlights: [
+      { icon: Waves, title: "Salt in the Air", text: "Salt settles on walls and metal and dulls the finish." },
+      { icon: Sun, title: "Sea-Facing Sun", text: "Terraces and sea-view walls take strong sun and glare." },
+      { icon: Droplets, title: "Closed-Up Rooms", text: "Humidity builds up in homes left empty for weeks." },
+      { icon: Building2, title: "Building Rules", text: "We plan the job around your tower's access and work hours." },
+    ],
+    servicesHeading: "Our Painting Services in Palm Jumeirah",
+    services: [
+      {
+        heading: "Villa Painting on the Fronds",
+        icon: Home,
+        summary: "Interior repaints for frond villas, one room or the whole house.",
+        points: ["Double-height halls and stairwells", "Furniture moved and covered", "Colours matched to your existing walls"],
+        places: ["Signature Villas", "Garden Homes", "Frond villas"],
+        href: "/services/villa-painting",
+        linkText: "Villa painting",
+        image: paintingPhotos.luxuryLivingRoom,
+      },
+      {
+        heading: "Villa Exterior Painting",
+        icon: Sun,
+        summary: "Exterior and boundary walls repainted with coatings made for the coast.",
+        points: ["Chalky, faded paint washed and primed", "Hairline cracks filled first", "Existing colour matched where required"],
+        places: ["Canal Cove villas", "Signature Villas", "Garden Homes"],
+        href: "/services/exterior-painting",
+        linkText: "Exterior painting",
+        image: paintingPhotos.villaExterior,
+      },
+      {
+        heading: "Railings, Gates & Pergolas",
+        icon: ShieldCheck,
+        summary: "Rusting metalwork cleaned back, primed and repainted.",
+        points: ["Loose rust removed before painting", "Rust-inhibiting primer", "Brush or spray finish"],
+        places: ["Shoreline Apartments", "Frond villas", "Golden Mile"],
+        href: "/services/spray-painting",
+        linkText: "Spray painting",
+        image: paintingPhotos.balconyRailing,
+      },
+      {
+        heading: "Apartment Painting on the Palm",
+        icon: Building2,
+        summary: "Repaints for trunk and tower apartments, with lifts and corridors protected.",
+        points: ["Single rooms or full apartments", "Walls, ceilings and woodwork", "Work kept to building hours"],
+        places: ["Shoreline Apartments", "Golden Mile", "Marina Residences"],
+        href: "/services/apartment-painting",
+        linkText: "Apartment painting",
+        image: paintingPhotos.apartmentWall,
+      },
+      {
+        heading: "Holiday Home Repaints",
+        icon: Clock,
+        summary: "Touch-ups and repaints planned around your guest bookings.",
+        points: ["Scuffs and marks removed", "Finished before the next check-in", "Rooms cleaned after painting"],
+        places: ["Tiara Residences", "Oceana Residences", "Palm Views"],
+        href: "/services/move-out-painting/between-tenancy-repaint",
+        linkText: "Between-tenancy repaints",
+        image: paintingPhotos.coveredSofa,
+      },
+      {
+        heading: "Move-Out Painting",
+        icon: Paintbrush,
+        summary: "A repaint before you hand back a rented Palm villa or apartment.",
+        points: ["Holes filled and walls sanded", "Original colour restored", "Ready for the handover inspection"],
+        places: ["Golden Mile", "Marina Residences", "Shoreline Apartments"],
+        href: "/services/move-out-painting",
+        linkText: "Move-out painting",
+        image: paintingPhotos.moveOut,
+      },
+      {
+        heading: "Feature Walls",
+        icon: Layers,
+        summary: "Accent walls for living rooms, bedrooms and entrances.",
+        points: ["Colour samples before we start", "Clean, straight edges", "Matt, satin or washable finishes"],
+        places: ["Azure Residences", "Seven Palm", "One Palm"],
+        href: "/services/wall-painting",
+        linkText: "Wall painting",
+        image: paintingPhotos.darkFeature,
+      },
+      {
+        heading: "Doors & Woodwork",
+        icon: DoorOpen,
+        summary: "Front doors, internal doors and frames repainted.",
+        points: ["Sanded and primed", "Hinges and handles masked", "Brushed or sprayed finish"],
+        places: ["Garden Homes", "Canal Cove villas", "Palm Views"],
+        href: "/services/door-painting",
+        linkText: "Door painting",
+        image: paintingPhotos.interiorDoor,
+      },
+      {
+        heading: "Damp & Ceiling Stains",
+        icon: Droplets,
+        summary: "Stained ceilings and damp patches treated before repainting.",
+        points: ["Cause checked first", "Stain-blocking primer", "Mould-resistant paint in wet areas"],
+        places: ["Tiara Residences", "Oceana Residences", "Fairmont Residences"],
+        href: "/services/apartment-painting/ceiling-stain-repainting",
+        linkText: "Ceiling stain repainting",
+        image: paintingPhotos.ceilingRoller,
+      },
+    ],
+    contractHeading: "Repainting for Landlords & Holiday Homes",
+    contractBody: "Keep a Palm property ready for the next tenant or guest.",
+    contractPoints: [
+      "Painting and small repairs in one visit",
+      "Scheduled around tenancies and guest bookings",
+      "Written quote before any work starts",
+      "Suits owners, landlords and holiday home operators",
+    ],
+    contractLink: { href: "/services/holiday-home-maintenance", label: "See holiday home maintenance" },
+    stepsImage: paintingPhotos.maskingTeam,
+    coverHeading: "Where We Paint on Palm Jumeirah",
+    coverIntro: "We paint villas and apartments across the island, including:",
+    communities: [
+      "The Fronds",
+      "Signature Villas",
+      "Garden Homes",
+      "Canal Cove villas",
+      "Palm Trunk",
+      "Shoreline Apartments",
+      "Golden Mile",
+      "Marina Residences",
+      "Palm Views",
+      "The Crescent",
+      "Palm West Beach",
+    ],
+    buildings: {
+      heading: "Palm Jumeirah Towers and Residences",
+      intro: "We also take on painting work in the island's towers and residences, including:",
+      names: [
+        "Tiara Residences",
+        "Oceana Residences",
+        "Azure Residences",
+        "Seven Palm",
+        "Palm Tower",
+        "One Palm",
+        "Serenia Residences",
+        "Muraba Residences",
+        "Balqis Residence",
+        "Royal Amwaj",
+        "Fairmont Residences",
+        "The 8",
+      ],
+    },
+    faqs: [
+      {
+        question: "How much do painting services cost in Palm Jumeirah?",
+        answer:
+          "The price depends on the size of the property, how many rooms or walls are painted, the condition of the surfaces and the paint system. We inspect first and send a written quote before any work starts.",
+      },
+      {
+        question: "What paint works best for a sea-facing villa on the Palm?",
+        answer:
+          "Exterior walls need an exterior-grade paint over the right primer, and steel railings and gates need a rust-inhibiting primer under the topcoat. We recommend the system once we have seen the surface.",
+      },
+      {
+        question: "Do I need approval to repaint my villa exterior on Palm Jumeirah?",
+        answer:
+          "A change of exterior colour normally needs approval from your community or the master developer. Repainting in the current colour is usually simpler, and we can match it, but check with your community before the work is booked.",
+      },
+      {
+        question: "Can you paint my Palm apartment while I am abroad?",
+        answer:
+          "Yes. You arrange access through your building or agent, we agree the scope and the quote with you on WhatsApp, and we tell you when the work is finished.",
+      },
+      {
+        question: "Do you repaint holiday homes between guest bookings?",
+        answer:
+          "Yes. Tell us the dates between bookings and we plan the painting to finish before the next check-in, with furniture covered and the rooms cleaned afterwards.",
+      },
+      {
+        question: "How long does it take to repaint a Palm Jumeirah apartment?",
+        answer:
+          "It depends on the size of the apartment and the state of the walls. After the inspection we give you the number of days in the quote, and we work within your building's permitted hours.",
+      },
+    ],
+    ctaHeading: "Need Painters in Palm Jumeirah?",
+    ctaBody: "Send us your frond or building and a few photos, and we'll arrange an inspection and a written quote.",
     otherArea: { href: "/areas/meydan-maintenance-services", label: "Villa maintenance in Meydan" },
   },
 ];

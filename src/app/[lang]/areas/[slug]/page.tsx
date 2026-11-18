@@ -20,12 +20,14 @@ import { localize, translate } from "@/i18n/translate";
 // Area hub pages: every service we offer in one community, linking out to the
 // service pages (see src/lib/area-hubs.ts).
 
-// Photo beside the "How it works" steps (licensed stock, alt text in images.ts).
-const stepsImage = images.services["apartment-maintenance"];
+// Default photo beside the "How it works" steps (licensed stock, alt text in images.ts);
+// a hub can set its own stepsImage.
+const defaultStepsImage = images.services["apartment-maintenance"];
 
 const heroImages: Record<string, string> = {
   "downtown-dubai-maintenance-services": images.areas["downtown-dubai"],
   "meydan-maintenance-services": images.services["villa-maintenance"],
+  "painting-services-palm-jumeirah": images.areas["palm-jumeirah"],
 };
 
 export function generateStaticParams() {
@@ -58,6 +60,8 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
   if (!found) notFound();
   const hub = loc(found);
   const heroImage = heroImages[found.slug];
+  const stepsImage = found.stepsImage ?? defaultStepsImage;
+  const contractLink = hub.contractLink ?? { href: "/maintenance-contracts", label: t("See our maintenance contracts") };
   const pageUrl = `${siteConfig.url}${localizePath(`/areas/${found.slug}`, locale)}`;
 
   const schema = [
@@ -66,7 +70,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
       "@type": "Service",
       "@id": `${pageUrl}#service`,
       name: hub.h1,
-      serviceType: t("Property maintenance and technical services"),
+      serviceType: hub.serviceType ?? t("Property maintenance and technical services"),
       description: hub.metaDescription,
       inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
       url: pageUrl,
@@ -259,8 +263,8 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
                 </li>
               ))}
             </ul>
-            <Link href="/maintenance-contracts" className="mt-2 inline-flex w-fit items-center gap-1 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
-              {t("See our maintenance contracts")}
+            <Link href={contractLink.href} className="mt-2 inline-flex w-fit items-center gap-1 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
+              {contractLink.label}
               <ChevronRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
             </Link>
           </div>

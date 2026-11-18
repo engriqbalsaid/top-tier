@@ -9,6 +9,7 @@ export const arabicSegments: Record<string, string> = {
   // Area hub pages (/areas/<slug>, src/lib/area-hubs.ts)
   areas: "المناطق",
   "meydan-maintenance-services": "خدمات-الصيانة-في-ميدان",
+  "painting-services-palm-jumeirah": "خدمات-الدهان-في-نخلة-جميرا",
   "downtown-dubai-maintenance-services": "خدمات-الصيانة-في-وسط-مدينة-دبي",
   // Sections
   services: "خدمات",
