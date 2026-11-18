@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ChevronRight, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ChevronRight, MapPin, MessageCircle } from "lucide-react";
 import Link from "@/i18n/link";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -111,11 +111,6 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
             ))}
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <a href={siteConfig.phoneHref} className={`${buttonBase} bg-primary text-primary-foreground shadow-card hover:bg-red-700 focus-visible:outline-primary`}>
-              <Phone className="h-[18px] w-[18px]" aria-hidden="true" />
-              {t("Call")}{" "}
-              <span dir="ltr">{siteConfig.phoneDisplay}</span>
-            </a>
             <a
               href={siteConfig.whatsappHref()}
               target="_blank"
@@ -205,11 +200,6 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
           <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">{hub.ctaHeading}</h2>
           <p className="text-lg text-ink-200">{hub.ctaBody}</p>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <a href={siteConfig.phoneHref} className={`${buttonBase} bg-primary text-primary-foreground hover:bg-red-700 focus-visible:outline-primary`}>
-              <Phone className="h-[18px] w-[18px]" aria-hidden="true" />
-              {t("Call")}{" "}
-              <span dir="ltr">{siteConfig.phoneDisplay}</span>
-            </a>
             <a
               href={siteConfig.whatsappHref()}
               target="_blank"
