@@ -112,7 +112,8 @@ export default async function ServicesPage() {
                 {index < dubaiAreaList.length - 2 ? t(", ") : index === dubaiAreaList.length - 2 ? ` ${t("and")} ` : ""}
               </span>
             ))}
-            . {t("Each service page lists the areas where that service is available.")}
+            . {t("Each service page lists the areas where that service is available.")}{" "}
+            {renderRichText(t("For everything we do in one community, see [[maintenance services in Downtown Dubai|/areas/downtown-dubai-maintenance-services]] and [[villa maintenance in Meydan|/areas/meydan-maintenance-services]]."))}
           </p>
         </Container>
       </section>

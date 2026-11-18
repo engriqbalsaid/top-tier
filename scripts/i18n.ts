@@ -69,6 +69,7 @@ async function extract() {
   const { subServicePages } = await import("../src/lib/sub-service-pages");
   const { dubaiAreaList } = await import("../src/lib/dubai-areas");
   const { areaGuides } = await import("../src/lib/area-content");
+  const { areaHubs } = await import("../src/lib/area-hubs");
   const { generalFaqs } = await import("../src/lib/faq-data");
   const { projects, projectCategories } = await import("../src/lib/projects-data");
   const { testimonials } = await import("../src/lib/testimonials-data");
@@ -81,6 +82,7 @@ async function extract() {
     subServicePages,
     dubaiAreaList,
     Object.values(areaGuides),
+    areaHubs,
     generalFaqs,
     projects,
     projectCategories,
@@ -99,6 +101,7 @@ async function extract() {
     ...subServicePages.map((x: { slug: string }) => x.slug),
     ...dubaiAreaList.map((x: { slug: string }) => x.slug),
     ...blogPosts.map((x: { slug: string }) => x.slug),
+    ...areaHubs.map((x: { slug: string }) => x.slug),
   ];
   const noSlug = slugs.filter((slug) => !(slug in arabicSegments));
   if (noSlug.length) {

@@ -1202,6 +1202,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Downtown apartments are finished to a high standard, with stone, engineered timber, concealed fittings and designer lighting. A repair has to leave the finish as it was, so we protect floors and surfaces before we start and match parts to what is installed rather than fitting the nearest equivalent.",
       "Most Downtown towers are served by district cooling, with fan coil units in each apartment. The usual faults are on the apartment side: dirty filters and coils, blocked condensate drains causing drips, thermostats that do not respond and fan motors that are noisy or weak.",
       "Many Downtown flats are rented as holiday homes or owned by investors abroad. We can work through your property manager or directly with you, and send photos of the problem and the repair.",
+      "Need more than apartment upkeep, such as renovation, tiling or waterproofing? Our page on [[maintenance services in Downtown Dubai|/areas/downtown-dubai-maintenance-services]] covers every service we offer in the area.",
     ],
     faqs: [
       {

@@ -1,3 +1,4 @@
+import { areaHubs } from "@/lib/area-hubs";
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { services, getServiceGalleryImages } from "@/lib/services-data";
@@ -80,5 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...staticEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...blogEntries];
+  const areaHubEntries: MetadataRoute.Sitemap = areaHubs.flatMap((hub) => bothLocales(`/areas/${hub.slug}`, {}));
+
+  return [...staticEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...areaHubEntries, ...blogEntries];
 }

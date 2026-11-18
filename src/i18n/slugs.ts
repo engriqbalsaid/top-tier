@@ -6,6 +6,10 @@ import { ALL_AREAS } from "../lib/service-area-rules";
 // two. Anything without an entry here keeps its English slug (so a new page
 // still works), but `npm run i18n:check` reports it so an Arabic slug gets added.
 export const arabicSegments: Record<string, string> = {
+  // Area hub pages (/areas/<slug>, src/lib/area-hubs.ts)
+  areas: "المناطق",
+  "meydan-maintenance-services": "خدمات-الصيانة-في-ميدان",
+  "downtown-dubai-maintenance-services": "خدمات-الصيانة-في-وسط-مدينة-دبي",
   // Sections
   services: "خدمات",
   about: "من-نحن",
