@@ -3,9 +3,9 @@ import type { FAQItem } from "@/types";
 // Area hub pages (/areas/<slug>): one page per community covering every service
 // we offer there, linking to the service pages and, where they exist, to the
 // service + area pages for that community. Content supplied by the owner.
-// Keep hubs from repeating a service + area page's target: the Downtown hub is
-// "Maintenance Services in Downtown Dubai" and links to the dedicated Downtown
-// apartment maintenance and AC repair pages instead of competing with them.
+// A community with a hub has no service + area pages of its own (Downtown Dubai's
+// were retired and 301 here, see movedAreaPages in service-area-rules.ts), so the
+// hub is the one page for that community.
 
 export interface AreaHubService {
   heading: string; // H2
@@ -132,18 +132,18 @@ export const areaHubs: AreaHub[] = [
     ],
     ctaHeading: "Need Maintenance in Meydan?",
     ctaBody: "Tell us your community and what needs fixing, and we'll arrange an inspection and quotation.",
-    otherArea: { href: "/areas/downtown-dubai-maintenance-services", label: "Maintenance services in Downtown Dubai" },
+    otherArea: { href: "/areas/downtown-dubai-maintenance-services", label: "Apartment maintenance in Downtown Dubai" },
   },
   {
     slug: "downtown-dubai-maintenance-services",
     name: "Downtown Dubai",
-    metaTitle: "Downtown Dubai Maintenance Services | AC & Plumbing",
+    metaTitle: "Apartment Maintenance in Downtown Dubai | AC & Plumbing",
     metaDescription:
-      "Maintenance services in Downtown Dubai for apartments and offices: AC repair, plumbers, electricians, painting, renovation and annual contracts. Free quote.",
-    h1: "Maintenance Services in Downtown Dubai",
+      "Apartment maintenance in Downtown Dubai for apartments and offices: AC repair, plumbers, electricians, painting, renovation and annual contracts. Free quote.",
+    h1: "Apartment Maintenance in Downtown Dubai",
     intro: [
       "Top Tier Technical Services provides property maintenance in Downtown Dubai for apartment owners, tenants, landlords and property managers. AC repair, plumbing, electrical, painting and renovation are handled by one team, working to building rules and around your schedule.",
-      "We inspect first, give you a clear written quotation, and coordinate with your building management for access and work permits where needed. For a single apartment's upkeep, see our dedicated [[apartment maintenance in Downtown Dubai|/services/apartment-maintenance/downtown-dubai]] page.",
+      "We inspect first, give you a clear written quotation, and coordinate with your building management for access and work permits where needed.",
     ],
     propertyHeading: "Maintenance Built for Downtown Apartments",
     propertyBody: [
@@ -154,7 +154,7 @@ export const areaHubs: AreaHub[] = [
     services: [
       {
         heading: "AC Repair in Downtown Dubai",
-        body: "Fan coil units, split units and thermostats in Downtown apartments: weak cooling, leaks, bad smells and noise. Regular maintenance, including coil and filter cleaning, keeps your apartment comfortable through the summer. Our [[AC repair in Downtown Dubai|/services/ac-maintenance-repair/downtown-dubai]] page explains how district-cooled towers work.",
+        body: "AC repair in Downtown Dubai for fan coil units, split units and thermostats: weak cooling, leaks, bad smells and noise. Most Downtown towers are on district cooling, so the fault is usually in the apartment's fan coil unit, its drain or thermostat, which we can fix in the apartment. Regular AC maintenance, including coil and filter cleaning, keeps it comfortable through the summer.",
         href: "/services/ac-maintenance-repair",
         linkText: "AC maintenance & repair",
       },

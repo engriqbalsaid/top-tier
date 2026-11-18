@@ -1,4 +1,4 @@
-import { isServiceOfferedInArea } from "@/lib/service-area-rules";
+import { isServiceOfferedInArea, movedAreaPage } from "@/lib/service-area-rules";
 import Link from "@/i18n/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
@@ -102,7 +102,11 @@ export default async function ServicesPage() {
             {dubaiAreaList.map((area, index) => (
               <span key={area.slug}>
                 {/* Link only to area pages that exist (each has its own local guide). */}
-                {isServiceOfferedInArea("ac-maintenance-repair", area.slug) ? (
+                {movedAreaPage("ac-maintenance-repair", area.slug) ? (
+                  <Link href={movedAreaPage("ac-maintenance-repair", area.slug)!} className="font-semibold text-primary hover:underline">
+                    {t(area.name)}
+                  </Link>
+                ) : isServiceOfferedInArea("ac-maintenance-repair", area.slug) ? (
                   <Link href={`/services/ac-maintenance-repair/${area.slug}`} className="font-semibold text-primary hover:underline">
                     {t(area.name)}
                   </Link>
@@ -113,7 +117,7 @@ export default async function ServicesPage() {
               </span>
             ))}
             . {t("Each service page lists the areas where that service is available.")}{" "}
-            {renderRichText(t("For everything we do in one community, see [[maintenance services in Downtown Dubai|/areas/downtown-dubai-maintenance-services]] and [[villa maintenance in Meydan|/areas/meydan-maintenance-services]]."))}
+            {renderRichText(t("For everything we do in one community, see [[apartment maintenance in Downtown Dubai|/areas/downtown-dubai-maintenance-services]] and [[villa maintenance in Meydan|/areas/meydan-maintenance-services]]."))}
           </p>
         </Container>
       </section>

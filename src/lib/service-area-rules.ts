@@ -96,7 +96,6 @@ export const excludedServiceAreas: Record<string, string[]> = {
   // pool pages, and villa-only areas never get apartment pages.
   "ac-duct-cleaning": allAreasExcept("arabian-ranches", "al-barsha", "motor-city", "al-barari", "dubai-hills-estate"),
   "ac-maintenance-repair": allAreasExcept(
-    "downtown-dubai",
     "dubai-marina",
     "jumeirah-beach-residence",
     "business-bay",
@@ -126,7 +125,6 @@ export const excludedServiceAreas: Record<string, string[]> = {
     "dubai-marina",
     "al-barsha",
     "damac-hills",
-    "downtown-dubai",
     "business-bay",
     "jumeirah-village-circle",
     "jumeirah-lake-towers"
@@ -158,4 +156,16 @@ export const retiredSubServices: Record<string, string[]> = {
 
 export function isRetiredSubService(serviceSlug: string, slug: string): boolean {
   return retiredSubServices[serviceSlug]?.includes(slug) ?? false;
+}
+
+// Service + area pages that were replaced by an area hub page (/areas/<slug>,
+// src/lib/area-hubs.ts): their old URLs 301 there instead of to the service page.
+// Downtown Dubai has a single page, the area hub, so nothing competes with it.
+export const movedAreaPages: Record<string, string> = {
+  "apartment-maintenance:downtown-dubai": "/areas/downtown-dubai-maintenance-services",
+  "ac-maintenance-repair:downtown-dubai": "/areas/downtown-dubai-maintenance-services",
+};
+
+export function movedAreaPage(serviceSlug: string, areaSlug: string): string | undefined {
+  return movedAreaPages[`${serviceSlug}:${areaSlug}`];
 }

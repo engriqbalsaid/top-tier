@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 import path from "path";
-import { excludedServiceAreas, retiredSubServices } from "./src/lib/service-area-rules";
-import { toPublicServicePath } from "./src/i18n/slugs";
+import { excludedServiceAreas, movedAreaPage, retiredSubServices } from "./src/lib/service-area-rules";
+import { toArabicPath, toPublicServicePath } from "./src/i18n/slugs";
 
 // Removed service + area pages and retired sub-service pages, by service.
 const removedServicePages: Record<string, string[]> = { ...excludedServiceAreas };
@@ -59,23 +59,17 @@ const nextConfig: NextConfig = {
       // (its -dubai URL, so there is a single hop). English services end in
       // "-dubai"; both the old and the new source URL are covered.
       ...Object.entries(removedServicePages).flatMap(([service, areas]) =>
-        areas.flatMap((area) => [
-          {
-            source: `/services/${service}/${area}`,
-            destination: toPublicServicePath(`/services/${service}`),
-            permanent: true,
-          },
-          {
-            source: `/services/${service}-dubai/${area}`,
-            destination: toPublicServicePath(`/services/${service}`),
-            permanent: true,
-          },
-          {
-            source: `/ar/services/${service}/${area}`,
-            destination: `/ar/services/${service}`,
-            permanent: true,
-          },
-        ])
+        areas.flatMap((area) => {
+          // Pages replaced by an area hub go there; the rest go to their service page.
+          const moved = movedAreaPage(service, area);
+          const destination = moved ?? toPublicServicePath(`/services/${service}`);
+          const arabicDestination = moved ? encodeURI(`/ar${toArabicPath(moved)}`) : `/ar/services/${service}`;
+          return [
+            { source: `/services/${service}/${area}`, destination, permanent: true },
+            { source: `/services/${service}-dubai/${area}`, destination, permanent: true },
+            { source: `/ar/services/${service}/${area}`, destination: arabicDestination, permanent: true },
+          ];
+        })
       ),
     ];
   },

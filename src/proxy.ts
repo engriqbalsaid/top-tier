@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "@/i18n/slugs";
-import { isRetiredSubService, isServiceOfferedInArea } from "@/lib/service-area-rules";
+import { isRetiredSubService, isServiceOfferedInArea, movedAreaPage } from "@/lib/service-area-rules";
 
 // Agents that ask for Markdown (Accept: text/markdown) get the Markdown homepage
 // instead of HTML; browsers never send text/markdown, so they are unaffected.
@@ -61,20 +61,21 @@ export function proxy(request: NextRequest) {
     try {
       decoded = decodeURIComponent(rest);
     } catch {}
-    const arabic = toArabicPath(toEnglishPath(rest));
+    const english = toEnglishPath(rest);
+    // Removed service + area pages: next.config.ts redirects the English URLs,
+    // and the Arabic ones (any Arabic URL form) go straight to the Arabic service
+    // page, or to the area hub that replaced them, in one hop.
+    const [, section, service, area] = english.split("/");
+    if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
+      const url = request.nextUrl.clone();
+      url.pathname = encodeURI(`/ar${toArabicPath(movedAreaPage(service, area) ?? `/services/${service}`)}`);
+      return NextResponse.redirect(url, 308);
+    }
+    const arabic = toArabicPath(english);
     if (decoded !== arabic) {
       // English (or mixed) slugs under /ar: send to the Arabic URL.
       const url = request.nextUrl.clone();
       url.pathname = encodeURI(`/ar${arabic === "/" ? "" : arabic}`) || "/ar";
-      return NextResponse.redirect(url, 308);
-    }
-    const english = toEnglishPath(rest);
-    // Removed service + area pages: next.config.ts redirects the English URLs,
-    // and the Arabic ones (Arabic slugs) go to the Arabic service page here.
-    const [, section, service, area] = english.split("/");
-    if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
-      const url = request.nextUrl.clone();
-      url.pathname = encodeURI(`/ar${toArabicPath(`/services/${service}`)}`);
       return NextResponse.redirect(url, 308);
     }
     if (english === decoded) return NextResponse.next();
@@ -106,7 +107,7 @@ export function proxy(request: NextRequest) {
   const [, section, service, area] = internalPath.split("/");
   if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
     const url = request.nextUrl.clone();
-    url.pathname = toPublicServicePath(`/services/${service}`);
+    url.pathname = movedAreaPage(service, area) ?? toPublicServicePath(`/services/${service}`);
     return NextResponse.redirect(url, 301);
   }
 

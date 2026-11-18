@@ -448,31 +448,6 @@ export const areaGuides: Record<string, AreaGuide> = {
       },
     ],
   },
-  "ac-maintenance-repair:downtown-dubai": {
-    title: "AC Repair and Cleaning in Downtown Dubai Towers",
-    paragraphs: [
-      "Many Downtown towers, including those around Burj Khalifa, Dubai Mall, Old Town and South Ridge, run on district cooling, so the AC in your apartment is usually a fan coil unit (FCU) fed by the building's chilled water rather than a split unit with its own compressor. When a Downtown apartment stops cooling or smells musty, the cause is most often inside the unit: dirty filters and coils, a blocked condensate drain, a faulty thermostat or a weak fan motor.",
-      "Regular AC cleaning makes the biggest difference here. A proper clean of the filters, coils, drain tray and blower restores airflow, cuts dust and odours and reduces the chance of water leaking from the unit. We recommend a clean every three to four months for apartments that run AC most of the year.",
-      "Downtown buildings generally ask contractors to register with building management, book the service lift and work within set hours. Tell us your tower and floor when you book and we will arrange access before the visit.",
-    ],
-    faqs: [
-      {
-        question: "Do you offer AC cleaning in Downtown Dubai?",
-        answer:
-          "Yes. We clean the filters, coils, drain tray and blower of fan coil and split units in Downtown apartments and offices, and clear the condensate drain at the same time.",
-      },
-      {
-        question: "Why is my Downtown apartment AC blowing warm air?",
-        answer:
-          "In district-cooled towers the usual causes are dirty filters or coils, a faulty thermostat or valve, or a weak fan in the fan coil unit. If the problem is the building's chilled water supply, we will say so, so you can raise it with building management.",
-      },
-      {
-        question: "Which Downtown buildings do you cover?",
-        answer:
-          "We cover apartments, serviced residences and offices across Downtown Dubai. Tell us your building when you request a quote and we will confirm access requirements.",
-      },
-    ],
-  },
   "ac-maintenance-repair:jumeirah-village-circle": {
     title: "AC Repair in Jumeirah Village Circle (JVC)",
     paragraphs: [
@@ -1189,31 +1164,6 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can you deal with my tenant directly?",
         answer:
           "Yes. We arrange access with the tenant, carry out the repair and send you photos and a short report.",
-      },
-    ],
-  },
-  "apartment-maintenance:downtown-dubai": {
-    title: "Apartment Maintenance in Downtown Dubai",
-    metaDescription:
-      "Apartment maintenance in Downtown Dubai towers and serviced residences: AC, plumbing, electrical and finishes, with strict access rules handled.",
-    quickAnswer:
-      "Apartment maintenance in Downtown Dubai covers repairs inside high-end towers and serviced residences: AC fan coil units, plumbing, electrical, lighting, doors and premium finishes. Buildings here have strict access and working-hour rules, so we arrange permits with building management before we arrive.",
-    paragraphs: [
-      "Downtown apartments are finished to a high standard, with stone, engineered timber, concealed fittings and designer lighting. A repair has to leave the finish as it was, so we protect floors and surfaces before we start and match parts to what is installed rather than fitting the nearest equivalent.",
-      "Most Downtown towers are served by district cooling, with fan coil units in each apartment. The usual faults are on the apartment side: dirty filters and coils, blocked condensate drains causing drips, thermostats that do not respond and fan motors that are noisy or weak.",
-      "Many Downtown flats are rented as holiday homes or owned by investors abroad. We can work through your property manager or directly with you, and send photos of the problem and the repair.",
-      "Need more than apartment upkeep, such as renovation, tiling or waterproofing? Our page on [[maintenance services in Downtown Dubai|/areas/downtown-dubai-maintenance-services]] covers every service we offer in the area.",
-    ],
-    faqs: [
-      {
-        question: "Do Downtown Dubai buildings need a permit for repairs?",
-        answer:
-          "Most require contractor registration and approved working hours, and some need a work permit for noisy jobs. We arrange this with building management before the visit.",
-      },
-      {
-        question: "Can you repair premium fittings and finishes?",
-        answer:
-          "Yes. We protect surfaces before work and match replacement parts to what is installed. If a part needs ordering, we tell you before we start.",
       },
     ],
   },
