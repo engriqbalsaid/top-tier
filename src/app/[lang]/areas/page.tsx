@@ -5,6 +5,7 @@ import { QuoteSection } from "@/components/home/QuoteSection";
 import { AreaSearch, type AreaCard } from "@/components/areas/AreaSearch";
 import { areaHubLinks, areaPages } from "@/lib/area-pages";
 import { areaHeroImage } from "@/lib/area-page-links";
+import { areaPhotos } from "@/lib/area-photos";
 import { getAreaBySlug } from "@/lib/dubai-areas";
 import { images } from "@/lib/images";
 import { renderRichText } from "@/lib/rich-text";
@@ -45,10 +46,18 @@ export default async function AreasPage() {
     name: t(hub.name),
     href: hub.href,
     summary: t(hub.summary),
-    image: images.areas[hub.slug] ?? images.services["villa-maintenance"],
+    image: areaPhotos[hub.slug]?.[0].src ?? images.areas[hub.slug] ?? images.services["villa-maintenance"],
     keywords: `${hub.name} ${t(hub.name)}`.toLowerCase(),
   }));
   const cards = [...pages, ...hubs].sort((a, b) => a.name.localeCompare(b.name, locale));
+  // Creative Commons photos on the cards need a visible credit.
+  const credits = [...areaPages.map((page) => page.slug), ...areaHubLinks.map((hub) => hub.slug)]
+    .flatMap((slug) => {
+      const photo = areaPhotos[slug]?.[0];
+      const name = getAreaBySlug(slug)?.name ?? areaHubLinks.find((hub) => hub.slug === slug)?.name;
+      return photo && name ? [{ name: t(name), photo }] : [];
+    })
+    .sort((a, b) => a.name.localeCompare(b.name, locale));
 
   const pageUrl = `${siteConfig.url}${localizePath("/areas", locale)}`;
   const schema = {
@@ -102,6 +111,26 @@ export default async function AreasPage() {
           <p className="mx-auto max-w-2xl text-center text-sm text-ink-500">
             {renderRichText(t("Don't see your area listed? [[Contact us|/contact]] to confirm coverage for your location."))}
           </p>
+          {credits.length > 0 && (
+            <details className="mx-auto w-full max-w-3xl text-xs text-ink-500">
+              <summary className="cursor-pointer text-center font-semibold text-ink-600">{t("Photo credits")}</summary>
+              <ul className="mt-3 grid gap-1 sm:grid-cols-2">
+                {credits.map(({ name, photo }) => (
+                  <li key={photo.src}>
+                    <span className="font-semibold text-ink-700">{name}</span> ·{" "}
+                    <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                      {photo.author}
+                    </a>
+                    ,{" "}
+                    <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline">
+                      {photo.license}
+                    </a>
+                    , {t("via Wikimedia Commons")}
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
         </Container>
       </section>
 

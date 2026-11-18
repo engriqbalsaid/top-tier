@@ -4,8 +4,9 @@ import { areaPhotos } from "@/lib/area-photos";
 import { getT } from "@/i18n/server";
 
 // Community photo(s) with the credit line the Creative Commons licence requires.
-export async function AreaPhotos({ areaSlug, areaName }: { areaSlug: string; areaName: string }) {
-  const photos = areaPhotos[areaSlug];
+// skipFirst: the first photo is already the page hero (with its credit there).
+export async function AreaPhotos({ areaSlug, areaName, skipFirst = false }: { areaSlug: string; areaName: string; skipFirst?: boolean }) {
+  const photos = areaPhotos[areaSlug]?.slice(skipFirst ? 1 : 0);
   if (!photos?.length) return null;
   const t = await getT();
   return (

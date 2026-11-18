@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
+import { areaPhotos } from "@/lib/area-photos";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import type { AreaPage } from "@/lib/area-pages";
 import { areaServiceLinks, areaHeroImage, areaHeroAlt } from "@/lib/area-page-links";
@@ -29,6 +30,8 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
   // Second photo beside the paragraphs: the home type the area is known for.
   const sidePhoto = page.homes[0] === "villa" ? images.services["villa-maintenance"] : images.services["apartment-maintenance"];
   const links = areaServiceLinks(page);
+  // Credited (Creative Commons) photo used as the hero: its credit goes in the hero.
+  const heroCredit = areaPhotos[page.slug]?.[0];
 
   const schema = [
     {
@@ -100,6 +103,19 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
           </p>
           {whatsapp}
         </Container>
+        {heroCredit && (
+          <p className="absolute bottom-2 end-3 text-[11px] text-white/70">
+            {t("Photo")}:{" "}
+            <a href={heroCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+              {heroCredit.author}
+            </a>
+            , {t("licensed")}{" "}
+            <a href={heroCredit.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline">
+              {heroCredit.license}
+            </a>
+            , {t("via Wikimedia Commons")}
+          </p>
+        )}
       </section>
 
       {/* About the area: short paragraphs beside a photo */}
@@ -126,7 +142,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
         </Container>
       </section>
 
-      <AreaPhotos areaSlug={page.slug} areaName={areaName} />
+      <AreaPhotos areaSlug={page.slug} areaName={areaName} skipFirst />
 
       {/* Every service we offer here, with the area in the link text */}
       <section className="bg-surface py-16 sm:py-20">
