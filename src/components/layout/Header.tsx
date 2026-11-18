@@ -16,6 +16,7 @@ export async function Header() {
   const primaryLinks = [
     { label: t("Home"), href: "/" },
     { label: t("About Us"), href: "/about" },
+    { label: t("Areas"), href: "/areas" },
     { label: t("Projects"), href: "/projects" },
     { label: t("Maintenance Contracts"), href: "/maintenance-contracts" },
     { label: t("Blog"), href: "/blog" },

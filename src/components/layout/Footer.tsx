@@ -16,6 +16,7 @@ const sisterBrands = [
 const companyLinks = [
   { label: tx("About Us"), href: "/about" },
   { label: tx("Our Services"), href: "/services" },
+  { label: tx("Areas We Cover"), href: "/areas" },
   { label: tx("Projects"), href: "/projects" },
   { label: tx("Maintenance Contracts"), href: "/maintenance-contracts" },
   { label: tx("Blog"), href: "/blog" },
@@ -25,6 +26,7 @@ const companyLinks = [
 // Service pages that are not in the trade list above but should be reachable
 // from every page (and from the homepage HTML) so Google can discover them.
 const extraFooterServices = [
+  "handyman",
   "leak-detection",
   "water-heater",
   "drain-cleaning",

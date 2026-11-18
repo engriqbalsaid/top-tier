@@ -1,4 +1,6 @@
 import { areaHubs } from "@/lib/area-hubs";
+import { areaPages } from "@/lib/area-pages";
+import { areaHeroImage } from "@/lib/area-page-links";
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { services, getServiceGalleryImages } from "@/lib/services-data";
@@ -82,6 +84,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const areaHubEntries: MetadataRoute.Sitemap = areaHubs.flatMap((hub) => bothLocales(`/areas/${hub.slug}`, {}));
+  const areaPageEntries: MetadataRoute.Sitemap = [
+    ...bothLocales("/areas", {}),
+    ...areaPages.flatMap((page) => bothLocales(`/areas/${page.slug}`, { images: uniqueImages([areaHeroImage(page.slug)]) })),
+  ];
 
-  return [...staticEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...areaHubEntries, ...blogEntries];
+  return [...staticEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...areaHubEntries, ...areaPageEntries, ...blogEntries];
 }

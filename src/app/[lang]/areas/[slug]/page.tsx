@@ -9,6 +9,9 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { areaHubPromises, areaHubSteps, areaHubs, getAreaHub } from "@/lib/area-hubs";
+import { areaPages, getAreaPage } from "@/lib/area-pages";
+import { areaHeroImage } from "@/lib/area-page-links";
+import { AreaPageView } from "@/components/areas/AreaPageView";
 import { imageAlts, images } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
 import { absoluteUrl, organizationRef } from "@/lib/schema";
@@ -17,8 +20,9 @@ import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 
-// Area hub pages: every service we offer in one community, linking out to the
-// service pages (see src/lib/area-hubs.ts).
+// Two kinds of page share /areas/<slug>:
+// - area pages, one per Dubai area (src/lib/area-pages.ts), rendered by AreaPageView;
+// - area hubs, every service in one community or one trade on the Palm (src/lib/area-hubs.ts).
 
 // Default photo beside the "How it works" steps (licensed stock, alt text in images.ts);
 // a hub can set its own stepsImage.
@@ -31,12 +35,18 @@ const heroImages: Record<string, string> = {
 };
 
 export function generateStaticParams() {
-  return areaHubs.map((hub) => ({ slug: hub.slug }));
+  return [...areaHubs.map((hub) => ({ slug: hub.slug })), ...areaPages.map((page) => ({ slug: page.slug }))];
 }
 
 export async function generateMetadata(props: PageProps<"/[lang]/areas/[slug]">): Promise<Metadata> {
   const { lang, slug } = await props.params;
   if (!isLocale(lang)) return {};
+  const areaPage = getAreaPage(slug);
+  if (areaPage) {
+    const page = localize(lang, areaPage);
+    const base = buildMetadata({ locale: lang, path: `/areas/${slug}`, title: page.metaTitle, description: page.metaDescription, image: areaHeroImage(slug) });
+    return { ...base, openGraph: { ...base.openGraph, title: `${page.metaTitle} | ${translate(lang, siteConfig.name)}` } };
+  }
   const found = getAreaHub(slug);
   if (!found) return {};
   const hub = localize(lang, found);
@@ -55,6 +65,8 @@ const buttonBase =
 
 export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]">) {
   const { slug } = await props.params;
+  const areaPage = getAreaPage(slug);
+  if (areaPage) return <AreaPageView page={areaPage} />;
   const { locale, t, localize: loc } = await getLocalized();
   const found = getAreaHub(slug);
   if (!found) notFound();
@@ -121,7 +133,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
         )}
         <div className="absolute inset-0 bg-gradient-to-r from-ink-950/85 via-ink-950/65 to-ink-950/30 rtl:bg-gradient-to-l" />
         <Container className="relative flex flex-col gap-6 py-16 sm:py-20">
-          <Breadcrumbs tone="dark" items={[{ label: hub.h1 }]} />
+          <Breadcrumbs tone="dark" items={[{ label: t("Areas We Cover"), href: "/areas" }, { label: hub.h1 }]} />
           <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{hub.h1}</h1>
           <p data-speakable="" className="max-w-2xl text-lg leading-relaxed text-ink-200">
             {hub.intro}
