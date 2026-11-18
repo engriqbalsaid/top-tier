@@ -90,24 +90,26 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
-  // Old service URLs (/services/villa-maintenance/...) move permanently to the
-  // -dubai URLs. Every old URL has exactly one new URL, so rankings carry over.
-  // Pages with a standalone URL (see publicPathAliases in src/i18n/slugs.ts)
-  // also 301 from their earlier -dubai URL.
-  const publicPath = toPublicServicePath(toInternalServicePath(pathname));
-  if (publicPath !== pathname) {
-    const url = request.nextUrl.clone();
-    url.pathname = publicPath;
-    return NextResponse.redirect(url, 301);
-  }
-
-  // Removed service + area pages: their one-level URL (/services/ac-cleaning-deira-dubai)
-  // 301s to the service page, like the older two-level URLs do in next.config.ts.
+  // Removed service + area pages, in any URL form (/areas/x-services-deira,
+  // /services/x-deira-dubai, /services/x-dubai/deira): one 301 to the service page,
+  // or to the area hub that replaced them.
   const internalPath = toInternalServicePath(pathname);
   const [, section, service, area] = internalPath.split("/");
   if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
     const url = request.nextUrl.clone();
     url.pathname = movedAreaPage(service, area) ?? toPublicServicePath(`/services/${service}`);
+    return NextResponse.redirect(url, 301);
+  }
+
+  // Old service URLs (/services/villa-maintenance/...) move permanently to the
+  // -dubai URLs, and service + area pages to /areas/<service>-services-<area>.
+  // Every old URL has exactly one new URL, so rankings carry over. Pages with a
+  // standalone URL (see publicPathAliases in src/i18n/slugs.ts) also 301 from
+  // their earlier -dubai URL.
+  const publicPath = toPublicServicePath(internalPath);
+  if (publicPath !== pathname) {
+    const url = request.nextUrl.clone();
+    url.pathname = publicPath;
     return NextResponse.redirect(url, 301);
   }
 

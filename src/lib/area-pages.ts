@@ -68,7 +68,7 @@ export const areaPages: AreaPage[] = [
           "Yes. Send us the list and a few photos, and our handyman works through it in one visit. If a job needs a specialist, we tell you before we start.",
       },
     ],
-    nearby: ["jumeirah-beach-residence", "jumeirah-lake-towers", "palm-jumeirah"],
+    nearby: ["jumeirah-beach-residence", "jumeirah-lake-towers", "palm-jumeirah", "dubai-harbour"],
   },
   {
     slug: "jumeirah-beach-residence",
@@ -149,7 +149,7 @@ export const areaPages: AreaPage[] = [
           "We check the AC unit, filters, gas level and thermostat, and tell you whether the unit is working properly or is undersized for the room.",
       },
     ],
-    nearby: ["jumeirah", "al-barsha", "dubai-silicon-oasis"],
+    nearby: ["jumeirah", "al-barsha", "dubai-silicon-oasis", "city-walk"],
   },
   {
     slug: "jumeirah-village-circle",
@@ -186,7 +186,7 @@ export const areaPages: AreaPage[] = [
           "Yes. As well as apartments, we look after JVC townhouses and villas, including their roofs, terraces and outdoor lighting.",
       },
     ],
-    nearby: ["al-barsha", "motor-city", "dubai-hills-estate"],
+    nearby: ["al-barsha", "motor-city", "dubai-hills-estate", "jumeirah-village-triangle"],
   },
   {
     slug: "arabian-ranches",
@@ -223,7 +223,7 @@ export const areaPages: AreaPage[] = [
           "Changes to the look of the villa usually do. Like-for-like repairs often don't, but check with your community first and we can help with the details they ask for.",
       },
     ],
-    nearby: ["motor-city", "damac-hills", "the-springs-and-the-meadows"],
+    nearby: ["motor-city", "damac-hills", "the-springs-and-the-meadows", "tilal-al-ghaf"],
   },
   {
     slug: "dubai-hills-estate",
@@ -259,7 +259,7 @@ export const areaPages: AreaPage[] = [
           "Yes. We add lighting points, install fittings and paint feature walls, and tell you if any change needs community approval.",
       },
     ],
-    nearby: ["al-barsha", "al-barari", "jumeirah-village-circle"],
+    nearby: ["al-barsha", "al-barari", "jumeirah-village-circle", "arjan"],
   },
   {
     slug: "al-barsha",
@@ -294,7 +294,7 @@ export const areaPages: AreaPage[] = [
         answer: "Yes. We cover Al Barsha 1, 2 and 3 and Al Barsha South.",
       },
     ],
-    nearby: ["jumeirah-village-circle", "dubai-hills-estate", "jumeirah"],
+    nearby: ["jumeirah-village-circle", "dubai-hills-estate", "jumeirah", "al-sufouh"],
   },
   {
     slug: "mirdif",
@@ -364,7 +364,7 @@ export const areaPages: AreaPage[] = [
         answer: "Yes. We work in the residential and office towers across all JLT clusters.",
       },
     ],
-    nearby: ["dubai-marina", "jumeirah-beach-residence", "emirates-hills"],
+    nearby: ["dubai-marina", "jumeirah-beach-residence", "emirates-hills", "jumeirah-islands"],
   },
   {
     slug: "the-springs-and-the-meadows",
@@ -436,7 +436,7 @@ export const areaPages: AreaPage[] = [
           "Yes. We service and repair central and ducted AC systems, including air handling units and duct cleaning.",
       },
     ],
-    nearby: ["the-springs-and-the-meadows", "jumeirah-lake-towers", "dubai-marina"],
+    nearby: ["the-springs-and-the-meadows", "jumeirah-lake-towers", "dubai-marina", "the-lakes"],
   },
   {
     slug: "dubai-silicon-oasis",
@@ -506,7 +506,7 @@ export const areaPages: AreaPage[] = [
         answer: "Yes. We work in the trunk apartments as well as in the frond villas and the towers on the island.",
       },
     ],
-    nearby: ["dubai-marina", "jumeirah-beach-residence", "jumeirah"],
+    nearby: ["dubai-marina", "jumeirah-beach-residence", "jumeirah", "dubai-harbour"],
   },
   {
     slug: "al-barari",
@@ -575,7 +575,7 @@ export const areaPages: AreaPage[] = [
         answer: "Yes. We maintain the townhouses and villas in Green Community Motor City.",
       },
     ],
-    nearby: ["arabian-ranches", "damac-hills", "jumeirah-village-circle"],
+    nearby: ["arabian-ranches", "damac-hills", "jumeirah-village-circle", "dubai-sports-city"],
   },
   {
     slug: "damac-hills",
@@ -678,7 +678,7 @@ export const areaPages: AreaPage[] = [
         answer: "Yes. We carry out AC, electrical, plumbing and painting work for businesses in converted villas.",
       },
     ],
-    nearby: ["al-barsha", "palm-jumeirah", "bur-dubai"],
+    nearby: ["al-barsha", "palm-jumeirah", "bur-dubai", "al-wasl"],
   },
   {
     slug: "deira",
@@ -712,7 +712,7 @@ export const areaPages: AreaPage[] = [
         answer: "Yes. We work across Deira, including Al Qusais, Al Garhoud, Al Rigga and Port Saeed.",
       },
     ],
-    nearby: ["bur-dubai", "mirdif", "international-city"],
+    nearby: ["bur-dubai", "mirdif", "international-city", "dubai-festival-city"],
   },
   {
     slug: "bur-dubai",
@@ -747,6 +747,710 @@ export const areaPages: AreaPage[] = [
       },
     ],
     nearby: ["deira", "jumeirah", "business-bay"],
+  },
+  {
+    slug: "dubai-harbour",
+    homes: ["apartment"],
+    summary: "New beachfront towers between Dubai Marina and Palm Jumeirah.",
+    metaTitle: "Dubai Harbour Home Maintenance & Repairs",
+    metaDescription:
+      "Home maintenance in Dubai Harbour and Emaar Beachfront: AC, plumbing, electrical, painting and handyman work for new sea-view apartments. Free quote.",
+    h1: "Home Maintenance in Dubai Harbour",
+    intro: "Repairs and upkeep for the beachfront apartment towers of Dubai Harbour and Emaar Beachfront.",
+    aboutHeading: "New Towers by the Sea",
+    paragraphs: [
+      "Dubai Harbour sits on the coast between Dubai Marina and Palm Jumeirah, with Emaar Beachfront's residential towers on their own stretch of beach.",
+      "Most towers here were handed over recently, so snagging, first AC services and small changes after move-in are the most common jobs.",
+      "Sea-facing balconies take salt and wind all year, which shows first on door seals, glass fixings and outdoor AC parts.",
+    ],
+    places: ["Emaar Beachfront", "Beach Vista", "Sunrise Bay", "Marina Vista", "Grand Bleu Tower", "Palace Beach Residence", "Seapoint", "Beachgate by Address"],
+    faqs: [
+      {
+        question: "Can you fix snags in my new Emaar Beachfront apartment?",
+        answer: "Yes. We go through your snag list and fix what falls within our trades, from paint and doors to fittings and silicone.",
+      },
+      {
+        question: "Do you work within the building rules at Dubai Harbour?",
+        answer: "Yes. We book access with building management in advance and keep to the permitted working hours.",
+      },
+      {
+        question: "My balcony door lets in wind and sand. Can you fix it?",
+        answer: "Usually, yes. We adjust the door, replace worn seals and brushes, and clean the track so it closes tightly.",
+      },
+    ],
+    nearby: ["dubai-marina", "palm-jumeirah", "jumeirah-beach-residence"],
+  },
+  {
+    slug: "al-sufouh",
+    homes: ["villa", "apartment"],
+    summary: "Coastal villas and newer apartments near Knowledge Park.",
+    metaTitle: "Al Sufouh Home Services & Repairs",
+    metaDescription:
+      "Home services in Al Sufouh for villas and apartments: AC, plumbing, electrical, painting, handyman and water tank work near Knowledge Park. Free quote.",
+    h1: "Home Services in Al Sufouh",
+    intro: "Maintenance and repairs for villas and apartments in Al Sufouh 1 and Al Sufouh 2, between Al Barsha and the coast.",
+    aboutHeading: "Between the Beach and Sheikh Zayed Road",
+    paragraphs: [
+      "Al Sufouh runs along the coast south of Umm Suqeim, with private villas near the sea, newer apartment buildings and the Knowledge Park campus.",
+      "Many of the villas are independent homes, so owners look after their own roofs, tanks, pumps and outdoor areas.",
+      "The newer apartment buildings attract tenants who work in Media City and Internet City, so move-in checks and AC servicing are frequent.",
+    ],
+    places: ["Al Sufouh 1", "Al Sufouh 2", "Dubai Knowledge Park", "Al Sufouh Road side", "Madinat Jumeirah area"],
+    faqs: [
+      {
+        question: "Do you maintain independent villas in Al Sufouh?",
+        answer: "Yes. We look after the whole villa, including the AC, plumbing, electrics, water tank, pump and roof waterproofing.",
+      },
+      {
+        question: "Can you check an Al Sufouh apartment before I move in?",
+        answer: "Yes. We test the AC, taps, drains, sockets and fittings and fix the faults before you move in.",
+      },
+      {
+        question: "Do you also cover Al Sufouh 2?",
+        answer: "Yes. We work in Al Sufouh 1 and Al Sufouh 2, as well as near Knowledge Park.",
+      },
+    ],
+    nearby: ["al-barsha", "dubai-media-city", "jumeirah"],
+  },
+  {
+    slug: "city-walk",
+    homes: ["apartment"],
+    summary: "Low-rise apartments above shops and restaurants in Al Wasl.",
+    metaTitle: "City Walk Apartment Repairs & Maintenance",
+    metaDescription:
+      "Repairs and maintenance for City Walk apartments: AC, plumbing, electrical, painting and handyman work, arranged with your building. Free quote.",
+    h1: "Home Maintenance in City Walk",
+    intro: "Repairs and upkeep for the apartments of City Walk, the low-rise district of homes, shops and restaurants off Al Wasl Road.",
+    aboutHeading: "Apartments Above the Street",
+    paragraphs: [
+      "City Walk is a walkable district of low-rise residential buildings set above shops, cafés and restaurants, with a newer phase around Central Park.",
+      "Apartments here are finished to a high standard, so repairs need matching materials and careful protection of floors and joinery.",
+      "Because the buildings sit over busy retail streets, contractors follow set routes, loading times and working hours.",
+    ],
+    places: ["City Walk residential buildings", "Central Park at City Walk", "City Walk Crestlane", "Coca-Cola Arena area", "Al Wasl Road side"],
+    faqs: [
+      {
+        question: "Can you repair high-end finishes in a City Walk apartment?",
+        answer: "Yes. We match paint, grout and fittings to what is installed and protect floors and joinery while we work.",
+      },
+      {
+        question: "Do you arrange access with City Walk building management?",
+        answer: "Yes. We book the visit, the loading time and any permit the building asks for before we arrive.",
+      },
+      {
+        question: "Do you service the AC in City Walk apartments?",
+        answer: "Yes. We clean and service the indoor units, clear drain lines and fix cooling faults and leaks.",
+      },
+    ],
+    nearby: ["al-wasl", "jumeirah", "business-bay"],
+  },
+  {
+    slug: "al-wasl",
+    homes: ["villa"],
+    summary: "Established family villas between Jumeirah and Sheikh Zayed Road.",
+    metaTitle: "Al Wasl Villa Repairs & Home Services",
+    metaDescription:
+      "Home services in Al Wasl for older family villas: AC, plumbing, electrical, painting, waterproofing and water tank work near Safa Park. Free quote.",
+    h1: "Home Services in Al Wasl",
+    intro: "Maintenance and repairs for the family villas of Al Wasl, near Safa Park and Al Wasl Road.",
+    aboutHeading: "Older Villas in the Heart of the City",
+    paragraphs: [
+      "Al Wasl is an established residential area of independent family villas, set between the Jumeirah coast and Sheikh Zayed Road.",
+      "Many villas here are decades old. Their pipes, wiring and roof waterproofing often need more than a patch repair.",
+      "Some villas have been turned into offices, nurseries or clinics, which need work planned around their opening hours.",
+    ],
+    places: ["Al Wasl villas", "Safa Park area", "Al Wasl Road side", "Box Park area", "Al Satwa edge"],
+    faqs: [
+      {
+        question: "Can you rewire parts of an older Al Wasl villa?",
+        answer: "Yes. We test the circuits, replace the unsafe or overloaded parts and upgrade the distribution board if it needs it.",
+      },
+      {
+        question: "Do you fix roof leaks in Al Wasl villas?",
+        answer: "Yes. We find the point where water gets in, renew the roof waterproofing and repair the ceiling inside.",
+      },
+      {
+        question: "Do you work in villas used as nurseries or offices?",
+        answer: "Yes. We plan the work outside opening hours where possible and keep the site safe and tidy.",
+      },
+    ],
+    nearby: ["city-walk", "jumeirah", "al-barsha"],
+  },
+  {
+    slug: "jumeirah-village-triangle",
+    homes: ["villa", "apartment"],
+    summary: "Villas, townhouses and low-rise apartments in a quieter community.",
+    metaTitle: "JVT Home Maintenance & Repair Services",
+    metaDescription:
+      "Home maintenance in JVT (Jumeirah Village Triangle) for villas, townhouses and apartments: AC, plumbing, electrical, painting and handyman work.",
+    h1: "Home Maintenance in JVT",
+    intro: "Repairs and maintenance in Jumeirah Village Triangle, for its villas and townhouses and for the low-rise apartment buildings.",
+    aboutHeading: "Villas and Apartments in JVT",
+    paragraphs: [
+      "Jumeirah Village Triangle is split into numbered districts, with clusters of villas and townhouses and a growing number of low-rise apartment buildings.",
+      "Many of the original villas are now old enough to need AC replacements, bathroom upgrades and roof waterproofing checks.",
+      "The newer apartment buildings bring a different mix of jobs: snags in new units, AC servicing and repaints between tenants.",
+    ],
+    places: ["District 1", "District 2", "District 3", "District 4", "District 7", "District 9", "JVT villa clusters"],
+    faqs: [
+      {
+        question: "Do you maintain the original villas in JVT?",
+        answer: "Yes. We service and replace AC systems, repair plumbing and electrics and renew waterproofing in JVT villas.",
+      },
+      {
+        question: "Can you repaint a JVT apartment between tenants?",
+        answer: "Yes. We fill and sand the walls and repaint in the original colour, ready for the next tenant.",
+      },
+      {
+        question: "Do you work in every JVT district?",
+        answer: "Yes. We work across Jumeirah Village Triangle, in the villa clusters and the apartment buildings.",
+      },
+    ],
+    nearby: ["jumeirah-village-circle", "jumeirah-park", "al-barsha"],
+  },
+  {
+    slug: "al-furjan",
+    homes: ["villa", "apartment"],
+    summary: "Townhouses, villas and low-rise apartments near Ibn Battuta.",
+    metaTitle: "Al Furjan Home Services & Repairs",
+    metaDescription:
+      "Home services in Al Furjan and Furjan West for townhouses, villas and apartments: AC, plumbing, electrical, painting and handyman work. Free quote.",
+    h1: "Home Services in Al Furjan",
+    intro: "Maintenance and repairs for townhouses, villas and apartments in Al Furjan and Furjan West.",
+    aboutHeading: "A Growing Family Community",
+    paragraphs: [
+      "Al Furjan is a family community near Ibn Battuta and Sheikh Zayed Road, with townhouses, villas and low-rise apartment buildings around a central pavilion.",
+      "The first townhouses date from the early 2010s, while many apartment buildings are recent, so the work ranges from worn fittings to new-build snags.",
+      "Townhouse roofs and terraces face strong sun, so waterproofing and exterior paint need checking every few years.",
+    ],
+    places: ["Furjan West", "Quortaj villas", "Dubai Style villas", "Masakin Al Furjan", "Azizi buildings", "Al Furjan Pavilion area"],
+    faqs: [
+      {
+        question: "Do you work in Furjan West as well as Al Furjan?",
+        answer: "Yes. We cover the townhouses, villas and apartment buildings in both Al Furjan and Furjan West.",
+      },
+      {
+        question: "Can you waterproof the roof of my Al Furjan townhouse?",
+        answer: "Yes. We inspect the existing roof, renew the waterproofing and check the drains so water runs off properly.",
+      },
+      {
+        question: "Do you fix snags in new Al Furjan apartments?",
+        answer: "Yes. Send us your snag list and we fix the items in our trades, such as doors, paint, fittings and tiles.",
+      },
+    ],
+    nearby: ["the-gardens", "jumeirah-park", "jebel-ali"],
+  },
+  {
+    slug: "jumeirah-park",
+    homes: ["villa"],
+    summary: "Large detached villas in a leafy, gated community.",
+    metaTitle: "Jumeirah Park Villa Repairs & Home Services",
+    metaDescription:
+      "Home services in Jumeirah Park for large detached villas: AC, plumbing, electrical, painting, pool, waterproofing and handyman work. Free quote.",
+    h1: "Home Services in Jumeirah Park",
+    intro: "Maintenance and repairs for the large family villas of Jumeirah Park, on big plots with private gardens.",
+    aboutHeading: "Big Villas With Big Gardens",
+    paragraphs: [
+      "Jumeirah Park is a gated community of detached villas in three styles, Legacy, Regional and Heritage, on wide plots with mature trees.",
+      "The villas were handed over from around 2010, so original AC systems, water heaters and pool equipment are often due for replacement.",
+      "Large gardens mean more outdoor work: irrigation leaks, garden lighting, pergolas and pool repairs.",
+    ],
+    places: ["Legacy villas", "Regional villas", "Heritage villas", "Legacy Nova", "Jumeirah Park Pavilion area"],
+    faqs: [
+      {
+        question: "Can you replace the AC in a Legacy villa in Jumeirah Park?",
+        answer: "Yes. We check the existing system, recommend a replacement for each zone and handle the removal and installation.",
+      },
+      {
+        question: "Do you repair garden lighting in Jumeirah Park?",
+        answer: "Yes. We trace faults in outdoor circuits, replace damaged fittings and make the connections weatherproof.",
+      },
+      {
+        question: "Do you service private pools in Jumeirah Park?",
+        answer: "Yes. We service the pump and filter, balance the water and repair leaks and loose tiles.",
+      },
+    ],
+    nearby: ["jumeirah-islands", "jumeirah-village-triangle", "the-lakes"],
+  },
+  {
+    slug: "jumeirah-islands",
+    homes: ["villa"],
+    summary: "Villas on man-made islands surrounded by lakes.",
+    metaTitle: "Jumeirah Islands Villa Repairs & Home Services",
+    metaDescription:
+      "Home services in Jumeirah Islands for lakeside villas: AC, plumbing, electrical, painting, pool, waterproofing and damp repairs. Free quote.",
+    h1: "Home Services in Jumeirah Islands",
+    intro: "Maintenance and repairs for the lakeside villas of Jumeirah Islands, cluster by cluster.",
+    aboutHeading: "Living on the Water",
+    paragraphs: [
+      "Jumeirah Islands is a community of villa clusters built on man-made islands, each surrounded by lakes and linked by bridges.",
+      "Being surrounded by water raises the humidity, so damp patches, swollen doors and mould in closed rooms are more common than in drier areas.",
+      "Many villas have been extended or renovated, so we check what has changed before we quote for plumbing or electrical work.",
+    ],
+    places: ["Entertainment Foyer villas", "Garden Hall villas", "Master View villas", "Jumeirah Islands Pavilion area", "Lakeside clusters"],
+    faqs: [
+      {
+        question: "Why does my Jumeirah Islands villa get damp patches?",
+        answer: "Lakeside humidity, a leak or poor ventilation are the usual causes. We find which one it is before treating and repainting the wall.",
+      },
+      {
+        question: "Can you fix doors that swell and stick in humid months?",
+        answer: "Yes. We adjust or plane the door, reseal the timber and check the hinges and frame.",
+      },
+      {
+        question: "Do you work on renovated villas in Jumeirah Islands?",
+        answer: "Yes. We check any changes made to the plumbing or wiring first, then quote for the work.",
+      },
+    ],
+    nearby: ["jumeirah-park", "jumeirah-lake-towers", "the-lakes"],
+  },
+  {
+    slug: "arjan",
+    homes: ["apartment"],
+    summary: "Newer mid-rise apartments near Dubai Miracle Garden.",
+    metaTitle: "Arjan Apartment Maintenance & Repairs",
+    metaDescription:
+      "Maintenance and repairs for Arjan apartments near Dubai Miracle Garden: AC, plumbing, electrical, painting and handyman work. Free quote.",
+    h1: "Home Maintenance in Arjan",
+    intro: "Repairs and upkeep for the apartment buildings of Arjan, next to Dubai Miracle Garden.",
+    aboutHeading: "Newer Apartments in Arjan",
+    paragraphs: [
+      "Arjan is a newer residential area of mid-rise apartment buildings beside Dubai Miracle Garden and the Butterfly Garden.",
+      "With many buildings only a few years old, common jobs are snags, first AC services and small changes such as shelves, curtains and lights.",
+      "A lot of units are rented out, so landlords often ask for quick repairs and repaints between tenants.",
+    ],
+    places: ["Dubai Miracle Garden area", "Arjan apartment buildings", "Butterfly Garden side", "Al Barsha South edge"],
+    faqs: [
+      {
+        question: "Can you install curtains, shelves and lights in my Arjan apartment?",
+        answer: "Yes. Our handyman fixes curtain rails, shelves, mirrors and light fittings, several in one visit.",
+      },
+      {
+        question: "Do you service the AC in new Arjan buildings?",
+        answer: "Yes. We clean and service the units and clear the drain lines, which often clog with dust in new buildings.",
+      },
+      {
+        question: "Can you get an Arjan apartment ready for a new tenant?",
+        answer: "Yes. We repaint, fix small faults and service the AC so the apartment is ready to let.",
+      },
+    ],
+    nearby: ["al-barsha", "dubai-hills-estate", "motor-city"],
+  },
+  {
+    slug: "dubai-sports-city",
+    homes: ["apartment", "villa"],
+    summary: "Apartment towers and villas around the cricket stadium and golf course.",
+    metaTitle: "Dubai Sports City Home Maintenance & Repairs",
+    metaDescription:
+      "Home maintenance in Dubai Sports City and Victory Heights: AC, plumbing, electrical, painting, handyman and pool work for apartments and villas.",
+    h1: "Home Maintenance in Dubai Sports City",
+    intro: "Repairs and maintenance for apartments in Dubai Sports City's towers and for the villas of Victory Heights.",
+    aboutHeading: "Towers, Villas and a Stadium",
+    paragraphs: [
+      "Dubai Sports City grew up around the cricket stadium and a golf course, with apartment towers along the canal and villas in Victory Heights.",
+      "Most towers date from the late 2000s and early 2010s, so their original AC units and water heaters are often near the end of their life.",
+      "Victory Heights villas face the golf course, with gardens, pools and outdoor areas that need regular care.",
+    ],
+    places: ["Victory Heights", "Canal Residence", "The Bridges", "Elite Sports Residence", "Golf View Residence", "Stadium area"],
+    faqs: [
+      {
+        question: "Do you maintain villas in Victory Heights?",
+        answer: "Yes. We look after Victory Heights villas inside and out, including the AC, plumbing, pool and garden lighting.",
+      },
+      {
+        question: "The water heater in my Sports City apartment is old. Can you replace it?",
+        answer: "Yes. We remove the old heater, fit a new one of the right size and check the valves and pipework.",
+      },
+      {
+        question: "Do you work in all the Dubai Sports City towers?",
+        answer: "Yes. We work in the residential towers across Dubai Sports City, arranging access with each building.",
+      },
+    ],
+    nearby: ["motor-city", "jumeirah-golf-estates", "arjan"],
+  },
+  {
+    slug: "dubai-studio-city",
+    homes: ["apartment", "office"],
+    summary: "Film and TV studios, offices and apartment buildings.",
+    metaTitle: "Dubai Studio City Maintenance & Repairs",
+    metaDescription:
+      "Maintenance in Dubai Studio City for apartments, offices and studios: AC, electrical, plumbing, painting and handyman work. Free quote.",
+    h1: "Maintenance Services in Dubai Studio City",
+    intro: "Repairs and maintenance for apartments, offices and studio buildings in Dubai Studio City.",
+    aboutHeading: "Homes and Studios Side by Side",
+    paragraphs: [
+      "Dubai Studio City is a media zone with film and TV studios, office buildings and a growing number of apartment buildings.",
+      "Offices and studios need work done around shoots and schedules, often early in the morning or in the evening.",
+      "The apartments are popular with people working nearby, so tenants often ask for AC servicing and small repairs.",
+    ],
+    places: ["Studio City offices", "Studio City apartment buildings", "Studio area", "Sheikh Mohammed Bin Zayed Road side"],
+    faqs: [
+      {
+        question: "Can you work in a Studio City office without stopping production?",
+        answer: "Yes. We plan noisy or disruptive work around your schedule and agree the timing with you first.",
+      },
+      {
+        question: "Do you maintain apartments in Dubai Studio City?",
+        answer: "Yes. We carry out AC, plumbing, electrical and painting work in the apartment buildings.",
+      },
+      {
+        question: "Do you fix lighting and power faults in offices?",
+        answer: "Yes. We trace faults, repair circuits and sockets and replace lighting, testing everything before we leave.",
+      },
+    ],
+    nearby: ["dubai-production-city", "motor-city", "arabian-ranches"],
+  },
+  {
+    slug: "the-lakes",
+    homes: ["villa"],
+    summary: "Townhouses and villas set around lakes in Emirates Living.",
+    metaTitle: "The Lakes Villa Repairs & Home Services",
+    metaDescription:
+      "Home services in The Lakes for townhouses and villas in Zulal, Ghadeer, Hattan, Deema and Forat: AC, plumbing, electrical, painting and pool work.",
+    h1: "Home Services in The Lakes",
+    intro: "Maintenance and repairs for the townhouses and villas of The Lakes, in the Emirates Living communities.",
+    aboutHeading: "Mature Homes Around the Water",
+    paragraphs: [
+      "The Lakes is one of the Emirates Living communities, with townhouses and villas grouped into sub-communities around lakes and parks.",
+      "Most homes were handed over in the early 2000s, so many owners are now replacing AC systems and renewing bathrooms and kitchens.",
+      "Lakeside gardens bring irrigation leaks and damp walls near planters, which we trace before repairing.",
+    ],
+    places: ["Zulal", "Ghadeer", "Hattan", "Deema", "Forat", "Maeen", "Al Thayyal"],
+    faqs: [
+      {
+        question: "Do you work in every sub-community of The Lakes?",
+        answer: "Yes. We work in Zulal, Ghadeer, Hattan, Deema, Forat, Maeen and Al Thayyal.",
+      },
+      {
+        question: "Can you replace the original AC in my Lakes villa?",
+        answer: "Yes. We check what is installed, recommend a replacement and handle the removal and installation.",
+      },
+      {
+        question: "My wall near the garden is damp. Can you fix it?",
+        answer: "Yes. We check the irrigation and drainage first, fix the source and then treat and repaint the wall.",
+      },
+    ],
+    nearby: ["emirates-hills", "the-springs-and-the-meadows", "jumeirah-islands"],
+  },
+  {
+    slug: "jumeirah-golf-estates",
+    homes: ["villa", "apartment"],
+    summary: "Villas around two championship golf courses.",
+    metaTitle: "Jumeirah Golf Estates Home Services & Repairs",
+    metaDescription:
+      "Home services in Jumeirah Golf Estates for villas and apartments: AC, plumbing, electrical, painting, pool and waterproofing work. Free quote.",
+    h1: "Home Services in Jumeirah Golf Estates",
+    intro: "Maintenance and repairs for villas around the Earth and Fire courses and for the apartments in Jumeirah Golf Estates.",
+    aboutHeading: "Villas on the Fairways",
+    paragraphs: [
+      "Jumeirah Golf Estates is built around two championship golf courses, with villa communities along the fairways and a few apartment buildings.",
+      "Villas here range from early homes to new launches, so jobs vary from AC replacements to snagging and upgrades.",
+      "Homes on the fairways have large glazed areas and terraces, which need sealing, shading and regular cleaning of the AC outdoor units.",
+    ],
+    places: ["Redwood Park", "Lime Tree Valley", "Wildflower", "Sienna Lakes", "Fireside", "Flame Tree Ridge", "Whispering Pines", "Alandalus"],
+    faqs: [
+      {
+        question: "Do you maintain villas in Jumeirah Golf Estates?",
+        answer: "Yes. We look after villas across the estate, including the AC, plumbing, electrics, pools and terraces.",
+      },
+      {
+        question: "Do you work in the Alandalus apartments?",
+        answer: "Yes. We carry out AC, plumbing, electrical and painting work in the Alandalus apartment buildings.",
+      },
+      {
+        question: "Can you reseal leaking terrace doors in a golf-course villa?",
+        answer: "Yes. We replace worn seals, reseal the frames and check the drainage outside the door.",
+      },
+    ],
+    nearby: ["dubai-sports-city", "jumeirah-park", "al-furjan"],
+  },
+  {
+    slug: "tilal-al-ghaf",
+    homes: ["villa"],
+    summary: "New villas and townhouses around a lagoon.",
+    metaTitle: "Tilal Al Ghaf Home Services & Repairs",
+    metaDescription:
+      "Home services in Tilal Al Ghaf for new villas and townhouses: snagging, AC, plumbing, electrical, painting, pool and handyman work. Free quote.",
+    h1: "Home Services in Tilal Al Ghaf",
+    intro: "Maintenance, snagging and upgrades for the new villas and townhouses of Tilal Al Ghaf.",
+    aboutHeading: "New Homes Around the Lagoon",
+    paragraphs: [
+      "Tilal Al Ghaf is a newer community of villas and townhouses built around a lagoon, off Hessa Street.",
+      "Most homes have been handed over in the last few years, so owners mainly need snagging, first AC services and fit-out changes.",
+      "Common upgrades include extra lighting, built-in wardrobes, shade structures and garden work once the family has moved in.",
+    ],
+    places: ["Harmony", "Elan", "Aura", "Serenity", "Lanai Island", "Lagoon side"],
+    faqs: [
+      {
+        question: "Can you fix snags in my new Tilal Al Ghaf villa?",
+        answer: "Yes. We work through your snag list and fix the items in our trades before or after you move in.",
+      },
+      {
+        question: "Do you install wardrobes and extra lighting in Tilal Al Ghaf?",
+        answer: "Yes. Our carpenters build wardrobes and our electricians add lighting points, and we tell you if anything needs approval.",
+      },
+      {
+        question: "Does a new villa need AC servicing in the first year?",
+        answer: "Yes. Dust from building work nearby clogs filters and coils, so an early service keeps the system efficient.",
+      },
+    ],
+    nearby: ["arabian-ranches", "al-barari", "damac-hills"],
+  },
+  {
+    slug: "dubai-media-city",
+    homes: ["office"],
+    summary: "Offices in Media City, Internet City and Knowledge Park.",
+    metaTitle: "Office Maintenance in Media City & Internet City",
+    metaDescription:
+      "Office maintenance in Dubai Media City, Internet City and Knowledge Park: AC, electrical, plumbing, painting and partitions, outside working hours.",
+    h1: "Office Maintenance in Dubai Media City & Internet City",
+    intro: "Repairs and maintenance for offices in Dubai Media City, Dubai Internet City and Knowledge Park.",
+    aboutHeading: "Keeping Offices Running",
+    paragraphs: [
+      "Dubai Media City, Dubai Internet City and Knowledge Park are free zones of office buildings for media, technology and education companies.",
+      "Offices here need work done with as little disruption as possible, so most of our jobs are booked for evenings or weekends.",
+      "Common requests are AC comfort complaints, lighting and power changes, repainting and partition changes when teams move.",
+    ],
+    places: ["Dubai Internet City", "Dubai Media City", "Dubai Knowledge Park", "Al Sufouh Road side"],
+    faqs: [
+      {
+        question: "Can you work in our Media City office outside working hours?",
+        answer: "Yes, if your building allows it. We agree evening or weekend work with you and building management in advance.",
+      },
+      {
+        question: "Some desks in our office are too warm. Can you help?",
+        answer: "Yes. We check the AC units, airflow and thermostats and balance the system so every zone cools properly.",
+      },
+      {
+        question: "Do you repaint and change partitions when we reorganise the office?",
+        answer: "Yes. We move or add partitions, change lighting and sockets and repaint, to a schedule agreed with you.",
+      },
+    ],
+    nearby: ["al-sufouh", "dubai-marina", "jumeirah-lake-towers"],
+  },
+  {
+    slug: "al-quoz",
+    homes: ["office"],
+    summary: "Warehouses, workshops, galleries and showrooms.",
+    metaTitle: "Al Quoz Warehouse & Commercial Maintenance",
+    metaDescription:
+      "Maintenance in Al Quoz for warehouses, workshops, showrooms and galleries: AC, electrical, plumbing, painting and repairs. Free quote.",
+    h1: "Commercial Maintenance in Al Quoz",
+    intro: "Repairs and maintenance for warehouses, workshops, showrooms and creative spaces across Al Quoz.",
+    aboutHeading: "Industrial Units and Creative Spaces",
+    paragraphs: [
+      "Al Quoz is an industrial area of warehouses and workshops that is also home to galleries, studios and showrooms, including Alserkal Avenue.",
+      "Large units bring large jobs: high ceilings, big AC systems, heavy-duty electrical boards and wide floor areas.",
+      "Showrooms and galleries need a clean finish, so repainting and lighting changes are often needed between exhibitions or product launches.",
+    ],
+    places: ["Al Quoz 1", "Al Quoz 2", "Al Quoz 3", "Al Quoz 4", "Al Quoz Industrial Area", "Alserkal Avenue", "Al Quoz Creative Zone"],
+    faqs: [
+      {
+        question: "Can you repaint a warehouse or showroom in Al Quoz?",
+        answer: "Yes. We repaint walls, ceilings and steelwork using access equipment for high ceilings, and protect stock and floors.",
+      },
+      {
+        question: "Do you repair electrical faults in Al Quoz workshops?",
+        answer: "Yes. We trace faults, repair circuits and distribution boards and test the installation before we leave.",
+      },
+      {
+        question: "Can you change the lighting in a gallery between shows?",
+        answer: "Yes. We move or add track lights and spotlights and repaint walls, timed around your exhibition schedule.",
+      },
+    ],
+    nearby: ["al-barsha", "dubai-investment-park", "al-wasl"],
+  },
+  {
+    slug: "jebel-ali",
+    homes: ["office", "villa"],
+    summary: "The port, the free zone and nearby villa communities.",
+    metaTitle: "Jebel Ali Maintenance for Businesses & Villas",
+    metaDescription:
+      "Maintenance in Jebel Ali for free zone offices, warehouses and villas in Jebel Ali Village: AC, electrical, plumbing, painting. Free quote.",
+    h1: "Maintenance Services in Jebel Ali",
+    intro: "Repairs and maintenance for businesses in Jebel Ali Free Zone and the industrial area, and for the villas of Jebel Ali Village.",
+    aboutHeading: "Business Units and Villa Living",
+    paragraphs: [
+      "Jebel Ali is best known for its port and free zone, with offices, warehouses and factories spread across the industrial area.",
+      "Free zone sites have their own access and safety rules for contractors, which we follow on every visit.",
+      "Jebel Ali Village has been rebuilt as a villa community, where owners need regular AC, plumbing and garden-side work.",
+    ],
+    places: ["Jebel Ali Free Zone (JAFZA)", "Jebel Ali Industrial Area", "Jebel Ali Village", "Jebel Ali Port area"],
+    faqs: [
+      {
+        question: "Can you work on a site inside Jebel Ali Free Zone?",
+        answer: "Yes. We arrange the gate pass and follow the site's safety rules for every visit.",
+      },
+      {
+        question: "Do you maintain villas in Jebel Ali Village?",
+        answer: "Yes. We carry out AC, plumbing, electrical, painting and pool work for villas in Jebel Ali Village.",
+      },
+      {
+        question: "Do you service the AC in warehouses and offices?",
+        answer: "Yes. We service and repair split, ducted and package units in warehouses and offices.",
+      },
+    ],
+    nearby: ["the-gardens", "al-furjan", "dubai-investment-park"],
+  },
+  {
+    slug: "dubai-production-city",
+    homes: ["apartment", "office"],
+    summary: "Apartment buildings and media offices, formerly IMPZ.",
+    metaTitle: "Dubai Production City Home Maintenance",
+    metaDescription:
+      "Home maintenance in Dubai Production City (IMPZ) for apartments and offices: AC, plumbing, electrical, painting and handyman work. Free quote.",
+    h1: "Home Maintenance in Dubai Production City",
+    intro: "Repairs and maintenance for the apartment buildings and offices of Dubai Production City, formerly IMPZ.",
+    aboutHeading: "Apartments Off the Main Roads",
+    paragraphs: [
+      "Dubai Production City, still often called IMPZ, has apartment buildings around a lake and office buildings for media and printing companies.",
+      "Many apartments are rented out at mid-range prices, so landlords want practical repairs that last between tenancies.",
+      "Older buildings here often need water heater replacements, AC servicing and plumbing repairs in bathrooms and kitchens.",
+    ],
+    places: ["Lakeside Residence", "Centrium Towers", "Midtown", "Oakwood Residency", "IMPZ offices"],
+    faqs: [
+      {
+        question: "Do you work in Midtown and the Lakeside towers?",
+        answer: "Yes. We carry out maintenance in Midtown, Lakeside, Centrium Towers and the other buildings in the area.",
+      },
+      {
+        question: "Can you fix a leaking bathroom in my IMPZ apartment?",
+        answer: "Yes. We find the source of the leak, repair the pipe or fitting and regrout or reseal where needed.",
+      },
+      {
+        question: "Do you also maintain offices in Dubai Production City?",
+        answer: "Yes. We carry out AC, electrical, plumbing and painting work for offices in the area.",
+      },
+    ],
+    nearby: ["dubai-studio-city", "motor-city", "arabian-ranches"],
+  },
+  {
+    slug: "dubai-investment-park",
+    homes: ["office", "villa", "apartment"],
+    summary: "Industrial units and offices, plus the Green Community villas.",
+    metaTitle: "Dubai Investment Park Maintenance & Repairs",
+    metaDescription:
+      "Maintenance in Dubai Investment Park (DIP) for industrial units, offices, apartments and Green Community villas: AC, electrical, plumbing, painting.",
+    h1: "Maintenance Services in Dubai Investment Park",
+    intro: "Repairs and maintenance in DIP 1 and DIP 2, for industrial units and offices and for the homes of Green Community.",
+    aboutHeading: "Work and Home in DIP",
+    paragraphs: [
+      "Dubai Investment Park is a large mixed area with factories, warehouses and offices alongside residential communities.",
+      "Green Community is one of the older villa communities in the area, with mature gardens, townhouses and low-rise apartments.",
+      "Industrial units here need dependable AC, lighting and electrical work, scheduled to keep production running.",
+    ],
+    places: ["DIP 1", "DIP 2", "Green Community", "Green Community West", "Ritaj", "DIP industrial units"],
+    faqs: [
+      {
+        question: "Do you maintain villas in Green Community?",
+        answer: "Yes. We look after Green Community villas and townhouses, including the AC, plumbing, electrics and gardens.",
+      },
+      {
+        question: "Can you repair electrical faults in a DIP factory?",
+        answer: "Yes. We trace faults, repair circuits and boards and plan the work to keep downtime short.",
+      },
+      {
+        question: "Do you work in both DIP 1 and DIP 2?",
+        answer: "Yes. We cover DIP 1 and DIP 2, including the residential buildings in Ritaj.",
+      },
+    ],
+    nearby: ["jebel-ali", "al-furjan", "dubai-world-central"],
+  },
+  {
+    slug: "dubai-world-central",
+    homes: ["apartment", "villa"],
+    summary: "New homes and business parks around Al Maktoum Airport.",
+    metaTitle: "Dubai South Home Maintenance & Repairs",
+    metaDescription:
+      "Home maintenance in Dubai South (Dubai World Central) for new apartments and villas: snagging, AC, plumbing, electrical and painting. Free quote.",
+    h1: "Home Maintenance in Dubai South",
+    intro: "Repairs, snagging and maintenance for the new apartments and villas of Dubai South, also known as Dubai World Central.",
+    aboutHeading: "A New District by the Airport",
+    paragraphs: [
+      "Dubai South, also called Dubai World Central, is a new district around Al Maktoum International Airport, with residential areas, logistics parks and business zones.",
+      "Most homes are recent, so owners and tenants mainly need snagging, first AC services and small fit-out jobs.",
+      "The area is open and dusty during construction, so AC filters and coils clog quickly and need cleaning more often.",
+    ],
+    places: ["Emaar South", "The Pulse", "Dubai South Residential District", "MAG 5 Boulevard", "Al Maktoum Airport area"],
+    faqs: [
+      {
+        question: "Do you work in Emaar South and The Pulse?",
+        answer: "Yes. We carry out maintenance in Emaar South, The Pulse and the other residential areas of Dubai South.",
+      },
+      {
+        question: "Why does my AC in Dubai South need cleaning so often?",
+        answer: "Dust from building work nearby clogs filters and coils. Regular cleaning keeps the AC cooling and saves power.",
+      },
+      {
+        question: "Can you fix snags in a new Dubai South apartment?",
+        answer: "Yes. We work through your snag list and fix the items in our trades, from paint to fittings and doors.",
+      },
+    ],
+    nearby: ["dubai-investment-park", "jebel-ali", "tilal-al-ghaf"],
+  },
+  {
+    slug: "dubai-festival-city",
+    homes: ["villa", "apartment"],
+    summary: "Waterfront villas and apartments by Dubai Creek.",
+    metaTitle: "Dubai Festival City Home Services & Repairs",
+    metaDescription:
+      "Home services in Dubai Festival City for villas and apartments: AC, plumbing, electrical, painting, handyman and pool work by the Creek. Free quote.",
+    h1: "Home Services in Dubai Festival City",
+    intro: "Maintenance and repairs for the villas and apartments of Dubai Festival City, on the Creek near the airport.",
+    aboutHeading: "Homes on the Creek",
+    paragraphs: [
+      "Dubai Festival City sits on the east bank of Dubai Creek, with villas in Al Badia, apartment buildings and the Festival City Mall.",
+      "The Al Badia villas and townhouses are now well established, so AC replacements, bathroom upgrades and repainting are common.",
+      "Creekside humidity means AC drain lines, door seals and wet areas need checking regularly.",
+    ],
+    places: ["Al Badia Hillside Village", "Al Badia Residences", "Marsa Plaza", "Festival City Mall area", "Creekside apartments"],
+    faqs: [
+      {
+        question: "Do you maintain villas in Al Badia?",
+        answer: "Yes. We look after Al Badia villas and townhouses, including the AC, plumbing, electrics and pools.",
+      },
+      {
+        question: "Do you work in the Festival City apartment buildings?",
+        answer: "Yes. We carry out AC, plumbing, electrical and painting work in the apartments, arranging access with each building.",
+      },
+      {
+        question: "Can you upgrade the bathroom in my Festival City home?",
+        answer: "Yes. We replace sanitaryware, tiles and fittings and waterproof the area before the new tiles go down.",
+      },
+    ],
+    nearby: ["deira", "mirdif", "business-bay"],
+  },
+  {
+    slug: "the-gardens",
+    homes: ["apartment"],
+    summary: "Low-rise apartment buildings among gardens near Ibn Battuta.",
+    metaTitle: "The Gardens Apartment Maintenance & Repairs",
+    metaDescription:
+      "Maintenance and repairs for apartments in The Gardens near Ibn Battuta: AC, plumbing, electrical, painting, handyman and pest control. Free quote.",
+    h1: "Home Maintenance in The Gardens",
+    intro: "Repairs and upkeep for the low-rise apartment buildings of The Gardens, next to Ibn Battuta Mall.",
+    aboutHeading: "Older Apartments Among the Trees",
+    paragraphs: [
+      "The Gardens is an established community of low-rise apartment buildings set among lawns and trees, next to Ibn Battuta Mall and the metro.",
+      "The buildings date from the mid-2000s, so plumbing, water heaters and AC units in many flats are original and well used.",
+      "Green spaces around the buildings bring more insects than in towers, so pest control is a regular request.",
+    ],
+    places: ["The Gardens buildings", "Ibn Battuta Mall area", "Discovery Gardens edge", "Ibn Battuta metro side"],
+    faqs: [
+      {
+        question: "Can you replace old plumbing in a Gardens apartment?",
+        answer: "Yes. We replace worn pipes, valves and mixers and test for leaks before we close up.",
+      },
+      {
+        question: "Do you offer pest control in The Gardens?",
+        answer: "Yes. We treat apartments for cockroaches, ants and other pests and advise on keeping them out.",
+      },
+      {
+        question: "Do you service old AC units in The Gardens?",
+        answer: "Yes. We clean and service the units and tell you if one costs more to keep running than to replace.",
+      },
+    ],
+    nearby: ["al-furjan", "jebel-ali", "jumeirah-park"],
   },
 ];
 

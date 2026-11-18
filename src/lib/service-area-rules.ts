@@ -16,7 +16,8 @@ const APARTMENT_ONLY_AREAS = [
 
 const VILLA_ONLY_AREAS = ["arabian-ranches", "the-springs-and-the-meadows", "emirates-hills", "al-barari"];
 
-export const ALL_AREAS = [
+// Areas that had service + area pages before the area pages (/areas/<area>) were added.
+export const LEGACY_AREAS = [
   ...new Set([
     ...APARTMENT_ONLY_AREAS,
     ...VILLA_ONLY_AREAS,
@@ -31,6 +32,37 @@ export const ALL_AREAS = [
     "jumeirah",
   ]),
 ];
+
+// Areas added with their area page only. They never had service + area pages, so
+// every service excludes them (below) and next.config.ts needs no redirects for them.
+// To give one a service + area page, write its guide in area-content.ts and keep the
+// area in that service's allAreasExcept() list.
+export const ADDED_AREAS = [
+  "dubai-harbour",
+  "al-sufouh",
+  "city-walk",
+  "al-wasl",
+  "jumeirah-village-triangle",
+  "al-furjan",
+  "jumeirah-park",
+  "jumeirah-islands",
+  "arjan",
+  "dubai-sports-city",
+  "dubai-studio-city",
+  "the-lakes",
+  "jumeirah-golf-estates",
+  "tilal-al-ghaf",
+  "dubai-media-city",
+  "al-quoz",
+  "jebel-ali",
+  "dubai-production-city",
+  "dubai-investment-park",
+  "dubai-world-central",
+  "dubai-festival-city",
+  "the-gardens",
+];
+
+export const ALL_AREAS = [...LEGACY_AREAS, ...ADDED_AREAS];
 
 // Every area except the ones listed: for trades that keep only the area pages
 // with a hand-written local guide (area-content.ts).

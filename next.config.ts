@@ -1,10 +1,13 @@
 import type { NextConfig } from "next";
 import path from "path";
-import { excludedServiceAreas, movedAreaPage, retiredSubServices } from "./src/lib/service-area-rules";
+import { ADDED_AREAS, excludedServiceAreas, movedAreaPage, retiredSubServices } from "./src/lib/service-area-rules";
 import { toArabicPath, toPublicServicePath } from "./src/i18n/slugs";
 
 // Removed service + area pages and retired sub-service pages, by service.
-const removedServicePages: Record<string, string[]> = { ...excludedServiceAreas };
+// Areas added later never had service + area pages, so they need no redirects here.
+const removedServicePages: Record<string, string[]> = Object.fromEntries(
+  Object.entries(excludedServiceAreas).map(([service, areas]) => [service, areas.filter((area) => !ADDED_AREAS.includes(area))])
+);
 for (const [service, slugs] of Object.entries(retiredSubServices)) {
   removedServicePages[service] = [...(removedServicePages[service] ?? []), ...slugs];
 }

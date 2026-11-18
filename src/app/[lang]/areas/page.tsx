@@ -93,6 +93,10 @@ export default async function AreasPage() {
               placeholder: t("Search an area or community, e.g. JVC"),
               empty: t("No area matches your search. Contact us and we'll confirm whether we cover your location."),
               count: t("{count} areas"),
+              pages: t("Area pages"),
+              previous: t("Previous page"),
+              next: t("Next page"),
+              page: t("Page {page}"),
             }}
           />
           <p className="mx-auto max-w-2xl text-center text-sm text-ink-500">
