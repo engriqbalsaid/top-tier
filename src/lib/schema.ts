@@ -14,3 +14,14 @@ export const websiteId = (locale: Locale) =>
 export const organizationRef = (locale: Locale) => ({ "@id": organizationId(locale) });
 
 export const absoluteUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${siteConfig.url}${src}`);
+
+// Phone number in E.164 for JSON-LD (+971528277836).
+export const schemaTelephone = siteConfig.phoneHref.replace(/^tel:/, "");
+
+// Dubai as a schema.org City, tied to its Wikidata entry and the country.
+export const dubaiCity = (t: (text: string) => string) => ({
+  "@type": "City",
+  name: t("Dubai"),
+  sameAs: "https://www.wikidata.org/wiki/Q612",
+  containedInPlace: { "@type": "Country", name: t("United Arab Emirates"), sameAs: "https://www.wikidata.org/wiki/Q878" },
+});

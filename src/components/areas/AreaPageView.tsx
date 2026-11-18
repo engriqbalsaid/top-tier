@@ -13,7 +13,7 @@ import { areaServiceLinks, areaHeroImage, areaHeroAlt } from "@/lib/area-page-li
 import { getAreaBySlug } from "@/lib/dubai-areas";
 import { images, imageAlts } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
-import { absoluteUrl, organizationRef } from "@/lib/schema";
+import { absoluteUrl, dubaiCity, organizationRef } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { localizePath } from "@/i18n/config";
 
@@ -48,6 +48,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
       areaServed: {
         "@type": "Place",
         name: `${areaName}${t(", Dubai")}`,
+        containedInPlace: dubaiCity(t),
         containsPlace: content.places.map((name) => ({ "@type": "Place", name })),
       },
       hasOfferCatalog: {

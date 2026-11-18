@@ -1,6 +1,7 @@
 import type { SubService } from "@/types";
 import { getT } from "@/i18n/server";
 import { ServiceSubServicesCarousel } from "./ServiceSubServicesCarousel";
+import { withoutServiceSuffix } from "@/lib/text";
 
 interface ServiceSubServicesProps {
   shortTitle: string;
@@ -18,7 +19,7 @@ export async function ServiceSubServices({ shortTitle, subServices, hrefs }: Ser
       hrefs={hrefs}
       text={{
         eyebrow: t("Explore More"),
-        title: t("{service} Services We Provide", { service: shortTitle }),
+        title: t("{service} Services We Provide", { service: withoutServiceSuffix(shortTitle) }),
         previous: t("Previous {service} services", { service: shortTitle }),
         next: t("Next {service} services", { service: shortTitle }),
         getQuote: t("Get a Quote"),

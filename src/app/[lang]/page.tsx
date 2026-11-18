@@ -13,6 +13,7 @@ import { QuickAnswers } from "@/components/home/QuickAnswers";
 import { siteConfig } from "@/lib/site-config";
 import { getLocalized } from "@/i18n/server";
 import { localizePath } from "@/i18n/config";
+import { organizationId, websiteId } from "@/lib/schema";
 
 export default async function Home() {
   const { locale, t } = await getLocalized();
@@ -20,10 +21,12 @@ export default async function Home() {
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    "@id": `${siteConfig.url}${localizePath("/", locale)}#webpage`,
     name: t("Property Maintenance & Technical Services Dubai"),
     url: `${siteConfig.url}${localizePath("/", locale)}`,
     inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
-    isPartOf: { "@type": "WebSite", name: t(siteConfig.name), url: `${siteConfig.url}/` },
+    isPartOf: { "@id": websiteId(locale) },
+    about: { "@id": organizationId(locale) },
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", "[data-speakable]"],

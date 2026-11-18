@@ -29,6 +29,7 @@ import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
+import { dubaiCity } from "@/lib/schema";
 
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
@@ -89,7 +90,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
     url: pageUrl,
     image: absoluteUrl(service.heroImage),
     provider: organizationRef(locale),
-    areaServed: { "@type": "City", name: t("Dubai") },
+    areaServed: dubaiCity(t),
   };
 
   return (

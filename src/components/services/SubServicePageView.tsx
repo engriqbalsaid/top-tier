@@ -18,6 +18,8 @@ import { absoluteUrl, organizationRef } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { localizePath } from "@/i18n/config";
 import type { Service, SubServicePage } from "@/types";
+import { lowerKeepAcronyms } from "@/lib/text";
+import { dubaiCity } from "@/lib/schema";
 
 export async function SubServicePageView({ page, parent }: { page: SubServicePage; parent: Service }) {
   const { locale, t, localize: loc } = await getLocalized();
@@ -49,7 +51,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
       url: `${siteConfig.url}${localizePath(path, locale)}`,
       image: absoluteUrl(page.image),
       provider: organizationRef(locale),
-      areaServed: { "@type": "City", name: t("Dubai") },
+      areaServed: dubaiCity(t),
     },
     {
       "@context": "https://schema.org",
@@ -245,7 +247,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
             {t("Need {service}?", { service: p.title })}
           </h2>
           <p className="max-w-lg text-base leading-relaxed text-ink-200 sm:text-lg">
-            {t("Get a free quote today and let our expert technicians bring reliable {service} to your Dubai property.", { service: p.title.toLowerCase() })}
+            {t("Get a free quote today and let our expert technicians bring reliable {service} to your Dubai property.", { service: lowerKeepAcronyms(p.title) })}
           </p>
           <Button href="#quote" variant="light" size="lg">
             {t("Get a Free Quote")}

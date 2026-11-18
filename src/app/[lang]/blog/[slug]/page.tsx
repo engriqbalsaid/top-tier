@@ -16,6 +16,7 @@ import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize } from "@/i18n/translate";
 import { siteConfig } from "@/lib/site-config";
+import { organizationRef } from "@/lib/schema";
 import type { Service } from "@/types";
 
 // Articles scheduled after the build are rendered on first request once their
@@ -86,25 +87,21 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
     .filter((service): service is Service => Boolean(service))
     .map((service) => loc(service));
 
-  const organization = {
-    "@type": "Organization",
-    name: t(siteConfig.legalName),
-    url: siteConfig.url,
-    logo: `${siteConfig.url}/brand/logo.png`,
-  };
   const schema = [
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
+      "@id": `${url}#article`,
       inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
       headline: post.title,
       description: post.description,
       image: absoluteImageUrl(post.image.src, siteConfig.url),
       datePublished: post.published,
       dateModified: post.updated,
-      author: organization,
-      publisher: organization,
-      mainEntityOfPage: url,
+      // Written and published by the company (the organization node is on every page).
+      author: organizationRef(locale),
+      publisher: organizationRef(locale),
+      mainEntityOfPage: { "@type": "WebPage", "@id": url },
       keywords: post.keyword,
       citation: post.sources.map((source) => source.url),
     },

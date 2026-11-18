@@ -14,7 +14,7 @@ import { isLocale, languageAlternates, localeMeta, locales, localizePath } from 
 import { translate } from "@/i18n/translate";
 import { LocaleProvider } from "@/i18n/context";
 import { dubaiAreaList, formatAreaWithCity } from "@/lib/dubai-areas";
-import { organizationId, websiteId } from "@/lib/schema";
+import { dubaiCity, organizationId, schemaTelephone, websiteId } from "@/lib/schema";
 
 // Fonts are bundled from src/app/fonts (the same files Google Fonts serves) so
 // the build never has to download them: a failed Google Fonts request used to
@@ -138,7 +138,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     name: t(siteConfig.legalName),
     legalName: siteConfig.legalName,
     description: t(siteConfig.description),
-    alternateName: lang === "ar" ? [siteConfig.legalName] : [t(siteConfig.legalName)],
+    // A real variant of the name (the legal name is in name/legalName).
+    alternateName: lang === "ar" ? [siteConfig.legalName, t(siteConfig.name)] : [siteConfig.name],
     image: `${siteConfig.url}/brand/logo.png`,
     logo: {
       "@type": "ImageObject",
@@ -146,13 +147,19 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     },
     url: `${siteConfig.url}${localizePath("/", lang)}`,
     hasMap: siteConfig.googleBusinessProfileUrl,
-    sameAs: [siteConfig.social.facebook, siteConfig.social.instagram, siteConfig.googleBusinessProfileUrl],
+    // The English and Arabic organization nodes describe one business: each points at the other homepage.
+    sameAs: [
+      siteConfig.social.facebook,
+      siteConfig.social.instagram,
+      siteConfig.googleBusinessProfileUrl,
+      `${siteConfig.url}${localizePath("/", lang === "ar" ? "en" : "ar")}`,
+    ],
     identifier: {
       "@type": "PropertyValue",
       name: "Trade licence number",
       value: siteConfig.tradeLicenceNumber,
     },
-    telephone: siteConfig.phoneDisplay,
+    telephone: schemaTelephone,
     email: siteConfig.email,
     address: {
       "@type": "PostalAddress",
@@ -163,7 +170,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     },
     // Dubai plus every community we have service pages for.
     areaServed: [
-      { "@type": "City", name: t("Dubai") },
+      dubaiCity(t),
       ...dubaiAreaList.map((area) => ({
         "@type": "Place",
         name: formatAreaWithCity({ ...area, name: t(area.name) }, t(", Dubai")),
@@ -173,9 +180,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer service",
-      telephone: siteConfig.phoneDisplay,
+      telephone: schemaTelephone,
       email: siteConfig.email,
-      areaServed: "AE",
+      areaServed: dubaiCity(t),
       availableLanguage: ["English", "Arabic"],
     },
     openingHoursSpecification: [

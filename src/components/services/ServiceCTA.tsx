@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 import { getT } from "@/i18n/server";
+import { lowerKeepAcronyms } from "@/lib/text";
 
 export async function ServiceCTA({ service }: { service: Service }) {
   const t = await getT();
@@ -22,7 +23,7 @@ export async function ServiceCTA({ service }: { service: Service }) {
           {service.ctaHeading}
         </h2>
         <p className="max-w-lg text-base leading-relaxed text-ink-200 sm:text-lg">
-          {t("Get a free quote today and let our expert technicians bring reliable {service} to your Dubai property.", { service: service.shortTitle.toLowerCase() })}
+          {t("Get a free quote today and let our expert technicians bring reliable {service} to your Dubai property.", { service: lowerKeepAcronyms(service.shortTitle) })}
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button href="#quote" variant="light" size="lg">

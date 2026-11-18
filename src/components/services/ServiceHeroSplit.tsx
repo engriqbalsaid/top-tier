@@ -2,7 +2,7 @@ import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { Button } from "@/components/ui/Button";
+import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
 import { getT } from "@/i18n/server";
@@ -43,10 +43,8 @@ export async function ServiceHeroSplit({ service }: { service: Service }) {
               </ul>
             </div>
 
-            <div className="mt-2 flex flex-col gap-3 sm:flex-row">
-              <Button href="#quote" size="lg" className="w-fit">
-                {t("Get a Free Quote")}
-              </Button>
+            <div className="mt-2">
+              <HeroContactButtons light />
             </div>
           </div>
 

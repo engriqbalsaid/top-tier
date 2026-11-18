@@ -4,6 +4,12 @@ import { generalFaqs } from "@/lib/faq-data";
 import { getPublishedPosts } from "@/lib/blog-data";
 import { localizePath, type Locale } from "@/i18n/config";
 import { localize, translate, type TParams } from "@/i18n/translate";
+import { areaHubLinks, areaPages } from "@/lib/area-pages";
+import { getAreaBySlug } from "@/lib/dubai-areas";
+
+// [[link text|/path]] in the data becomes a Markdown link with an absolute URL.
+const richTextToMarkdown = (text: string, toUrl: (path: string) => string) =>
+  text.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (_m, label: string, href: string) => `[${label}](${href.startsWith("/") ? toUrl(href) : href})`);
 
 // Plain-text / Markdown versions of the site for AI agents and answer engines.
 // Shared by /llms.txt, the Markdown homepage (served for Accept: text/markdown)
@@ -72,6 +78,14 @@ export function llmsSection(locale: Locale): string[] {
     `## ${t("Services")}`,
     ...serviceList(locale).map((service) => `- [${service.title}](${service.url}): ${service.description}`),
     "",
+    `## ${t("Areas")}`,
+    `- [${t("Areas We Cover in Dubai")}](${url("/areas")}): ${t("Every Dubai area we serve, with a search box.")}`,
+    ...areaPages.map((page) => {
+      const area = getAreaBySlug(page.slug)!;
+      return `- [${t(area.name)}](${url(`/areas/${page.slug}`)}): ${t(page.summary)}`;
+    }),
+    ...areaHubLinks.map((hub) => `- [${t(hub.name)}](${url(hub.href)}): ${t(hub.summary)}`),
+    "",
     `## ${t("Guides")}`,
     ...posts.map((post) => `- [${post.title}](${url(`/blog/${post.slug}`)}): ${post.description}`),
     "",
@@ -122,7 +136,7 @@ export function homeMarkdown(locale: Locale): string {
     "",
     `## ${t("Frequently Asked Questions")}`,
     "",
-    ...faqs.flatMap((faq) => [`### ${faq.question}`, "", faq.answer, ""]),
+    ...faqs.flatMap((faq) => [`### ${faq.question}`, "", richTextToMarkdown(faq.answer, url), ""]),
     `## ${t("Company")}`,
     "",
     `- [${t("About us")}](${url("/about")})`,

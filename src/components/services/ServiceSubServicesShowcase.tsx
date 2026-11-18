@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { SubService } from "@/types";
 import { getT } from "@/i18n/server";
+import { lowerKeepAcronyms, withoutServiceSuffix } from "@/lib/text";
 
 interface ServiceSubServicesShowcaseProps {
   shortTitle: string;
@@ -18,7 +19,7 @@ export async function ServiceSubServicesShowcase({
   hrefs,
 }: ServiceSubServicesShowcaseProps) {
   const t = await getT();
-  const shortLabel = shortTitle.replace(/ (Works|Services)$/, "");
+  const shortLabel = withoutServiceSuffix(shortTitle);
 
   return (
     <section className="py-16 sm:py-20">
@@ -30,7 +31,7 @@ export async function ServiceSubServicesShowcase({
         />
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <p className="max-w-xl text-base leading-relaxed text-ink-600">
-            {t("From interiors to exteriors, we provide professional {service} services designed to make your home and office shine.", { service: shortLabel.toLowerCase() })}
+            {t("From interiors to exteriors, we provide professional {service} services designed to make your home and office shine.", { service: lowerKeepAcronyms(shortLabel) })}
           </p>
           <Link
             href="/projects"

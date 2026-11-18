@@ -242,7 +242,7 @@ export const areaHubs: AreaHub[] = [
   {
     slug: "downtown-dubai-maintenance-services",
     name: "Downtown Dubai",
-    metaTitle: "Apartment Maintenance in Downtown Dubai | AC & Plumbing",
+    metaTitle: "Apartment Maintenance in Downtown Dubai",
     metaDescription:
       "Apartment maintenance in Downtown Dubai: AC repair, plumbers, electricians, handyman, painting and fit-out in Boulevard Point, Burj Vista and more.",
     h1: "Apartment Maintenance in Downtown Dubai",
@@ -434,7 +434,7 @@ export const areaHubs: AreaHub[] = [
     slug: "painting-services-palm-jumeirah",
     name: "Palm Jumeirah, Dubai",
     serviceType: "Painting services",
-    metaTitle: "Painting Services in Palm Jumeirah | Villas & Apartments",
+    metaTitle: "Painting Services in Palm Jumeirah",
     metaDescription:
       "Painting services in Palm Jumeirah for frond villas and Shoreline, Golden Mile and tower apartments: interiors, exteriors, railings and holiday home repaints.",
     h1: "Painting Services in Palm Jumeirah",

@@ -2477,6 +2477,10 @@ export const services: Service[] = [
     title: "Property Maintenance",
     shortTitle: "Property Maintenance",
     seoTitle: "Property Maintenance Services",
+    // The homepage targets "property maintenance Dubai"; this page is about planned upkeep
+    // for owners and landlords, so the two don't compete for the same search.
+    pageSeoTitle: "Property Maintenance Plans for Owners & Landlords",
+    metaTitle: "Property Maintenance Plans in Dubai for Landlords",
     tagline: "One team for every maintenance need across your property",
     ctaHeading: "Ready to Maintain Your Property?",
     description:
@@ -2560,6 +2564,7 @@ export const services: Service[] = [
         "Dubai's heat, dust and humidity are hard on buildings: AC units work almost all year, hard water scales plumbing and water heaters, and sun and sand wear exterior paint. Regular maintenance is the cheapest way to avoid emergency repairs.",
         "Choose the service that fits your property: [[villa maintenance|/services/villa-maintenance]], [[apartment maintenance|/services/apartment-maintenance]] or [[commercial property maintenance|/services/commercial-maintenance]]. For one-off jobs, our [[handyman service|/services/handyman]] covers small repairs and fittings.",
         "If you want visits on a plan, an [[annual maintenance contract|/maintenance-contracts]] puts AC, plumbing and electrical checks on a schedule, with priority response if something fails.",
+        "For everything else we do, from AC and plumbing to painting and renovation, see our [[property maintenance and technical services in Dubai|/]].",
       ],
     },
   },

@@ -129,7 +129,8 @@ export async function Footer() {
                 {t(siteConfig.address.full)}
               </li>
               <li>
-                <a href={siteConfig.phoneHref} className="flex items-center gap-2.5 hover:text-white">
+                {/* 44px-high tap targets for phone and WhatsApp */}
+                <a href={siteConfig.phoneHref} className="-my-2 flex min-h-11 items-center gap-2.5 hover:text-white">
                   <Phone className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
                   <span dir="ltr">{siteConfig.phoneDisplay}</span>
                 </a>
@@ -139,7 +140,7 @@ export async function Footer() {
                   href={siteConfig.whatsappHref()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 hover:text-white"
+                  className="-my-2 flex min-h-11 items-center gap-2.5 hover:text-white"
                 >
                   <MessageCircle className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
                   {t("WhatsApp Us")}

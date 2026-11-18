@@ -9,12 +9,12 @@ export const generalFaqs: FAQItem[] = [
   {
     question: "Do you provide villa maintenance?",
     answer:
-      "Yes, we offer both one-off repairs and ongoing maintenance for villas, covering AC, electrical, plumbing, painting and general upkeep.",
+      "Yes, we offer both one-off repairs and ongoing [[villa maintenance|/services/villa-maintenance]], covering AC, electrical, plumbing, painting and general upkeep.",
   },
   {
     question: "Do you provide apartment maintenance?",
     answer:
-      "Yes, we support apartment owners, tenants and property managers with maintenance and repair services, including coordination with building management where needed.",
+      "Yes, we support apartment owners, tenants and property managers with [[apartment maintenance|/services/apartment-maintenance]] and repair services, including coordination with building management where needed.",
   },
   {
     question: "Do you provide commercial maintenance?",

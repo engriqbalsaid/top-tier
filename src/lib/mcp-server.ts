@@ -4,6 +4,7 @@ import { generalFaqs } from "@/lib/faq-data";
 import { contactInfo, serviceList } from "@/lib/agent-content";
 import { localizePath, type Locale } from "@/i18n/config";
 import { localize } from "@/i18n/translate";
+import { stripRichText } from "@/lib/rich-text";
 
 // A small, read-only MCP server (Streamable HTTP transport, stateless, JSON
 // responses) that lets AI agents look up our services, contact details and
@@ -114,7 +115,7 @@ function callTool(name: string, args: Record<string, unknown>) {
     case "get_contact_info":
       return toolResult(contactInfo(locale));
     case "get_faqs":
-      return toolResult({ faqs: localize(locale, generalFaqs) });
+      return toolResult({ faqs: localize(locale, generalFaqs).map((faq) => ({ ...faq, answer: stripRichText(faq.answer) })) });
     default:
       return null;
   }

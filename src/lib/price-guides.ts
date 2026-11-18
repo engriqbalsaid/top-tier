@@ -196,7 +196,6 @@ export const priceGuides: Record<string, Section[]> = {
   "ac-maintenance-repair": [
     guide("AC Repair Prices in Dubai", "Typical AC repair prices in Dubai (AED)", [JOB, PRICE], [
       ["Hourly AC technician (repairs, excludes cleaning)", "195"],
-      ["Emergency AC technician (6 PM to 2 AM, within 60 minutes)", "330"],
     ]),
   ],
 

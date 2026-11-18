@@ -31,6 +31,7 @@ import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 import { stripRichText, renderRichText } from "@/lib/rich-text";
+import { dubaiCity } from "@/lib/schema";
 
 export function generateStaticParams() {
   return [
@@ -145,7 +146,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
     url: pageUrl,
     image: absoluteUrl(areaHeroImage),
     provider: organizationRef(locale),
-    areaServed: { "@type": "Place", name: areaWithCity, containedInPlace: { "@type": "City", name: t("Dubai") } },
+    areaServed: { "@type": "Place", name: areaWithCity, containedInPlace: dubaiCity(t) },
   };
 
   return (
