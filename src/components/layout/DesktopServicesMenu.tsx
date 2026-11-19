@@ -6,19 +6,16 @@ import Link from "@/i18n/link";
 import { ArrowRight } from "lucide-react";
 import { Caret } from "@/components/ui/Caret";
 import { Container } from "@/components/ui/Container";
-import { services } from "@/lib/services-data";
-import { groupServices } from "@/lib/service-groups";
+import type { MenuGroup } from "./menu-types";
 
 interface DesktopServicesMenuProps {
-  labels: Record<string, string>;
-  // Translated group titles, in the same order as serviceGroups.
-  groupTitles: string[];
+  groups: MenuGroup[];
   text: { services: string; viewAll: string };
 }
 
 // Full-width mega menu: services in labelled sections across the page width.
 // The panel hangs from the (sticky) header, so it spans the whole viewport.
-export function DesktopServicesMenu({ labels, groupTitles, text }: DesktopServicesMenuProps) {
+export function DesktopServicesMenu({ groups, text }: DesktopServicesMenuProps) {
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
@@ -37,7 +34,6 @@ export function DesktopServicesMenu({ labels, groupTitles, text }: DesktopServic
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, []);
 
-  const groups = groupServices(services);
 
   return (
     // Full header height, so the pointer never leaves the hover area on its way
@@ -72,10 +68,10 @@ export function DesktopServicesMenu({ labels, groupTitles, text }: DesktopServic
           <div className="max-h-[calc(100vh-6rem)] overflow-y-auto border-y border-ink-100 bg-white shadow-card-hover">
             <Container className="py-8">
               <div className="grid grid-cols-2 gap-x-8 gap-y-8 lg:grid-cols-4">
-                {groups.map((group, index) => (
+                {groups.map((group) => (
                   <div key={group.title}>
                     <p className="mb-3 border-b border-ink-100 pb-2 text-xs font-bold uppercase tracking-wide text-primary">
-                      {groupTitles[index] ?? group.title}
+                      {group.title}
                     </p>
                     <ul className="flex flex-col gap-0.5">
                       {group.items.map((service) => (
@@ -85,8 +81,8 @@ export function DesktopServicesMenu({ labels, groupTitles, text }: DesktopServic
                             onClick={() => setOpen(false)}
                             className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-ink-700 hover:bg-red-50 hover:text-primary"
                           >
-                            <service.icon className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                            {labels[service.slug] ?? service.shortTitle}
+                            {service.icon}
+                            {service.label}
                           </Link>
                         </li>
                       ))}

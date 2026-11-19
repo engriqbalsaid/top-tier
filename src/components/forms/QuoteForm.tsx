@@ -3,7 +3,6 @@
 import { FormEvent, useId, useState } from "react";
 import { Send, CheckCircle2, User, Phone, Wrench, MessageSquareText } from "lucide-react";
 import { Select } from "@/components/ui/Select";
-import { services } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
 import { useLocale } from "@/i18n/context";
 
@@ -180,7 +179,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
           name="service"
           placeholder={text.servicePlaceholder}
           labels={text.serviceLabels}
-          options={[...services.map((service) => service.title), "Not sure / Multiple services"]}
+          options={Object.keys(text.serviceLabels)}
           className={inputClasses}
           icon={<Wrench className={`${iconClasses} top-3.5`} aria-hidden="true" />}
         />
