@@ -56,7 +56,10 @@ export async function Header() {
             alt={t(siteConfig.name)}
             width={166}
             height={121}
-            priority
+            // Above the fold, so not lazy, but low priority: otherwise React
+            // preloads it and it competes with each page's hero (LCP) image.
+            loading="eager"
+            fetchPriority="low"
             className="h-14 w-auto"
           />
         </Link>
