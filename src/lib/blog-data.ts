@@ -593,6 +593,11 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Many Dubai apartments have concealed AC units above the false ceiling. A blocked condensate drain or overflowing drain tray drips straight through the ceiling, often near an AC grille. Leaks that appear when the AC is running point to this. See our guide to [[AC water leaks|/blog/split-ac-leaking-water-indoor-unit]].",
           },
+          { type: "h3", text: "A water heater above the bathroom ceiling" },
+          {
+            type: "p",
+            text: "In many Dubai flats the geyser sits above the bathroom's false ceiling. A leaking fitting, a dripping relief valve or a corroded tank shows up as a damp patch near the access panel or a light fitting, usually in your own bathroom rather than the flat above. Switch the heater off at its isolator and see our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
+          },
           { type: "h3", text: "Supply and drainage pipes" },
           {
             type: "p",
@@ -822,11 +827,11 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Water Heater Leaking From the Bottom? 5 Causes & Fixes",
     callLabel: "Call a Plumber",
     description:
-      "Water heater leaking from the bottom? The 5 most common causes, what to do first and when to repair or replace. Need help in Dubai? Call or WhatsApp us.",
+      "Water heater leaking from the bottom? The 5 most common causes, what to do first, repair vs replacement costs in Dubai and when to replace. Call or WhatsApp us.",
     keyword: "water heater leak",
     published: "2026-10-30",
-    updated: "2026-11-12",
-    readingMinutes: 8,
+    updated: "2026-11-19",
+    readingMinutes: 10,
     image: {
       src: "/images/water-heater/repair.jpg",
       alt: "Technician repairing the pipe connections under a wall-mounted water heater",
@@ -840,6 +845,7 @@ export const blogPosts: BlogPost[] = [
       "Leaks from pipe connections, valves and the drain valve can usually be repaired.",
       "A dripping pressure relief valve is a warning sign. It should never be plugged or capped.",
       "A leak from the tank body means the tank has failed, so the heater needs replacing.",
+      "In Dubai, a water heater repair typically starts from AED 250 and a replacement from AED 650.",
     ],
     sections: [
       {
@@ -857,7 +863,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Need it fixed now? Our [[water heater repair and replacement service|/services/water-heater]] covers electric and gas heaters across Dubai.",
+            text: "Need it fixed now? Our [[water heater repair in Dubai|/services/water-heater]] covers electric and gas heaters of all the common brands, and we treat a leaking heater as a priority call-out.",
           },
         ],
       },
@@ -912,6 +918,26 @@ export const blogPosts: BlogPost[] = [
             ],
           },
           {
+            type: "image",
+            src: "/images/work/water-heater/water-heater-in-ceiling-access-opening-dubai.jpg",
+            alt: "Water heater held by metal straps above a bathroom false ceiling, seen through the opened ceiling boards",
+            width: 1200,
+            height: 1600,
+            caption: "From one of our jobs in Dubai: a geyser above a bathroom false ceiling. The ceiling boards had to be opened to reach the leaking connections.",
+          },
+          {
+            type: "p",
+            text: "Heaters in a ceiling void are tight to work on. The cold inlet, hot outlet and relief valve are often only reachable through the access panel, and when the panel is too small the technician has to open the gypsum around it, then close and repaint it after the repair. If your heater is up there, tell us when you book so the right ladder and materials come on the first visit. Damaged ceiling boards are repaired by our [[false ceiling team|/services/gypsum-false-ceiling]].",
+          },
+          {
+            type: "image",
+            src: "/images/work/water-heater/water-heater-installed-ceiling-void-dubai.jpg",
+            alt: "Horizontal Ariston water heater installed in a ceiling void next to pipework",
+            width: 701,
+            height: 1600,
+            caption: "A horizontal Ariston heater in a ceiling void, photographed during one of our visits.",
+          },
+          {
             type: "p",
             text: "If the water could be coming from somewhere else, such as the apartment above or an AC drain, our guide to [[water leaking from the ceiling in a Dubai apartment|/blog/ceiling-water-leak-dubai-apartment]] covers the other common sources. In a rented home, Dubai's tenancy law makes the landlord responsible for maintenance and repairs unless the tenancy contract says otherwise, so report the leak to your landlord or building management in writing.",
           },
@@ -951,16 +977,69 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Dubai's hard water speeds up scale and sediment inside the tank. A U.S. Department of Energy guide notes that higher water temperature settings speed up sediment build-up, and describes a standard that calls for draining storage heaters twice a year to remove scale and sediment. Regular descaling is one of the best ways to help a tank last.",
+            text: "If the tank has failed, our [[water heater replacement in Dubai|/services/water-heater/water-heater-installation]] service removes the old unit, fits a correctly sized new one and tests every joint before we leave.",
+          },
+        ],
+      },
+      {
+        heading: "How much does it cost to fix a leaking water heater in Dubai?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Water heater repair: typically from AED 250. This covers leaks from fittings, hoses, the drain valve or the pressure relief valve.",
+              "Water heater replacement: typically from AED 650, when the tank body is leaking or the heater is beyond economical repair.",
+            ],
           },
           {
             type: "p",
-            text: "Our [[water heater service|/services/water-heater]] covers repair, replacement and descaling for electric and gas water heaters. For a same-day replacement of a single geyser, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] installs all brands. [[Contact us|/contact]] if your heater is leaking now.",
+            text: "The final price depends on the part that has failed, the size and type of heater, and access. A heater above a false ceiling takes longer than one on a bathroom wall. We find the source of the leak first and confirm the price in writing before any work starts, so you can decide between repair and replacement with the numbers in front of you. See our [[water heater repair service|/services/water-heater]] for what each visit includes.",
+          },
+        ],
+      },
+      {
+        heading: "Why do water heaters wear out faster in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Two local conditions work against a storage tank: hard water and summer heat.",
+          },
+          { type: "h3", text: "Hard water and limescale" },
+          {
+            type: "p",
+            text: "When hard water is heated, calcium carbonate comes out of the water. The U.S. Geological Survey notes that these deposits lower the efficiency of electric water heaters. Inside the tank, scale coats the heating element and settles as sediment on the bottom, so the element runs longer to reach the same temperature. Sediment on the bottom of the tank also traps heat against the steel there, and that is one reason leaks so often start at the bottom of an older heater. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains how to tell how hard your supply is.",
+          },
+          { type: "h3", text: "High summer temperatures" },
+          {
+            type: "p",
+            text: "In July and August the cold supply from rooftop and building tanks can already arrive warm, and many heaters sit in hot, unventilated ceiling voids. Heaters left on a high thermostat setting all year spend more time hot, and the U.S. Department of Energy notes that higher water temperature settings speed up sediment build-up. Heat also makes the water expand more, so the pressure relief valve works harder and is more likely to start dripping.",
+          },
+          {
+            type: "p",
+            text: "Descaling the tank, checking the anode and testing the relief valve once a year slows all of this down. Our [[water heater descaling and maintenance|/services/water-heater/descaling-and-maintenance]] visit covers those checks.",
+          },
+        ],
+      },
+      {
+        heading: "Which water heater brands are common in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Most apartments and villas we visit have a storage heater from Ariston, Zenith or Rheem, with vertical tanks in bathrooms and utility rooms and horizontal tanks above false ceilings. We repair and replace these and the other brands found in Dubai homes. The label on the side of the tank shows the brand, capacity and power rating, so send us a photo of it on WhatsApp and we bring a matching thermostat, element or valve on the first visit. If you are choosing a new heater, see [[whether a 50 or 80 litre water heater suits your home|/blog/50-or-80-litre-water-heater]].",
+          },
+          {
+            type: "p",
+            text: "For a same-day replacement of a single geyser, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] installs all brands. [[Contact us|/contact]] if your heater is leaking now.",
           },
         ],
       },
     ],
     faqs: [
+      {
+        question: "How much does it cost to repair a leaking water heater in Dubai?",
+        answer:
+          "A water heater repair in Dubai typically starts from AED 250, for example a leaking fitting, drain valve or relief valve. If the tank body is leaking, the heater needs replacing, which typically starts from AED 650. We confirm the price in writing after finding the source of the leak.",
+      },
       {
         question: "Is a leaking water heater dangerous?",
         answer:
@@ -999,7 +1078,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How can I make my next water heater last longer?",
         answer:
-          "Have it descaled regularly, keep the temperature at a sensible setting, have the relief valve checked, and fix small leaks at the fittings as soon as they appear.",
+          "Have it descaled regularly, keep the temperature at a sensible setting, have the relief valve and anode checked once a year, and fix small leaks at the fittings as soon as they appear. In Dubai, hard water and summer heat both shorten tank life, so yearly maintenance matters more than in milder climates.",
       },
       {
         question: "Why is my gas water heater leaking from the bottom?",
@@ -1019,6 +1098,10 @@ export const blogPosts: BlogPost[] = [
     ],
     sources: [
       {
+        label: "U.S. Geological Survey: Hardness of water",
+        url: "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+      },
+      {
         label: "U.S. Department of Energy, Building America: Strategy Guideline: Proper Water Heater Selection (2015)",
         url: "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/strategy-guideline-water-heater-selection.pdf",
       },
@@ -1027,7 +1110,7 @@ export const blogPosts: BlogPost[] = [
         url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
       },
     ],
-    relatedServiceSlugs: ["water-heater", "plumbing", "water-tank-cleaning"],
+    relatedServiceSlugs: ["water-heater", "plumbing", "gypsum-false-ceiling"],
   },
   {
     slug: "split-ac-not-cooling-fan-running",
@@ -1761,7 +1844,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[water heater service|/services/water-heater]] installs, repairs and replaces water heaters of all brands. If you are replacing an old heater that keeps failing, see our guide on [[water heater leaks from the bottom|/blog/water-heater-leaking-from-bottom]], or [[contact us|/contact]] and we will help you choose a size.",
+            text: "Our [[water heater service|/services/water-heater]] installs, repairs and replaces water heaters of all brands. If you are replacing an old heater that keeps failing, see our guide on a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]], or [[contact us|/contact]] and we will help you choose a size.",
           },
         ],
       },
@@ -2024,7 +2107,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "Water heaters" },
           {
             type: "p",
-            text: "Scale forms on heating elements and on the inside of the tank, where the water is hottest. It insulates the element from the water, so the heater works harder to give the same temperature, and it can contribute to early failure of the element. Scale and sediment that settle at the bottom of the tank can also stress the tank and its fittings. If your heater is already leaking from the bottom, see our guide on [[water heater leaks and whether to repair or replace|/blog/water-heater-leaking-from-bottom]].",
+            text: "Scale forms on heating elements and on the inside of the tank, where the water is hottest. It insulates the element from the water, so the heater works harder to give the same temperature, and it can contribute to early failure of the element. Scale and sediment that settle at the bottom of the tank can also stress the tank and its fittings. If your heater is already leaking, see our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]], which covers the causes and when to repair or replace.",
           },
           { type: "h3", text: "Pipes and fittings" },
           {
@@ -2979,7 +3062,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Leaks come from the tank itself, the inlet and outlet fittings, or the temperature and pressure relief valve. A leak from the bottom of the tank usually means the tank has failed, while a drip from a fitting or the valve can often be repaired. Switch off the power and the water supply to the heater, and have it checked. Our guide on [[water heater leaks from the bottom|/blog/water-heater-leaking-from-bottom]] explains when to repair and when to replace.",
+            text: "Leaks come from the tank itself, the inlet and outlet fittings, or the temperature and pressure relief valve. A leak from the bottom of the tank usually means the tank has failed, while a drip from a fitting or the valve can often be repaired. Switch off the power and the water supply to the heater, and have it checked. Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] explains when to repair and when to replace.",
           },
         ],
       },

@@ -1,5 +1,6 @@
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { renderRichText } from "@/lib/rich-text";
 import type { Service } from "@/types";
 
 export function ServiceGuide({ guide }: { guide: NonNullable<Service["guide"]> }) {
@@ -11,7 +12,7 @@ export function ServiceGuide({ guide }: { guide: NonNullable<Service["guide"]> }
           {guide.items.map((item) => (
             <article key={item.title} className="rounded-2xl border border-ink-100 bg-white p-6 shadow-card">
               <h3 className="text-lg font-extrabold leading-tight text-ink-900">{item.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-ink-600 sm:text-base">{item.text}</p>
+              <p className="mt-3 text-sm leading-relaxed text-ink-600 sm:text-base">{renderRichText(item.text)}</p>
             </article>
           ))}
         </div>

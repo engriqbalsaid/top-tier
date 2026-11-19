@@ -4,11 +4,11 @@ import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { QuoteSection } from "@/components/home/QuoteSection";
-import { getPublishedPosts } from "@/lib/blog-data";
+import { getPublishedPosts, isPublished, blogPosts } from "@/lib/blog-data";
 import { getLocalized } from "@/i18n/server";
 import { isLocale } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
-import { translate } from "@/i18n/translate";
+import { translate, tx } from "@/i18n/translate";
 
 
 export async function generateMetadata(props: PageProps<"/[lang]/blog">): Promise<Metadata> {
@@ -28,12 +28,22 @@ export async function generateMetadata(props: PageProps<"/[lang]/blog">): Promis
 // Hourly, so scheduled articles appear on their publish date.
 export const revalidate = 3600;
 
+// Guides linked from the intro with descriptive anchor text (shown once published).
+const popularGuides = [
+  { slug: "water-heater-leaking-from-bottom", label: tx("water heater leaking from the bottom") },
+  { slug: "ceiling-water-leak-dubai-apartment", label: tx("water leaking from the ceiling") },
+  { slug: "why-is-my-ac-not-cooling", label: tx("AC not cooling") },
+];
+
 const dateOptions = { day: "numeric", month: "long", year: "numeric" } as const;
 
 export default async function BlogPage() {
   const { locale, t, localize } = await getLocalized();
   const dateFormat = new Intl.DateTimeFormat(locale === "ar" ? "ar-AE-u-nu-latn" : "en-GB", dateOptions);
   const posts = localize(getPublishedPosts());
+  const guides = popularGuides.filter((guide) =>
+    blogPosts.some((post) => post.slug === guide.slug && isPublished(post))
+  );
   return (
     <>
       <div className="border-b border-ink-100 bg-surface py-10">
@@ -45,6 +55,19 @@ export default async function BlogPage() {
           <p className="max-w-2xl text-base text-ink-600 sm:text-lg">
             {t("Practical advice from our technicians on keeping villas, apartments and offices in Dubai in good working order: what the warning signs mean, how often things need servicing and what a proper job involves.")}
           </p>
+          {guides.length > 0 && (
+            <p className="max-w-2xl text-sm text-ink-600 sm:text-base">
+              {t("Popular guides:")}{" "}
+              {guides.map((guide, index) => (
+                <span key={guide.slug}>
+                  {index > 0 && ", "}
+                  <Link href={`/blog/${guide.slug}`} className="font-semibold text-primary hover:underline">
+                    {t(guide.label)}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
         </Container>
       </div>
 
