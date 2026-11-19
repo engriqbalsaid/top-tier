@@ -8,7 +8,8 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/lib/services-data";
 import { getLocalized } from "@/i18n/server";
-import { serviceGroups } from "@/lib/service-groups";
+import { groupServices } from "@/lib/service-groups";
+import type { MenuGroup } from "./menu-types";
 
 export async function Header() {
   const { locale, t } = await getLocalized();
@@ -23,9 +24,16 @@ export async function Header() {
     { label: t("Contact Us"), href: "/contact" },
   ];
 
-  // Localised service names for the (client) menus, keyed by slug.
-  const serviceLabels = Object.fromEntries(services.map((s) => [s.slug, t(s.shortTitle)]));
-  const groupTitles = serviceGroups.map((group) => t(group.title));
+  // Localised service groups for the (client) menus, built here so the menus
+  // don't ship the full services data to the browser.
+  const menuGroups: MenuGroup[] = groupServices(services).map((group) => ({
+    title: t(group.title),
+    items: group.items.map((service) => ({
+      slug: service.slug,
+      label: t(service.shortTitle),
+      icon: <service.icon className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />,
+    })),
+  }));
   const menuText = {
     services: t("Services"),
     tradeServices: t("Trade Services"),
@@ -61,7 +69,7 @@ export async function Header() {
             {primaryLinks[0].label}
           </Link>
 
-          <DesktopServicesMenu labels={serviceLabels} groupTitles={groupTitles} text={menuText} />
+          <DesktopServicesMenu groups={menuGroups} text={menuText} />
 
           {primaryLinks.slice(1).map((link) => (
             <Link
@@ -83,7 +91,7 @@ export async function Header() {
 
         <div className="flex items-center gap-1 lg:hidden">
           <LanguageSwitcher ariaLabel={switchLabel} />
-          <MobileMenu primaryLinks={primaryLinks} labels={serviceLabels} groupTitles={groupTitles} text={menuText} />
+          <MobileMenu primaryLinks={primaryLinks} groups={menuGroups} text={menuText} />
         </div>
       </Container>
     </header>
