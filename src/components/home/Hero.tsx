@@ -1,28 +1,43 @@
-import Image from "next/image";
+import { preload } from "react-dom";
 import { ShieldCheck, Clock3, Star, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { HeroLocationBadge } from "@/components/home/HeroLocationBadge";
-import { images } from "@/lib/images";
+import { heroImageVariants } from "@/lib/hero-image-variants";
 import { getT } from "@/i18n/server";
 import { dubaiAreaShortNames } from "@/lib/dubai-areas";
 import { siteConfig } from "@/lib/site-config";
 
 export async function Hero() {
   const t = await getT();
+  const hero = heroImageVariants.home;
+  // The hero is the LCP image. It is served as pre-generated static files
+  // (scripts/hero-images.ts) rather than through /_next/image, which encodes
+  // AVIF on the first request after each deploy. Browsers without AVIF skip
+  // this typed preload and take the WebP source from <picture>.
+  preload(hero.fallback.replace(/\.webp$/, ".avif"), {
+    as: "image",
+    type: "image/avif",
+    imageSrcSet: hero.avif,
+    imageSizes: "100vw",
+    fetchPriority: "high",
+  });
   return (
     <section className="relative overflow-hidden bg-ink-950">
       <div className="absolute inset-0">
-        <Image
-          src={images.heroHome}
-          alt={t("Residential tower in Dubai fitted with individual AC condenser units")}
-          fill
-          priority
-          fetchPriority="high"
-          quality={60}
-          sizes="100vw"
-          className="object-cover opacity-85"
-        />
+        <picture>
+          <source type="image/avif" srcSet={hero.avif} sizes="100vw" />
+          <source type="image/webp" srcSet={hero.webp} sizes="100vw" />
+          <img
+            src={hero.fallback}
+            alt={t("Residential tower in Dubai fitted with individual AC condenser units")}
+            width={1920}
+            height={1280}
+            fetchPriority="high"
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover opacity-85"
+          />
+        </picture>
         <div className="absolute inset-0 bg-gradient-to-r from-ink-950/75 via-ink-950/50 to-ink-950/25" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent" />
       </div>
