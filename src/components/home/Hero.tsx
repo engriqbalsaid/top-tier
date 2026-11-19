@@ -63,16 +63,19 @@ export async function Hero() {
             </Button>
           </div>
 
-          <div className="mt-2 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-ink-100">
-            <span className="flex items-center gap-2">
+          {/* One per line on phones and never wrapping on wider screens, so the web font
+              swapping in (slightly wider than the fallback) can't re-flow the row: that
+              re-flow was the page's only layout shift. */}
+          <div className="mt-2 grid grid-cols-1 gap-y-3 text-sm leading-5 text-ink-100 sm:flex sm:flex-wrap sm:items-center sm:gap-x-8">
+            <span className="flex items-center gap-2 whitespace-nowrap">
               <ShieldCheck className="h-5 w-5 text-red-500" aria-hidden="true" />
               {t("Residential & commercial")}
             </span>
-            <span className="flex items-center gap-2">
+            <span className="flex items-center gap-2 whitespace-nowrap">
               <Clock3 className="h-5 w-5 text-red-500" aria-hidden="true" />
               {t("Fast response times")}
             </span>
-            <span className="flex items-center gap-2">
+            <span className="flex items-center gap-2 whitespace-nowrap">
               <Star className="h-5 w-5 text-red-500" aria-hidden="true" />
               {t("Transparent quotations")}
             </span>
