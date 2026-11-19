@@ -349,6 +349,22 @@ export const priceGuides: Record<string, Section[]> = {
     ),
   ],
 
+  "water-heater": [
+    guide(
+      "Water Heater Repair and Replacement Prices in Dubai",
+      "Typical water heater repair and replacement prices in Dubai (AED)",
+      [JOB, PRICE],
+      [
+        ["Water heater repair", "From 250"],
+        ["Water heater replacement", "From 650"],
+      ],
+      [
+        PRICE_NOTE,
+        "Repair prices depend on the part that has failed. Replacement prices depend on the heater's capacity and brand, and on access, for example a tank above a false ceiling.",
+      ]
+    ),
+  ],
+
   "water-tank-cleaning": [
     guide("Water Tank Cleaning Prices in Dubai", "Typical water tank cleaning prices in Dubai (AED)", [JOB, PRICE], [
       ["Tank up to 1,000 gallons", "949"],

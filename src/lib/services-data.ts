@@ -887,7 +887,6 @@ export const services: Service[] = [
       "Thermostat and heating element replacement",
       "Tripping breaker and safety cut-out faults",
       "Descaling and maintenance",
-      "Water heater installation and replacement",
     ],
     benefits: [
       { title: "Consistent Hot Water", description: "Correctly sized and maintained units deliver reliable performance.", icon: Flame },
@@ -916,7 +915,7 @@ export const services: Service[] = [
       {
         question: "How much does water heater repair cost in Dubai?",
         answer:
-          "It depends on the fault — for example a thermostat or heating element compared with a leaking tank — the parts needed and your heater type. We inspect first and give a clear quote before any work starts, so there are no surprises.",
+          "A water heater repair in Dubai typically starts from AED 250, and a replacement from AED 650. The final price depends on the fault, for example a thermostat or heating element compared with a leaking tank, the parts needed, your heater type and access. We inspect first and give a written quote before any work starts, so there are no surprises.",
       },
       {
         question: "Should I repair or replace my water heater?",
@@ -976,7 +975,7 @@ export const services: Service[] = [
       {
         question: "My water heater is leaking from the tank \u2014 can it be repaired?",
         answer:
-          "Usually not. A leak from the tank body means the inner tank has corroded and needs replacing. Leaks from valves, fittings or the pressure relief valve, on the other hand, are normally a simple repair. We check where the water is coming from before recommending either.",
+          "Usually not. A leak from the tank body means the inner tank has corroded and needs replacing. Leaks from valves, fittings or the pressure relief valve, on the other hand, are normally a simple repair. We check where the water is coming from before recommending either. Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] explains the five usual causes and what to do first.",
       },
       {
         question: "What does a yearly water heater service include?",
@@ -1008,7 +1007,7 @@ export const services: Service[] = [
         },
         {
           title: "Leaking Water Heater",
-          text: "Leaks from fittings, valves or the pressure relief valve can often be repaired. A leak from the tank body itself generally means the tank has failed and the unit needs replacing.",
+          text: "Leaks from fittings, valves or the pressure relief valve can often be repaired. A leak from the tank body itself generally means the tank has failed and the unit needs replacing. See what to check when your [[water heater is leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
         },
         {
           title: "Breaker Keeps Tripping",
@@ -1072,6 +1071,14 @@ export const services: Service[] = [
           ],
         },
       },
+      {
+        title: "Water Heater Replacement in Dubai: Brands, Ceilings and Summer Heat",
+        paragraphs: [
+          "Most heaters we replace in Dubai are Ariston, Zenith or Rheem storage tanks, and we fit and repair the other brands found in local homes too. A replacement starts with the label: it gives the capacity, power rating and connection layout, so the new heater fits the existing pipework, isolator and mounting straps without changes to the room.",
+          "Many apartment heaters are horizontal tanks above the bathroom false ceiling. Replacing one means draining it, lowering it through the access opening and lifting the new unit into the same straps, so we check the opening size first and, where needed, open and make good the gypsum around it. In villas, vertical tanks in utility rooms and bathrooms are quicker to change.",
+          "Summer is when weak heaters fail. Supply water from rooftop tanks arrives warm, ceiling voids get very hot, and a heater with a scaled-up element or a tired relief valve is pushed hardest. If your heater is more than a few years old and has started dripping, a yearly service before the summer is cheaper than an emergency replacement in August.",
+        ],
+      },
     ],
     seoSection: {
       title: "Why Water Heaters Need Repair in Dubai",
@@ -1083,6 +1090,7 @@ export const services: Service[] = [
         "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
         "Choosing a new heater? See our guide to [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]], and read how [[hard water affects water heaters|/blog/hard-water-dubai-taps-heaters]].",
         "No hot water or a tripping heater? See our guide to the [[six most common water heater faults|/blog/water-heater-repair-dubai-common-faults]] for what to check before you call.",
+        "Water dripping from the heater, or a damp patch on the bathroom ceiling below it? Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] shows how to find the source, what a repair costs and when the tank needs replacing.",
       ],
     },
   },

@@ -54,6 +54,16 @@ export const waterHeaterSubServices: SubServicePage[] = [
           "It depends on how many people use hot water, how many bathrooms and appliances it feeds, and how heavily it is used. We recommend a size when we see the property or your details.",
       },
       {
+        question: "How much does a water heater replacement cost in Dubai?",
+        answer:
+          "A water heater replacement in Dubai typically starts from AED 650. The price depends on the capacity and brand of the new heater and on access, for example a tank above a false ceiling. We confirm it in a written quote before any work starts.",
+      },
+      {
+        question: "Does a leaking water heater always need replacing?",
+        answer:
+          "No. Only a leak from the tank body means replacement. A drip from a fitting, the drain valve or the relief valve is usually a repair. Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] shows how to tell the difference.",
+      },
+      {
         question: "Do you remove my old water heater?",
         answer:
           "Yes. We remove the old unit and dispose of it responsibly as part of the installation.",
