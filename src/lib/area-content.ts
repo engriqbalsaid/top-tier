@@ -1435,6 +1435,320 @@ export const areaGuides: Record<string, AreaGuide> = {
       },
     ],
   },
+  // ---- Batch 1 of the service + area expansion (Nov 2026): pairs with verified search
+  // demand (Ubersuggest UAE volumes, Search Console impressions) and no page before.
+  "pest-control:international-city": {
+    title: "Pest Control in International City Apartments",
+    metaDescription:
+      "Pest control in International City: cockroach, bed bug and ant treatment for apartments, shops and restaurants in the country clusters. Inspection first.",
+    quickAnswer:
+      "Pest control in International City treats apartments, shops and restaurants across the country clusters for cockroaches, bed bugs, ants and rodents. Buildings here are low-rise, densely occupied and often rented to several tenants in turn, so we find where the pests come from before treating, then advise what the tenant and the building each need to do.",
+    paragraphs: [
+      "International City is made up of low-rise blocks where many flats share walls, drains and service ducts, and units change tenants often. Cockroaches and bed bugs move easily between neighbouring flats in that kind of building, which is why a treatment works best when the whole flat is inspected, not just the kitchen.",
+      "Ground-floor shops, restaurants and food outlets in the clusters attract pests to the bin areas and drains around the buildings. We treat commercial units outside trading hours where possible and tell owners which entry points to seal.",
+      "If neighbouring flats or the building's garbage room are part of the problem, we say so plainly, so you can raise it with the landlord or building management rather than paying for repeat treatments.",
+    ],
+    faqs: [
+      {
+        question: "Can you treat bed bugs in an International City flat?",
+        answer:
+          "Yes. We inspect beds, sofas, skirting and furniture joints, treat the affected rooms and explain how to prepare the flat. Bed bugs usually need a follow-up visit, which we agree with you at the start.",
+      },
+      {
+        question: "Do you do pest control for shops and restaurants in International City?",
+        answer:
+          "Yes. We treat kitchens, stores and drains in food outlets and shops, scheduled around opening hours, and point out gaps and drains where pests are getting in.",
+      },
+    ],
+  },
+  "pest-control:deira": {
+    title: "Pest Control in Deira Homes, Shops and Restaurants",
+    metaDescription:
+      "Pest control in Deira for apartments, shops, restaurants and warehouses: cockroaches, rodents, bed bugs and ants treated after an inspection.",
+    quickAnswer:
+      "Pest control in Deira covers older apartment buildings, shops, restaurants, warehouses and staff accommodation around the Creek and the souks. Cockroaches and rodents are the most common problems in this dense, older district, so each job starts with finding the entry points and harbourage before any treatment.",
+    paragraphs: [
+      "Much of Deira was built decades ago, with tightly packed buildings, shared drainage and ground-floor trading. Older drain lines, gaps around pipes and cluttered store rooms give cockroaches and rodents places to hide, so sealing and clearing are part of the advice we give after treating.",
+      "Restaurants, groceries and food stores need treatment that fits around trading and stock. We plan visits early, late or on quieter days and treat kitchens, store rooms and drains without contaminating food areas.",
+      "Staff accommodation and shared flats need every room treated together; treating one room while pests live on in the next is the usual reason a problem keeps coming back.",
+    ],
+    faqs: [
+      {
+        question: "Do you deal with rats and mice in Deira?",
+        answer:
+          "Yes. We look for droppings, gnaw marks and runs to find how rodents are getting in, treat the problem and tell you which openings, drains or stored goods need attention so they do not return.",
+      },
+      {
+        question: "Can you treat a Deira restaurant without closing it?",
+        answer:
+          "Usually, yes. We schedule the treatment outside service hours and explain what has to be covered or moved, so the kitchen can reopen as planned.",
+      },
+    ],
+  },
+  "pest-control:jumeirah-village-circle": {
+    title: "Pest Control in JVC Apartments and Townhouses",
+    metaDescription:
+      "Pest control in JVC for apartments, townhouses and villas: cockroaches, ants, bed bugs and garden pests treated after an inspection. Move-in treatments too.",
+    quickAnswer:
+      "Pest control in Jumeirah Village Circle covers the mid-rise apartment buildings and the townhouses and villas between them. Apartments mostly need cockroach, ant and bed bug treatment, while homes with gardens also see ants, mosquitoes and rodents, so we inspect first and treat what the property actually has.",
+    paragraphs: [
+      "JVC has a steady turnover of tenants, and many people book a treatment before moving in, so a flat starts clean rather than inheriting the last occupant's pests. A move-in treatment is easiest while the flat is still empty.",
+      "Building work on plots across the community can push pests towards finished buildings, and new buildings still have gaps around pipes and fittings. We point out openings in kitchens and bathrooms that are worth sealing after the treatment.",
+      "Townhouses and villas with gardens add outdoor sources: standing water in planters and drains for mosquitoes, and ant trails coming in from the garden. Treating the perimeter as well as the inside gives longer-lasting results.",
+    ],
+    faqs: [
+      {
+        question: "Should I get pest control before moving into a JVC apartment?",
+        answer:
+          "It is worth it, especially if the flat has had several tenants. An empty flat is quicker to treat thoroughly, and you know the kitchen and bathrooms are clear before you unpack.",
+      },
+      {
+        question: "Do you treat gardens at JVC townhouses?",
+        answer:
+          "Yes. We treat the garden perimeter, drains and planters as well as the inside, and advise on clearing standing water that breeds mosquitoes.",
+      },
+    ],
+  },
+  "pest-control:al-barsha": {
+    title: "Pest Control for Al Barsha Villas and Apartments",
+    metaDescription:
+      "Pest control in Al Barsha for independent villas and apartments: cockroaches, ants, rodents, bed bugs and garden pests, treated after an inspection.",
+    quickAnswer:
+      "Pest control in Al Barsha covers the independent villas of Al Barsha 1, 2 and 3 and Al Barsha South, and the apartment buildings near Mall of the Emirates. Villas with gardens and older buildings both give pests places to hide, so we find the source and entry points before choosing a treatment.",
+    paragraphs: [
+      "Independent villas in Al Barsha are not maintained by a community, so the owner is responsible for pests inside and out. Gardens, outdoor stores, roof water tanks and drains are common sources, and rodents can get in through gaps around garden walls and pipes.",
+      "In the older apartment buildings, cockroaches tend to come up through kitchen and bathroom drains and shared shafts. Treating the drains and sealing gaps around pipes helps a flat stay clear between tenants.",
+      "Villas used as offices or clinics, which are common in parts of Al Barsha, can be treated outside working hours.",
+    ],
+    faqs: [
+      {
+        question: "Do you treat rodents in Al Barsha villas?",
+        answer:
+          "Yes. We trace how rodents are getting in, usually through gaps at walls, doors, pipes or drains, treat the problem and advise on sealing the openings.",
+      },
+      {
+        question: "Why do cockroaches keep coming back in my Al Barsha apartment?",
+        answer:
+          "Often they are coming from drains or neighbouring units. We treat the drains and kitchen areas and show you which gaps to seal, which makes a repeat problem much less likely.",
+      },
+    ],
+  },
+  "pest-control:dubai-marina": {
+    title: "Pest Control in Dubai Marina Towers",
+    metaDescription:
+      "Pest control in Dubai Marina apartments: cockroach, bed bug and ant treatment in towers and holiday lets, with access arranged with your building.",
+    quickAnswer:
+      "Pest control in Dubai Marina is mostly treatment inside high-rise apartments and holiday lets: cockroaches coming up through drains and service shafts, ants, and bed bugs brought in with luggage. We arrange access with your tower's management and plan the visit so the flat can be used again the same day where possible.",
+    paragraphs: [
+      "In a tower, pests rarely start in one flat. Cockroaches travel through drains, shared risers and garbage chute rooms, so we treat kitchen and bathroom drains and the gaps around pipes, not just the cupboards where you saw them.",
+      "Many Marina apartments are short-term rentals, where bed bugs arrive in guests' luggage. Owners and operators can book a treatment between bookings, with the room prepared beforehand so it can be cleaned and re-let quickly.",
+      "If the source is a shared area such as a chute room or a neighbouring flat, we tell you, so you can ask building management to deal with it.",
+    ],
+    faqs: [
+      {
+        question: "Can you treat bed bugs in a Dubai Marina holiday home between guests?",
+        answer:
+          "Yes. Tell us the gap between bookings and we plan the treatment and any follow-up around it, with instructions on preparing the room.",
+      },
+      {
+        question: "Do I need building permission for pest control in my Marina tower?",
+        answer:
+          "Most towers ask contractors to register before working in an apartment. Give us the tower name and we arrange access with building management.",
+      },
+    ],
+  },
+  "pest-control:business-bay": {
+    title: "Pest Control for Business Bay Apartments and Offices",
+    metaDescription:
+      "Pest control in Business Bay for apartments, offices and food outlets: cockroaches, ants and bed bugs treated, with office visits outside working hours.",
+    quickAnswer:
+      "Pest control in Business Bay covers apartments, hotel apartments, offices and food outlets in the towers along the canal. Office pantries and restaurant kitchens attract cockroaches and ants, while apartments and short lets need cockroach and bed bug treatment, so we inspect each unit and time the visit around its use.",
+    paragraphs: [
+      "Offices in Business Bay usually want pest control done when staff are out. We treat pantries, kitchens, washrooms and drains early in the morning, in the evening or at weekends, as your building allows.",
+      "Cafés and restaurants on the lower floors of the towers need regular treatment of kitchens and drains, planned around service so food areas are protected.",
+      "In residential towers, as in the rest of Business Bay, pests travel through drains and service shafts, so treating the drains and sealing gaps around pipes matters as much as treating the visible areas.",
+    ],
+    faqs: [
+      {
+        question: "Can you do pest control in a Business Bay office after hours?",
+        answer:
+          "Yes, if the building allows it. We agree the timing with you and building management so the office is ready to use the next working day.",
+      },
+      {
+        question: "Do you treat hotel apartments in Business Bay?",
+        answer:
+          "Yes. We treat serviced and hotel apartments for cockroaches, ants and bed bugs, timed around guest bookings.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:palm-jumeirah": {
+    title: "AC Repair and Servicing on Palm Jumeirah",
+    metaDescription:
+      "AC repair and maintenance on Palm Jumeirah for frond villas and trunk apartments: salt-air coil cleaning, leaks, noisy units and holiday home checks.",
+    quickAnswer:
+      "AC repair on Palm Jumeirah covers the ducted and split systems in frond villas and the fan coil units in the island's apartment buildings. Salt in the sea air corrodes outdoor condensers and clogs coils faster than inland, so regular cleaning and early repairs keep cooling steady through the summer.",
+    paragraphs: [
+      "Frond villas have their condensers outside, a short distance from the sea. Salt settles on the fins, corrodes copper and aluminium and makes the unit work harder, so we clean and inspect outdoor units more often here and spot corrosion before it causes a gas leak.",
+      "Many apartment buildings on the trunk run on district cooling, where your AC is a fan coil unit fed with chilled water. Problems there are usually inside the unit: filters, coils, drain trays, thermostats and fan motors, which we service in the apartment.",
+      "Palm homes left empty while owners travel can have AC faults and drain leaks go unnoticed. We can check and run the system before you or your guests arrive.",
+    ],
+    faqs: [
+      {
+        question: "Why does my Palm Jumeirah villa AC need servicing so often?",
+        answer:
+          "Salt and humidity build up on the outdoor coil and fins, reducing cooling and corroding parts. Cleaning and checking the outdoor units every few months slows that down and helps avoid gas leaks.",
+      },
+      {
+        question: "Can you check my Palm apartment's AC before guests arrive?",
+        answer:
+          "Yes. With access arranged through your building or agent, we test cooling, clean filters, check the drain line and tell you if anything needs repair.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:international-city": {
+    title: "AC Repair in International City Apartments",
+    metaDescription:
+      "AC repair and maintenance in International City: cooling faults, water leaks, noise and gas checks for apartments, shops and offices in the clusters.",
+    quickAnswer:
+      "AC repair in International City covers apartments, shops and small offices across the country clusters. Most calls are for units that stop cooling, leak water or get noisy after years of heavy summer use. We check which system the building has, find the fault and quote before repairing.",
+    paragraphs: [
+      "Buildings in International City are a mix of older and newer blocks, and the AC system depends on the building. We check whether your flat has its own split units or takes cooling from a central system before diagnosing, because the fix and who is responsible for it differ.",
+      "Many flats are rented, and AC units often go without regular cleaning between tenants. Dirty filters and coils, blocked drain lines and worn fan motors are the usual causes of weak cooling and water dripping indoors.",
+      "Shops and offices on the ground floors run their AC all day. We can service them early or late to avoid closing during business hours.",
+    ],
+    faqs: [
+      {
+        question: "Why is water dripping from my International City AC?",
+        answer:
+          "Usually the drain line or tray is blocked with dust and sludge, or the coil is iced up from a dirty filter. We clean the drain and coil and check the unit is draining properly.",
+      },
+      {
+        question: "Do you repair AC for shops in International City?",
+        answer:
+          "Yes. We service and repair AC in shops and offices, timed around opening hours where possible.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:deira": {
+    title: "AC Repair in Deira Homes, Shops and Offices",
+    metaDescription:
+      "AC repair in Deira for apartments, shops, offices and staff accommodation: split, window and ducted units serviced, leaks and cooling faults fixed.",
+    quickAnswer:
+      "AC repair in Deira covers older apartment buildings, shops, offices and staff accommodation, where split units, older window units and ducted systems are all common. Many units here run hard for years, so we diagnose whether a repair is worth it or whether replacement makes more sense, and quote before any work.",
+    paragraphs: [
+      "Deira's older buildings often have AC units that are many years old. When an old unit fails, we tell you honestly whether a repair is worth the cost or whether a replacement will save money over the next few summers.",
+      "Shops, restaurants and offices need cooling all day, so a breakdown costs trade. We prioritise getting the unit working and can schedule servicing before or after opening hours.",
+      "Staff accommodation with several units benefits from a regular service plan, cleaning filters and coils on a schedule so units do not fail one after another in the hottest months.",
+    ],
+    faqs: [
+      {
+        question: "Do you still repair window AC units in Deira?",
+        answer:
+          "Yes. We service and repair window units as well as split and ducted systems, and tell you when replacing an old unit is better value than repairing it.",
+      },
+      {
+        question: "Can you service all the AC units in a Deira staff accommodation building?",
+        answer:
+          "Yes. We can clean and service every unit in one planned visit or on a regular schedule, which helps avoid breakdowns in summer.",
+      },
+    ],
+  },
+  "ac-maintenance-repair:al-barari": {
+    title: "AC Repair and Maintenance in Al Barari Villas",
+    metaDescription:
+      "AC repair and maintenance in Al Barari villas and apartments: ducted and split systems serviced, leaks, damp-related issues and noisy units fixed.",
+    quickAnswer:
+      "AC repair in Al Barari covers large villas with ducted and split systems and the community's low-rise apartment buildings. Dense planting and water features keep humidity higher than in most of Dubai, so coils, drain lines and outdoor units need regular cleaning to keep the AC cooling and stop leaks.",
+    paragraphs: [
+      "Al Barari's gardens are its signature, but leaves, pollen and irrigation spray collect on outdoor condensers that sit among the planting. We clear and clean outdoor units and check there is enough space around them for air to flow.",
+      "Large villas usually have ducted systems serving several zones. When one area stops cooling, the cause can be a thermostat, a damper, a blocked filter or the unit itself, so we test the whole system rather than just the room you mention.",
+      "Higher humidity means more condensate, so blocked drain lines and stained ceilings are a common call here. Clearing the drains as part of servicing prevents water damage.",
+    ],
+    faqs: [
+      {
+        question: "Why does my Al Barari villa AC leak water?",
+        answer:
+          "Most often the condensate drain is blocked, which humidity makes more likely. We clear and flush the drain line, check the tray and pump if fitted, and look for the cause.",
+      },
+      {
+        question: "Do you service ducted AC in Al Barari villas?",
+        answer:
+          "Yes. We service ducted and split systems, including filters, coils, drains, thermostats and duct connections, and can add duct cleaning if needed.",
+      },
+    ],
+  },
+  "plumbing:jumeirah-village-circle": {
+    title: "Plumber in JVC: Apartments and Townhouses",
+    metaDescription:
+      "Plumber in JVC for apartments and townhouses: leaks, dripping mixers, blocked drains, water heaters and handover snags fixed. Quote before work starts.",
+    quickAnswer:
+      "Plumbing services in Jumeirah Village Circle cover the community's apartment buildings and its townhouses and villas. Typical jobs are leaks under sinks, dripping mixers, slow shower drains, water heater faults and snags in newly handed-over units, all diagnosed first and quoted before work starts.",
+    paragraphs: [
+      "Many JVC buildings were finished recently, and new units often have small plumbing snags: loose connections under basins, mixers that drip, shower drains that empty slowly or toilets that keep running. These are quick fixes, and worth doing before they damage cabinets or flooring.",
+      "With tenants moving in and out regularly, landlords often book a plumbing check between tenancies to fix leaks and blockages before the next handover inspection.",
+      "Townhouses and villas add jobs apartments do not have, such as outdoor taps, garden irrigation connections and the home's own water heater.",
+    ],
+    faqs: [
+      {
+        question: "Can you fix plumbing snags in a new JVC apartment?",
+        answer:
+          "Yes. Send us your snag list and photos, and we fix leaks, loose fittings, running toilets and slow drains in one visit where possible.",
+      },
+      {
+        question: "Who fixes a leak in my JVC apartment, me or the building?",
+        answer:
+          "Leaks inside your apartment, from its pipes, fittings and appliances, are usually the owner's or tenant's responsibility. Leaks from shared risers or the floor above are normally for building management. We tell you which it is.",
+      },
+    ],
+  },
+  "plumbing:international-city": {
+    title: "Plumber in International City",
+    metaDescription:
+      "Plumber in International City: blocked drains, leaks, low water pressure, water heaters and bathroom repairs for apartments, shops and restaurants.",
+    quickAnswer:
+      "Plumbing services in International City cover apartments, shops and restaurants across the country clusters. In these well-used buildings the most common jobs are blocked kitchen and bathroom drains, leaking pipes and fittings, weak water flow and worn water heaters, each checked and quoted before repair.",
+    paragraphs: [
+      "Flats in International City are heavily used, often by several people, and kitchen drains block with grease and food waste. We clear the blockage and check the trap and pipework, so it does not recur a week later.",
+      "Worn mixers, cistern parts and water heater thermostats are common in older units. We replace them with parts matched to what is installed and tell you when an old heater is better replaced.",
+      "Restaurants and food outlets on the ground floors need grease-related drain work done quickly and outside service where possible.",
+    ],
+    faqs: [
+      {
+        question: "Can you unblock a kitchen drain in International City today?",
+        answer:
+          "Send us your cluster and building on WhatsApp and we confirm the earliest slot. We clear the drain and check the pipework under the sink.",
+      },
+      {
+        question: "Why is the water pressure low in my International City flat?",
+        answer:
+          "It can be scale in the mixers or aerators, a partly closed valve, a fault in the flat's pipework or the building's supply. We check the flat side and tell you if the building needs to look at its pumps.",
+      },
+    ],
+  },
+  "plumbing:dubai-marina": {
+    title: "Plumber in Dubai Marina Apartments",
+    metaDescription:
+      "Plumber in Dubai Marina for apartments and penthouses: leaks to the flat below, blocked drains, water heaters and bathroom fittings, with tower access arranged.",
+    quickAnswer:
+      "Plumbing services in Dubai Marina are almost all inside high-rise apartments and penthouses: leaks that reach the flat below, blocked drains, water heater faults and worn bathroom fittings. We arrange access with your tower's management and work within its permitted hours.",
+    paragraphs: [
+      "In a tower, a small leak rarely stays small: water finds its way into the ceiling of the apartment below, and building management may ask you to fix it quickly. We trace the source, whether a fitting, a waste connection or a pipe in the wall, and repair it with as little opening up as possible.",
+      "Many Marina apartments have their own electric water heater inside a cupboard or above a false ceiling. Thermostat and element faults are common, and we replace parts or the heater as needed.",
+      "Older towers in the Marina still have original mixers, cisterns and shower fittings. Replacing worn ones stops drips and running toilets that waste water.",
+    ],
+    faqs: [
+      {
+        question: "My Dubai Marina neighbour says water is coming through their ceiling. What should I do?",
+        answer:
+          "Turn off the water to the affected fixture if you can, and book a plumber. We find the source in your apartment, repair it and tell you if the leak is actually from a shared pipe that building management must fix.",
+      },
+      {
+        question: "Do you fix water heaters in Dubai Marina apartments?",
+        answer:
+          "Yes. We repair and replace electric water heaters, including those installed above false ceilings, and check the valves and connections.",
+      },
+    ],
+  },
 };
 
 export function getAreaGuide(serviceSlug: string, areaSlug: string): AreaGuide | null {

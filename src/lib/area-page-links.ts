@@ -38,6 +38,7 @@ export interface AreaServiceLink {
   service: Service;
   label: string; // English service name for "<label> in <area>" (translate it)
   href: string; // service + area page (or the hub that replaced it), else the service page
+  local: boolean; // true when href is a page about this area; false for the Dubai-wide service page
 }
 
 export function areaServiceLinks(page: AreaPage): AreaServiceLink[] {
@@ -45,10 +46,9 @@ export function areaServiceLinks(page: AreaPage): AreaServiceLink[] {
   return slugs.flatMap((slug) => {
     const service = getServiceBySlug(slug);
     if (!service) return [];
-    const href = isServiceOfferedInArea(slug, page.slug)
-      ? `/services/${slug}/${page.slug}`
-      : (movedAreaPage(slug, page.slug) ?? `/services/${slug}`);
-    return [{ service, href, label: linkLabels[slug] ?? service.shortTitle }];
+    const localHref = isServiceOfferedInArea(slug, page.slug) ? `/services/${slug}/${page.slug}` : movedAreaPage(slug, page.slug);
+    const label = linkLabels[slug] ?? service.shortTitle;
+    return [{ service, href: localHref ?? `/services/${slug}`, label, local: localHref !== undefined }];
   });
 }
 

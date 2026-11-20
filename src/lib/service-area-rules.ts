@@ -78,7 +78,15 @@ export const excludedServiceAreas: Record<string, string[]> = {
   "move-in-move-out-maintenance": ALL_AREAS,
   "holiday-home-maintenance": ALL_AREAS,
   "emergency-maintenance": ALL_AREAS,
-  "pest-control": ALL_AREAS,
+  // Kept: pairs with verified local search demand (Ubersuggest UAE, Nov 2026) and a guide.
+  "pest-control": allAreasExcept(
+    "international-city",
+    "deira",
+    "jumeirah-village-circle",
+    "al-barsha",
+    "dubai-marina",
+    "business-bay"
+  ),
   "deep-cleaning": ALL_AREAS,
   "sofa-carpet-cleaning": ALL_AREAS,
   locksmith: ALL_AREAS,
@@ -104,7 +112,8 @@ export const excludedServiceAreas: Record<string, string[]> = {
   // Their area pages only competed with the main service page for "[service] dubai",
   // so they redirect to it; the few with a hand-written local guide stay.
   electrical: ALL_AREAS,
-  plumbing: ALL_AREAS,
+  // Kept: pairs with verified local search demand (Ubersuggest UAE, Nov 2026) and a guide.
+  plumbing: allAreasExcept("jumeirah-village-circle", "international-city", "dubai-marina"),
   // Palm Jumeirah painting has its own area hub page instead (movedAreaPages below).
   painting: allAreasExcept("dubai-marina", "dubai-hills-estate", "al-barsha", "jumeirah"),
   carpentry: ALL_AREAS,
@@ -140,7 +149,12 @@ export const excludedServiceAreas: Record<string, string[]> = {
     "dubai-hills-estate",
     "al-barsha",
     "mirdif",
-    "dubai-silicon-oasis"
+    "dubai-silicon-oasis",
+    // Added Nov 2026: local search demand (Ubersuggest UAE / Search Console impressions).
+    "palm-jumeirah",
+    "international-city",
+    "deira",
+    "al-barari"
   ),
   "villa-maintenance": allAreasExcept(
     "arabian-ranches",

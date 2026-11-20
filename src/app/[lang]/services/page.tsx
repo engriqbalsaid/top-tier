@@ -1,4 +1,4 @@
-import { isServiceOfferedInArea, movedAreaPage } from "@/lib/service-area-rules";
+import { getAreaPage } from "@/lib/area-pages";
 import Link from "@/i18n/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
@@ -101,13 +101,9 @@ export default async function ServicesPage() {
             {t("Our technicians work across Dubai, including")}{" "}
             {dubaiAreaList.map((area, index) => (
               <span key={area.slug}>
-                {/* Link only to area pages that exist (each has its own local guide). */}
-                {movedAreaPage("ac-maintenance-repair", area.slug) ? (
-                  <Link href={movedAreaPage("ac-maintenance-repair", area.slug)!} className="font-semibold text-primary hover:underline">
-                    {t(area.name)}
-                  </Link>
-                ) : isServiceOfferedInArea("ac-maintenance-repair", area.slug) ? (
-                  <Link href={`/services/ac-maintenance-repair/${area.slug}`} className="font-semibold text-primary hover:underline">
+                {/* Each area name links to its area page, which lists every service there. */}
+                {getAreaPage(area.slug) ? (
+                  <Link href={`/areas/${area.slug}`} className="font-semibold text-primary hover:underline">
                     {t(area.name)}
                   </Link>
                 ) : (

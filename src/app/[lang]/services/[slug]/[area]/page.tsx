@@ -17,6 +17,7 @@ import { images, areaImageScenes } from "@/lib/images";
 import { areaPhotos } from "@/lib/area-photos";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { getAreaPage } from "@/lib/area-pages";
 import { Button } from "@/components/ui/Button";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -180,9 +181,10 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
           <Breadcrumbs
             tone="dark"
             items={[
-              { label: t("Services"), href: "/services" },
-              { label: service.shortTitle, href: `/services/${service.slug}` },
-              { label: area.name },
+              // Home > Areas > <area> > <service>: the page belongs under its area.
+              { label: t("Areas We Cover"), href: "/areas" },
+              { label: area.name, href: getAreaPage(area.slug) ? `/areas/${area.slug}` : undefined },
+              { label: service.shortTitle },
             ]}
           />
           <div className="flex flex-col gap-4">

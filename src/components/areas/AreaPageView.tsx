@@ -9,7 +9,7 @@ import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { areaPhotos } from "@/lib/area-photos";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import type { AreaPage } from "@/lib/area-pages";
-import { areaServiceLinks, areaHeroImage, areaHeroAlt } from "@/lib/area-page-links";
+import { areaServiceLinks, areaHeroImage, areaHeroAlt, type AreaServiceLink } from "@/lib/area-page-links";
 import { getAreaBySlug } from "@/lib/dubai-areas";
 import { images, imageAlts } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
@@ -30,6 +30,8 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
   // Second photo beside the paragraphs: the home type the area is known for.
   const sidePhoto = page.homes[0] === "villa" ? images.services["villa-maintenance"] : images.services["apartment-maintenance"];
   const links = areaServiceLinks(page);
+  const localLinks = links.filter((link) => link.local);
+  const dubaiLinks = links.filter((link) => !link.local);
   // Credited (Creative Commons) photo used as the hero: its credit goes in the hero.
   const heroCredit = areaPhotos[page.slug]?.[0];
 
@@ -58,7 +60,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: t("{service} in {area}", { service: t(link.label), area: areaName }),
+            name: link.local ? t("{service} in {area}", { service: t(link.label), area: areaName }) : t(link.label),
             url: `${siteConfig.url}${localizePath(link.href, locale)}`,
           },
         })),
@@ -145,32 +147,32 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
 
       <AreaPhotos areaSlug={page.slug} areaName={areaName} skipFirst />
 
-      {/* Every service we offer here, with the area in the link text */}
+      {/* Services with their own page for this area first (the area in the link text),
+          then the other services available here, labelled as the Dubai-wide pages they open. */}
       <section className="bg-surface py-16 sm:py-20">
-        <Container className="flex flex-col gap-8">
-          <SectionHeading
-            eyebrow={t("Our Services")}
-            title={t("Our Services in {area}", { area: areaName })}
-            description={t("Choose a service to see how we handle it, what it involves and how to book.")}
-          />
-          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {links.map((link) => (
-              <li key={link.service.slug}>
-                <Link
-                  href={link.href}
-                  className="group flex items-center gap-4 rounded-2xl border border-ink-100 bg-white p-3 shadow-card transition-all duration-200 hover:border-primary hover:shadow-card-hover"
-                >
-                  <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-ink-100">
-                    <Image src={link.service.image} alt="" fill sizes="64px" quality={60} className="object-cover" />
-                  </span>
-                  <span className="flex-1 text-sm font-bold text-ink-900 group-hover:text-primary sm:text-base">
-                    {t("{service} in {area}", { service: t(link.label), area: areaName })}
-                  </span>
-                  <ChevronRight className="h-4 w-4 shrink-0 text-primary rtl:rotate-180" aria-hidden="true" />
-                </Link>
-              </li>
-            ))}
-          </ul>
+        <Container className="flex flex-col gap-12">
+          {localLinks.length > 0 && (
+            <div className="flex flex-col gap-8">
+              <SectionHeading
+                eyebrow={t("Our Services")}
+                title={t("Our Services in {area}", { area: areaName })}
+                description={t("Each of these has its own page about the work in {area}.", { area: areaName })}
+              />
+              <ServiceLinkGrid links={localLinks} label={(link) => t("{service} in {area}", { service: t(link.label), area: areaName })} />
+            </div>
+          )}
+          <div className="flex flex-col gap-8">
+            <SectionHeading
+              eyebrow={localLinks.length > 0 ? t("More Services") : t("Our Services")}
+              title={
+                localLinks.length > 0
+                  ? t("More Services Available in {area}", { area: areaName })
+                  : t("Services Available in {area}", { area: areaName })
+              }
+              description={t("We cover {area} for these too. Each link opens the service's Dubai-wide page.", { area: areaName })}
+            />
+            <ServiceLinkGrid links={dubaiLinks} label={(link) => t("{service} in Dubai", { service: t(link.label) })} />
+          </div>
         </Container>
       </section>
 
@@ -225,5 +227,26 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
 
       <QuoteSection />
     </>
+  );
+}
+
+function ServiceLinkGrid({ links, label }: { links: AreaServiceLink[]; label: (link: AreaServiceLink) => string }) {
+  return (
+    <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {links.map((link) => (
+        <li key={link.service.slug}>
+          <Link
+            href={link.href}
+            className="group flex items-center gap-4 rounded-2xl border border-ink-100 bg-white p-3 shadow-card transition-all duration-200 hover:border-primary hover:shadow-card-hover"
+          >
+            <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-ink-100">
+              <Image src={link.service.image} alt="" fill sizes="64px" quality={60} className="object-cover" />
+            </span>
+            <span className="flex-1 text-sm font-bold text-ink-900 group-hover:text-primary sm:text-base">{label(link)}</span>
+            <ChevronRight className="h-4 w-4 shrink-0 text-primary rtl:rotate-180" aria-hidden="true" />
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
