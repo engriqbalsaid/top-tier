@@ -811,6 +811,11 @@ export const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Durable, washable finishes work well for living areas, and moisture-resistant paint suits bathrooms and other humid rooms. We advise on the right finish for each room during the quotation visit.",
       },
+      {
+        question: "Can you paint my Marina apartment while I am still living in it?",
+        answer:
+          "Yes. We work room by room, move and cover furniture, and use low-odour paint, so you can keep using the rest of the apartment during the job.",
+      },
     ],
   },
   "swimming-pool-maintenance:dubai-hills-estate": {
@@ -1367,11 +1372,12 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Painting services in Dubai Hills Estate for villas, townhouses and apartments: move-in repaints, feature walls and sun-faded exterior walls. Free quote.",
     quickAnswer:
-      "Painting services in Dubai Hills Estate cover interior repaints for villas, townhouses and apartments, feature walls, and exterior touch-ups where community rules allow. Common jobs are repainting before moving in or out, refreshing walls marked by everyday life, and restoring sun-faded exterior surfaces, using the same or an approved colour.",
+      "Painting services in Dubai Hills Estate cover the villas of Sidra, Maple, Club Villas and the Vistas, and the apartments of Park Heights, Collective and the buildings near Dubai Hills Mall. Common jobs are repainting before moving in or out, feature walls, refreshing walls marked by everyday life and restoring sun-faded exterior surfaces in the same or an approved colour.",
     paragraphs: [
       "Many Dubai Hills homes were handed over in the last few years with the developer's standard neutral paint. Owners often repaint before moving in to choose their own colours, add a feature wall or cover marks left by the move. Interior work in a new home is usually straightforward, as the walls are in good condition and need only light preparation.",
       "Exterior walls, boundary walls and garden features face the full afternoon sun, and some colours fade or chalk within a few years. Communities like Dubai Hills usually set rules for exterior colours, so check with the community before changing a colour; repainting in the original colour is normally simpler.",
       "For tenants, many contracts ask for walls to be returned in their original condition. A move-out repaint in the same colour, with marks and holes filled first, is one of the most common painting jobs we do in the community.",
+      "Dubai Hills apartments, in buildings such as Park Heights and Collective, are mostly interior work: walls, ceilings and doors repainted within the building's working hours. Townhouses and villas add stairwells, double-height living rooms and boundary walls, which need access equipment and more preparation, so we quote villas and apartments differently.",
     ],
     faqs: [
       {
@@ -1383,6 +1389,11 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Do you repaint Dubai Hills apartments when tenants move out?",
         answer:
           "Yes. We fill holes and marks and repaint in the original colour so the apartment is ready for handover.",
+      },
+      {
+        question: "Can you paint a feature wall in my Dubai Hills villa?",
+        answer:
+          "Yes. We can paint a feature wall in a colour of your choice, or a textured or decorative finish, and leave the rest of the room in the developer's neutral colour.",
       },
     ],
   },
@@ -1746,6 +1757,223 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Do you fix water heaters in Dubai Marina apartments?",
         answer:
           "Yes. We repair and replace electric water heaters, including those installed above false ceilings, and check the valves and connections.",
+      },
+    ],
+  },
+  // ---- Batch 2 of the service + area expansion (Nov 2026) ----
+  "electrical:dubai-marina": {
+    title: "Electrician for Dubai Marina Apartments",
+    metaDescription:
+      "Electrician in Dubai Marina for apartments and penthouses: tripping breakers, dead sockets, lighting, DB faults and appliance points, with tower access arranged.",
+    quickAnswer:
+      "Electrical services in Dubai Marina are mostly inside high-rise apartments and penthouses: breakers that keep tripping, sockets or lights that stop working, distribution board faults and new lighting or appliance points. We arrange access with your tower's management, find the cause before replacing anything and quote first.",
+    paragraphs: [
+      "Every Marina apartment has its own distribution board, usually in a cupboard near the entrance or kitchen. When a breaker trips again and again, the cause is often one appliance or one wet circuit, such as a balcony socket, a bathroom fan or a water heater, so we test circuit by circuit instead of just resetting the board.",
+      "Lighting is the most common upgrade in Marina apartments: replacing old downlights with LED fittings, adding dimmers or fitting pendant lights over a dining table or kitchen island. We work with the existing false ceiling and tell you before cutting any new openings.",
+      "If a fault is on the building's side, such as the supply to your unit or a shared riser, we explain what we found so building management can deal with it.",
+    ],
+    faqs: [
+      {
+        question: "Why does the breaker keep tripping in my Dubai Marina apartment?",
+        answer:
+          "Usually a faulty appliance, a damp socket or an overloaded circuit. We isolate each circuit to find the cause, repair it and only replace the breaker if it is faulty itself.",
+      },
+      {
+        question: "Can you change the lights in my Marina apartment to LED?",
+        answer:
+          "Yes. We replace downlights and fittings, add dimmers where they are compatible and make sure the new fittings suit the existing ceiling cut-outs.",
+      },
+    ],
+  },
+  "electrical:international-city": {
+    title: "Electrician in International City",
+    metaDescription:
+      "Electrician in International City for apartments, shops and restaurants: sockets, lights, tripping breakers, DB repairs and new points, quoted before work.",
+    quickAnswer:
+      "Electrical services in International City cover apartments, shops and restaurants across the country clusters. Typical calls are sockets and switches that have stopped working, lights that flicker, breakers that trip under heavy load and new points for appliances, all diagnosed and quoted before the repair.",
+    paragraphs: [
+      "Flats in International City are often shared and run several appliances at once: AC units, fridges, water heaters, kettles and washing machines. Overloaded extension leads and adaptors are a common cause of tripping and scorched sockets, so we add properly rated sockets where they are needed instead of more adaptors.",
+      "Shops and restaurants on the ground floors run fridges, display lighting and kitchen equipment all day. We repair faults quickly and can schedule rewiring or new points outside trading hours.",
+      "In older units, worn switches, loose connections and tired light fittings are worth replacing before they fail. We tell you which parts are fine to keep.",
+    ],
+    faqs: [
+      {
+        question: "My International City flat's socket is burnt. Is it dangerous?",
+        answer:
+          "A scorched socket means a loose connection or an overload, and it should not be used. Switch off that circuit at the board and book a repair; we replace the socket and check the wiring behind it.",
+      },
+      {
+        question: "Can you add sockets in my International City shop?",
+        answer:
+          "Yes. We add sockets and dedicated points for fridges, counters and equipment, sized for the load, and can do the work outside opening hours.",
+      },
+    ],
+  },
+  "villa-maintenance:al-barsha": {
+    title: "Villa Maintenance in Al Barsha",
+    metaDescription:
+      "Villa maintenance in Al Barsha for independent family villas: AC, plumbing, electrical, roof tanks, painting and repairs, as one-off visits or a yearly plan.",
+    quickAnswer:
+      "Villa maintenance in Al Barsha looks after independent family villas in Al Barsha 1, 2, 3 and Al Barsha South. With no master community to handle shared systems, the owner is responsible for everything from the roof tank to the boundary wall, so we cover AC, plumbing, electrical, painting and repairs in one visit or on a yearly plan.",
+    paragraphs: [
+      "Many Al Barsha villas have stood for twenty years or more and have been extended or reworked over time. Pumps, roof water tanks, water heaters and electrical boards from different periods sit side by side, so an inspection comes before any quote.",
+      "Each villa has its own pump and rooftop or underground water tank. Low pressure, noisy pumps and dirty tanks are common calls, and they are easy to include in a regular maintenance visit.",
+      "Boundary walls, gates, outdoor majlis areas and flat roofs face the sun every day. Repainting, resealing and waterproofing them before the summer avoids larger repairs later.",
+    ],
+    faqs: [
+      {
+        question: "Can you maintain an older villa in Al Barsha?",
+        answer:
+          "Yes. We inspect the AC, plumbing, pump, tank and electrics first, tell you what is worth repairing and what needs replacing, and quote before starting.",
+      },
+      {
+        question: "Do you service water pumps and roof tanks in Al Barsha villas?",
+        answer:
+          "Yes. We repair and replace villa water pumps and clean and disinfect rooftop and underground tanks.",
+      },
+    ],
+  },
+  "villa-maintenance:jumeirah-park": {
+    title: "Villa Maintenance in Jumeirah Park",
+    metaDescription:
+      "Villa maintenance in Jumeirah Park for Legacy, Regional and Heritage villas: AC, plumbing, electrical, garden lighting and painting, one-off or on a plan.",
+    quickAnswer:
+      "Villa maintenance in Jumeirah Park covers the community's detached Legacy, Regional and Heritage villas: AC, plumbing, electrical, garden lighting, painting and general repairs. With homes now well over a decade old, owners and landlords are moving from fixing breakdowns to planned upkeep, which we offer as one-off visits or a yearly plan.",
+    paragraphs: [
+      "Jumeirah Park villas are large, with several AC zones, more than one water heater and long runs of pipework to bathrooms on both floors. A planned visit checks all of them together, so a worn part is replaced before it fails in the summer.",
+      "The three villa styles differ in layout and finishes, and many owners have extended or remodelled. We note how your villa is set up on the first visit, so later visits start from what is actually installed.",
+      "Gardens on the bigger plots bring outdoor work too: irrigation leaks near the house, garden and façade lighting, and paint and sealant on exterior walls and pergolas.",
+    ],
+    faqs: [
+      {
+        question: "Do you offer yearly maintenance plans for Jumeirah Park villas?",
+        answer:
+          "Yes. After inspecting the villa we propose a plan with scheduled AC, plumbing and electrical checks and agreed call-outs, quoted in writing.",
+      },
+      {
+        question: "Can you get a Jumeirah Park villa ready for new tenants?",
+        answer:
+          "Yes. We check and repair AC, plumbing, electrics and fittings and repaint where needed so the villa is ready for handover.",
+      },
+    ],
+  },
+  "leak-detection:the-springs-and-the-meadows": {
+    title: "Leak Detection in The Springs and The Meadows",
+    metaDescription:
+      "Water leak detection in The Springs and The Meadows: hidden leaks in townhouses and villas traced to the source, from bathrooms to garden pipes.",
+    quickAnswer:
+      "Leak detection in The Springs and The Meadows traces hidden water leaks in the communities' townhouses and villas. With homes now around twenty years old, original pipework, bathroom waterproofing and garden supply lines are the usual sources, so we find the exact point of the leak before anything is opened up.",
+    paragraphs: [
+      "In older Springs townhouses, a damp patch on a ground-floor ceiling is often a failed shower tray seal or bathroom waterproofing upstairs rather than a burst pipe. Finding which one it is decides whether the repair is a small reseal or a bathroom that needs re-waterproofing.",
+      "A water bill that has risen with no visible leak can point to a pipe under the floor or a garden supply line. We check the meter with everything off, then narrow the leak down to a section of pipe.",
+      "In The Meadows' larger villas, pool and irrigation lines run close to the house, and a leak there can show up as damp at the base of a wall. We check outdoor lines as well as the plumbing inside.",
+    ],
+    faqs: [
+      {
+        question: "My Springs townhouse has a damp ceiling below the bathroom. What is leaking?",
+        answer:
+          "Most often the shower or bath seal, a waste connection or the waterproofing under the tiles. We test each to find the source, then quote the repair.",
+      },
+      {
+        question: "My water bill went up but I cannot see a leak. Can you find it?",
+        answer:
+          "Yes. We check the meter with all taps off to confirm a leak, then trace it room by room and along the garden lines to the exact spot.",
+      },
+    ],
+  },
+  "carpentry:international-city": {
+    title: "Carpenter in International City",
+    metaDescription:
+      "Carpenter in International City for flats and shops: door repairs, locks and hinges, kitchen cabinets, wardrobes and shop counters and shelving.",
+    quickAnswer:
+      "Carpentry services in International City cover apartments, shops and restaurants across the country clusters. Typical jobs are doors that stick or will not lock, broken hinges and cabinet doors, worn kitchen and wardrobe units, and shelving or counters for shops, measured and quoted before the work.",
+    paragraphs: [
+      "Busy, often shared flats wear doors, hinges and handles quickly. Realigning a sagging door, replacing hinges or fitting a new lock is usually a single visit, and stops a small problem turning into a damaged frame.",
+      "Kitchen cabinets around the sink take water damage over time, with swollen boards and doors that no longer close. We replace damaged panels and doors to match the existing units where possible, rather than the whole kitchen.",
+      "Shops and food outlets on the ground floors often need shelving, display units, counters or storage. We measure on site and build to fit the space.",
+    ],
+    faqs: [
+      {
+        question: "Can you fix a bedroom door that will not close in my International City flat?",
+        answer:
+          "Yes. We adjust or replace the hinges, plane the door if it is catching and refit the latch or lock so it closes properly.",
+      },
+      {
+        question: "Do you make shelving for shops in International City?",
+        answer:
+          "Yes. We measure the space and build shelving, counters and storage to suit what you sell.",
+      },
+    ],
+  },
+  "deep-cleaning:mirdif": {
+    title: "Deep Cleaning for Mirdif Villas and Apartments",
+    metaDescription:
+      "Deep cleaning in Mirdif for family villas and apartments: kitchens, bathrooms, floors and majlis areas, move-in and move-out cleans. Scope agreed first.",
+    quickAnswer:
+      "Deep cleaning in Mirdif covers the area's large family villas and townhouses and the apartments in Uptown Mirdif and Mirdif Hills. Villas here have big floor areas, majlis rooms and outdoor spaces, so we agree exactly which rooms, floors and areas are included before the clean, and price on that scope.",
+    paragraphs: [
+      "Large Mirdif villas mean large floor areas, often tiled or marble, plus staircases and several bathrooms. Floors, grout and bathroom tiles are where most of the time goes, and where a deep clean shows most.",
+      "Majlis rooms, outdoor seating areas and covered parking collect the fine dust that blows in from the desert side of the city. We include them only if you want, so you pay for the areas you use.",
+      "Families moving between Mirdif villas often book a clean before moving in or after moving out, and after renovation or painting, when dust gets into cupboards, vents and window tracks.",
+    ],
+    faqs: [
+      {
+        question: "Do you clean marble and tiled floors in Mirdif villas?",
+        answer:
+          "Yes. Floors, skirting and grout are part of the deep clean. Tell us the floor types when you book so we bring suitable products.",
+      },
+      {
+        question: "Can you clean a Mirdif villa after painting or renovation?",
+        answer:
+          "Yes. A post-renovation clean removes dust from floors, cupboards, vents, windows and fittings so the villa is ready to live in.",
+      },
+    ],
+  },
+  "renovation-fit-out:al-barari": {
+    title: "Villa Renovation in Al Barari",
+    metaDescription:
+      "Villa renovation in Al Barari: bathrooms, kitchens, flooring, joinery and interior upgrades, coordinated as one project with the scope agreed upfront.",
+    quickAnswer:
+      "Renovation in Al Barari is mostly upgrading large villas: bathrooms, kitchens, flooring, joinery, lighting and interior layouts, coordinated as one project. Al Barari homes have generous glazing, timber details and humid gardens around them, so materials and waterproofing are chosen for that setting and the scope is agreed before work starts.",
+    paragraphs: [
+      "Bathroom renovation is the most common request here. Removing old finishes, re-waterproofing the wet areas and fitting new sanitaryware is done in that order, because the waterproofing under the tiles is what protects the rooms below.",
+      "The humid microclimate of Al Barari's gardens affects timber and joinery. For new doors, wardrobes and kitchen units we use materials and finishes that cope with moisture, and seal joinery near outside doors and glazing.",
+      "Exterior changes and extensions in Al Barari usually need the community's approval before work starts. We give you a written scope of the work to include with your application, and keep interior work separate so it can start straight away.",
+    ],
+    faqs: [
+      {
+        question: "Can you renovate the bathrooms in my Al Barari villa?",
+        answer:
+          "Yes. We strip out, re-waterproof, re-tile and fit new sanitaryware and fittings, with the full scope and price agreed first.",
+      },
+      {
+        question: "Do I need approval to renovate my Al Barari villa?",
+        answer:
+          "Interior work often does not, but exterior changes and extensions usually need community approval. Check with your community first; we can give you a written scope of work for the application.",
+      },
+    ],
+  },
+  "painting:motor-city": {
+    title: "Painters in Motor City",
+    metaDescription:
+      "Painting services in Motor City for Uptown apartments and Green Community townhouses: interior repaints, move-out painting and exterior walls. Free quote.",
+    quickAnswer:
+      "Painting services in Motor City cover the low-rise apartments of Uptown Motor City and the townhouses and villas of Green Community. Most jobs are interior repaints between tenancies, refreshing rooms after years of family life and repainting sun-faded garden walls and terraces on the townhouses.",
+    paragraphs: [
+      "Uptown Motor City apartments change tenants regularly, and landlords and tenants often need a repaint in the original colour before handover. We fill holes from pictures and shelves, repaint walls and ceilings and leave the apartment clean.",
+      "Green Community townhouses have stairwells and double-height spaces that need proper access equipment, and walls marked by years of use. Filling and sanding before painting is what makes an older wall look new again.",
+      "Garden walls, terrace parapets and pergolas on the townhouses take strong sun and irrigation spray. Exterior-grade paint and good preparation stop flaking; check community rules before changing an exterior colour.",
+    ],
+    faqs: [
+      {
+        question: "Can you repaint my Uptown Motor City apartment before I hand it back?",
+        answer:
+          "Yes. Tell us the handover date. We fill marks and holes, repaint in the original colour and finish before the inspection.",
+      },
+      {
+        question: "Do you paint stairwells in Motor City townhouses?",
+        answer:
+          "Yes. We use suitable access equipment for stairwells and high walls and protect the stairs and floors while we work.",
       },
     ],
   },

@@ -148,3 +148,42 @@ redirecting to the Dubai page.
 5. **Needs owner input** (cannot be written without real information): project photos
    per area, Google Business Profile coordinates and price range, and any licences or
    approvals you want mentioned.
+
+## 8. Batch 2 (built 20 Nov 2026)
+
+**New URLs (9, English + Arabic):**
+
+| URL | Evidence |
+| --- | --- |
+| /areas/electrical-services-dubai-marina | "electrician dubai marina" 10/mo; 3 GSC impressions |
+| /areas/electrical-services-international-city | "electrician international city" 10/mo |
+| /areas/villa-maintenance-services-al-barsha | 14 GSC impressions at position 2.5 (old URL) |
+| /areas/villa-maintenance-services-jumeirah-park | 15 GSC impressions, landing on the *Jumeirah* villa page (wrong area); first service + area page for an added area |
+| /areas/leak-detection-services-the-springs-and-the-meadows | 22 GSC impressions, landing on other areas' leak pages |
+| /areas/carpentry-services-international-city | 15 GSC impressions at position 8.3 (old URL) |
+| /areas/deep-cleaning-services-mirdif | 30 GSC impressions ("floor cleaning company in mirdif"), landing on the old AC cleaning page |
+| /areas/renovation-fit-out-services-al-barari | 29 GSC impressions ("villa renovation in al barari"), old URL |
+| /areas/painting-services-motor-city | 7 GSC impressions at position 2.1 (old URL) |
+
+Old `/services/<service>/<area>` URLs for these pairs now 301 to the new pages.
+
+**Painting review:**
+
+- Ubersuggest UAE: "painting services dubai marina" 10/mo; Arabian Ranches, DAMAC Hills,
+  Emirates Hills, Mirdif, JLT, Dubai Hills, Business Bay, JVC: 0. No other painting pages
+  are justified yet.
+- **Updated /areas/painting-services-dubai-hills-estate:** 54 GSC impressions for
+  "painting services dubai hills", but Google showed retired Emirates Hills (27) and
+  DAMAC Hills (18) painting URLs for most of them, and this page only 9. The quick answer
+  now names the sub-communities (Sidra, Maple, Club Villas, the Vistas, Park Heights,
+  Collective), plus a paragraph on apartments vs villas and a feature-wall FAQ.
+- **Updated /areas/painting-services-dubai-marina** (position 67.8): extra FAQ on painting
+  while living in the apartment.
+- Al Barsha, Jumeirah and the Palm Jumeirah hub: no change needed.
+
+**Validation:** all 9 new and 2 updated pages return 200 in English and Arabic, with unique
+titles (42–60 characters), self canonicals, no noindex, sitemap entries, valid schema
+and the Home → Areas → {area} → {service} breadcrumb. Arabic coverage is 100%.
+
+**Wording note:** the Al Barari renovation guide says we provide a written scope for a
+community application, not drawings. If you do supply drawings, tell us and we'll update it.

@@ -87,7 +87,7 @@ export const excludedServiceAreas: Record<string, string[]> = {
     "dubai-marina",
     "business-bay"
   ),
-  "deep-cleaning": ALL_AREAS,
+  "deep-cleaning": allAreasExcept("mirdif"),
   "sofa-carpet-cleaning": ALL_AREAS,
   locksmith: ALL_AREAS,
   "appliance-repair": ALL_AREAS,
@@ -111,21 +111,21 @@ export const excludedServiceAreas: Record<string, string[]> = {
   // Trades people search for city-wide ("plumber in dubai"), not by community.
   // Their area pages only competed with the main service page for "[service] dubai",
   // so they redirect to it; the few with a hand-written local guide stay.
-  electrical: ALL_AREAS,
+  electrical: allAreasExcept("dubai-marina", "international-city"),
   // Kept: pairs with verified local search demand (Ubersuggest UAE, Nov 2026) and a guide.
   plumbing: allAreasExcept("jumeirah-village-circle", "international-city", "dubai-marina"),
   // Palm Jumeirah painting has its own area hub page instead (movedAreaPages below).
-  painting: allAreasExcept("dubai-marina", "dubai-hills-estate", "al-barsha", "jumeirah"),
-  carpentry: ALL_AREAS,
+  painting: allAreasExcept("dubai-marina", "dubai-hills-estate", "al-barsha", "jumeirah", "motor-city"),
+  carpentry: allAreasExcept("international-city"),
   "water-heater": ALL_AREAS,
   waterproofing: ALL_AREAS,
   tiling: ALL_AREAS,
   "gypsum-false-ceiling": ALL_AREAS,
-  "renovation-fit-out": ALL_AREAS,
+  "renovation-fit-out": allAreasExcept("al-barari"),
   "water-tank-cleaning": allAreasExcept("mirdif", "arabian-ranches"),
   handyman: allAreasExcept("arabian-ranches", "mirdif", "jumeirah-village-circle", "dubai-marina", "al-barsha", "dubai-hills-estate"),
   "ac-cleaning": ALL_AREAS,
-  "leak-detection": allAreasExcept("jumeirah", "palm-jumeirah"),
+  "leak-detection": allAreasExcept("jumeirah", "palm-jumeirah", "the-springs-and-the-meadows"),
   "commercial-maintenance": ALL_AREAS,
   // Every area page must have a hand-written local guide in area-content.ts
   // (npm run i18n:check enforces it); to add one, write the guide, then remove
@@ -166,7 +166,11 @@ export const excludedServiceAreas: Record<string, string[]> = {
     "palm-jumeirah",
     "motor-city",
     "damac-hills",
-    "jumeirah"
+    "jumeirah",
+    // Added Nov 2026 (Search Console impressions). Jumeirah Park is an added area:
+    // its only service + area page so far.
+    "al-barsha",
+    "jumeirah-park"
   ),
   "apartment-maintenance": allAreasExcept(
     "dubai-marina",
