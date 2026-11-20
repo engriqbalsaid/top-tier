@@ -556,7 +556,7 @@ export const services: Service[] = [
       { title: "Interior Wall Painting", description: "Fresh, even interior finishes for any room in the property.", image: images.subServices["painting"][0] },
       { title: "Exterior & Villa Painting", description: "Weather-resistant exterior coatings suited to Dubai's climate.", image: images.subServices["painting"][1] },
       { title: "Ceiling & Touch-Up Painting", description: "Spot repairs and full ceiling repaints, including water-stain coverage.", image: images.subServices["painting"][2] },
-      { title: "Decorative & Feature Walls", description: "Accent walls and decorative finishes to elevate a room.", image: images.subServices["painting"][3] },
+      { title: "Decorative & Texture Finishes", description: "Venetian-style plaster, textured walls and accent finishes applied by hand.", image: workPhotos.plasterGrey },
       { title: "Move-Out & Apartment Painting", description: "Fast move out painting for tenants, landlords and owners before handover or a new tenancy.", image: images.subServices["painting"][4] },
       { title: "Boundary Wall Painting", description: "Durable exterior coatings for villa compound and boundary walls.", image: images.subServices["painting"][5] },
       { title: "Door & Frame Painting", description: "Clean, sharp-edged finishes on doors, frames and skirting.", image: images.subServices["painting"][6] },

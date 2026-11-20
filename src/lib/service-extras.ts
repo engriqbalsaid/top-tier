@@ -785,6 +785,63 @@ export const serviceExtras: Record<string, Extras> = {
           ],
         },
       },
+      {
+        title: "Every Painting Service We Offer in Dubai",
+        paragraphs: [
+          "Painting is one of our core trades, with a dedicated painting team, so each type of job has its own page with the detail that matters for it.",
+          "By property: [[apartment painting|/services/apartment-painting]] for studios up to four-bedroom flats, [[villa painting|/services/villa-painting]] for villas and townhouses inside and out, [[studio painting|/services/studio-painting]], [[office painting|/services/office-painting]], [[commercial painting|/services/commercial-painting]] for shops, restaurants and clinics, and [[industrial painting|/services/industrial-painting]] for warehouses and workshops.",
+          "By surface and finish: [[interior wall painting|/services/wall-painting]] for walls and ceilings, [[exterior painting|/services/exterior-painting]], [[door painting|/services/door-painting]] for doors, frames and skirting, [[furniture painting|/services/furniture-painting]], [[spray painting|/services/spray-painting]] for doors, cabinets and metalwork, [[decorative and texture finishes|/services/painting/decorative-feature-walls]] and [[epoxy floor coating|/services/epoxy-flooring]].",
+          "For tenancies and repairs: [[move-out painting|/services/move-out-painting]] before a handover, and [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] before any repaint.",
+        ],
+      },
+      {
+        title: "Apartment, Villa or Commercial Painting: What Changes",
+        paragraphs: [
+          "The painting itself is the same craft everywhere. What changes from one property to the next is access, timing and the surfaces involved, and that is what we plan around.",
+        ],
+        table: {
+          caption: "How painting differs by property and by surface",
+          headers: ["Job", "Typical surfaces", "What shapes the work"],
+          rows: [
+            ["Apartment", "Walls, ceilings, doors, frames and skirting", "Building rules on working hours and lifts, furniture moved within smaller rooms, often timed to a tenancy"],
+            ["Villa or townhouse", "Several floors, double-height walls, stairwells, exterior and boundary walls", "Access equipment for height, more preparation on sun-faded outside walls, community rules on exterior colours"],
+            ["Office, shop or clinic", "Walls, ceilings, partitions and frontages", "Work planned around trading or office hours, low-odour paint and a fast handover"],
+            ["Interior", "Walls, ceilings and woodwork", "Washable finishes, ventilation and drying time between coats"],
+            ["Exterior", "Render, boundary walls, parapets and railings", "Exterior-grade paint for sun and heat, crack repair and primer first, work kept out of the hottest hours"],
+          ],
+        },
+      },
+      {
+        title: "Matt, Silk or Gloss: Choosing a Paint Finish",
+        paragraphs: [
+          "The finish matters as much as the colour. A shinier finish is easier to wipe but shows every dent and roller mark, so we match the finish to the surface and to how the room is used.",
+        ],
+        table: {
+          caption: "Paint finishes and where they suit",
+          headers: ["Finish", "Where it suits", "Keep in mind"],
+          rows: [
+            ["Matt", "Ceilings, living rooms and bedrooms", "Hides small flaws best, but marks are harder to wipe off"],
+            ["Silk or satin", "Hallways, children's rooms, kitchens and bathrooms", "Wipeable, with a soft sheen that shows uneven walls more"],
+            ["Gloss or semi-gloss", "Doors, frames, skirting and metal railings", "Hard-wearing and easy to clean, needs careful preparation"],
+            ["Exterior finish", "Render, boundary walls and parapets", "Made for UV, heat and humidity; interior paint fails outside"],
+          ],
+        },
+      },
+      {
+        title: "What Affects the Price of a Painting Job",
+        paragraphs: [
+          "The price tables above are for standard jobs. Every quote is worked out from the points below, which is why two flats of the same size can be priced differently.",
+          "For an exact price, send photos of the rooms and the colours you have in mind on WhatsApp or [[request a painting quote|/contact]]. We confirm the scope and the price in writing before any work starts.",
+        ],
+        points: [
+          { title: "Size of the Property", text: "The number and size of rooms, and whether ceilings, doors and skirting are included.", icon: Ruler },
+          { title: "Condition of the Walls", text: "Cracks, holes, stains and damp patches add filling, sanding and primer before painting.", icon: Search },
+          { title: "Height and Access", text: "Double-height walls, stairwells and exteriors need towers or ladders; towers may need lift booking.", icon: Building2 },
+          { title: "Colour and Coats", text: "A big colour change, or dark to light, needs more coats than a repaint in the same colour.", icon: PaintRoller },
+          { title: "Paint and Finish", text: "White or colour paint, the finish chosen and any decorative or specialist coating.", icon: Sparkles },
+          { title: "Furniture and Repairs", text: "Moving and covering furniture, and repairs beyond paint such as gypsum or render.", icon: Armchair },
+        ],
+      },
     ],
   },
   "wall-painting": {
@@ -822,6 +879,15 @@ export const serviceExtras: Record<string, Extras> = {
             ["Patch repair", "Fill, sand, prime and blend the area", "Matching the sheen helps the repair disappear"],
           ],
         },
+      },
+      {
+        title: "Interior Painting: How We Paint Walls and Ceilings",
+        paragraphs: [
+          "Interior painting follows a set order, top to bottom: ceilings first, then walls, then doors, frames and skirting, so drips never land on a finished surface.",
+          "Before painting we check each wall in raking light for cracks, dents and old patch repairs, fill and sand them, and seal the repairs and any bare plaster with primer so the new paint dries to an even sheen. Edges are cut in by brush and the walls are then rolled.",
+          "A repaint in a similar colour usually needs two coats; a big colour change, or a strong colour, can need a third. Each coat is left to dry for the time the paint maker sets before the next one goes on, which is why a good room repaint is not rushed into a few hours.",
+          "For whole-property jobs, see [[apartment painting|/services/apartment-painting]] and [[villa painting|/services/villa-painting]]; for a finish with depth, see [[decorative and texture finishes|/services/painting/decorative-feature-walls]].",
+        ],
       },
     ],
   },
@@ -861,6 +927,29 @@ export const serviceExtras: Record<string, Extras> = {
           ],
         },
       },
+      {
+        title: "Painting a Studio, 1BHK, 2BHK or 3BHK Apartment",
+        paragraphs: [
+          "The size of the flat sets the scope. These are the areas a full repaint normally includes, and the things that add time; the prices for each size are in the table on this page.",
+        ],
+        table: {
+          caption: "What a full apartment repaint covers by size",
+          headers: ["Apartment", "Usually included", "What can add time"],
+          rows: [
+            ["Studio", "Main room, kitchenette, bathroom and ceiling", "Built-in wardrobes and a kitchen to protect in one space"],
+            ["1BHK", "Bedroom, living room, kitchen, bathroom and corridor", "Furniture moved and covered while you live there"],
+            ["2BHK", "Two bedrooms, living and dining area, kitchen and bathrooms", "A maid's room, storage room or balcony walls"],
+            ["3BHK and 4BHK", "All bedrooms, living areas, kitchen, bathrooms and corridors", "Higher ceilings, more bathrooms and more doors and frames"],
+          ],
+        },
+      },
+      {
+        title: "Related Apartment Painting Pages",
+        paragraphs: [
+          "Most apartment jobs combine [[interior wall painting|/services/wall-painting]] with [[ceiling painting and touch-ups|/services/painting/ceiling-touch-up-painting]]. At the end of a tenancy, see [[move-out painting|/services/move-out-painting]].",
+          "We also have local guides for apartment painting in [[Dubai Marina|/services/painting/dubai-marina]], with its tower rules, and in [[Motor City|/services/painting/motor-city]], for the Uptown apartments.",
+        ],
+      },
     ],
   },
   "villa-painting": {
@@ -899,6 +988,14 @@ export const serviceExtras: Record<string, Extras> = {
             ["Boundary walls", "Clean and repaint walls and gates", "Done alongside the exterior where possible"],
           ],
         },
+      },
+      {
+        title: "Villa and Townhouse Painting, Inside and Out",
+        paragraphs: [
+          "Townhouses are painted the same way as villas, with stairwells, double-height spaces and exterior walls, just on a smaller footprint. We plan a villa or townhouse repaint floor by floor so the rooms you use most are finished first.",
+          "Outside, see [[exterior painting|/services/exterior-painting]] for facades and [[boundary wall painting|/services/exterior-painting/boundary-wall-painting]]. Inside, [[door painting|/services/door-painting]] covers doors, frames and skirting, and [[furniture painting|/services/furniture-painting]] covers garden furniture and joinery.",
+          "Local villa painting guides: [[Dubai Hills Estate|/services/painting/dubai-hills-estate]], [[Jumeirah|/services/painting/jumeirah]], [[Palm Jumeirah|/areas/painting-services-palm-jumeirah]], [[Al Barsha|/services/painting/al-barsha]] and the townhouses of [[Motor City|/services/painting/motor-city]].",
+        ],
       },
     ],
   },
@@ -975,6 +1072,14 @@ export const serviceExtras: Record<string, Extras> = {
             ["Walls painted a new colour", "Repaint to the original colour", "Contracts often require this"],
           ],
         },
+      },
+      {
+        title: "End-of-Tenancy and Handover Painting",
+        paragraphs: [
+          "Move-out painting, end-of-tenancy painting and handover painting are the same job: walls returned to the condition the tenancy contract asks for, usually the original colour, before the keys go back.",
+          "Tenants book it before leaving, and landlords and property managers book it between tenants so the next move-in inspection goes smoothly. Your contract and the check-in report decide what has to be repainted, so send us both with photos of the walls and we quote only what is needed.",
+          "If the flat also needs repairs before handover, our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] covers them in the same visit. For a full repaint, see [[apartment painting|/services/apartment-painting]].",
+        ],
       },
     ],
   },

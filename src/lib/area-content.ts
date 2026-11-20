@@ -794,6 +794,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Sea air, humidity and strong sun are hard on paint in waterfront towers. Good preparation matters more than the paint itself: filling cracks, sanding and priming before the first coat is what stops paint bubbling or peeling, and moisture-resistant finishes suit bathrooms and humid rooms.",
       "Many Marina painting jobs are timed around a tenancy change, either repainting before handover or before new tenants arrive. Tell us your dates and we will schedule around them, with floors and furniture covered and the apartment left clean.",
       "Façades and common areas are managed by the tower's management, so apartment painting work focuses on interior walls, ceilings, doors and skirting.",
+      "For the whole flat, our [[apartment painting|/services/apartment-painting]] page shows what each apartment size includes, and [[move-out painting|/services/move-out-painting]] covers the repaint at the end of a lease. Our other services in the area are on the [[Dubai Marina|/areas/dubai-marina]] page.",
     ],
     faqs: [
       {
@@ -1378,6 +1379,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Exterior walls, boundary walls and garden features face the full afternoon sun, and some colours fade or chalk within a few years. Communities like Dubai Hills usually set rules for exterior colours, so check with the community before changing a colour; repainting in the original colour is normally simpler.",
       "For tenants, many contracts ask for walls to be returned in their original condition. A move-out repaint in the same colour, with marks and holes filled first, is one of the most common painting jobs we do in the community.",
       "Dubai Hills apartments, in buildings such as Park Heights and Collective, are mostly interior work: walls, ceilings and doors repainted within the building's working hours. Townhouses and villas add stairwells, double-height living rooms and boundary walls, which need access equipment and more preparation, so we quote villas and apartments differently.",
+      "Villa owners can read about full repaints on [[villa painting|/services/villa-painting]] and outside walls on [[exterior painting|/services/exterior-painting]]. Everything else we do in the community is on the [[Dubai Hills Estate|/areas/dubai-hills-estate]] area page.",
     ],
     faqs: [
       {
@@ -1408,6 +1410,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Walls in an older Al Barsha villa or apartment have usually been painted several times, sometimes with different types of paint. Hairline cracks, flaking patches and old repairs that were never sanded flat show through a new coat, so we scrape, fill, sand and prime the problem areas before painting rather than rolling straight over them.",
       "Damp patches near bathrooms, AC units and external walls are common in older buildings. Painting over them without finding the cause means the stain comes back, so we tell you if the source needs a plumbing or AC repair first.",
       "Al Barsha has a steady turnover of tenants, and move-out repaints are one of our most frequent jobs here: holes filled, marks removed and walls returned to their original colour before the handover inspection. For villa owners, we also repaint exterior and boundary walls faded by the sun.",
+      "Independent villas often pair inside work with [[exterior painting|/services/exterior-painting]] of the boundary wall and gate; [[villa painting|/services/villa-painting]] sets out the full scope, and the [[Al Barsha|/areas/al-barsha]] page lists our other services here.",
     ],
     faqs: [
       {
@@ -1432,6 +1435,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Jumeirah villas were built over several decades, and many have been extended or remodelled, so one house can have walls of different ages and materials. Where an extension meets the original structure, cracks often open along the joint. We open up and fill these properly before painting, because a crack that is only painted over reappears within months.",
       "Villas near the beach take both strong sun and humid, salty air. Exterior paint fades and chalks faster on sun-facing walls, and render can blister where moisture is trapped. A coastal exterior job starts with washing the walls, repairing loose render and priming, then a coating suited to the conditions.",
       "Large Jumeirah villas often have high ceilings, staircases and decorative details such as cornices and arches. We plan safe access for double-height areas and paint detailed work by hand, so a full interior repaint can be finished room by room while you live in the house.",
+      "A full repaint usually takes in doors, frames and skirting as well as the walls, see [[door painting|/services/door-painting]]; for the whole house, see [[villa painting|/services/villa-painting]]. Our other Jumeirah services are on the [[Jumeirah|/areas/jumeirah]] page.",
     ],
     faqs: [
       {
@@ -1963,6 +1967,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Uptown Motor City apartments change tenants regularly, and landlords and tenants often need a repaint in the original colour before handover. We fill holes from pictures and shelves, repaint walls and ceilings and leave the apartment clean.",
       "Green Community townhouses have stairwells and double-height spaces that need proper access equipment, and walls marked by years of use. Filling and sanding before painting is what makes an older wall look new again.",
       "Garden walls, terrace parapets and pergolas on the townhouses take strong sun and irrigation spray. Exterior-grade paint and good preparation stop flaking; check community rules before changing an exterior colour.",
+      "Uptown landlords can compare apartment sizes and prices on [[apartment painting|/services/apartment-painting]], and Green Community owners can see [[villa painting|/services/villa-painting]] for townhouses. The [[Motor City|/areas/motor-city]] page lists our other services in the community.",
     ],
     faqs: [
       {

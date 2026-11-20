@@ -17,7 +17,7 @@ export const wallPaintingSubServices: SubServicePage[] = [
       "Feature wall painting gives one wall a new colour so it becomes the focal point of a room. We look at the wall in daylight, fill and sand marks, prime, mask clean edges at the ceiling and corners and apply the colour in as many coats as needed for even coverage.",
     intro: [
       "A single wall in a stronger colour changes a room without the cost of a full repaint. The wall behind a bed, sofa or dining table is the usual choice. The risk is that a strong colour exposes every flaw and ragged edge in the wall, so preparation and masking matter more than they do for a plain white wall.",
-      "We check the wall, fill and sand cracks and dents, prime, mask the edges and apply the colour. We can help you choose the colour or match one you already have in mind. For decorative effects and more than one accent wall, see [[decorative and feature walls|/services/painting/decorative-feature-walls]]. The full service is on our [[wall painting|/services/wall-painting]] page.",
+      "We check the wall, fill and sand cracks and dents, prime, mask the edges and apply the colour. We can help you choose the colour or match one you already have in mind. For plaster-effect and textured walls, see [[decorative and texture finishes|/services/painting/decorative-feature-walls]]. The full service is on our [[wall painting|/services/wall-painting]] page.",
     ],
     signs: [
       "A plain room that needs a focal point",

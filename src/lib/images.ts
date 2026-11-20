@@ -1042,14 +1042,22 @@ const withWork = (slug: string, ...photos: string[]) => {
   const current = images.galleryOverrides[slug] ?? [images.services[slug], ...(images.subServices[slug] ?? [])];
   return Array.from(new Set([...current.filter(Boolean), ...photos]));
 };
+// Painting is a core service: its galleries lead with our own job photos, then stock.
+const workFirst = (slug: string, ...photos: string[]) => {
+  const current = images.galleryOverrides[slug] ?? [images.services[slug], ...(images.subServices[slug] ?? [])];
+  return Array.from(new Set([...photos, ...current.filter(Boolean)]));
+};
 Object.assign(images.galleryOverrides, {
   "epoxy-flooring": [wp.epoxyStudio, wp.epoxyRoller, wp.epoxyDoorway, wp.epoxyEdge, wp.epoxyLed],
   "furniture-painting": [wp.patioSet, wp.chairBlack, wp.diningTable, wp.chairSeat, wp.dresser, wp.shelving],
   "thermostat-installation": [wp.thermostatGreen, wp.thermostatBoxed, wp.thermostat20, wp.thermostatSwitch, wp.thermostat15, wp.thermostat28],
-  "door-painting": withWork("door-painting", wp.doorTeal, wp.doorNavy, wp.doorBlackOak, wp.doorWhitePanel, wp.doorBlackHardwood, wp.doorWhiteFlush, wp.doorLacquered, wp.doorMasked),
-  "wall-painting": withWork("wall-painting", wp.wallSageFeature, wp.wallDarkGrey, wp.wallPaleBlue, wp.wallGreyPanelled, wp.wallPanels, wp.wallSageBedroom, wp.wallGreyPendant, wp.wallBlueRecess, wp.wallPaleGreen, wp.wallStairwell, wp.wallLightGreen, wp.wallCornice),
-  "exterior-painting": withWork("exterior-painting", wp.villaFacade, wp.villaScaffold),
-  painting: withWork("painting", wp.painterUniform, wp.plasterGrey, wp.plasterPinkArches, wp.plasterPinkBedroom),
+  "door-painting": workFirst("door-painting", wp.doorTeal, wp.doorNavy, wp.doorBlackOak, wp.doorWhitePanel, wp.doorBlackHardwood, wp.doorWhiteFlush, wp.doorLacquered, wp.doorMasked),
+  "wall-painting": workFirst("wall-painting", wp.wallSageFeature, wp.wallDarkGrey, wp.wallPaleBlue, wp.wallGreyPanelled, wp.wallPanels, wp.wallSageBedroom, wp.wallGreyPendant, wp.wallBlueRecess, wp.wallPaleGreen, wp.wallStairwell, wp.wallLightGreen, wp.wallCornice),
+  "exterior-painting": workFirst("exterior-painting", wp.villaFacade, wp.villaScaffold),
+  painting: workFirst("painting", wp.painterUniform, wp.wallSageFeature, wp.plasterGrey, wp.villaFacade, wp.doorTeal, wp.plasterPinkArches, wp.wallPanels, wp.patioSet, wp.plasterPinkBedroom, wp.wallDarkGrey),
+  "apartment-painting": workFirst("apartment-painting", wp.wallPaleGreen, wp.doorWhitePanel),
+  "villa-painting": workFirst("villa-painting", wp.villaFacade, wp.villaScaffold),
+  "move-out-painting": workFirst("move-out-painting", wp.painterUniform, wp.wallPaleGreen),
   locksmith: withWork("locksmith", wp.lockCylinder, wp.lockCylinderOut),
   electrical: withWork("electrical", wp.dbWiring, wp.dbBreakers, wp.trackLights, wp.trackSpot),
   plumbing: withWork("plumbing", wp.showerMixer, wp.toiletWallHung, wp.vanityBasin, wp.bathroomFitOut, wp.floorDrain, wp.waterPump, wp.toiletBidet, wp.toiletSeat, wp.vanityToilet, wp.showerColumn),
