@@ -25,3 +25,18 @@ export const dubaiCity = (t: (text: string) => string) => ({
   sameAs: "https://www.wikidata.org/wiki/Q612",
   containedInPlace: { "@type": "Country", name: t("United Arab Emirates"), sameAs: "https://www.wikidata.org/wiki/Q878" },
 });
+
+// WebPage node marking the page's direct answer ([data-speakable]) and H1 as the parts
+// voice assistants and AI answer engines should read out. `about` ties it to the
+// page's main entity (e.g. its #service node).
+export const speakableWebPage = (url: string, name: string, locale: Locale, about?: string) => ({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${url}#webpage`,
+  url,
+  name,
+  inLanguage: locale === "ar" ? "ar-AE" : "en-AE",
+  isPartOf: { "@id": websiteId(locale) },
+  ...(about ? { about: { "@id": about } } : {}),
+  speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "[data-speakable]"] },
+});

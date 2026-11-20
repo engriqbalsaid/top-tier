@@ -34,6 +34,10 @@ import { workPhotos } from "./images";
 type Extras = Pick<Service, "quickAnswer" | "extraSections">;
 
 export const serviceExtras: Record<string, Extras> = {
+  "pest-control": {
+    quickAnswer:
+      "Pest control in Dubai treats villas, apartments and offices for cockroaches, ants, bed bugs, flies, mosquitoes and rodents. Top Tier Technical Services inspects first to find where the pests come from and how they get in, treats the affected areas, plans any follow-up visit and explains how to stop them coming back, with a clear quotation before work starts.",
+  },
   "ac-maintenance-repair": {
     quickAnswer:
       "AC maintenance and repair in Dubai covers servicing, cleaning, gas checks and fault repairs for split, central and ducted units. Top Tier Technical Services diagnoses the fault first, repairs or replaces parts and gives a clear quotation before work starts. Regular servicing keeps cooling strong and helps avoid breakdowns in summer.",

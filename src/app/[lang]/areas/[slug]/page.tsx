@@ -14,7 +14,7 @@ import { areaHeroImage } from "@/lib/area-page-links";
 import { AreaPageView } from "@/components/areas/AreaPageView";
 import { imageAlts, images } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
-import { absoluteUrl, organizationRef } from "@/lib/schema";
+import { absoluteUrl, organizationRef, speakableWebPage } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
@@ -125,7 +125,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([...schema, speakableWebPage(pageUrl, hub.h1, locale, `${pageUrl}#service`)]) }} />
 
       <section className="relative overflow-hidden bg-ink-950">
         {heroImage && (

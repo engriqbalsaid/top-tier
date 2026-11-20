@@ -9,7 +9,7 @@ import { getAreasForService, getAreaBySlug, formatAreaWithCity } from "@/lib/dub
 import { isServiceOfferedInArea } from "@/lib/service-area-rules";
 import { getAreaGuide } from "@/lib/area-content";
 import { areaMetaDescription } from "@/lib/area-description";
-import { absoluteUrl, organizationRef } from "@/lib/schema";
+import { absoluteUrl, organizationRef, speakableWebPage } from "@/lib/schema";
 import { subServicePages, getSubServicePage } from "@/lib/sub-service-pages";
 import { SubServicePageView } from "@/components/services/SubServicePageView";
 import { siteConfig } from "@/lib/site-config";
@@ -154,7 +154,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, speakableWebPage(pageUrl, schema.name, locale, `${pageUrl}#service`)]) }}
       />
 
       <section className="relative overflow-hidden bg-ink-950">

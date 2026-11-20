@@ -14,7 +14,7 @@ import { renderRichText, stripRichText } from "@/lib/rich-text";
 import { getServiceBySlug } from "@/lib/services-data";
 import { getSubServicePagesFor } from "@/lib/sub-service-pages";
 import { siteConfig } from "@/lib/site-config";
-import { absoluteUrl, organizationRef } from "@/lib/schema";
+import { absoluteUrl, organizationRef, speakableWebPage } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { localizePath } from "@/i18n/config";
 import type { Service, SubServicePage } from "@/types";
@@ -53,6 +53,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
       provider: organizationRef(locale),
       areaServed: dubaiCity(t),
     },
+    speakableWebPage(`${siteConfig.url}${localizePath(path, locale)}`, heading, locale, `${siteConfig.url}${localizePath(path, locale)}#service`),
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -107,7 +108,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
           <div className="flex flex-col gap-6">
             <div className="rounded-2xl border border-ink-100 bg-surface p-5 sm:p-6">
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">{t("In Brief")}</p>
-              <p className="mt-2 text-base leading-relaxed text-ink-800">{p.quickAnswer}</p>
+              <p data-speakable className="mt-2 text-base leading-relaxed text-ink-800">{p.quickAnswer}</p>
             </div>
             {p.intro.map((paragraph, index) => (
               <p key={index} className="text-base leading-relaxed text-ink-600">

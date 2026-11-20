@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { services, getServiceBySlug, getRelatedServices, getServiceGalleryImages } from "@/lib/services-data";
 import { siteConfig } from "@/lib/site-config";
-import { absoluteUrl, organizationRef } from "@/lib/schema";
+import { absoluteUrl, organizationRef, speakableWebPage } from "@/lib/schema";
 import { ServiceHero } from "@/components/services/ServiceHero";
 import { ServiceHeroSplit } from "@/components/services/ServiceHeroSplit";
 import { ServiceOverview } from "@/components/services/ServiceOverview";
@@ -97,7 +97,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, speakableWebPage(pageUrl, service.title, locale, `${pageUrl}#service`)]) }}
       />
       {useSplitStyle ? <ServiceHeroSplit service={service} /> : <ServiceHero service={service} />}
       <ServiceOverview service={service} />

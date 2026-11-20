@@ -98,6 +98,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       image: absoluteImageUrl(post.image.src, siteConfig.url),
       datePublished: post.published,
       dateModified: post.updated,
+      speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "[data-speakable]"] },
       // Written and published by the company (the organization node is on every page).
       author: organizationRef(locale),
       publisher: organizationRef(locale),
@@ -161,7 +162,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               <h2 id="quick-answer" className="text-sm font-bold uppercase tracking-wide text-primary">
                 {t("Quick answer")}
               </h2>
-              <p className="mt-3 text-base leading-relaxed text-ink-800 sm:text-lg">{post.quickAnswer}</p>
+              <p data-speakable className="mt-3 text-base leading-relaxed text-ink-800 sm:text-lg">{post.quickAnswer}</p>
             </section>
 
             <BlogContactCTA callLabel={post.callLabel} />

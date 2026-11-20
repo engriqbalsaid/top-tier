@@ -13,7 +13,7 @@ import { areaServiceLinks, areaHeroImage, areaHeroAlt, type AreaServiceLink } fr
 import { getAreaBySlug } from "@/lib/dubai-areas";
 import { images, imageAlts } from "@/lib/images";
 import { siteConfig } from "@/lib/site-config";
-import { absoluteUrl, dubaiCity, organizationRef } from "@/lib/schema";
+import { absoluteUrl, dubaiCity, organizationRef, speakableWebPage } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { localizePath } from "@/i18n/config";
 
@@ -93,7 +93,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([...schema, speakableWebPage(pageUrl, content.h1, locale, `${pageUrl}#service`)]) }} />
 
       <section className="relative overflow-hidden bg-ink-950">
         <Image src={hero} alt={heroAlt ? t(heroAlt) : content.h1} fill priority fetchPriority="high" sizes="100vw" className="object-cover opacity-60" />
