@@ -240,7 +240,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Detached villas with private gardens have more doors, fittings and fixtures than an apartment, so the list of small jobs builds up quickly. Handles loosen, hinges drop and shelves need moving, and no single fix justifies its own call-out.",
       "Send a list and photos on WhatsApp and we group the work into one visit, so a single technician can go through the villa room by room. Jobs that need a specialist, such as a tripping breaker or a larger plumbing fault, go to our [[electrical team|/services/electrical]] or [[plumbing team|/services/plumbing]] without you starting again.",
-      "If you want regular checks as well, a handyman can be added to a [[villa maintenance|/services/villa-maintenance/arabian-ranches]] plan for the villa.",
+      "For regular checks of the whole villa, see [[villa maintenance in Arabian Ranches|/services/villa-maintenance/arabian-ranches]]; handyman jobs can be added to the same plan.",
     ],
     faqs: [
       {
