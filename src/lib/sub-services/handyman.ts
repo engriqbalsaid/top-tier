@@ -19,7 +19,7 @@ export const handymanSubServices: SubServicePage[] = [
     quickAnswer:
       "Door and fittings repair covers the small faults that make everyday doors awkward: loose handles, sagging hinges, doors that stick or will not latch, and worn locks. A handyman fixes them in one visit, and larger jobs go to the right specialist on the same team.",
     intro: [
-      "Door problems are usually small but irritating. A handle that spins, a hinge that has worked loose, a latch that will not catch or a door that rubs the frame can all be sorted quickly if you know what to look for, and rarely justify a separate call-out each.",
+      "Door problems are usually small but irritating. A handle that spins, a hinge that has worked loose, a latch that will not catch or a door that rubs the frame are all quick to sort if you know what to look for, and rarely justify a separate call-out each.",
       "We ask for a photo first so we arrive with the right tools and parts, group the small jobs into one visit, and fix them. If a door is badly warped or a frame is damaged, our [[carpentry|/services/carpentry]] team can take it on, and for lock replacement see [[lock repair|/services/locksmith/lock-repair]]. See our [[door repair and adjustment|/services/carpentry/door-repair-adjustment]] page for the carpentry side. The full service is on our [[handyman|/services/handyman]] page.",
     ],
     signs: [
@@ -30,22 +30,22 @@ export const handymanSubServices: SubServicePage[] = [
       "A lock that is stiff or hard to turn",
     ],
     scope: [
-      { title: "Handle and Knob Repair", text: "Loose handles and knobs are tightened, and broken ones are replaced to suit the door." },
-      { title: "Hinge Repair", text: "Loose hinges are re-secured and worn or bent hinges are replaced." },
-      { title: "Door Adjustment", text: "Doors that stick or rub are adjusted so they open and close freely." },
-      { title: "Latch and Strike Plate", text: "Latches and strike plates are adjusted or replaced so the door catches properly." },
-      { title: "Lock Fixes", text: "Stiff or loose locks are cleaned, tightened and adjusted, and we advise if replacement is better." },
-      { title: "Several Jobs Together", text: "Small jobs on several doors are done in one visit, and anything bigger is handled by the right trade." },
+      { title: "Handle and Knob Repair", text: "We tighten loose handles and knobs and replace broken ones to suit the door." },
+      { title: "Hinge Repair", text: "We re-secure loose hinges and replace worn or bent ones." },
+      { title: "Door Adjustment", text: "We adjust doors that stick or rub so they open and close freely." },
+      { title: "Latch and Strike Plate", text: "We adjust or replace the latches and strike plates so the door catches properly." },
+      { title: "Lock Fixes", text: "We clean, tighten and adjust stiff or loose locks, and tell you if replacement is better." },
+      { title: "Several Jobs Together", text: "We do small jobs on several doors in one visit, and the right trade handles anything bigger." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the doors and fittings and describe the problems on WhatsApp." },
-      { title: "Confirm Scope and Price", description: "We tell you what is involved and the price, and agree a visit time." },
+      { title: "Confirm Scope and Price", description: "We tell you what the job involves and the price, and agree a visit time." },
       { title: "Fix the Problems", description: "We repair and adjust the fittings, protecting floors and clearing up as we go." },
       { title: "Test", description: "We open, close and lock each door to check it works properly." },
     ],
     factors: [
       "The number of doors and fittings",
-      "Whether parts need replacing and how easily they can be found",
+      "Whether any parts need replacing and how easily we can find them",
       "The door material and condition",
       "Whether the door or frame needs carpentry rather than a small fix",
       "Whether other small jobs can be done in the same visit",
@@ -103,23 +103,23 @@ export const handymanSubServices: SubServicePage[] = [
       "A shower head, hose or flexible pipe that has worn out",
     ],
     scope: [
-      { title: "Tap Repairs", text: "Dripping and stiff taps are repaired, usually by replacing the worn washer, cartridge or seal." },
-      { title: "Mixer Tightening and Replacement", text: "Loose mixers are secured, and worn or leaking ones are replaced." },
-      { title: "Toilet Fittings", text: "Toilet seats, flush fittings and the connection to the supply are repaired or replaced." },
-      { title: "Flexible Pipes and Valves", text: "Worn flexible hoses and isolating valves are replaced so basins and toilets can be shut off." },
-      { title: "Showers and Accessories", text: "Shower heads, hoses and holders are replaced or tightened." },
+      { title: "Tap Repairs", text: "We repair dripping and stiff taps, usually by replacing the worn washer, cartridge or seal." },
+      { title: "Mixer Tightening and Replacement", text: "We secure loose mixers and replace worn or leaking ones." },
+      { title: "Toilet Fittings", text: "We repair or replace toilet seats, flush fittings and the connection to the supply." },
+      { title: "Flexible Pipes and Valves", text: "We replace worn flexible hoses and isolating valves so you can shut off the supply to basins and toilets." },
+      { title: "Showers and Accessories", text: "We replace or tighten the shower heads, hoses and holders." },
       { title: "Leak Check", text: "Every fix is tested for leaks, and if the cause is bigger we pass it to a plumber." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos or a short video of the fault on WhatsApp, and tell us what you have noticed." },
-      { title: "Confirm Scope and Price", description: "We tell you what is involved, the likely parts and the price." },
+      { title: "Confirm Scope and Price", description: "We tell you what the job involves, the likely parts and the price." },
       { title: "Fix the Fault", description: "We repair or replace the faulty fitting, with the water isolated and your floor protected." },
       { title: "Test for Leaks", description: "We test the repair and check for leaks before we leave." },
     ],
     factors: [
       "The type and brand of tap, mixer or fitting",
       "Whether parts are readily available or a full replacement is better",
-      "Whether the supply can be isolated locally",
+      "Whether we can isolate the supply locally",
       "Whether there is wider pipe damage or a hidden leak",
       "The number of small fixes in the same visit",
     ],
@@ -137,7 +137,7 @@ export const handymanSubServices: SubServicePage[] = [
       {
         question: "My toilet keeps running. Can you fix it?",
         answer:
-          "Usually yes. It is commonly a worn flush valve or fill valve, which can be replaced.",
+          "Usually, yes. The cause is commonly a worn flush valve or fill valve, which we can replace.",
       },
       {
         question: "Can you replace a mixer tap?",
@@ -177,16 +177,16 @@ export const handymanSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Socket Replacement", text: "Worn, cracked or loose sockets are replaced with new ones, with the circuit isolated and the connections checked." },
-      { title: "Switch Replacement", text: "Faulty switches and dimmers are replaced and tested." },
+      { title: "Switch Replacement", text: "We replace and test the faulty switches and dimmers." },
       { title: "Light Fitting Replacement", text: "Light fittings, spotlights and ceiling lights are swapped for new ones, including ones you have bought." },
       { title: "Faceplates and Covers", text: "Cracked faceplates and cover plates are replaced to match." },
-      { title: "Testing", text: "Each socket, switch and light is tested after fitting." },
+      { title: "Testing", text: "We test each socket, switch and light after fitting." },
       { title: "Referral for Wiring Faults", text: "If we see signs of a wiring or circuit fault, we tell you and refer it to an electrician." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the sockets, switches or lights and describe what is wrong on WhatsApp." },
-      { title: "Confirm Scope and Price", description: "We tell you what is involved and the price, and agree a visit time." },
-      { title: "Replace Safely", description: "The circuit is isolated, the old fitting removed and the new one connected and secured." },
+      { title: "Confirm Scope and Price", description: "We tell you what the job involves and the price, and agree a visit time." },
+      { title: "Replace Safely", description: "We isolate the circuit, remove the old fitting, and connect and secure the new one." },
       { title: "Test", description: "We test every fitting, restore the supply and clean up." },
     ],
     factors: [
@@ -194,7 +194,7 @@ export const handymanSubServices: SubServicePage[] = [
       "Whether the fittings are standard or special, such as dimmers or smart switches",
       "The ceiling height and access for light fittings",
       "Whether there are wiring faults behind the fitting",
-      "Whether the fittings are supplied by you or by us",
+      "Whether you supply the fittings or we do",
     ],
     faqs: [
       {

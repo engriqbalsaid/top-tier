@@ -14,7 +14,7 @@ export const gypsumSubServices: SubServicePage[] = [
       "False ceiling design and installation in Dubai: gypsum ceilings planned around lighting and services, framed, boarded, jointed and finished. Free quote.",
     tagline: "Gypsum false ceilings planned around your lighting, AC and layout",
     quickAnswer:
-      "A false ceiling is a second ceiling hung below the structural slab, usually from a metal frame covered in gypsum board. It hides pipes, ducts and wiring, allows recessed and feature lighting, and can add tray, step or curved details. Good installation is planned around services and finished flush and smooth.",
+      "A false ceiling is a second ceiling hung below the structural slab, usually from a metal frame covered in gypsum board. It hides pipes, ducts and wiring, allows recessed and feature lighting, and can add tray, step or curved details. A good installation is planned around the services and finished flush and smooth.",
     intro: [
       "A gypsum false ceiling is one of the most effective ways to change the look of a room. It conceals the services above, creates a smooth surface for paint and makes space for downlights, cove lighting and AC outlets. It also lets you shape a ceiling with steps, trays or drops that give a plain room more character.",
       "The design matters as much as the installation. We plan around the lights, AC vents, access panels and any ducts or pipes above, and around the room's height, because a lowered ceiling cannot reduce it too far. We then set out and fix the frame, board it, joint and finish the surface, and leave it ready for painting. Before closing a ceiling, we check for moisture or structural issues above, since sealing in a leak causes bigger problems later. The wider service is on our [[gypsum false ceiling|/services/gypsum-false-ceiling]] page; for lighting details see [[cove and recessed lighting|/services/gypsum-false-ceiling/cove-and-recessed-lighting]], and for repairs [[ceiling repair after leaks|/services/gypsum-false-ceiling/ceiling-repair-after-leaks]].",
@@ -29,22 +29,22 @@ export const gypsumSubServices: SubServicePage[] = [
     scope: [
       { title: "Design Planned Around Services", text: "We plan the ceiling around lights, AC vents, access panels and anything above that must remain reachable." },
       { title: "Checking Above Before Closing", text: "We check for moisture or structural issues in the space above, so nothing is sealed in that should be dealt with first." },
-      { title: "Frame and Hangers", text: "A metal frame is set out level and fixed securely to the structure at the chosen height." },
+      { title: "Frame and Hangers", text: "We set out a level metal frame and fix it securely to the structure at the chosen height." },
       { title: "Boarding", text: "Gypsum boards are fixed to the frame, with cut-outs made for lights, vents and access panels." },
-      { title: "Jointing and Finishing", text: "Joints and edges are taped and finished flush with the surrounding surface, ready for painting." },
-      { title: "Painting Preparation", text: "The surface is left smooth and sealed, so it can be painted by our [[painting team|/services/painting]] or yours." },
+      { title: "Jointing and Finishing", text: "We tape and finish the joints and edges flush with the surrounding surface, ready for painting." },
+      { title: "Painting Preparation", text: "We leave the surface smooth and sealed, so our [[painting team|/services/painting]] or yours can paint it." },
     ],
     steps: [
       { title: "Share the Room and Your Ideas", description: "Send photos and measurements of the room, and tell us about lighting, AC and the look you want." },
       { title: "Plan and Quote", description: "We plan the ceiling design and heights around services, and confirm the price before starting." },
       { title: "Frame and Board", description: "The frame is fixed at the right level and gypsum boards are fixed on, with openings cut for fittings." },
-      { title: "Joint, Finish and Hand Over", description: "Joints are finished flush and the ceiling is left ready for painting, with access panels in place." },
+      { title: "Joint, Finish and Hand Over", description: "We finish the joints flush and leave the ceiling ready for painting, with access panels in place." },
     ],
     factors: [
       "The area and the complexity of the design, such as trays, steps or curves",
       "The number of lights, vents and access panels to be cut in",
       "The room height and how far the ceiling can drop",
-      "Whether existing ceilings must be removed first",
+      "Whether we must remove existing ceilings first",
       "Whether lighting and painting are part of the same job",
     ],
     faqs: [
@@ -66,7 +66,7 @@ export const gypsumSubServices: SubServicePage[] = [
       {
         question: "Is a gypsum ceiling suitable for a bathroom or kitchen?",
         answer:
-          "In humid rooms, a suitable moisture-resistant board and finish should be used. We advise on what suits each room.",
+          "Humid rooms need a suitable moisture-resistant board and finish. We advise on what suits each room.",
       },
       {
         question: "Do you also paint the ceiling?",
@@ -90,8 +90,8 @@ export const gypsumSubServices: SubServicePage[] = [
     quickAnswer:
       "A gypsum partition is a non-structural wall built from a metal-stud frame covered with gypsum board on both sides. It divides a space quickly and cleanly, can include insulation and openings for doors and services, and leaves a smooth surface ready for paint. It is widely used in offices, apartments and villas.",
     intro: [
-      "Gypsum partitions are a practical way to divide a room, create an office, add a bedroom or box in services. They are built from a light metal frame covered in boards, so they go up faster and with less mess than block walls, and they are light enough for many floors to take without extra strengthening. They also leave space inside for cabling and insulation.",
-      "We set out the wall position, fix the floor and ceiling tracks, erect the studs, run any cabling or services through the frame, add insulation where it is needed, then board both sides, joint and finish. Openings for doors and glazing are framed properly so they hold. Partitions are not structural, so we avoid changing load-bearing walls and advise if a proposed layout needs a professional to confirm. They go hand in hand with [[false ceilings|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]] and [[layout changes|/services/renovation-fit-out/partitions-and-layout-changes]]. The overall service is on our [[gypsum false ceiling|/services/gypsum-false-ceiling]] page.",
+      "Gypsum partitions are a practical way to divide a room, create an office, add a bedroom or box in services. We build them from a light metal frame covered in boards, so they go up faster and with less mess than block walls, and they are light enough for many floors to take without extra strengthening. They also leave space inside for cabling and insulation.",
+      "We set out the wall position, fix the floor and ceiling tracks, erect the studs, run any cabling or services through the frame and add insulation where needed. Then we board both sides, joint and finish. We frame openings for doors and glazing properly so they hold. Partitions are not structural, so we avoid changing load-bearing walls and advise if a professional needs to confirm a proposed layout. They go hand in hand with [[false ceilings|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]] and [[layout changes|/services/renovation-fit-out/partitions-and-layout-changes]]. The overall service is on our [[gypsum false ceiling|/services/gypsum-false-ceiling]] page.",
     ],
     signs: [
       "You want to divide a large room into two or add a room",
@@ -102,30 +102,30 @@ export const gypsumSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Setting Out the Wall", text: "We mark the wall line from your plan or agreed layout and check it against doors, services and the ceiling." },
-      { title: "Tracks and Studs", text: "Floor and ceiling tracks are fixed and metal studs erected at the right spacing, plumb and straight." },
-      { title: "Services and Cabling", text: "Cables, pipes and backing for fittings are placed in the frame before it is closed up." },
+      { title: "Tracks and Studs", text: "We fix the floor and ceiling tracks and erect metal studs at the right spacing, plumb and straight." },
+      { title: "Services and Cabling", text: "We place cables, pipes and backing for fittings in the frame before closing it up." },
       { title: "Insulation", text: "Insulation can be added in the cavity where privacy or comfort calls for it." },
       { title: "Boarding and Jointing", text: "Boards are fixed on both sides, joints taped and finished flush, ready for painting." },
-      { title: "Door and Glazing Openings", text: "Openings for doors and glazing are framed so they are strong and square." },
+      { title: "Door and Glazing Openings", text: "We frame the openings for doors and glazing so they are strong and square." },
     ],
     steps: [
       { title: "Share the Layout", description: "Send a plan or photos with measurements, and tell us where doors, sockets and services need to go." },
       { title: "Confirm Position and Price", description: "We mark out the walls, check against services and confirm the price before starting." },
-      { title: "Build the Frame and Run Services", description: "Tracks and studs are erected, and cabling, insulation and door frames are put in." },
-      { title: "Board, Joint and Finish", description: "Both sides are boarded and jointed, and the walls are left ready for painting." },
+      { title: "Build the Frame and Run Services", description: "We erect the tracks and studs and put in the cabling, insulation and door frames." },
+      { title: "Board, Joint and Finish", description: "We board and joint both sides and leave the walls ready for painting." },
     ],
     factors: [
       "The length and height of the partitions",
       "The number of door and glazing openings",
-      "Whether insulation, fire-rated or moisture-resistant boards are needed",
+      "Whether you need insulation, fire-rated or moisture-resistant boards",
       "The amount of cabling and services running through the walls",
-      "Whether painting and other finishing are included",
+      "Whether the job includes painting and other finishing",
     ],
     faqs: [
       {
         question: "Are gypsum partitions strong enough for shelves or a TV?",
         answer:
-          "Yes, if the fixings are planned. We can add backing inside the frame where heavy items will hang, so tell us in advance.",
+          "Yes, if we plan the fixings. We can add backing inside the frame where heavy items will hang, so tell us in advance.",
       },
       {
         question: "Are gypsum partitions soundproof?",
@@ -135,12 +135,12 @@ export const gypsumSubServices: SubServicePage[] = [
       {
         question: "Can a partition go in a wet area?",
         answer:
-          "In humid or wet areas, a moisture-resistant board and finish should be used. We tell you what suits each room.",
+          "Humid or wet areas need a moisture-resistant board and finish. We tell you what suits each room.",
       },
       {
         question: "Do I need approval for a new partition?",
         answer:
-          "In rented properties, check with your landlord. In buildings with management, follow the building's rules for alterations. We can discuss what is likely to be needed.",
+          "In rented properties, check with your landlord. In managed buildings, follow the building's rules for alterations. We can discuss what you are likely to need.",
       },
       {
         question: "Can partitions be removed later?",
@@ -161,10 +161,10 @@ export const gypsumSubServices: SubServicePage[] = [
       "Cove and recessed lighting in Dubai gypsum ceilings: LED cove channels, downlights and feature lighting planned, cut in and wired. Free quote.",
     tagline: "Cove channels and recessed lights built neatly into the ceiling",
     quickAnswer:
-      "Cove and recessed lighting are lighting details built into a gypsum ceiling. Cove lighting hides LED strips in a recess so light washes across the ceiling or wall, while recessed lights, or downlights, sit flush in the ceiling. Both are planned before the ceiling is built so wiring, spacing and access are right.",
+      "Cove and recessed lighting are lighting details built into a gypsum ceiling. Cove lighting hides LED strips in a recess so light washes across the ceiling or wall, while recessed lights, or downlights, sit flush in the ceiling. We plan both before building the ceiling, so the wiring, spacing and access are right.",
     intro: [
       "Lighting is often the main reason people choose a gypsum ceiling. A cove, a recessed channel with an LED strip tucked out of sight, gives soft indirect light and highlights the shape of a ceiling. Recessed downlights give even task lighting without fittings hanging down. Together, they can change how a room feels at night.",
-      "Good results depend on planning. We agree the positions before the ceiling is built, so the cove is the right depth for the strip and its light, the downlights are spaced for even coverage and the wiring and power supplies are placed where they can be reached for servicing. Electrical connection is done safely by our [[electrical team|/services/electrical]], and the gypsum work is part of [[false ceiling design and installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]]. Our main [[gypsum false ceiling|/services/gypsum-false-ceiling]] page covers all ceiling work.",
+      "Good results depend on planning. We agree the positions before building the ceiling, so the cove is the right depth for the strip and its light, the downlights are spaced for even coverage, and the wiring and power supplies sit where you can reach them for servicing. Our [[electrical team|/services/electrical]] makes the electrical connections safely, and the gypsum work is part of [[false ceiling design and installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]]. Our main [[gypsum false ceiling|/services/gypsum-false-ceiling]] page covers all ceiling work.",
     ],
     signs: [
       "You want soft, indirect lighting in a living room, bedroom or lobby",
@@ -176,23 +176,23 @@ export const gypsumSubServices: SubServicePage[] = [
     scope: [
       { title: "Lighting Layout", text: "We plan where cove channels and downlights go so the light is even and the wiring is practical." },
       { title: "Cove Channel Construction", text: "The recess is built to the right size to hold the LED strip and let the light spread across the ceiling or wall." },
-      { title: "Recessed Light Openings", text: "Openings for downlights are cut accurately for the fitting size, with spacing planned for even coverage." },
-      { title: "Wiring and Drivers", text: "Wiring and LED drivers are installed safely, with power supplies placed where they can be reached for servicing." },
-      { title: "Access for Maintenance", text: "Access is planned for drivers and connections so lights can be serviced without breaking the ceiling." },
-      { title: "Finish and Test", text: "Edges are finished clean and the lighting is tested before the ceiling is painted." },
+      { title: "Recessed Light Openings", text: "We cut the openings for downlights accurately for the fitting size, with spacing planned for even coverage." },
+      { title: "Wiring and Drivers", text: "We install the wiring and LED drivers safely and place the power supplies where you can reach them for servicing." },
+      { title: "Access for Maintenance", text: "We plan access to drivers and connections so you can service the lights without breaking the ceiling." },
+      { title: "Finish and Test", text: "We finish the edges cleanly and test the lighting before the ceiling is painted." },
     ],
     steps: [
       { title: "Tell Us the Look You Want", description: "Describe the mood and the room, and send photos or references. Say what lighting you already have." },
       { title: "Plan the Layout", description: "We plan cove and downlight positions with the ceiling design, and confirm the price before starting." },
-      { title: "Build and Wire", description: "Channels and openings are built into the ceiling, and lighting circuits and drivers are installed safely." },
-      { title: "Test and Finish", description: "Lights are tested, the ceiling is finished and we explain controls and how to service the drivers." },
+      { title: "Build and Wire", description: "We build the channels and openings into the ceiling and install the lighting circuits and drivers safely." },
+      { title: "Test and Finish", description: "We test the lights, finish the ceiling and explain the controls and how to service the drivers." },
     ],
     factors: [
       "The number of cove runs and downlights",
       "The type of lights and drivers chosen",
-      "Whether new wiring or circuits are needed",
+      "Whether the job needs new wiring or circuits",
       "The complexity of the ceiling shape around the lighting",
-      "Whether dimming or smart controls are wanted",
+      "Whether you want dimming or smart controls",
     ],
     faqs: [
       {
@@ -208,7 +208,7 @@ export const gypsumSubServices: SubServicePage[] = [
       {
         question: "Can I change the bulbs or drivers later?",
         answer:
-          "Yes, if access is planned. We make sure drivers and connections can be reached without breaking the ceiling.",
+          "Yes, if we plan the access. We make sure you can reach the drivers and connections without breaking the ceiling.",
       },
       {
         question: "Do you also do the electrical work?",
@@ -235,31 +235,31 @@ export const gypsumSubServices: SubServicePage[] = [
       "Ceiling repair after leaks in Dubai: stained, bubbled or soft gypsum and plaster ceilings dried, cut out, patched, jointed and finished to match.",
     tagline: "Water-damaged ceilings patched and finished once the leak is fixed",
     quickAnswer:
-      "Ceiling repair after a leak is restoring a stained, bubbled, cracked or soft gypsum or plaster ceiling once the source of the leak has been fixed and the area has dried. Damaged board is cut out, new board fitted, joints finished and the area prepared for painting to match the rest of the ceiling.",
+      "Ceiling repair after a leak restores a stained, bubbled, cracked or soft gypsum or plaster ceiling once someone has fixed the source of the leak and the area has dried. We cut out the damaged board, fit new board, finish the joints and prepare the area for painting to match the rest of the ceiling.",
     intro: [
-      "Water damage on a ceiling looks different depending on how long it has been going on. A fresh leak gives a brown stain. A longer one can make paint bubble, plaster flake, gypsum board sag or go soft, and mould spot. The repair depends on how far the damage has spread, and none of it should be done before the leak has been found and stopped.",
-      "We start by checking that the source has been fixed and that the area is dry; if it is not clear where the water came from, we trace it first, as described in [[ceiling leak tracing|/services/leak-detection/ceiling-leak-tracing]]. Then we remove loose, damaged or soft material, cut out and replace board where needed, patch and joint, and finish the surface so it blends with the surrounding ceiling. Painting afterwards completes the job, which our [[painting team|/services/painting]] can do. If a whole ceiling needs replacing, see [[false ceiling installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]]. The wider service is on our [[gypsum false ceiling|/services/gypsum-false-ceiling]] page.",
+      "Water damage on a ceiling looks different depending on how long the leak has run. A fresh leak gives a brown stain. A longer one can make paint bubble, plaster flake, gypsum board sag or go soft, and mould spot. The repair depends on how far the damage has spread, and none of it should start before someone has found and stopped the leak.",
+      "We start by checking that someone has fixed the source and the area is dry; if it is not clear where the water came from, we trace it first, as described in [[ceiling leak tracing|/services/leak-detection/ceiling-leak-tracing]]. Then we remove loose, damaged or soft material, cut out and replace board where needed, patch and joint, and finish the surface so it blends with the surrounding ceiling. Painting afterwards completes the job, and our [[painting team|/services/painting]] can do it. If the whole ceiling needs replacing, see [[false ceiling installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]]. The wider service is on our [[gypsum false ceiling|/services/gypsum-false-ceiling]] page.",
     ],
     signs: [
       "A brown or yellow stain on the ceiling, or paint that is bubbling or peeling",
       "Gypsum board is sagging, soft or has a hole from water damage",
       "Plaster is flaking or cracking after a leak",
       "Mould spots have appeared on the ceiling",
-      "A stain returns after being painted over",
+      "A stain that returns after painting over it",
     ],
     scope: [
-      { title: "Confirming the Leak Is Fixed", text: "We check that the cause has been found and repaired, and that the area is dry, before any ceiling repair starts." },
-      { title: "Removing Damaged Material", text: "Loose paint, flaking plaster and soft or sagging board are removed back to sound material." },
-      { title: "Replacing Gypsum Board", text: "Damaged board is cut out in a neat shape and replaced with new board fixed to the frame." },
-      { title: "Patching and Jointing", text: "Patches are taped and jointed flush with the surrounding surface, and cracks are filled." },
-      { title: "Stain Blocking and Mould Check", text: "Stains are sealed with a suitable stain-blocking primer, and any mould is treated before the surface is finished." },
+      { title: "Confirming the Leak Is Fixed", text: "We check that someone has found and repaired the cause, and that the area is dry, before any ceiling repair starts." },
+      { title: "Removing Damaged Material", text: "We remove loose paint, flaking plaster and soft or sagging board back to sound material." },
+      { title: "Replacing Gypsum Board", text: "We cut out the damaged board in a neat shape and replace it with new board fixed to the frame." },
+      { title: "Patching and Jointing", text: "We tape and joint the patches flush with the surrounding surface and fill the cracks." },
+      { title: "Stain Blocking and Mould Check", text: "We seal stains with a suitable stain-blocking primer and treat any mould before finishing the surface." },
       { title: "Matching the Finish", text: "The repair is finished to match the existing texture, ready for painting to blend with the rest of the ceiling." },
     ],
     steps: [
-      { title: "Show Us the Damage", description: "Send photos of the stain and say when the leak happened and whether it has been fixed." },
-      { title: "Check the Source and Dryness", description: "We confirm the leak is stopped and the area is dry, and tell you if more drying or tracing is needed." },
-      { title: "Cut Out, Replace and Patch", description: "Damaged material is removed, new board fitted and the area patched and jointed." },
-      { title: "Finish for Painting", description: "The surface is finished and sealed, ready for painting, and we explain what else is needed to blend it in." },
+      { title: "Show Us the Damage", description: "Send photos of the stain and tell us when the leak happened and whether someone has fixed it." },
+      { title: "Check the Source and Dryness", description: "We confirm the leak has stopped and the area is dry, and tell you if it needs more drying or tracing." },
+      { title: "Cut Out, Replace and Patch", description: "We remove the damaged material, fit new board, and patch and joint the area." },
+      { title: "Finish for Painting", description: "We finish and seal the surface ready for painting, and explain what else it needs to blend in." },
     ],
     factors: [
       "The size of the damaged area",
@@ -272,12 +272,12 @@ export const gypsumSubServices: SubServicePage[] = [
       {
         question: "Can I just paint over a water stain on the ceiling?",
         answer:
-          "Not until the leak is fixed and the ceiling is dry. Even then, stains often show through unless a stain-blocking primer is used first.",
+          "Not until the leak is fixed and the ceiling is dry. Even then, stains often show through unless you use a stain-blocking primer first.",
       },
       {
         question: "Does the whole ceiling need replacing after a leak?",
         answer:
-          "Not usually. Damaged sections can be cut out and replaced. If the damage is widespread, we tell you and discuss replacing larger areas.",
+          "Not usually. We can cut out and replace damaged sections. If the damage is widespread, we tell you and discuss replacing larger areas.",
       },
       {
         question: "What if there is mould on the ceiling?",
@@ -292,7 +292,7 @@ export const gypsumSubServices: SubServicePage[] = [
       {
         question: "How long should I wait after a leak before repairing the ceiling?",
         answer:
-          "Until the leak is fixed and the area has dried. Repairing too early can trap moisture. We check this before starting.",
+          "Wait until the leak is fixed and the area has dried, because repairing too early can trap moisture. We check this before starting.",
       },
     ],
     image: sp[3],
