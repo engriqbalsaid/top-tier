@@ -17,26 +17,26 @@ export const deepCleaningSubServices: SubServicePage[] = [
       "Kitchen deep cleaning removes the grease, food residue and grime that normal wiping leaves behind, on cabinets, worktops, tiles, the hob, hood, oven and sink area. We agree the scope with you first, protect your belongings and finish with a walkthrough.",
     intro: [
       "A kitchen collects a film of cooking grease that settles on cabinet doors, the extractor hood, tiles and the tops of units, and traps dust until it turns sticky. Everyday cleaning removes the top layer but not the build-up underneath, which is why surfaces can still feel tacky or look dull after a wipe-down.",
-      "We clean the kitchen section by section, using products suited to each surface, and agree with you beforehand what is included. Appliance faults found along the way are flagged rather than guessed at; for repairs see our [[appliance repair|/services/appliance-repair]] service, and if pests are the reason for the clean, [[pest control|/services/pest-control]] deals with the cause. The full service is on our [[deep cleaning|/services/deep-cleaning]] page.",
+      "We clean the kitchen section by section, with products suited to each surface, and agree with you beforehand what the clean includes. We flag any appliance faults we find instead of guessing at them; for repairs, see our [[appliance repair|/services/appliance-repair]] service, and if pests are the reason for the clean, [[pest control|/services/pest-control]] deals with the cause. The full service is on our [[deep cleaning|/services/deep-cleaning]] page.",
     ],
     signs: [
       "Cabinet doors and handles feel sticky or greasy",
       "The extractor hood and tiles are coated in a yellow film",
       "The oven, hob or microwave has baked-on residue",
       "A stale smell lingers even after the bins are emptied",
-      "The kitchen is being handed over, rented out or prepared for guests",
+      "You are handing over the kitchen, renting it out or preparing it for guests",
     ],
     scope: [
-      { title: "Cabinets and Doors", text: "Doors, handles and frames are degreased, with the tops of units and the insides of cabinets cleaned where they can be emptied." },
-      { title: "Hob, Oven and Hood", text: "The hob, oven interior and extractor hood are cleaned of baked-on grease, with removable parts washed separately." },
+      { title: "Cabinets and Doors", text: "We degrease the doors, handles and frames, and clean the tops of units and the insides of cabinets you can empty." },
+      { title: "Hob, Oven and Hood", text: "We clean baked-on grease from the hob, oven interior and extractor hood, and wash removable parts separately." },
       { title: "Tiles, Splashbacks and Worktops", text: "Wall tiles, splashbacks, grout lines and worktops are cleaned with products suited to the surface." },
-      { title: "Sink and Taps", text: "The sink, taps and surrounding area are cleaned and descaled to remove limescale and residue." },
-      { title: "Appliance Exteriors", text: "Fridge, dishwasher and microwave exteriors are cleaned, with fridge interiors by arrangement." },
-      { title: "Floors and Final Walkthrough", text: "Floors and skirting are cleaned last, then we walk through the result with you." },
+      { title: "Sink and Taps", text: "We clean and descale the sink, taps and surrounding area to remove limescale and residue." },
+      { title: "Appliance Exteriors", text: "We clean the outsides of the fridge, dishwasher and microwave, and the fridge interior by arrangement." },
+      { title: "Floors and Final Walkthrough", text: "We clean the floors and skirting last, then we walk through the result with you." },
     ],
     steps: [
-      { title: "Agree the Scope", description: "Tell us the size of the kitchen and what is needed. We confirm what is included and the price before starting." },
-      { title: "Protect and Prepare", description: "Belongings and nearby surfaces are protected, and loose items are cleared for access." },
+      { title: "Agree the Scope", description: "Tell us the size of the kitchen and what it needs. We confirm what the clean includes and the price before starting." },
+      { title: "Protect and Prepare", description: "We protect belongings and nearby surfaces and clear loose items for access." },
       { title: "Clean Section by Section", description: "We work from the top down so grease and dirt fall onto surfaces still to be cleaned." },
       { title: "Walk Through", description: "We check the result with you and note anything that needs a repair rather than a clean." },
     ],
@@ -61,7 +61,7 @@ export const deepCleaningSubServices: SubServicePage[] = [
       {
         question: "Do I need to empty the cabinets first?",
         answer:
-          "It helps if you can, because the insides can then be cleaned too. If cabinets stay full we clean the outsides and the tops of units.",
+          "It helps if you can, because we can then clean the insides too. If the cabinets stay full, we clean the outsides and the tops of units.",
       },
       {
         question: "Can you remove old baked-on grease?",
@@ -100,17 +100,17 @@ export const deepCleaningSubServices: SubServicePage[] = [
       "A bathroom being prepared for a new tenant or guests",
     ],
     scope: [
-      { title: "Tiles and Grout", text: "Wall and floor tiles are scrubbed and grout lines cleaned to lift grime and staining." },
-      { title: "Shower and Screen", text: "The shower tray, screen and fittings are descaled and cleaned of soap scum." },
-      { title: "Taps, Basin and Fittings", text: "Taps, shower heads, basin, towel rails and accessories are descaled and polished." },
-      { title: "Toilet and Bidet", text: "The bowl, cistern, seat and surrounding area are cleaned and disinfected." },
-      { title: "Mirrors, Glass and Fixtures", text: "Mirrors, glass panels, vanity units and extractor grilles are cleaned." },
-      { title: "Floor and Drain Area", text: "The floor, skirting and visible drain cover are cleaned last." },
+      { title: "Tiles and Grout", text: "We scrub wall and floor tiles and clean the grout lines to lift grime and staining." },
+      { title: "Shower and Screen", text: "We descale and clean soap scum off the shower tray, screen and fittings." },
+      { title: "Taps, Basin and Fittings", text: "We descale and polish the taps, shower heads, basin, towel rails and accessories." },
+      { title: "Toilet and Bidet", text: "We clean and disinfect the bowl, cistern, seat and surrounding area." },
+      { title: "Mirrors, Glass and Fixtures", text: "We clean the mirrors, glass panels, vanity units and extractor grilles." },
+      { title: "Floor and Drain Area", text: "We clean the floor, skirting and visible drain cover last." },
     ],
     steps: [
       { title: "Check the Bathroom", description: "We look at the condition of the tiles, glass and fittings and agree the scope and price." },
-      { title: "Apply Descaler and Cleaner", description: "Products suited to each surface are applied and left to work before scrubbing." },
-      { title: "Scrub, Rinse and Dry", description: "Surfaces are cleaned, rinsed and wiped dry from the top down." },
+      { title: "Apply Descaler and Cleaner", description: "We apply products suited to each surface and leave them to work before scrubbing." },
+      { title: "Scrub, Rinse and Dry", description: "We clean, rinse and wipe the surfaces dry from the top down." },
       { title: "Walk Through", description: "We check the result with you and point out anything that needs a repair, such as failed sealant." },
     ],
     factors: [
@@ -134,7 +134,7 @@ export const deepCleaningSubServices: SubServicePage[] = [
       {
         question: "Can you clean mould in the bathroom?",
         answer:
-          "We can clean surface mould and staining. If it keeps returning, there may be damp or poor ventilation behind it, which we flag so it can be fixed.",
+          "We can clean surface mould and staining. If it keeps returning, there may be damp or poor ventilation behind it, which we flag so someone can fix it.",
       },
       {
         question: "Can you clean the grout as well?",
@@ -162,7 +162,7 @@ export const deepCleaningSubServices: SubServicePage[] = [
     quickAnswer:
       "Move-in and move-out cleaning is a full clean of an empty or nearly empty apartment or villa, covering kitchen, bathrooms, floors, doors, windows and fittings. Tenants use it to hand a property back clean, and new occupants use it to start in one.",
     intro: [
-      "At the end of a tenancy the property usually needs to be handed back in a clean condition, and at the start of one most people want to know the previous occupants' dirt is gone. Either way the job is the same: a thorough clean of every room while the property is empty and easy to reach.",
+      "At the end of a tenancy, you usually need to hand the property back clean, and at the start of one, most people want to know the previous occupants' dirt is gone. Either way, the job is the same: a thorough clean of every room while the property is empty and easy to reach.",
       "We agree the scope room by room, clean from top to bottom and finish with a walkthrough so you can check the result before the handover or before you move your things in. If the property also needs repairs or painting, see [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] and [[move-out painting|/services/move-out-painting]]. The full service is on our [[deep cleaning|/services/deep-cleaning]] page.",
     ],
     signs: [
@@ -173,17 +173,17 @@ export const deepCleaningSubServices: SubServicePage[] = [
       "A property is being prepared for a new tenant or for sale",
     ],
     scope: [
-      { title: "Kitchen", text: "Cabinets, worktops, hob, oven, hood, sink and tiles are cleaned of grease and residue." },
-      { title: "Bathrooms", text: "Tiles, grout, showers, toilets and fittings are cleaned and descaled." },
-      { title: "Floors and Skirting", text: "Floors are vacuumed and washed or cleaned to suit the material, with skirting wiped." },
-      { title: "Doors, Frames and Switches", text: "Doors, frames, handles, switches and sockets are wiped of marks and dust." },
-      { title: "Windows, Frames and Balcony", text: "Window glass, frames, tracks and balcony areas are cleaned." },
-      { title: "Cupboards and Final Walkthrough", text: "Built-in cupboards are cleaned inside, then we walk through the property with you." },
+      { title: "Kitchen", text: "We clean grease and residue off the cabinets, worktops, hob, oven, hood, sink and tiles." },
+      { title: "Bathrooms", text: "We clean and descale the tiles, grout, showers, toilets and fittings." },
+      { title: "Floors and Skirting", text: "We vacuum and wash or clean the floors to suit the material, with skirting wiped." },
+      { title: "Doors, Frames and Switches", text: "We wipe marks and dust off the doors, frames, handles, switches and sockets." },
+      { title: "Windows, Frames and Balcony", text: "We clean the window glass, frames, tracks and balcony areas." },
+      { title: "Cupboards and Final Walkthrough", text: "We clean the built-in cupboards inside, then we walk through the property with you." },
     ],
     steps: [
-      { title: "Agree the Scope", description: "Tell us the property size, rooms and handover date. We confirm what is included and the price." },
-      { title: "Prepare the Property", description: "We check access and agree what is being left in the property so belongings are protected." },
-      { title: "Clean Room by Room", description: "Each room is cleaned from top to bottom, kitchen and bathrooms first." },
+      { title: "Agree the Scope", description: "Tell us the property size, rooms and handover date. We confirm what the clean includes and the price." },
+      { title: "Prepare the Property", description: "We check access and agree what stays in the property, so we can protect your belongings." },
+      { title: "Clean Room by Room", description: "We clean each room from top to bottom, kitchen and bathrooms first." },
       { title: "Final Walkthrough", description: "We go through the property with you, so any missed spots can be dealt with." },
     ],
     factors: [
@@ -202,7 +202,7 @@ export const deepCleaningSubServices: SubServicePage[] = [
       {
         question: "Does the property need to be empty?",
         answer:
-          "Empty is easiest, because every surface can be reached. If furniture remains we clean around it and protect it.",
+          "Empty is easiest, because we can reach every surface. If furniture stays, we clean around it and protect it.",
       },
       {
         question: "Can you clean the inside of cupboards and wardrobes?",
@@ -233,7 +233,7 @@ export const deepCleaningSubServices: SubServicePage[] = [
       "Post-renovation cleaning in Dubai: dust, plaster, paint splashes and debris cleared after building, painting or fit-out work. Free quote.",
     tagline: "Dust and debris cleared after building, painting or fit-out work",
     quickAnswer:
-      "Post-renovation cleaning removes the fine dust, plaster, paint splashes, adhesive and building debris left after renovation or fit-out. It is done room by room so the property is clean enough to use, and we agree the scope before starting.",
+      "Post-renovation cleaning removes the fine dust, plaster, paint splashes, adhesive and building debris left after renovation or fit-out. We work room by room until the property is clean enough to use, and agree the scope before starting.",
     intro: [
       "Renovation work leaves a fine dust that settles on every surface, including inside cupboards, on window frames and in air vents. Paint, adhesive and cement marks end up on glass, tiles and floors. A normal clean does not remove this, and wiping dust the wrong way can scratch finishes.",
       "We vacuum and clean from the top down so dust is lifted off rather than moved around, remove marks suited to each surface and leave the property ready for use. If the renovation is still in progress, see our [[renovation and fit-out|/services/renovation-fit-out]] service, and for finishing work see [[painting|/services/painting]]. The full service is on our [[deep cleaning|/services/deep-cleaning]] page.",
@@ -243,25 +243,25 @@ export const deepCleaningSubServices: SubServicePage[] = [
       "Paint, cement or adhesive marks on glass, tiles and fittings",
       "Dust inside cupboards, drawers and around vents",
       "Building debris and packaging left behind",
-      "The property is due to be handed over, furnished or moved into",
+      "You are about to hand over, furnish or move into the property",
     ],
     scope: [
-      { title: "Debris and Dust Removal", text: "Loose debris is cleared and fine dust is vacuumed from floors, ledges, frames and fittings." },
-      { title: "Surface Cleaning", text: "Walls, doors, switches, skirting and worktops are wiped clean of dust and marks." },
+      { title: "Debris and Dust Removal", text: "We clear loose debris and vacuum fine dust from floors, ledges, frames and fittings." },
+      { title: "Surface Cleaning", text: "We wipe dust and marks off the walls, doors, switches, skirting and worktops." },
       { title: "Paint and Adhesive Marks", text: "Splashes and residue on glass, tiles and floors are removed with methods suited to each surface." },
-      { title: "Windows and Frames", text: "Window glass, frames, tracks and balcony doors are cleaned." },
-      { title: "Kitchen and Bathrooms", text: "Cupboards, appliances, sanitaryware and tiles are cleaned of dust and construction residue." },
-      { title: "Floors and Final Walkthrough", text: "Floors are cleaned last and we walk through the property with you." },
+      { title: "Windows and Frames", text: "We clean the window glass, frames, tracks and balcony doors." },
+      { title: "Kitchen and Bathrooms", text: "We clean dust and construction residue off the cupboards, appliances, sanitaryware and tiles." },
+      { title: "Floors and Final Walkthrough", text: "We clean the floors last and we walk through the property with you." },
     ],
     steps: [
       { title: "Check the Property", description: "We see the property or photos, and agree the scope and price. Cleaning works best once the trades have finished." },
-      { title: "Remove Debris and Dust", description: "Loose debris is cleared and dust is vacuumed from the top down." },
-      { title: "Clean and Remove Marks", description: "Surfaces are cleaned and paint, cement and adhesive marks are removed where they can safely be." },
+      { title: "Remove Debris and Dust", description: "We clear loose debris and vacuum dust from the top down." },
+      { title: "Clean and Remove Marks", description: "We clean the surfaces and remove paint, cement and adhesive marks where we can do so safely." },
       { title: "Final Walkthrough", description: "We check the result with you, and note anything such as scratches or damage that cleaning cannot fix." },
     ],
     factors: [
       "The size of the property and number of rooms",
-      "How much dust and debris was left by the works",
+      "How much dust and debris the works left behind",
       "Whether there are paint, cement or adhesive marks to remove",
       "How many windows, doors and glass surfaces need cleaning",
       "Whether the works are fully finished or still ongoing",
@@ -270,7 +270,7 @@ export const deepCleaningSubServices: SubServicePage[] = [
       {
         question: "When should post-renovation cleaning be done?",
         answer:
-          "Once the building, painting and fitting work is finished. Cleaning earlier means dust from remaining work settles on clean surfaces again.",
+          "Once all building, painting and fitting work is finished. If we clean earlier, dust from the remaining work settles on the clean surfaces again.",
       },
       {
         question: "Can you remove paint and cement splashes?",

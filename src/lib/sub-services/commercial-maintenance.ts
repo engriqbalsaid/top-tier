@@ -14,7 +14,7 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       "Office AC and electrical maintenance in Dubai: cooling and electrical systems serviced on a schedule, with out-of-hours work available. Free quote.",
     tagline: "Keeping office cooling and electrical systems running reliably",
     quickAnswer:
-      "Office AC and electrical maintenance services the cooling and electrical systems of an office on a schedule, so faults are found before they stop work. Visits can be planned outside business hours, and we keep a history of what was done so recurring issues are easy to spot.",
+      "Office AC and electrical maintenance services an office's cooling and electrical systems on a schedule, so we find faults before they stop work. We can plan visits outside business hours, and we keep a history of the work so recurring issues are easy to spot.",
     intro: [
       "When the AC fails in an office or a breaker trips, work stops and staff and visitors notice at once. Both systems wear gradually, and the failures that cause the most disruption are usually the ones nobody had checked: dirty filters and drain lines, loose connections and overloaded circuits.",
       "We service the AC units and inspect the electrical installation and fix faults, planned around your working hours. We agree response priorities with you in advance, and keep a maintenance history. See [[AC maintenance and repair|/services/ac-maintenance-repair]] and [[electrical services|/services/electrical]] for the technical side, and our [[maintenance contracts|/maintenance-contracts]] for scheduled cover. The full service is on our [[commercial maintenance|/services/commercial-maintenance]] page.",
@@ -22,21 +22,21 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
     signs: [
       "AC that cools unevenly, leaks or makes noise during office hours",
       "Breakers that trip when many devices are in use",
-      "Sockets, lights or distribution boards that have not been checked",
+      "Sockets, lights or distribution boards that nobody has checked",
       "No maintenance schedule for the office",
       "Staff complaints about temperature or power problems",
     ],
     scope: [
-      { title: "AC Servicing", text: "Indoor and outdoor units are cleaned, checked and tested so they cool properly and drain freely." },
+      { title: "AC Servicing", text: "We clean, check and test the indoor and outdoor units so they cool properly and drain freely." },
       { title: "Electrical Inspection", text: "The distribution board, circuits, sockets and lighting are checked for faults and overload." },
-      { title: "Fault Repairs", text: "Faults found are repaired, with larger work quoted first." },
-      { title: "Out-of-Hours Visits", text: "Work can be scheduled outside business hours to avoid disrupting staff." },
+      { title: "Fault Repairs", text: "We repair the faults we find and quote larger work first." },
+      { title: "Out-of-Hours Visits", text: "We can schedule work outside business hours so it doesn't disrupt staff." },
       { title: "Maintenance History", text: "We keep a record of visits and findings so recurring problems are easy to track." },
       { title: "Agreed Priorities", text: "Response priorities are agreed with you in advance, not decided on the day." },
     ],
     steps: [
       { title: "Tell Us About the Office", description: "Tell us the size, the number of AC units and any problems on WhatsApp." },
-      { title: "Agree the Plan", description: "We agree what is covered, how often and when, including any out-of-hours visits." },
+      { title: "Agree the Plan", description: "We agree what the plan covers, how often and when, including any out-of-hours visits." },
       { title: "Service and Inspect", description: "We service the AC and inspect the electrical systems at the agreed times." },
       { title: "Report", description: "We report what we found, repair what we can and quote for the rest." },
     ],
@@ -51,12 +51,12 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Can maintenance be scheduled outside business hours?",
         answer:
-          "Yes. Work can be scheduled outside business hours to avoid disrupting staff or customers.",
+          "Yes. We can schedule work outside business hours so it doesn't disrupt staff or customers.",
       },
       {
         question: "Can you provide a maintenance contract for our office?",
         answer:
-          "Yes. We can set up scheduled visits under a maintenance contract. Tell us what you need and we confirm what is covered.",
+          "Yes. We can set up scheduled visits under a maintenance contract. Tell us what you need and we confirm what it covers.",
       },
       {
         question: "Do you offer priority response for contract clients?",
@@ -89,8 +89,8 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
     quickAnswer:
       "Workspace and IT equipment care looks after the physical side of a working office: assembling and moving desks and workstations, fixing power and socket problems and keeping equipment positions and cabling tidy and safe. For specialist IT work we coordinate around your IT provider.",
     intro: [
-      "A working office relies on more than its IT: desks that are stable, sockets in the right place, cabling that does not trail across the floor and equipment that is not overloaded on a single circuit. Problems here cause downtime that looks like an IT fault but is physical.",
-      "We deal with the physical side: setting up and aligning workstations, assembling furniture, checking sockets and power to desks, and tidying how equipment is positioned and powered. We do not replace your IT provider; for specialist IT work we coordinate around them. Tell us what you need and we confirm what we can cover. See [[desk and office furniture assembly|/services/furniture-assembly/desks-office-furniture-assembly]] and [[renovation and fit-out|/services/renovation-fit-out]] for related work. The full service is on our [[commercial maintenance|/services/commercial-maintenance]] page.",
+      "A working office relies on more than its IT: stable desks, sockets in the right place, cabling that does not trail across the floor and equipment that does not overload a single circuit. Problems here cause downtime that looks like an IT fault but is physical.",
+      "We deal with the physical side: setting up and aligning workstations, assembling furniture, checking sockets and power to desks, and tidying how equipment sits and draws power. We do not replace your IT provider; for specialist IT work, we coordinate around them. Tell us what you need and we confirm what we can cover. See [[desk and office furniture assembly|/services/furniture-assembly/desks-office-furniture-assembly]] and [[renovation and fit-out|/services/renovation-fit-out]] for related work. The full service is on our [[commercial maintenance|/services/commercial-maintenance]] page.",
     ],
     signs: [
       "Desks or workstations that wobble, are misaligned or need moving",
@@ -100,11 +100,11 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       "Equipment that keeps losing power at one desk",
     ],
     scope: [
-      { title: "Workstation Setup", text: "Desks and workstations are assembled, aligned and positioned according to your layout." },
-      { title: "Socket and Power Checks", text: "Sockets and power to desks are checked, and faulty ones are repaired or replaced." },
+      { title: "Workstation Setup", text: "We assemble, align and position the desks and workstations according to your layout." },
+      { title: "Socket and Power Checks", text: "We check the sockets and power to desks, and repair or replace faulty ones." },
       { title: "Overload Check", text: "We check for overloaded sockets and power strips and advise on safer arrangements." },
-      { title: "Cable Tidying", text: "Cabling is routed and tidied so it does not trail across floors." },
-      { title: "Moves and Reconfiguration", text: "Desks and equipment positions are changed when the team or layout changes." },
+      { title: "Cable Tidying", text: "We route and tidy the cabling so it does not trail across floors." },
+      { title: "Moves and Reconfiguration", text: "We move desks and equipment when the team or layout changes." },
       { title: "Coordination With Your IT Provider", text: "We coordinate around your IT provider so network and software work and our physical work do not clash." },
     ],
     steps: [
@@ -115,10 +115,10 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
     ],
     factors: [
       "The number of desks and workstations",
-      "Whether new sockets or power are needed",
-      "How much cabling is to be tidied",
+      "Whether you need new sockets or power",
+      "How much cabling needs tidying",
       "Whether work is out of hours",
-      "Whether coordination with an IT provider is needed",
+      "Whether we need to coordinate with an IT provider",
     ],
     faqs: [
       {
@@ -134,7 +134,7 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Can you add or fix sockets near desks?",
         answer:
-          "Yes. We can check, repair or add sockets where practical. Larger electrical changes are quoted first.",
+          "Yes. We can check, repair or add sockets where practical, and quote larger electrical changes first.",
       },
       {
         question: "Can this be done outside working hours?",
@@ -162,7 +162,7 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
     quickAnswer:
       "Out-of-hours scheduled work carries out maintenance and repairs at times that suit the business, such as evenings or weekends, so staff and customers are not disturbed. We agree the schedule, access and scope in advance and leave the premises ready for opening.",
     intro: [
-      "Some work cannot sensibly be done while a business is open: noisy repairs, jobs that need the power or water off, painting, and AC work that blocks access. Doing them during business hours costs sales or productivity, while doing them out of hours needs planning and access.",
+      "Some work does not make sense while a business is open: noisy repairs, jobs that need the power or water off, painting, and AC work that blocks access. Doing it during business hours costs sales or productivity, while doing it out of hours needs planning and access.",
       "We plan the work with you, agree the time window, access and any building management requirements and leave the premises clean and ready for opening. Response priorities are agreed in advance. See [[commercial maintenance|/services/commercial-maintenance]] for the full service and [[maintenance contracts|/maintenance-contracts]] for regular cover. If an issue is an emergency, see [[emergency maintenance|/services/emergency-maintenance]].",
     ],
     signs: [
@@ -175,16 +175,16 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
     scope: [
       { title: "Planning the Window", text: "We agree the time window with you, such as evenings or weekends, and what is to be done in it." },
       { title: "Access and Permits", text: "Access and any permits or building management requirements are arranged in advance." },
-      { title: "Scheduled Repairs and Servicing", text: "AC, electrical, plumbing and general repairs are carried out in the agreed window." },
-      { title: "Protection of the Premises", text: "Floors, stock and furniture are protected while we work." },
-      { title: "Ready for Opening", text: "The premises are left clean and the systems tested, ready for opening." },
-      { title: "Follow-Up", text: "We tell you what was done and anything that needs attention next." },
+      { title: "Scheduled Repairs and Servicing", text: "We carry out AC, electrical, plumbing and general repairs in the agreed window." },
+      { title: "Protection of the Premises", text: "We protect the floors, stock and furniture while we work." },
+      { title: "Ready for Opening", text: "We leave the premises clean and the systems tested, ready for opening." },
+      { title: "Follow-Up", text: "We tell you what we did and anything that needs attention next." },
     ],
     steps: [
-      { title: "Tell Us the Work and Hours", description: "Tell us what is needed and when the premises are closed on WhatsApp." },
+      { title: "Tell Us the Work and Hours", description: "Tell us on WhatsApp what you need and when the premises are closed." },
       { title: "Agree the Schedule", description: "We agree the time window, access and price in advance." },
-      { title: "Carry Out the Work", description: "The work is carried out in the window, with the premises protected." },
-      { title: "Hand Back", description: "We clean up, test the systems and tell you what was done." },
+      { title: "Carry Out the Work", description: "We carry out the work in the window and protect the premises." },
+      { title: "Hand Back", description: "We clean up, test the systems and tell you what we did." },
     ],
     factors: [
       "The type and amount of work",
@@ -197,7 +197,7 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Can maintenance be scheduled outside business hours?",
         answer:
-          "Yes. Work can be scheduled outside business hours to avoid disrupting staff or customers.",
+          "Yes. We can schedule work outside business hours so it doesn't disrupt staff or customers.",
       },
       {
         question: "Do out-of-hours visits cost more?",
@@ -243,14 +243,14 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       "Several contractors doing separate jobs in one building",
       "Repeated faults on different floors with no central record",
       "A need for one point of contact for the whole property",
-      "Work that has to be sequenced floor by floor",
+      "Work that has to go floor by floor",
     ],
     scope: [
       { title: "Property Survey", text: "We survey the floors or units and list the maintenance needs of each." },
       { title: "Access Planning", text: "We plan access floor by floor with tenants and building management." },
       { title: "One Team", text: "One team carries out AC, electrical, plumbing and general work across the floors." },
-      { title: "Sequenced Schedule", text: "Work is sequenced so one floor's work does not disrupt another." },
-      { title: "Maintenance History", text: "A single record is kept of what was done on each floor or unit." },
+      { title: "Sequenced Schedule", text: "We sequence the work so one floor's work does not disrupt another." },
+      { title: "Maintenance History", text: "We keep a single record of the work on each floor or unit." },
       { title: "Single Point of Contact", text: "You deal with one coordinator for the whole property." },
     ],
     steps: [
@@ -270,12 +270,12 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Do you support multi-unit or multi-floor properties?",
         answer:
-          "Yes. One team can be coordinated across multiple units or floors, with one point of contact.",
+          "Yes. One team can coordinate the work across several units or floors, with one point of contact.",
       },
       {
         question: "Can you provide a single invoice for multiple properties?",
         answer:
-          "Often yes. Tell us how many properties and how you would like to be invoiced, and we confirm what we can do.",
+          "Often, yes. Tell us how many properties you have and how you would like invoicing to work, and we confirm what we can do.",
       },
       {
         question: "Can this be part of a maintenance contract?",

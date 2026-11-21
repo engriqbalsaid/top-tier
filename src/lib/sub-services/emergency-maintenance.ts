@@ -29,15 +29,15 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
     scope: [
       { title: "Fast Assessment", text: "We ask what is happening, ideally with a photo, and tell you how urgent it is and what to do." },
       { title: "Isolation Advice", text: "We tell you what to switch off or isolate, such as water at the main valve or power at the breaker, if it is safe to do so." },
-      { title: "Making Safe", text: "The immediate danger is made safe first, for example by securing a door or stopping water." },
-      { title: "Repair of the Cause", text: "The cause is then repaired, or a follow-up visit is agreed if parts are needed." },
+      { title: "Making Safe", text: "We make the immediate danger safe first, for example by securing a door or stopping the water." },
+      { title: "Repair of the Cause", text: "We then repair the cause, or agree a follow-up visit if we need parts." },
       { title: "Explanation", text: "We explain what caused the problem and what, if anything, still needs doing." },
       { title: "Priority for Contract Holders", text: "Contract holders get priority response as agreed in their contract." },
     ],
     steps: [
       { title: "Call or WhatsApp", description: "Tell us what is happening, with a photo if you can. For emergencies, call rather than using the form." },
       { title: "Make It Safe", description: "We advise what to isolate, and on arrival make the immediate danger safe." },
-      { title: "Fix the Cause", description: "We repair the cause, or agree a follow-up if parts are needed." },
+      { title: "Fix the Cause", description: "We repair the cause, or agree a follow-up if we need parts." },
       { title: "Explain", description: "We explain what happened and what may still need doing." },
     ],
     factors: [
