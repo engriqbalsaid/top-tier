@@ -29,22 +29,22 @@ export const pestControlSubServices: SubServicePage[] = [
     scope: [
       { title: "Property Inspection", text: "We check kitchens, bathrooms, drains, appliances and gaps to find where the pests live and enter." },
       { title: "Targeted Treatment", text: "The affected areas are treated with products and methods suited to the pest and the property." },
-      { title: "Drains and Damp Areas", text: "Drains and damp areas that attract and harbour pests are checked and treated." },
-      { title: "Entry Points and Gaps", text: "Gaps around pipes, doors and cabinets are flagged so they can be sealed." },
+      { title: "Drains and Damp Areas", text: "We check and treat the drains and damp areas that attract and shelter pests." },
+      { title: "Entry Points and Gaps", text: "We point out gaps around pipes, doors and cabinets so you can seal them." },
       { title: "Preparation Advice", text: "We tell you how to prepare the kitchen and whether people or pets should stay out for a period." },
-      { title: "Follow-Up", text: "A follow-up visit is agreed where the pest needs more than one treatment." },
+      { title: "Follow-Up", text: "We agree a follow-up visit where the pest needs more than one treatment." },
     ],
     steps: [
       { title: "Describe the Problem", description: "Tell us what you are seeing and where. A photo on WhatsApp helps us identify the pest." },
       { title: "Inspect", description: "We inspect the property, find the source and agree the treatment and price." },
-      { title: "Treat", description: "The affected areas are treated after you have followed our preparation advice." },
-      { title: "Advise and Follow Up", description: "We explain what to expect, how to keep pests away and when a follow-up is needed." },
+      { title: "Treat", description: "We treat the affected areas after you have followed our preparation advice." },
+      { title: "Advise and Follow Up", description: "We explain what to expect, how to keep pests away and when you need a follow-up." },
     ],
     factors: [
       "The pest involved and how established the infestation is",
       "The size of the property and the number of affected areas",
       "Whether there are leaks, drains or gaps feeding the problem",
-      "Whether a follow-up visit is needed",
+      "Whether you need a follow-up visit",
       "Whether it is a home or a commercial kitchen",
     ],
     faqs: [
@@ -90,7 +90,7 @@ export const pestControlSubServices: SubServicePage[] = [
       "Bed bug treatment inspects the bed, mattress, furniture and surrounding gaps for bed bugs and treats the affected areas. We explain how to prepare the room, what to wash and what to expect, and arrange a follow-up where needed.",
     intro: [
       "Bed bugs are small insects that hide in mattress seams, bed frames, headboards and furniture during the day and feed at night. They often arrive in luggage or second-hand furniture, and bites alone can be hard to tell from other insect bites, so a proper inspection matters before any treatment.",
-      "We inspect the bed and the surrounding furniture, skirting and gaps, treat the areas where they are found and tell you what to do with bedding and clothes. Bed bugs rarely clear in a single step, so a follow-up is often part of the plan. For cleaning the mattress afterwards see [[mattress cleaning|/services/sofa-carpet-cleaning/mattress-cleaning]]. The full service is on our [[pest control|/services/pest-control]] page.",
+      "We inspect the bed and the surrounding furniture, skirting and gaps, treat the areas where we find bed bugs and tell you what to do with bedding and clothes. Bed bugs rarely clear in a single step, so a follow-up is often part of the plan. For cleaning the mattress afterwards, see [[mattress cleaning|/services/sofa-carpet-cleaning/mattress-cleaning]]. The full service is on our [[pest control|/services/pest-control]] page.",
     ],
     signs: [
       "Itchy bites in lines or clusters after sleeping",
@@ -102,7 +102,7 @@ export const pestControlSubServices: SubServicePage[] = [
     scope: [
       { title: "Bed and Furniture Inspection", text: "We check the mattress seams, bed frame, headboard and nearby furniture for bed bugs and signs of them." },
       { title: "Room Inspection", text: "Skirting, sockets, curtains and gaps around the bed are checked for hiding places." },
-      { title: "Targeted Treatment", text: "The areas where bed bugs are found are treated with methods suited to the room and the furniture." },
+      { title: "Targeted Treatment", text: "We treat the areas where we find bed bugs, with methods suited to the room and the furniture." },
       { title: "Bedding and Clothing Advice", text: "We explain how to wash and handle bedding and clothes so the treatment is not undone." },
       { title: "Preparation and Re-Entry", text: "We tell you how to prepare the room and how long to stay out of it afterwards." },
       { title: "Follow-Up Visit", text: "A follow-up is agreed to check the treatment has worked and re-treat if needed." },
@@ -110,15 +110,15 @@ export const pestControlSubServices: SubServicePage[] = [
     steps: [
       { title: "Tell Us What You Have Noticed", description: "Describe the bites or marks and send a photo if you can. We book an inspection." },
       { title: "Inspect", description: "We check the bed and room, confirm whether it is bed bugs and agree the plan and price." },
-      { title: "Prepare and Treat", description: "You follow our preparation advice, then the affected areas are treated." },
+      { title: "Prepare and Treat", description: "You follow our preparation advice, then we treat the affected areas." },
       { title: "Follow Up", description: "We review the result and re-treat or advise as agreed." },
     ],
     factors: [
       "How many rooms and beds are affected",
       "How established the infestation is",
-      "The amount of furniture and clutter that has to be checked",
-      "Whether more than one visit is needed",
-      "How well the room can be prepared beforehand",
+      "The amount of furniture and clutter we have to check",
+      "Whether the treatment needs more than one visit",
+      "How well you can prepare the room beforehand",
     ],
     faqs: [
       {
@@ -129,7 +129,7 @@ export const pestControlSubServices: SubServicePage[] = [
       {
         question: "Do I have to throw away my mattress?",
         answer:
-          "Not always. Many mattresses can be treated, but a heavily infested or damaged one may be better replaced. We advise after the inspection.",
+          "Not always. We can treat many mattresses, but a heavily infested or damaged one may be better replaced. We advise after the inspection.",
       },
       {
         question: "Do I need to wash all my bedding?",
@@ -144,7 +144,7 @@ export const pestControlSubServices: SubServicePage[] = [
       {
         question: "How much does bed bug treatment cost?",
         answer:
-          "It depends on the number of rooms, the size of the infestation and whether follow-up visits are needed. We confirm the price before any work starts.",
+          "It depends on the number of rooms, the size of the infestation and whether the treatment needs follow-up visits. We confirm the price before any work starts.",
       },
     ],
     image: sp[1],
@@ -183,15 +183,15 @@ export const pestControlSubServices: SubServicePage[] = [
     steps: [
       { title: "Describe the Signs", description: "Tell us what you have seen or heard and where. Photos of droppings or damage help." },
       { title: "Inspect", description: "We inspect the property, find the signs and entry points and agree the plan and price." },
-      { title: "Treat", description: "The treatment is carried out after we explain how to prepare and keep children and pets clear." },
+      { title: "Treat", description: "We explain how to prepare and how to keep children and pets clear, then carry out the treatment." },
       { title: "Seal and Follow Up", description: "We advise on sealing the entry points and check back to confirm activity has stopped." },
     ],
     factors: [
       "Whether it is rats or mice and how many",
       "The size of the property and the areas affected",
-      "How many entry points need to be found and sealed",
+      "How many entry points we need to find and seal",
       "Whether there is damage to cables, insulation or stored items",
-      "Whether a follow-up visit is needed",
+      "Whether you need a follow-up visit",
     ],
     faqs: [
       {
@@ -212,7 +212,7 @@ export const pestControlSubServices: SubServicePage[] = [
       {
         question: "Can you remove dead rodents and clean up?",
         answer:
-          "Ask us when you book, and we confirm what is included. We can advise on cleaning affected areas afterwards.",
+          "Ask us when you book, and we confirm what the treatment includes. We can advise on cleaning the affected areas afterwards.",
       },
       {
         question: "How much does rodent control cost?",
@@ -233,9 +233,9 @@ export const pestControlSubServices: SubServicePage[] = [
       "Office and commercial pest control in Dubai: inspection and treatment planned around your working hours, for offices, shops and similar sites. Free quote.",
     tagline: "Treatment planned around your working hours",
     quickAnswer:
-      "Office and commercial pest control inspects and treats offices, shops and similar premises for pests such as cockroaches, ants and rodents, planned around your working hours so the business is disturbed as little as possible.",
+      "Office and commercial pest control inspects and treats offices, shops and similar premises for pests such as cockroaches, ants and rodents. We plan it around your working hours to disturb the business as little as possible.",
     intro: [
-      "A pest problem in a workplace affects staff and visitors and can harm a business's reputation, especially where food is kept or prepared. Pests move through shared walls, ceilings and drains, so a sighting in one unit can point to a wider cause.",
+      "A pest problem in a workplace affects staff and visitors and can harm a business's reputation, especially where food is stored or prepared. Pests move through shared walls, ceilings and drains, so a sighting in one unit can point to a wider cause.",
       "We inspect the premises, treat the affected areas and agree timing with you, for example out of hours or at weekends, so that work is not interrupted. We also advise on the storage, waste and sealing that make premises less attractive. For regular upkeep of commercial premises, see [[commercial maintenance|/services/commercial-maintenance]] and our [[maintenance contracts|/maintenance-contracts]]. The full service is on our [[pest control|/services/pest-control]] page.",
     ],
     signs: [
@@ -247,23 +247,23 @@ export const pestControlSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Premises Inspection", text: "We inspect work areas, pantries, storage, drains and entry points to find where pests live and come from." },
-      { title: "Treatment Plan", text: "A plan is agreed that matches the pest, the premises and your opening hours." },
-      { title: "Out-of-Hours Visits", text: "Visits can be arranged outside working hours where the treatment calls for it." },
+      { title: "Treatment Plan", text: "We agree a plan that matches the pest, the premises and your opening hours." },
+      { title: "Out-of-Hours Visits", text: "We can arrange visits outside working hours where the treatment calls for it." },
       { title: "Kitchens and Pantries", text: "Food and break areas receive particular attention, with advice on keeping food covered." },
       { title: "Sealing and Housekeeping Advice", text: "We flag gaps, waste handling and storage habits that attract pests." },
-      { title: "Follow-Up and Reports", text: "Follow-up visits are agreed where needed, and we tell you what we found and did." },
+      { title: "Follow-Up and Reports", text: "We agree follow-up visits where needed, and tell you what we found and did." },
     ],
     steps: [
       { title: "Tell Us About the Premises", description: "Share the type of premises, the pest and your working hours. We book an inspection." },
       { title: "Inspect and Plan", description: "We inspect, find the source and agree the treatment, timing and price." },
-      { title: "Treat", description: "Treatment is carried out at the agreed time, with the areas explained to you afterwards." },
+      { title: "Treat", description: "We carry out the treatment at the agreed time and explain the treated areas to you afterwards." },
       { title: "Follow Up", description: "We review the result and arrange follow-up visits where the pest calls for them." },
     ],
     factors: [
       "The type and size of the premises",
       "The pest involved and how established it is",
-      "Whether treatment has to be done out of hours",
-      "Whether food is stored or prepared on site",
+      "Whether we have to treat out of hours",
+      "Whether you store or prepare food on site",
       "Whether recurring visits are needed",
     ],
     faqs: [
@@ -280,7 +280,7 @@ export const pestControlSubServices: SubServicePage[] = [
       {
         question: "Will staff need to stay out during treatment?",
         answer:
-          "We tell you beforehand whether areas need to be vacated and for how long, because it depends on the treatment used.",
+          "We tell you beforehand whether you need to leave any areas and for how long, because it depends on the treatment.",
       },
       {
         question: "Can pest control be part of a regular maintenance plan?",

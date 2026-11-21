@@ -14,30 +14,30 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       "Sofa and upholstery cleaning in Dubai: dust, stains and odours cleaned from fabric sofas, with the fabric checked first. Free quote.",
     tagline: "Upholstery cleaned of dust, stains and odours",
     quickAnswer:
-      "Sofa cleaning removes the dust, body oils, spills and odours that build up in upholstery. We check the fabric and the stains first, tell you what can and cannot be removed, clean with a method suited to the fabric and explain how long it takes to dry.",
+      "Sofa cleaning removes the dust, body oils, spills and odours that build up in upholstery. We check the fabric and the stains first, tell you what we can and cannot remove, clean with a method suited to the fabric and explain how long it takes to dry.",
     intro: [
-      "A sofa holds more than it shows. Dust, skin oils, crumbs and spills work their way into the fabric and foam, and the seat and arms darken where people sit and rest. Vacuuming removes loose dust but not what is bonded into the fibres.",
+      "A sofa holds more than it shows. Dust, skin oils, crumbs and spills work their way into the fabric and foam, and the seat and arms darken where people sit and rest. Vacuuming removes loose dust but not the dirt bonded into the fibres.",
       "Fabrics react differently to water and cleaning products, so we check the fabric type and care label before choosing a method, and test a small hidden area first. We say honestly what we expect to remove and what may stay. For marks on other soft furnishings see [[carpet and rug cleaning|/services/sofa-carpet-cleaning/carpet-rug-cleaning]] and [[stain and odour treatment|/services/sofa-carpet-cleaning/stain-odour-treatment]]. The full service is on our [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]] page.",
     ],
     signs: [
       "The seat and arms look darker or dull compared with the rest",
       "Visible stains from food, drinks or pets",
       "A stale smell when you sit down",
-      "Dust rises when the cushions are patted",
+      "Dust rises when you pat the cushions",
       "The sofa has not been cleaned for a year or more",
     ],
     scope: [
       { title: "Fabric and Stain Check", text: "We identify the fabric, read the care label where there is one and look at the stains before choosing a method." },
-      { title: "Dry Vacuuming", text: "Loose dust, crumbs and debris are removed from the seat, arms, back and between the cushions." },
-      { title: "Cleaning Treatment", text: "A cleaning solution suited to the fabric is applied and worked in, with a small hidden area tested first." },
-      { title: "Extraction", text: "The dirt and solution are lifted out of the fabric with a hand extractor to leave as little moisture as possible." },
-      { title: "Odour Treatment", text: "Odours are treated where they come from, and we say if the foam underneath is the problem." },
+      { title: "Dry Vacuuming", text: "We remove the loose dust, crumbs and debris from the seat, arms, back and between the cushions." },
+      { title: "Cleaning Treatment", text: "We apply a cleaning solution suited to the fabric and work it in, after testing a small hidden area first." },
+      { title: "Extraction", text: "We lift the dirt and solution out of the fabric with a hand extractor, leaving as little moisture as possible." },
+      { title: "Odour Treatment", text: "We treat odours at their source, and tell you if the foam underneath is the problem." },
       { title: "Drying Advice", text: "We explain how long the sofa will take to dry and how to speed it up with airflow." },
     ],
     steps: [
       { title: "Tell Us About the Sofa", description: "Send a photo and the fabric type if you know it, plus the number of seats. We confirm the price." },
       { title: "Check and Test", description: "On arrival we check the fabric and stains and test the method on a hidden area." },
-      { title: "Clean and Extract", description: "The sofa is vacuumed, treated and extracted section by section." },
+      { title: "Clean and Extract", description: "We vacuum, treat and extract the sofa section by section." },
       { title: "Dry and Review", description: "We explain the drying time and show you the result, including any marks that remain." },
     ],
     factors: [
@@ -45,7 +45,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       "The fabric type, such as cotton, microfibre or velvet",
       "How heavily soiled the sofa is and how old the stains are",
       "Whether there are pet marks or odours to treat",
-      "Whether cushions and covers can be removed",
+      "Whether you can remove the cushions and covers",
     ],
     faqs: [
       {
@@ -101,16 +101,16 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Material and Colour Check", text: "We identify the carpet or rug material and check whether the dyes run before choosing a method." },
-      { title: "Dry Soil Removal", text: "Loose dust and grit are vacuumed out, since cleaning over dry soil turns it to mud." },
-      { title: "Pre-Treatment of Stains", text: "Stained and heavily soiled areas are treated before the main clean." },
+      { title: "Dry Soil Removal", text: "We vacuum out loose dust and grit, because cleaning over dry soil turns it to mud." },
+      { title: "Pre-Treatment of Stains", text: "We treat stained and heavily soiled areas before the main clean." },
       { title: "Deep Cleaning", text: "The carpet or rug is cleaned with a method suited to its material, working the solution into the pile." },
-      { title: "Rinse and Extraction", text: "The dirt and solution are lifted out, leaving as little moisture and residue as possible." },
+      { title: "Rinse and Extraction", text: "We lift out the dirt and solution, leaving as little moisture and residue as possible." },
       { title: "Drying Advice", text: "We explain how long it will take to dry and how to keep traffic off it meanwhile." },
     ],
     steps: [
       { title: "Tell Us What You Have", description: "Send the room size or rug dimensions and the material if you know it. We confirm the price." },
       { title: "Check and Test", description: "We check the material, stains and colour-fastness before starting." },
-      { title: "Clean and Extract", description: "The carpet or rug is vacuumed, treated, cleaned and extracted." },
+      { title: "Clean and Extract", description: "We vacuum, treat, clean and extract the carpet or rug." },
       { title: "Dry and Review", description: "We explain the drying time and show you the result, including any marks that may remain." },
     ],
     factors: [
@@ -118,7 +118,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       "The material, such as wool, synthetic or hand-made",
       "How heavily soiled the pile is",
       "Whether there are stains or odours to treat",
-      "Whether a rug is cleaned in place or has to be taken away",
+      "Whether we clean a rug in place or take it away",
     ],
     faqs: [
       {
@@ -129,7 +129,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       {
         question: "Can you wash delicate or hand-made rugs?",
         answer:
-          "Some can be cleaned, but they need gentler handling, and some are best left to specialists. Send us a photo and the material and we tell you honestly.",
+          "We can clean some, but they need gentler handling, and some are best left to specialists. Send us a photo and the material and we tell you honestly.",
       },
       {
         question: "Will the colours run?",
@@ -160,7 +160,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       "Mattress cleaning in Dubai: dust, dust mites, sweat marks, stains and odours cleaned from mattresses. Free quote.",
     tagline: "Mattresses cleaned and freshened",
     quickAnswer:
-      "Mattress cleaning removes dust, skin flakes, sweat marks, stains and odours from the surface and upper layers of a mattress. We vacuum, treat and extract, explain what can be removed and tell you how long it needs to dry before you use it.",
+      "Mattress cleaning removes dust, skin flakes, sweat marks, stains and odours from the surface and upper layers of a mattress. We vacuum, treat and extract, explain what we can remove and tell you how long it needs to dry before you use it.",
     intro: [
       "A mattress collects skin flakes, sweat and dust year after year, and these are the food of dust mites. Most people do not see this build-up until a stain, a smell or an allergy makes them look. Washing the sheets does not reach the mattress itself.",
       "We vacuum the surface, treat marks, then extract with as little moisture as possible so the mattress dries quickly. We are honest about limits: deep staining, damp damage and heavy infestations may not clean out fully. If you are worried about bites or insects in the bed, see our [[bed bug treatment|/services/pest-control/bed-bug-treatment]] page. The full service is on our [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]] page.",
@@ -183,14 +183,14 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
     steps: [
       { title: "Tell Us the Size and Problem", description: "Send the mattress size and what you are seeing. We confirm the price." },
       { title: "Inspect", description: "We check the surface, seams and stains, and tell you what we expect to achieve." },
-      { title: "Vacuum, Treat and Extract", description: "The mattress is vacuumed, treated and extracted, one side at a time." },
+      { title: "Vacuum, Treat and Extract", description: "We vacuum, treat and extract the mattress, one side at a time." },
       { title: "Dry and Re-Make", description: "We explain the drying time and advise when it is ready for fresh bedding." },
     ],
     factors: [
       "The mattress size and how many mattresses there are",
       "How old and heavily soiled the mattress is",
       "Whether there are stains, spills or odours to treat",
-      "Whether both sides can be cleaned",
+      "Whether we can clean both sides",
       "The mattress material and what it tolerates",
     ],
     faqs: [
@@ -207,7 +207,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       {
         question: "How long before I can sleep on it again?",
         answer:
-          "It depends on how much moisture was used and the airflow. We use as little moisture as possible and tell you when it should be ready.",
+          "It depends on how much moisture we used and the airflow. We use as little moisture as possible and tell you when it should be ready.",
       },
       {
         question: "Can you clean memory foam or latex mattresses?",
@@ -233,7 +233,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       "Stain and odour treatment in Dubai: spills, pet marks and smells treated on sofas, carpets, rugs and mattresses. Free quote.",
     tagline: "Targeted treatment for stubborn marks and smells",
     quickAnswer:
-      "Stain and odour treatment targets a specific mark or smell on upholstery, carpet, rugs or a mattress. We identify what caused it, choose a treatment suited to the fabric and tell you honestly whether it can be removed fully.",
+      "Stain and odour treatment targets a specific mark or smell on upholstery, carpet, rugs or a mattress. We identify the cause, choose a treatment suited to the fabric and tell you honestly whether we can remove it fully.",
     intro: [
       "Some marks and smells do not respond to a general clean. A red wine spill, a pet accident or an old ink mark needs a treatment matched to what caused it, and the wrong product can set the stain or leave a ring. Smells are harder still, because they often sit in the padding or foam under the fabric.",
       "We ask what happened and how long ago, check the material, test on a hidden area and treat the affected spot. We tell you before starting what we expect to achieve. For a full clean of the whole item see [[sofa cleaning|/services/sofa-carpet-cleaning/sofa-cleaning]], [[carpet and rug cleaning|/services/sofa-carpet-cleaning/carpet-rug-cleaning]] or [[mattress cleaning|/services/sofa-carpet-cleaning/mattress-cleaning]]. The full service is on our [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]] page.",
@@ -248,15 +248,15 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
     scope: [
       { title: "Identifying the Stain", text: "We find out what caused the mark and how old it is, because that decides the treatment." },
       { title: "Material Check and Test", text: "We check the fabric or fibre and test the treatment on a hidden area first." },
-      { title: "Spot Treatment", text: "A treatment suited to the stain and material is applied and worked in carefully." },
-      { title: "Extraction and Rinse", text: "The treatment and loosened dirt are extracted so no residue is left to attract new dirt." },
+      { title: "Spot Treatment", text: "We apply a treatment suited to the stain and material and work it in carefully." },
+      { title: "Extraction and Rinse", text: "We extract the treatment and loosened dirt, so no residue stays behind to attract new dirt." },
       { title: "Odour Neutralising", text: "Odours are treated at the source, including pet and spill smells that have soaked into the padding." },
       { title: "Honest Result Check", text: "We show you the result and say what has lifted, what has faded and what has not." },
     ],
     steps: [
       { title: "Describe What Happened", description: "Send a photo with the material and what caused the mark. We confirm the price." },
       { title: "Check and Test", description: "We check the material and test the treatment on a hidden spot." },
-      { title: "Treat and Extract", description: "The stain or odour is treated, then extracted and rinsed." },
+      { title: "Treat and Extract", description: "We treat the stain or odour, then extract and rinse." },
       { title: "Review", description: "We check the result with you and explain how to care for the area." },
     ],
     factors: [
@@ -270,7 +270,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
       {
         question: "Can every stain be removed?",
         answer:
-          "No. Many can be lifted fully, but dyes, old stains and some oils can leave a faint mark or shadow. We tell you what we expect before we start.",
+          "No. We can lift many stains fully, but dyes, old stains and some oils can leave a faint mark or shadow. We tell you what we expect before we start.",
       },
       {
         question: "Can you remove pet smells?",

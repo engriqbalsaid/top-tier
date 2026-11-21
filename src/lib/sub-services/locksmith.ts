@@ -14,25 +14,25 @@ export const locksmithSubServices: SubServicePage[] = [
       "Door lock repair in Dubai: sticking, loose, jammed and hard-to-turn locks repaired, with the lock, latch and door checked. Free quote.",
     tagline: "Sticking, loose or jammed locks repaired",
     quickAnswer:
-      "Lock repair fixes a lock that sticks, will not turn, feels loose or jams. We check whether the fault is in the lock, the latch or the door itself, repair or adjust what is needed, test the lock several times and tell you honestly if replacing it makes more sense.",
+      "Lock repair fixes a lock that sticks, will not turn, feels loose or jams. We check whether the fault is in the lock, the latch or the door itself, repair or adjust what needs it, test the lock several times and tell you honestly if replacing it makes more sense.",
     intro: [
-      "A lock that is hard to turn is not always a faulty lock. Dust and wear inside the mechanism are common causes, but so is a latch that no longer lines up with the strike plate because the door has moved, swollen or dropped on its hinges. Forcing the key can damage a lock that could otherwise be saved.",
-      "We check which part is at fault before touching anything, then clean, adjust or repair it and test the lock repeatedly so we know it works smoothly. If the lock is worn out, we say so and quote for replacement instead; see [[lock replacement|/services/locksmith/lock-replacement]]. If the door itself is out of line, our [[carpentry|/services/carpentry]] team can help. The full service is on our [[locksmith|/services/locksmith]] page.",
+      "A lock that is hard to turn is not always faulty. Dust and wear inside the mechanism are common causes, but so is a latch that no longer lines up with the strike plate because the door has moved, swollen or dropped on its hinges. Forcing the key can damage a lock we could otherwise save.",
+      "We check which part is at fault before touching anything, then clean, adjust or repair it, and test the lock repeatedly so we know it works smoothly. If the lock is worn out, we say so and quote for replacement instead; see [[lock replacement|/services/locksmith/lock-replacement]]. If the door itself is out of line, our [[carpentry|/services/carpentry]] team can help. The full service is on our [[locksmith|/services/locksmith]] page.",
     ],
     signs: [
       "The key is stiff, sticks or needs jiggling to turn",
       "The lock turns but the door does not lock or release",
       "The lock feels loose in the door or the cylinder spins",
       "The key sticks or will not go in fully",
-      "The door has to be lifted or pushed to lock",
+      "You have to lift or push the door to lock it",
     ],
     scope: [
       { title: "Finding the Fault", text: "We check whether the problem is the lock, the latch, the strike plate or the door alignment." },
-      { title: "Cleaning and Lubricating", text: "Dust and dirt are cleared from the lock mechanism and it is treated with a suitable lubricant." },
-      { title: "Loose Locks", text: "Loose lock bodies, cylinders and fixings are tightened and secured." },
-      { title: "Latch and Strike Plate", text: "The latch and strike plate are adjusted so the door catches and locks without force." },
-      { title: "Door Alignment", text: "Hinges and door position are checked and adjusted where the door is the cause." },
-      { title: "Testing", text: "The lock is tested several times with the key and from both sides before we leave." },
+      { title: "Cleaning and Lubricating", text: "We clear dust and dirt from the lock mechanism and treat it with a suitable lubricant." },
+      { title: "Loose Locks", text: "We tighten and secure the loose lock bodies, cylinders and fixings." },
+      { title: "Latch and Strike Plate", text: "We adjust the latch and strike plate so the door catches and locks without force." },
+      { title: "Door Alignment", text: "We check and adjust the hinges and door position where the door causes the problem." },
+      { title: "Testing", text: "We test the lock several times with the key and from both sides before we leave." },
     ],
     steps: [
       { title: "Describe the Problem", description: "Tell us how the lock behaves and send a photo of the door and lock on WhatsApp." },
@@ -89,7 +89,7 @@ export const locksmithSubServices: SubServicePage[] = [
     quickAnswer:
       "Lock replacement removes an old, worn or damaged lock and fits a new one that suits your door. We match the lock to the door and its material, fit it so it works smoothly, test it several times and give you the new keys.",
     intro: [
-      "Locks wear out, get damaged in a break-in attempt or become unreliable with age, and sometimes a repair is not worth doing. Fitting the right replacement matters: a lock has to suit the thickness and material of the door, the type of latch and the way the door opens, or it will fit badly and fail early.",
+      "Locks wear out, suffer damage in a break-in attempt or become unreliable with age, and sometimes a repair is not worth doing. Fitting the right replacement matters: a lock has to suit the thickness and material of the door, the type of latch and the way the door opens, or it will fit badly and fail early.",
       "We check the existing lock and the door, advise on a suitable replacement and fit it so the door locks and opens smoothly. If the door or frame is also damaged, we can repair that at the same time through our [[carpentry|/services/carpentry]] service. For a simpler fix see [[lock repair|/services/locksmith/lock-repair]]. The full service is on our [[locksmith|/services/locksmith]] page.",
     ],
     signs: [
@@ -102,29 +102,29 @@ export const locksmithSubServices: SubServicePage[] = [
     scope: [
       { title: "Checking the Door and Lock", text: "We check the door thickness, material and the existing lock before advising on a replacement." },
       { title: "Choosing a Suitable Lock", text: "We advise on a lock that suits the door and the way it is used." },
-      { title: "Removal of the Old Lock", text: "The old lock is removed carefully so the door and frame are not damaged more than necessary." },
-      { title: "Fitting the New Lock", text: "The new lock is fitted and aligned so the latch, strike plate and handle work together." },
-      { title: "Keys and Testing", text: "Keys are handed over, and the lock is tested several times from both sides." },
+      { title: "Removal of the Old Lock", text: "We remove the old lock carefully so we do not damage the door and frame more than necessary." },
+      { title: "Fitting the New Lock", text: "We fit and align the new lock so the latch, strike plate and handle work together." },
+      { title: "Keys and Testing", text: "We hand over the keys and test the lock several times from both sides." },
       { title: "Door and Frame Check", text: "We check the door and frame and tell you if they also need attention." },
     ],
     steps: [
       { title: "Tell Us About the Lock", description: "Send a photo of the door, the lock and what is wrong with it on WhatsApp." },
       { title: "Check and Advise", description: "We check the lock and door, advise on a replacement and give you the price." },
-      { title: "Remove and Fit", description: "The old lock is removed and the new one fitted and aligned." },
+      { title: "Remove and Fit", description: "We remove the old lock, then fit and align the new one." },
       { title: "Test and Hand Over", description: "We test the lock several times and hand over the keys." },
     ],
     factors: [
       "The type of lock you choose and its quality",
       "The door thickness and material",
       "Whether the door or frame needs repair first",
-      "The number of locks being replaced",
+      "The number of locks we are replacing",
       "Whether the lock is on a door, gate or cupboard",
     ],
     faqs: [
       {
         question: "How do I know if I need a new lock rather than a repair?",
         answer:
-          "A lock that is worn, damaged, unreliable after repair or no longer matches the door is usually better replaced. We tell you honestly which makes more sense.",
+          "A lock that is worn, damaged, unreliable after repair or no longer suits the door is usually better replaced. We tell you honestly which makes more sense.",
       },
       {
         question: "Can you fit a lock that suits my door?",
@@ -134,7 +134,7 @@ export const locksmithSubServices: SubServicePage[] = [
       {
         question: "Can you replace several locks to use one key?",
         answer:
-          "Often yes, using locks that can be keyed alike. Tell us how many doors and what you need.",
+          "Often, yes, with locks keyed alike. Tell us how many doors you have and what you need.",
       },
       {
         question: "Can I replace the lock on a rented property?",
@@ -175,20 +175,20 @@ export const locksmithSubServices: SubServicePage[] = [
     scope: [
       { title: "Lock Check", text: "We check the existing locks on the main door, balcony and other doors you want secured." },
       { title: "Replace or Re-Key", text: "We replace the lock or re-key it where the lock allows, so old keys no longer work." },
-      { title: "New Keys", text: "New keys are supplied, including spares, and the number of keys is agreed with you." },
-      { title: "Latch and Door Check", text: "The latch, strike plate and door are checked so the door closes and locks properly." },
-      { title: "Several Doors", text: "Several doors can be changed together, and we can key them alike if you want one key." },
-      { title: "Testing", text: "Each lock is tested several times from both sides before we leave." },
+      { title: "New Keys", text: "We supply new keys, including spares, and agree the number of keys with you." },
+      { title: "Latch and Door Check", text: "We check the latch, strike plate and door so the door closes and locks properly." },
+      { title: "Several Doors", text: "We can change several doors together and key them alike if you want one key." },
+      { title: "Testing", text: "We test each lock several times from both sides before we leave." },
     ],
     steps: [
       { title: "Tell Us What to Change", description: "Tell us which doors and send a photo of the existing locks on WhatsApp." },
       { title: "Check and Quote", description: "We check the locks, advise on replacing or re-keying and confirm the price." },
-      { title: "Change the Locks", description: "The locks are changed or re-keyed and aligned with the door." },
+      { title: "Change the Locks", description: "We change or re-key the locks and align them with the door." },
       { title: "Test and Hand Over Keys", description: "We test each lock several times and hand over the new keys." },
     ],
     factors: [
-      "The number of doors and locks to be changed",
-      "Whether the locks can be re-keyed or must be replaced",
+      "The number of doors and locks you want changed",
+      "Whether we can re-key the locks or must replace them",
       "The type and quality of the new locks",
       "The number of spare keys you need",
       "Whether the door or latch also needs adjustment",
@@ -212,7 +212,7 @@ export const locksmithSubServices: SubServicePage[] = [
       {
         question: "Can you change all my door locks to one key?",
         answer:
-          "Often yes, with locks that can be keyed alike. Tell us the number of doors when you contact us.",
+          "Often, yes, with locks keyed alike. Tell us the number of doors when you contact us.",
       },
       {
         question: "How much does a lock change cost?",
@@ -246,12 +246,12 @@ export const locksmithSubServices: SubServicePage[] = [
       "A door that will not stay closed",
     ],
     scope: [
-      { title: "Handle Fitting and Repair", text: "Loose handles are tightened and broken or worn handles are replaced with ones that suit the door." },
-      { title: "Latch Replacement and Adjustment", text: "Latches are adjusted or replaced so the door catches and releases cleanly." },
-      { title: "Strike Plate Alignment", text: "The strike plate is adjusted or repositioned so the latch lines up with it." },
-      { title: "Hinge Tightening and Replacement", text: "Loose hinge screws are secured, and worn or bent hinges are replaced where needed." },
-      { title: "Door Alignment", text: "The door is checked and adjusted so it hangs evenly and clears the floor and frame." },
-      { title: "Cupboard and Gate Hardware", text: "Handles, latches and hinges on cupboards and gates are fitted and adjusted as well." },
+      { title: "Handle Fitting and Repair", text: "We tighten loose handles and replace broken or worn ones with handles that suit the door." },
+      { title: "Latch Replacement and Adjustment", text: "We adjust or replace the latches so the door catches and releases cleanly." },
+      { title: "Strike Plate Alignment", text: "We adjust or reposition the strike plate so the latch lines up with it." },
+      { title: "Hinge Tightening and Replacement", text: "We secure loose hinge screws and replace worn or bent hinges where needed." },
+      { title: "Door Alignment", text: "We check and adjust the door so it hangs evenly and clears the floor and frame." },
+      { title: "Cupboard and Gate Hardware", text: "We fit and adjust the handles, latches and hinges on cupboards and gates as well." },
     ],
     steps: [
       { title: "Describe the Problem", description: "Tell us what the handle, latch or hinge is doing and send a photo on WhatsApp." },
@@ -260,7 +260,7 @@ export const locksmithSubServices: SubServicePage[] = [
       { title: "Test", description: "We open and close the door several times and check the latch catches." },
     ],
     factors: [
-      "The number of doors or cupboards to be done",
+      "The number of doors or cupboards in the job",
       "Whether the hardware is repairable or needs replacing",
       "The type and material of the door",
       "Whether the door or frame has warped or is damaged",
