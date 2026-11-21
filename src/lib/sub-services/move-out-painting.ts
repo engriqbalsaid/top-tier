@@ -14,13 +14,13 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       "Full move-out repaint in Dubai: every wall and ceiling repainted for handover, with marks repaired and the work timed to your handover date. Free quote.",
     tagline: "Every wall and ceiling repainted for handover",
     quickAnswer:
-      "A full move-out repaint repaints every wall and ceiling of a rented apartment or villa so it can be handed back in clean condition. We repair marks and damage first, match the original colour where possible and work to your handover date. Check your tenancy contract first to see whether it is required.",
+      "A full move-out repaint covers every wall and ceiling of a rented apartment or villa, so you can hand it back in clean condition. We repair marks and damage first, match the original colour where possible and work to your handover date. Check your tenancy contract first to see whether it requires a repaint.",
     intro: [
-      "Wall marks, scuffs and damage are a common reason for disputes over a deposit, and some tenancy contracts require the tenant to repaint at the end. Whether yours does depends on the agreement and on whether the walls show normal wear or damage, so it is worth checking before you spend anything.",
-      "If a full repaint is needed, we ask for the handover date and what your contract requires, repair marks and damage and repaint walls and ceilings, matching the original colour where possible. The property is left clean for the inspection. For partial work see [[marks and scuff touch-ups|/services/move-out-painting/marks-scuff-touch-ups]]. The full service is on our [[move-out painting|/services/move-out-painting]] page.",
+      "Wall marks, scuffs and damage are a common reason for deposit disputes, and some tenancy contracts require the tenant to repaint at the end. Whether yours does depends on the agreement and on whether the walls show normal wear or damage, so check before you spend anything.",
+      "If you need a full repaint, we ask for the handover date and what your contract requires, repair marks and damage, and repaint the walls and ceilings, matching the original colour where possible. We leave the property clean for the inspection. For partial work, see [[marks and scuff touch-ups|/services/move-out-painting/marks-scuff-touch-ups]]. The full service is on our [[move-out painting|/services/move-out-painting]] page.",
     ],
     signs: [
-      "Your tenancy contract requires walls to be returned freshly painted",
+      "Your tenancy contract requires you to return the walls freshly painted",
       "Marks, scuffs or damage across many walls",
       "A handover inspection with a deposit at stake",
       "Walls that have faded or discoloured over the tenancy",
@@ -28,16 +28,16 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Contract and Date Check", text: "We ask for the handover date and what your tenancy contract requires." },
-      { title: "Repairs", text: "Marks, holes, cracks and dents are repaired before painting." },
+      { title: "Repairs", text: "We repair the marks, holes, cracks and dents before painting." },
       { title: "Walls and Ceilings", text: "All walls and ceilings are repainted for an even finish." },
-      { title: "Doors, Frames and Skirting", text: "Doors, frames and skirting are touched up or repainted where needed." },
+      { title: "Doors, Frames and Skirting", text: "We touch up or repaint the doors, frames and skirting where needed." },
       { title: "Colour Matching", text: "The colour is matched to the original as closely as we can, or you can confirm it with the landlord first." },
-      { title: "Clean for Inspection", text: "The property is left clean for the handover inspection." },
+      { title: "Clean for Inspection", text: "We leave the property clean for the handover inspection." },
     ],
     steps: [
       { title: "Send Photos and Date", description: "Send photos and the handover date on WhatsApp." },
       { title: "Scope and Price", description: "We agree what is required and confirm the scope and price." },
-      { title: "Repair and Repaint", description: "Damage is repaired and walls and ceilings are repainted, timed to your date." },
+      { title: "Repair and Repaint", description: "We repair the damage and repaint the walls and ceilings, timed to your date." },
       { title: "Hand Over", description: "We check the property with you and leave it clean." },
     ],
     factors: [
@@ -100,11 +100,11 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       "A landlord who has pointed out specific marks",
     ],
     scope: [
-      { title: "Mark Survey", text: "We walk the property and list the marks and damage to be touched up." },
-      { title: "Filling and Sanding", text: "Holes and dents are filled and sanded flush." },
-      { title: "Priming and Painting", text: "Repairs are primed and painted, matching the existing colour as closely as we can." },
+      { title: "Mark Survey", text: "We walk the property and list the marks and damage to touch up." },
+      { title: "Filling and Sanding", text: "We fill and sand the holes and dents flush." },
+      { title: "Priming and Painting", text: "We prime and paint the repairs, matching the existing colour as closely as we can." },
       { title: "Full-Wall Advice", text: "Where a patch would show, we advise repainting the whole wall." },
-      { title: "Doors, Frames and Skirting", text: "Marks on doors, frames and skirting are touched up." },
+      { title: "Doors, Frames and Skirting", text: "We touch up marks on doors, frames and skirting." },
       { title: "Clean-Up", text: "We leave the property clean for the inspection." },
     ],
     steps: [
@@ -160,7 +160,7 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       "Between-tenancy repaint in Dubai: properties repainted ready for a new tenant, for landlords and agents. Free quote.",
     tagline: "Properties repainted ready for a new tenant",
     quickAnswer:
-      "A between-tenancy repaint repaints a property in the gap between tenants so it can be let again without delay. We work with landlords and agents, repair marks, repaint what needs it and schedule around your key, cleaning and viewing dates.",
+      "A between-tenancy repaint refreshes a property in the gap between tenants, so the landlord can let it again without delay. We work with landlords and agents, repair marks, repaint what needs it and schedule around your key, cleaning and viewing dates.",
     intro: [
       "Every vacant day costs a landlord rent, so the time between tenants needs to be short. A freshly painted property also lets faster and for a better rent than one with visible marks. Agents handling several units need a painter who turns the work around reliably.",
       "We repaint properties between tenancies for landlords and agents. We walk the unit, agree the scope, repair and repaint and schedule around your dates. For regular work across several units, tell us and we can plan it. See [[pre-tenancy apartment repaint|/services/apartment-painting/pre-tenancy-apartment-repaint]] for apartments, and [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] for the wider set of handover jobs. The full service is on our [[move-out painting|/services/move-out-painting]] page.",
@@ -174,16 +174,16 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Condition Check", text: "We walk the property, note the condition and agree what needs repainting." },
-      { title: "Repairs", text: "Marks, holes and cracks are repaired before painting." },
-      { title: "Repainting", text: "Walls and ceilings that need it are repainted, in neutral or matched colours." },
-      { title: "Doors, Frames and Skirting", text: "Trims are touched up or repainted as needed." },
-      { title: "Scheduling", text: "Work is scheduled around your key, cleaning and viewing dates." },
-      { title: "Repeat Work", text: "For landlords and agents with several units, repeat jobs can be planned." },
+      { title: "Repairs", text: "We repair the marks, holes and cracks before painting." },
+      { title: "Repainting", text: "We repaint the walls and ceilings that need it, in neutral or matched colours." },
+      { title: "Doors, Frames and Skirting", text: "We touch up or repaint the trims as needed." },
+      { title: "Scheduling", text: "We schedule the work around your key, cleaning and viewing dates." },
+      { title: "Repeat Work", text: "For landlords and agents with several units, we can plan repeat jobs." },
     ],
     steps: [
       { title: "Send Photos and Dates", description: "Send photos of the unit and your key dates on WhatsApp." },
       { title: "Agree Scope and Price", description: "We walk through the scope and confirm the price." },
-      { title: "Repair and Repaint", description: "The unit is repaired and repainted in your window." },
+      { title: "Repair and Repaint", description: "We repair and repaint the unit in your window." },
       { title: "Hand Over", description: "We check the unit with you and leave it clean." },
     ],
     factors: [
@@ -240,7 +240,7 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
     ],
     signs: [
       "A handover inspection is booked",
-      "You are unsure whether marks will be counted as damage",
+      "You are unsure whether the landlord will count marks as damage",
       "A landlord has sent a list of defects",
       "A tenancy that ran for several years",
       "You want to avoid last-minute surprises at the inspection",
@@ -248,10 +248,10 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Inspector-Style Walk-Through", text: "We walk the property room by room, looking for what an inspector would notice." },
       { title: "Defect List", text: "We list marks, holes, scuffs and small defects, with photos." },
-      { title: "Touch-Ups and Repairs", text: "Paint repairs and small touch-ups are carried out before the inspection." },
-      { title: "Repainting Where Needed", text: "Walls that need repainting are repainted, matching the original colour as closely as we can." },
+      { title: "Touch-Ups and Repairs", text: "We carry out paint repairs and small touch-ups before the inspection." },
+      { title: "Repainting Where Needed", text: "We repaint the walls that need it, matching the original colour as closely as we can." },
       { title: "Wear and Tear Advice", text: "We tell you what is generally normal wear and what usually needs fixing." },
-      { title: "Clean for Inspection", text: "The property is left tidy for the inspection." },
+      { title: "Clean for Inspection", text: "We leave the property tidy for the inspection." },
     ],
     steps: [
       { title: "Tell Us the Inspection Date", description: "Send the date and photos or the landlord's list on WhatsApp." },
@@ -270,12 +270,12 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       {
         question: "What maintenance should I do before moving out in Dubai?",
         answer:
-          "Typically painting touch-ups or a repaint, AC servicing, fixing small defects and cleaning. Check your tenancy contract for what is required.",
+          "Typically, painting touch-ups or a repaint, AC servicing, fixing small defects and cleaning. Check your tenancy contract for what it requires.",
       },
       {
         question: "Do I have to repaint when I move out in Dubai?",
         answer:
-          "It depends on your tenancy contract and the condition of the walls. Normal wear is treated differently from damage.",
+          "It depends on your tenancy contract and the condition of the walls. Contracts treat normal wear differently from damage.",
       },
       {
         question: "Can you fix defects other than paint?",

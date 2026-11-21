@@ -28,16 +28,16 @@ export const wallPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Wall Inspection", text: "We look at the wall in daylight to judge marks and unevenness." },
-      { title: "Preparation", text: "Cracks and dents are filled, the surface is sanded and primed." },
+      { title: "Preparation", text: "We fill cracks and dents, then sand and prime the surface." },
       { title: "Colour Choice", text: "We help you choose a colour that works with the room, or match a colour you have." },
-      { title: "Clean Masking", text: "Edges at the ceiling, corners and skirting are masked so lines stay sharp." },
+      { title: "Clean Masking", text: "We mask the edges at the ceiling, corners and skirting so lines stay sharp." },
       { title: "Painting", text: "The colour is applied in the number of coats needed for even coverage." },
-      { title: "Protection and Clean-Up", text: "Furniture and floors are covered, and we clean up afterwards." },
+      { title: "Protection and Clean-Up", text: "We cover furniture and floors, and we clean up afterwards." },
     ],
     steps: [
       { title: "Send a Photo", description: "Send a photo of the wall and room on WhatsApp, with any colour ideas." },
       { title: "Choose the Colour and Quote", description: "We advise on colour and confirm the price." },
-      { title: "Prepare and Paint", description: "The wall is prepared, masked and painted." },
+      { title: "Prepare and Paint", description: "We prepare, mask and paint the wall." },
       { title: "Check", description: "We walk the wall with you before we leave." },
     ],
     factors: [
@@ -89,7 +89,7 @@ export const wallPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "A single wall repaint repairs and repaints one damaged, stained or scuffed wall without repainting the whole room. We repair the damage, prime and repaint the wall and match the existing colour, usually painting the full wall so there is no visible patch.",
     intro: [
-      "When one wall is stained by a leak, scuffed by furniture or damaged by removed fixings, a full repaint of the room feels excessive. The catch is matching: a new coat of the same colour often looks different from paint that has aged, so a patch in the middle of a wall can stand out.",
+      "When a leak stains one wall, furniture scuffs it or removed fixings damage it, a full repaint of the room feels excessive. The catch is matching: a new coat of the same colour often looks different from paint that has aged, so a patch in the middle of a wall can stand out.",
       "For this reason we usually repaint the whole wall, from corner to corner, rather than a patch, which hides the difference. We repair marks and cracks, prime and match the existing colour as closely as we can. If a match is not possible, we tell you and suggest options. See [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] and [[crack and patch repair|/services/wall-painting/crack-patch-repair]]. The full service is on our [[wall painting|/services/wall-painting]] page.",
     ],
     signs: [
@@ -101,16 +101,16 @@ export const wallPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Wall Assessment", text: "We look at the wall in daylight to see the damage and the condition of the surrounding paint." },
-      { title: "Repairs", text: "Holes, cracks and dents are filled and sanded, and stains are sealed so they do not show through." },
-      { title: "Priming", text: "The repaired wall is primed so paint absorbs evenly." },
+      { title: "Repairs", text: "We fill and sand holes, cracks and dents, and seal stains so they do not show through." },
+      { title: "Priming", text: "We prime the repaired wall so paint absorbs evenly." },
       { title: "Colour Matching", text: "We match the existing colour as closely as we can, and tell you if an exact match is difficult." },
-      { title: "Full Wall Repaint", text: "The wall is painted corner to corner so there is no visible patch." },
-      { title: "Protection and Clean-Up", text: "Furniture and floors are covered, and we clean up afterwards." },
+      { title: "Full Wall Repaint", text: "We paint the wall corner to corner so no patch shows." },
+      { title: "Protection and Clean-Up", text: "We cover furniture and floors, and we clean up afterwards." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the wall and the damage on WhatsApp." },
       { title: "Assess and Quote", description: "We assess the wall, discuss the colour match and confirm the price." },
-      { title: "Repair and Repaint", description: "The wall is repaired, primed and repainted." },
+      { title: "Repair and Repaint", description: "We repair, prime and repaint the wall." },
       { title: "Check", description: "We check the finish with you in daylight." },
     ],
     factors: [
@@ -129,7 +129,7 @@ export const wallPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you repaint one wall without doing the room?",
         answer:
-          "Yes. A single wall can be repaired and repainted, though if the surrounding paint is very old, the difference may show. We advise when we see it.",
+          "Yes. We can repair and repaint a single wall, though if the surrounding paint is very old, the difference may show. We advise when we see it.",
       },
       {
         question: "What if the stain keeps coming back?",
@@ -175,15 +175,15 @@ export const wallPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Inspection", text: "We look at the walls in daylight to judge marks, cracks and unevenness." },
       { title: "Filling and Sanding", text: "We fill and sand cracks and dents before painting." },
-      { title: "Priming", text: "Surfaces are primed where needed so the paint goes on evenly." },
+      { title: "Priming", text: "We prime the surfaces where needed so the paint goes on evenly." },
       { title: "Masked Edges", text: "Edges at the ceiling, skirting, frames and corners are masked for clean lines." },
       { title: "Painting", text: "All walls are painted in the number of coats needed for even coverage." },
-      { title: "Protection and Clean-Up", text: "Furniture and floors are covered and we clean up when we finish." },
+      { title: "Protection and Clean-Up", text: "We cover furniture and floors and clean up when we finish." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the room and the number of walls on WhatsApp, with your colour preference." },
       { title: "Quote", description: "We confirm the scope, the paint and the price." },
-      { title: "Prepare and Paint", description: "The room is protected, prepared and painted." },
+      { title: "Prepare and Paint", description: "We protect, prepare and paint the room." },
       { title: "Walk Through", description: "We check the finished room with you and clean up." },
     ],
     factors: [
@@ -233,10 +233,10 @@ export const wallPaintingSubServices: SubServicePage[] = [
       "Crack and patch repair before painting in Dubai: cracks and patches filled, sanded and primed so repairs do not show under new paint. Free quote.",
     tagline: "Cracks and patches repaired before painting",
     quickAnswer:
-      "Crack and patch repair fills and smooths cracks, holes and patched areas on walls before painting. The repair is sanded flush and primed so it does not show as a ridge, a patch or a shiny spot under the new paint.",
+      "Crack and patch repair fills and smooths cracks, holes and patched areas on walls before painting. We sand each repair flush and prime it, so it does not show as a ridge, a patch or a shiny spot under the new paint.",
     intro: [
-      "Many walls carry a history: a patched hole where a shelf was removed, a crack along a ceiling joint, a skim over an old repair. If these are not blended in properly, they show as ridges or patches under a new coat, particularly in raking light.",
-      "We fill and feather each repair, sand it flush and prime it so the paint takes evenly. Fine cosmetic cracks are filled and painted over, while wide or growing cracks may point to movement or moisture and are flagged before we paint. See [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] for more on the cracks themselves. The full service is on our [[wall painting|/services/wall-painting]] page.",
+      "Many walls carry a history: a patched hole where a shelf came down, a crack along a ceiling joint, a skim over an old repair. Unless we blend these in properly, they show as ridges or patches under a new coat, particularly in raking light.",
+      "We fill and feather each repair, sand it flush and prime it so the paint takes evenly. We fill and paint over fine cosmetic cracks, and flag wide or growing cracks, which may point to movement or moisture, before we paint. See [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] for more on the cracks themselves. The full service is on our [[wall painting|/services/wall-painting]] page.",
     ],
     signs: [
       "Visible patches from earlier repairs",
@@ -247,17 +247,17 @@ export const wallPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Inspecting the Wall", text: "We check the cracks and patches in daylight and in raking light to find all the repairs." },
-      { title: "Filling and Feathering", text: "Cracks and holes are filled and the edges feathered into the surrounding wall." },
-      { title: "Patch Smoothing", text: "Old patches that stand proud are sanded down and made flush." },
-      { title: "Sanding", text: "Repairs are sanded smooth, with dust cleared before priming." },
-      { title: "Priming", text: "Repairs are primed so they absorb paint evenly." },
-      { title: "Painting Over", text: "The wall is painted so repairs blend in; a full-wall coat is advised where a patch would show." },
+      { title: "Filling and Feathering", text: "We fill cracks and holes and feather the edges into the surrounding wall." },
+      { title: "Patch Smoothing", text: "We sand down old patches that stand proud and make them flush." },
+      { title: "Sanding", text: "We sand the repairs smooth, with dust cleared before priming." },
+      { title: "Priming", text: "We prime the repairs so they absorb paint evenly." },
+      { title: "Painting Over", text: "We paint the wall so the repairs blend in, and advise a full-wall coat where a patch would show." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the cracks and patches on WhatsApp." },
       { title: "Assess and Quote", description: "We check the repairs, flag any wide or growing cracks and confirm the price." },
-      { title: "Repair", description: "Cracks and patches are filled, sanded and primed." },
-      { title: "Paint and Check", description: "The wall is painted and we check the result in daylight." },
+      { title: "Repair", description: "We fill, sand and prime the cracks and patches." },
+      { title: "Paint and Check", description: "We paint the wall and check the result in daylight." },
     ],
     factors: [
       "The number and size of repairs",
@@ -270,17 +270,17 @@ export const wallPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you fix cracks before painting?",
         answer:
-          "Yes. Cracks and patches are filled and sanded before painting, so they do not show.",
+          "Yes. We fill and sand the cracks and patches before painting, so they do not show.",
       },
       {
         question: "Will a patch repair match the rest of the wall?",
         answer:
-          "Repairs are blended and primed, but the paint around may have aged. Repainting the full wall hides any difference.",
+          "We blend and prime the repairs, but the paint around them may have aged. Repainting the full wall hides any difference.",
       },
       {
         question: "What if the crack is wide or keeps growing?",
         answer:
-          "That can point to movement or moisture. We tell you what we see so it can be checked before painting.",
+          "That can point to movement or moisture. We tell you what we see so someone can check it before painting.",
       },
       {
         question: "Can you repair patches on ceilings?",

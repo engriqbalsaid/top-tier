@@ -28,8 +28,8 @@ export const doorPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Checking the Doors", text: "We check the door material and the condition of the old finish." },
-      { title: "Hardware", text: "Handles and fittings are removed or masked before sanding starts." },
-      { title: "Sanding and Filling", text: "The old finish is sanded and dents and chips are filled." },
+      { title: "Hardware", text: "We remove or mask the handles and fittings before sanding starts." },
+      { title: "Sanding and Filling", text: "We sand the old finish and fill dents and chips." },
       { title: "Priming", text: "Surfaces are primed for good adhesion." },
       { title: "Painting", text: "Doors are painted in the coats needed for a smooth, even finish." },
       { title: "Final Check", text: "Doors are checked for drips and missed edges before we finish." },
@@ -37,7 +37,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos and Number of Doors", description: "Send photos and the number of doors on WhatsApp, with the colour you want." },
       { title: "Quote", description: "We confirm the scope and price before work starts." },
-      { title: "Prepare and Paint", description: "Hardware is removed or masked, doors are sanded, primed and painted." },
+      { title: "Prepare and Paint", description: "We remove or mask the hardware, then sand, prime and paint the doors." },
       { title: "Check", description: "We check each door with you and clean up." },
     ],
     factors: [
@@ -101,8 +101,8 @@ export const doorPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Checking the Door", text: "We check the material, the old finish and how exposed the door is to sun." },
-      { title: "Hardware", text: "Handles, locks and fittings are removed or masked before sanding starts." },
-      { title: "Sanding and Filling", text: "The old finish is sanded and dents and chips are filled." },
+      { title: "Hardware", text: "We remove or mask the handles, locks and fittings before sanding starts." },
+      { title: "Sanding and Filling", text: "We sand the old finish and fill dents and chips." },
       { title: "Priming", text: "Surfaces are primed for good adhesion." },
       { title: "Painting", text: "The door is painted in a finish suited to the exposure." },
       { title: "Final Check", text: "The door is checked for drips and missed edges before we finish." },
@@ -110,7 +110,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos", description: "Send photos of the door and tell us whether it faces the sun on WhatsApp." },
       { title: "Quote and Plan", description: "We confirm the scope and price and check building rules if needed." },
-      { title: "Prepare and Paint", description: "Hardware is removed or masked, then the door is sanded, primed and painted." },
+      { title: "Prepare and Paint", description: "We remove or mask the hardware, then sand, prime and paint the door." },
       { title: "Check", description: "We check the finish with you." },
     ],
     factors: [
@@ -162,19 +162,19 @@ export const doorPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Frames and skirting painting repaints door frames, architraves and skirting boards so they match the doors and the walls. We sand, fill and prime, mask the edges and paint with clean, sharp lines at the wall and floor.",
     intro: [
-      "Frames and skirting take the knocks: vacuum cleaners, shoes, furniture and doors being pushed open. Chipped, yellowed or scuffed trim makes even freshly painted walls look tired, and it frames every room.",
-      "We sand, fill dents and prime, mask the edges against walls and floors and paint with clean, sharp lines. Frames, architraves and skirting are painted to match the doors. If walls are also being repainted, doing both together gives the best result. See [[interior door painting|/services/door-painting/interior-door-painting]] and [[wall painting|/services/wall-painting]]. The full service is on our [[door painting|/services/door-painting]] page.",
+      "Frames and skirting take the knocks: vacuum cleaners, shoes, furniture and doors pushed open. Chipped, yellowed or scuffed trim makes even freshly painted walls look tired, and it frames every room.",
+      "We sand, fill dents and prime, mask the edges against walls and floors and paint with clean, sharp lines. We paint frames, architraves and skirting to match the doors. If you are also repainting the walls, doing both together gives the best result. See [[interior door painting|/services/door-painting/interior-door-painting]] and [[wall painting|/services/wall-painting]]. The full service is on our [[door painting|/services/door-painting]] page.",
     ],
     signs: [
       "Chipped, scuffed or yellowed skirting and frames",
       "Dents and scratches on trim",
       "A mismatch between doors, frames and skirting",
-      "Paint on trim that has been splashed from wall painting",
+      "Paint splashed onto the trim during wall painting",
       "A property being refreshed or prepared for handover",
     ],
     scope: [
       { title: "Checking the Trim", text: "We check the condition of frames, architraves and skirting and what needs repairing." },
-      { title: "Sanding and Filling", text: "Old finish is sanded and dents and gaps are filled." },
+      { title: "Sanding and Filling", text: "We sand the old finish and fill dents and gaps." },
       { title: "Priming", text: "Surfaces are primed for good adhesion." },
       { title: "Masking", text: "Walls, floors and doors are masked for clean, sharp edges." },
       { title: "Painting", text: "Trim is painted to match the doors." },
@@ -183,7 +183,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos", description: "Send photos of the frames and skirting and the number of rooms on WhatsApp." },
       { title: "Quote", description: "We confirm the scope and price before work starts." },
-      { title: "Prepare and Paint", description: "Trim is sanded, primed, masked and painted." },
+      { title: "Prepare and Paint", description: "We sand, prime, mask and paint the trim." },
       { title: "Check", description: "We check each room with you and clean up." },
     ],
     factors: [
@@ -235,8 +235,8 @@ export const doorPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Cabinet front painting gives kitchen and wardrobe cabinet doors and fronts a new finish. We remove or mask hardware, degrease and sand the surface, fill and prime, and paint so the finish bonds well and looks even. It suits sound cabinets that look dated or worn.",
     intro: [
-      "Kitchen cabinet fronts are among the hardest surfaces to paint well: they are handled daily, exposed to grease and steam and visible at eye level. If the surface is not properly cleaned and prepared, the new paint peels at the edges and handles.",
-      "We check the cabinet material, remove or mask hardware, degrease and sand the surface, fill and prime and then paint. Cabinet doors and fronts can be repainted after preparation. If the doors or carcasses are damaged, a repair may be needed first; see [[cabinet and wardrobe repair|/services/carpentry/cabinet-wardrobe-repair]]. For a smoother, sprayed finish see [[door and cabinet spraying|/services/spray-painting/door-cabinet-spraying]]. The full service is on our [[door painting|/services/door-painting]] page.",
+      "Kitchen cabinet fronts are among the hardest surfaces to paint well: people handle them daily, they face grease and steam, and they sit at eye level. Without proper cleaning and preparation, the new paint peels at the edges and handles.",
+      "We check the cabinet material, remove or mask the hardware, degrease and sand the surface, fill and prime, then paint. We can repaint cabinet doors and fronts after preparing them. If the doors or carcasses are damaged, they may need a repair first; see [[cabinet and wardrobe repair|/services/carpentry/cabinet-wardrobe-repair]]. For a smoother, sprayed finish, see [[door and cabinet spraying|/services/spray-painting/door-cabinet-spraying]]. The full service is on our [[door painting|/services/door-painting]] page.",
     ],
     signs: [
       "Dated, chipped or discoloured cabinet fronts",
@@ -247,8 +247,8 @@ export const doorPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Checking the Cabinets", text: "We check the material and the condition of the fronts and whether repainting suits them." },
-      { title: "Hardware", text: "Handles and hinges are removed or masked before sanding starts." },
-      { title: "Degreasing and Sanding", text: "Grease is cleaned off and the old finish is sanded so the new coat bonds." },
+      { title: "Hardware", text: "We remove or mask the handles and hinges before sanding starts." },
+      { title: "Degreasing and Sanding", text: "We clean off grease and sand the old finish so the new coat bonds." },
       { title: "Filling and Priming", text: "We fill dents and prime surfaces so the paint adheres well." },
       { title: "Painting", text: "Fronts are painted in the coats needed for an even finish." },
       { title: "Final Check", text: "We check for drips and missed edges before we finish." },
@@ -256,7 +256,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos", description: "Send photos of the cabinets and the number of fronts on WhatsApp, with the colour you want." },
       { title: "Quote", description: "We confirm the scope and price before work starts." },
-      { title: "Prepare and Paint", description: "Hardware is removed or masked, fronts are cleaned, sanded, primed and painted." },
+      { title: "Prepare and Paint", description: "We remove or mask the hardware, then clean, sand, prime and paint the fronts." },
       { title: "Check", description: "We check the finish with you and clean up." },
     ],
     factors: [

@@ -198,7 +198,7 @@ export default async function MaintenanceContractsPage() {
               align="left"
               eyebrow={t("Ongoing Support")}
               title={t("Keep Your Property Running Smoothly")}
-              description={t("Top Tier supports villas, apartments, offices, commercial properties, property managers, landlords and real estate companies with ongoing technical maintenance — so small issues get resolved before they become costly problems.")}
+              description={t("Top Tier supports villas, apartments, offices, commercial properties, property managers, landlords and real estate companies with ongoing technical maintenance, so we fix small problems before they become costly.")}
             />
             <ul className="mt-8 flex flex-col gap-3">
               {benefits.map((benefit) => (

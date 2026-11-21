@@ -16,8 +16,8 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "A full apartment repaint paints the walls, ceilings, doors and trims of every room in one planned job. We check the building's contractor rules first, protect furniture and floors, work room by room so the apartment stays usable and walk through each room with you at the end.",
     intro: [
-      "Repainting a whole apartment is mostly a logistics exercise. There are the preparation steps for every room, the order in which rooms are done so that beds and living areas stay usable, the drying time between coats and, in a tower, the building's contractor registration, working hours and lift booking.",
-      "We ask about the building's rules before we quote, plan the sequence with you, protect furniture and floors and prepare each wall before painting: filling, sanding and priming. Doors, frames and skirting can be included. For single rooms see [[single room and feature walls|/services/apartment-painting/single-room-feature-walls]], and for a repaint before a tenant arrives see [[pre-tenancy repaint|/services/apartment-painting/pre-tenancy-apartment-repaint]]. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
+      "Repainting a whole apartment is mostly a logistics exercise. Every room needs preparation, and the rooms need doing in an order that keeps beds and living areas usable. Coats need drying time, and in a tower there is contractor registration, working hours and lift booking to arrange.",
+      "We ask about the building's rules before we quote, plan the sequence with you, protect furniture and floors and prepare each wall before painting: filling, sanding and priming. We can include doors, frames and skirting. For single rooms, see [[single room and feature walls|/services/apartment-painting/single-room-feature-walls]], and for a repaint before a tenant arrives, see [[pre-tenancy repaint|/services/apartment-painting/pre-tenancy-apartment-repaint]]. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
     ],
     signs: [
       "Walls across the apartment that are scuffed, marked or faded",
@@ -28,16 +28,16 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Building Rules Check", text: "We confirm the building's contractor rules, hours and permits before we come." },
-      { title: "Walls and Ceilings", text: "Walls and ceilings in every room are prepared, primed and painted." },
-      { title: "Doors, Frames and Skirting", text: "Doors, frames and skirting can be included, with clean, sharp edges." },
+      { title: "Walls and Ceilings", text: "We prepare, prime and paint the walls and ceilings in every room." },
+      { title: "Doors, Frames and Skirting", text: "We can include doors, frames and skirting, with clean, sharp edges." },
       { title: "Preparation", text: "We fill, sand and prime walls before painting." },
       { title: "Room-by-Room Sequencing", text: "Rooms are done in an agreed order so beds and living areas stay usable." },
-      { title: "Protection and Walkthrough", text: "Furniture and floors are covered, and we walk each room with you before we leave." },
+      { title: "Protection and Walkthrough", text: "We cover furniture and floors, and we walk each room with you before we leave." },
     ],
     steps: [
       { title: "Send Photos and Room Count", description: "Send photos and the number of rooms on WhatsApp, with the building name." },
       { title: "Plan and Quote", description: "We check building rules, agree the sequence and colours and confirm the price." },
-      { title: "Prepare and Paint", description: "Each room is protected, prepared and painted in turn." },
+      { title: "Prepare and Paint", description: "We protect, prepare and paint each room in turn." },
       { title: "Walk Through", description: "We check each room with you and clean up." },
     ],
     factors: [
@@ -90,7 +90,7 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       "Single room and feature wall painting refreshes just the room or wall that needs it. We repaint a single bedroom or living room, or add a feature wall, with the same preparation as a full job, and stay within the building's contractor rules.",
     intro: [
       "Not every apartment needs a full repaint. A scuffed living room, a nursery colour change or a feature wall can be done in a day or two without disturbing the rest of the flat, and costs far less than repainting everything.",
-      "We prepare the walls, mask the edges and paint, with furniture and floors covered. Because it is an apartment, we check the building's rules on contractors and working hours first. If you later want other rooms done, the colour can be matched. See [[feature wall painting|/services/wall-painting/feature-wall-painting]] and [[room wall painting|/services/wall-painting/room-wall-painting]] for the painting detail. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
+      "We prepare the walls, mask the edges and paint, with furniture and floors covered. Because it is an apartment, we check the building's rules on contractors and working hours first. If you want other rooms done later, we can match the colour. See [[feature wall painting|/services/wall-painting/feature-wall-painting]] and [[room wall painting|/services/wall-painting/room-wall-painting]] for the painting detail. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
     ],
     signs: [
       "One room looks tired while the rest of the flat is fine",
@@ -110,7 +110,7 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos", description: "Send photos of the room or wall and the building name on WhatsApp." },
       { title: "Quote", description: "We agree the scope, colour and price, and confirm building access." },
-      { title: "Prepare and Paint", description: "The room is protected, prepared and painted." },
+      { title: "Prepare and Paint", description: "We protect, prepare and paint the room." },
       { title: "Check", description: "We walk the room with you and clean up." },
     ],
     factors: [
@@ -160,9 +160,9 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       "Ceiling and stain repainting for apartments in Dubai: ceilings repainted after leaks have been repaired, with stains sealed. Free quote.",
     tagline: "Ceilings repainted after leaks have been repaired",
     quickAnswer:
-      "Ceiling and stain repainting repaints apartment ceilings marked by leaks once the leak is repaired and the ceiling is dry. We scrape loose paint, seal the stain so it does not show through, repair cracks and repaint so the ceiling looks even again.",
+      "Ceiling and stain repainting repaints apartment ceilings marked by leaks, once the leak is repaired and the ceiling is dry. We scrape loose paint, seal the stain so it does not show through, repair cracks and repaint so the ceiling looks even again.",
     intro: [
-      "Apartment ceilings are often stained by leaks from the unit above, from a shared pipe or from the floor above's bathroom. Even once the leak is repaired, the brown ring stays and bleeds through ordinary paint. Painting before the ceiling is dry or the cause is fixed only buys a few weeks.",
+      "Leaks from the unit above, a shared pipe or the bathroom upstairs often stain apartment ceilings. Even after the repair, the brown ring stays and bleeds through ordinary paint. Painting before the ceiling is dry or the cause is fixed only buys a few weeks.",
       "We check that the source has been dealt with, usually by building management or a plumber, and that the ceiling is dry. We then prepare, seal the stain and repaint. If you do not yet know the cause, see [[leak detection|/services/leak-detection]], and the painting detail is on [[ceiling and touch-up painting|/services/painting/ceiling-touch-up-painting]]. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
     ],
     signs: [
@@ -173,18 +173,18 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       "Cracks or damaged plaster after water damage",
     ],
     scope: [
-      { title: "Cause and Dryness Check", text: "We check that the leak has been repaired and the ceiling is dry before painting." },
-      { title: "Scraping and Repair", text: "Loose and bubbled paint is scraped, and cracks and damaged plaster are repaired." },
-      { title: "Stain Sealing", text: "Stained areas are sealed so they do not bleed through the new paint." },
+      { title: "Cause and Dryness Check", text: "We check that someone has repaired the leak and the ceiling is dry before painting." },
+      { title: "Scraping and Repair", text: "We scrape off loose and bubbled paint and repair cracks and damaged plaster." },
+      { title: "Stain Sealing", text: "We seal the stained areas so they do not bleed through the new paint." },
       { title: "Repainting", text: "The ceiling is repainted for an even finish, cutting in cleanly at the walls." },
-      { title: "Protection", text: "Furniture and floors are covered, and we clean up afterwards." },
+      { title: "Protection", text: "We cover furniture and floors, and we clean up afterwards." },
       { title: "Building Coordination", text: "We confirm building rules and access before we come." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the stains and tell us what repair has been done on WhatsApp." },
       { title: "Check and Quote", description: "We check the cause and condition and confirm the price." },
-      { title: "Prepare and Seal", description: "The ceiling is scraped, repaired and sealed." },
-      { title: "Repaint and Check", description: "The ceiling is repainted and we check it with you." },
+      { title: "Prepare and Seal", description: "We scrape, repair and seal the ceiling." },
+      { title: "Repaint and Check", description: "We repaint the ceiling and check it with you." },
     ],
     factors: [
       "The size of the ceiling and number of ceilings",
@@ -197,17 +197,17 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you paint over a water stain on the ceiling?",
         answer:
-          "Yes, once the leak has been fixed and the ceiling is dry. We seal the stain and repaint so it does not show through.",
+          "Yes, once someone has fixed the leak and the ceiling is dry. We seal the stain and repaint so it does not show through.",
       },
       {
         question: "What if the leak comes from the apartment above?",
         answer:
-          "The source has to be repaired first, which may involve the neighbour or building management. We can repaint once it is fixed and the ceiling is dry.",
+          "The source has to be repaired first, which may involve the neighbour or building management. We can repaint once someone fixes it and the ceiling is dry.",
       },
       {
         question: "Will the stain come back?",
         answer:
-          "If the leak is fully repaired and the stain is sealed, it should not. A returning stain points to an unresolved leak or damp, and we tell you if we suspect this.",
+          "Not if the leak is fully repaired and we seal the stain. A returning stain points to an unresolved leak or damp, and we tell you if we suspect this.",
       },
       {
         question: "Can you repaint just the stained part?",
@@ -247,16 +247,16 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Condition Check", text: "We walk the flat, note marks, damage and what needs repainting, and agree the scope." },
-      { title: "Repairs", text: "Marks, holes and cracks are repaired before painting." },
-      { title: "Walls, Ceilings and Trims", text: "Walls and ceilings are repainted, and doors, frames and skirting where needed." },
+      { title: "Repairs", text: "We repair the marks, holes and cracks before painting." },
+      { title: "Walls, Ceilings and Trims", text: "We repaint the walls and ceilings, and the doors, frames and skirting where needed." },
       { title: "Colour Matching", text: "Colours are matched to the existing scheme, or neutral colours are used for letting." },
-      { title: "Scheduling to Your Dates", text: "Work is scheduled around your key, cleaning and viewing dates." },
-      { title: "Clean Handover", text: "The flat is left clean and ready for the next steps." },
+      { title: "Scheduling to Your Dates", text: "We schedule the work around your key, cleaning and viewing dates." },
+      { title: "Clean Handover", text: "We leave the flat clean and ready for the next steps." },
     ],
     steps: [
       { title: "Send Photos and Dates", description: "Send photos of the flat and the key dates on WhatsApp." },
       { title: "Agree Scope and Price", description: "We walk through the scope, check building access and confirm the price." },
-      { title: "Repair and Repaint", description: "Repairs and painting are done within your window." },
+      { title: "Repair and Repaint", description: "We do the repairs and painting within your window." },
       { title: "Hand Over", description: "We check the flat with you and leave it clean." },
     ],
     factors: [

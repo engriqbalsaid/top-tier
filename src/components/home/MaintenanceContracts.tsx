@@ -35,7 +35,7 @@ export async function MaintenanceContracts() {
             {t("Keep Your Property Running Smoothly")}
           </h2>
           <p className="text-base leading-relaxed text-ink-600 sm:text-lg">
-            {t("Top Tier supports villas, apartments, offices, commercial properties, property managers, landlords and real estate companies with ongoing technical maintenance — so small issues get resolved before they become costly problems.")}
+            {t("Top Tier supports villas, apartments, offices, commercial properties, property managers, landlords and real estate companies with ongoing technical maintenance, so we fix small problems before they become costly.")}
           </p>
           <ul className="flex flex-col gap-3">
             {benefits.map((benefit) => (

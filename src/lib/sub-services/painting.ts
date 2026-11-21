@@ -14,10 +14,10 @@ export const paintingSubServices: SubServicePage[] = [
       "Ceiling and touch-up painting in Dubai: spot repairs and full ceiling repaints, including water-stain coverage once the leak is fixed. Free quote.",
     tagline: "Spot repairs and full ceiling repaints, including water-stain coverage",
     quickAnswer:
-      "Ceiling and touch-up painting covers marks, scuffs and stains with spot repairs, or repaints a whole ceiling for an even finish. For water stains we first check the leak has been fixed and the ceiling is dry, then prepare and repaint so the stain does not show through.",
+      "Ceiling and touch-up painting covers marks, scuffs and stains with spot repairs, or repaints a whole ceiling for an even finish. For water stains, we first check that someone has fixed the leak and the ceiling is dry, then prepare and repaint it so the stain does not show through.",
     intro: [
       "Ceilings show every flaw because light rakes across them: roller marks, patchy touch-ups, nicotine or kitchen grease, and the brown rings left by a leak. A small touch-up often shows as a lighter or glossier patch, so for anything more than a mark, repainting the whole ceiling gives a better result than spot work.",
-      "We assess the ceiling, tell you whether a touch-up or a full ceiling repaint is the better choice, prepare the surface and protect floors and furniture. Water stains need care: painting over a ceiling that is still leaking or damp only hides the problem for a while, so we check the cause has been fixed first. See [[leak detection|/services/leak-detection]] if the source is not yet found. The full service is on our [[painting|/services/painting]] page.",
+      "We assess the ceiling, tell you whether a touch-up or a full ceiling repaint is the better choice, prepare the surface and protect floors and furniture. Water stains need care: painting over a ceiling that is still leaking or damp only hides the problem for a while, so we check that someone has fixed the cause first. See [[leak detection|/services/leak-detection]] if you have not found the source yet. The full service is on our [[painting|/services/painting]] page.",
     ],
     signs: [
       "Brown or yellow stains and rings on a ceiling",
@@ -27,17 +27,17 @@ export const paintingSubServices: SubServicePage[] = [
       "A ceiling being repainted after a leak repair",
     ],
     scope: [
-      { title: "Checking the Cause", text: "For water stains we check that the leak is fixed and the ceiling is dry before painting." },
-      { title: "Surface Preparation", text: "Loose paint is scraped, cracks and holes are filled and sanded, and stained areas are sealed so they do not show through." },
-      { title: "Spot Touch-Ups", text: "Small marks are repaired and repainted, with advice if the patch will show against the rest." },
+      { title: "Checking the Cause", text: "For water stains, we check that the leak is fixed and the ceiling is dry before painting." },
+      { title: "Surface Preparation", text: "We scrape off loose paint, fill and sand cracks and holes, and seal stained areas so they do not show through." },
+      { title: "Spot Touch-Ups", text: "We repair and repaint small marks, and tell you if the patch will show against the rest." },
       { title: "Full Ceiling Repaint", text: "A whole ceiling is repainted for an even finish, cutting in cleanly at the walls." },
-      { title: "Protection", text: "Furniture and floors are covered throughout, and we clean up when we finish." },
+      { title: "Protection", text: "We cover the furniture and floors throughout, and we clean up when we finish." },
       { title: "Final Walkthrough", text: "We check the ceiling with you in daylight and artificial light to catch any missed spots." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the ceiling and any stains on WhatsApp, and tell us what caused them if you know." },
       { title: "Assess and Quote", description: "We check the cause and the condition, advise on touch-up or full repaint and confirm the price." },
-      { title: "Prepare and Paint", description: "The ceiling is prepared, stains are sealed and the paint is applied." },
+      { title: "Prepare and Paint", description: "We prepare the ceiling, seal the stains and apply the paint." },
       { title: "Check and Clean Up", description: "We walk the result with you and clear up." },
     ],
     factors: [
@@ -51,7 +51,7 @@ export const paintingSubServices: SubServicePage[] = [
       {
         question: "Can you paint over a water stain on the ceiling?",
         answer:
-          "Yes, once the leak has been fixed and the ceiling is dry. We seal the stain and repaint so it does not show through. If the leak is still active, it needs fixing first.",
+          "Yes, once someone has fixed the leak and the ceiling is dry. We seal the stain and repaint so it does not show through. If the leak is still active, fix it first.",
       },
       {
         question: "Should I touch up or repaint the whole ceiling?",
@@ -89,9 +89,9 @@ export const paintingSubServices: SubServicePage[] = [
       "Decorative and texture painting in Dubai: Venetian-style plaster, textured wall finishes and accent walls applied by our painters, with samples first. Free quote.",
     tagline: "Plaster-effect, textured and accent finishes that give a wall depth",
     quickAnswer:
-      "Decorative and texture painting covers finishes that do more than add colour: Venetian-style and plaster-effect walls, textured finishes and accent walls. Our painters prepare the wall, apply the finish by hand in layers and show you a sample area first, so you see the colour and texture in your own light before the whole wall is done.",
+      "Decorative and texture painting covers finishes that do more than add colour: Venetian-style and plaster-effect walls, textured finishes and accent walls. Our painters prepare the wall, apply the finish by hand in layers and show you a sample area first. You see the colour and texture in your own light before they do the whole wall.",
     intro: [
-      "A decorative finish is built up in layers by hand, and the result depends on preparation and the painter's technique more than on the product. The wall has to be flat and sound first: any crack or ridge under a plaster-effect finish shows clearly once light falls across it.",
+      "Our painters build a decorative finish up in layers by hand, and the result depends on preparation and technique more than on the product. The wall has to be flat and sound first: any crack or ridge under a plaster-effect finish shows clearly once light falls across it.",
       "Our painters apply Venetian-style plaster finishes, soft plaster-effect walls and ceilings in warm colours, and textured feature walls, like the grey textured wall and the pink plastered rooms in our photos. Each finish is tried on a sample area first so you can approve the colour, sheen and texture. For a plain colour on one wall, see [[feature wall painting|/services/wall-painting/feature-wall-painting]]; for whole rooms, see [[interior wall painting|/services/wall-painting]]. The full service is on our [[painting services|/services/painting]] page.",
     ],
     signs: [
@@ -104,15 +104,15 @@ export const paintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Finish and Colour Choice", text: "We show you the finishes we apply and agree the colour and texture with you." },
       { title: "Sample Area", text: "A small sample is applied on the wall so you see it in your own light before we continue." },
-      { title: "Wall Preparation", text: "Cracks and dents are filled, the wall is sanded flat and primed, because every flaw shows under a decorative finish." },
-      { title: "Layered Application", text: "The finish is built up by hand in layers, with drying time between them." },
-      { title: "Clean Edges", text: "Ceilings, corners, sockets and adjacent walls are masked and protected." },
+      { title: "Wall Preparation", text: "We fill cracks and dents, then sand the wall flat and prime it, because every flaw shows under a decorative finish." },
+      { title: "Layered Application", text: "We build the finish up by hand in layers, with drying time between them." },
+      { title: "Clean Edges", text: "We mask and protect the ceilings, corners, sockets and adjacent walls." },
       { title: "Final Walkthrough", text: "We check the finish with you in daylight and under the room's lights." },
     ],
     steps: [
       { title: "Send Photos and Ideas", description: "Send photos of the wall and any reference images on WhatsApp." },
       { title: "Sample and Quote", description: "We advise on the finish, apply or show a sample and confirm the price." },
-      { title: "Prepare and Apply", description: "The wall is prepared, masked and the finish applied in layers." },
+      { title: "Prepare and Apply", description: "We prepare and mask the wall, then apply the finish in layers." },
       { title: "Check", description: "We walk the finished wall with you before we leave." },
     ],
     factors: [
@@ -136,7 +136,7 @@ export const paintingSubServices: SubServicePage[] = [
       {
         question: "Can a decorative finish go on a cracked wall?",
         answer:
-          "The cracks must be repaired first, because they show through the finish. If a crack keeps returning we look for the cause before applying anything.",
+          "We repair the cracks first, because they show through the finish. If a crack keeps returning, we look for the cause before applying anything.",
       },
       {
         question: "Is a textured or plaster finish harder to keep clean?",
@@ -146,7 +146,7 @@ export const paintingSubServices: SubServicePage[] = [
       {
         question: "How much does a decorative wall cost?",
         answer:
-          "It depends on the finish, the wall size and its condition, and is quoted per job after we have seen the wall. We confirm the price before work starts.",
+          "It depends on the finish, the wall size and its condition, and we quote per job after seeing the wall. We confirm the price before work starts.",
       },
     ],
     image: workPhotos.plasterGrey,
@@ -163,7 +163,7 @@ export const paintingSubServices: SubServicePage[] = [
       "Wall repair and crack filling in Dubai: cracks, dents and damaged plaster filled and sanded before painting, so the repair does not show. Free quote.",
     tagline: "Cracks, dents and damaged plaster filled and sanded before any paint goes on",
     quickAnswer:
-      "Wall repair and crack filling fixes cracks, dents, holes and damaged plaster so the wall is smooth before it is painted. A repair that is filled, sanded and primed properly disappears under new paint; one that is rushed shows as a ridge or a patch.",
+      "Wall repair and crack filling fixes cracks, dents, holes and damaged plaster so the wall is smooth before painting. A repair we fill, sand and prime properly disappears under new paint; a rushed one shows as a ridge or a patch.",
     intro: [
       "Cracks and dents are the commonest reason a fresh coat of paint looks poor. Painting over a crack hides it for a few weeks, then it reappears, and a dent or hole left unfilled catches the light. Good painting is mostly good preparation.",
       "We assess the cracks first. Fine hairline cracks are usually cosmetic and are filled and painted over. Wide, repeating or growing cracks can point to movement or moisture and may need other work before painting, and we tell you if we see signs of this. We then fill, sand and prime so the repaired areas blend. See [[wall painting|/services/wall-painting]] and [[crack and patch repair|/services/wall-painting/crack-patch-repair]]. The full service is on our [[painting|/services/painting]] page.",
@@ -178,16 +178,16 @@ export const paintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Crack Assessment", text: "We look at the cracks to judge whether they are cosmetic or may point to movement or moisture." },
       { title: "Filling Cracks and Holes", text: "Cracks, dents and holes are filled with suitable filler, with deeper repairs built up in stages." },
-      { title: "Plaster Repair", text: "Small areas of damaged plaster are repaired and made good." },
-      { title: "Sanding", text: "Repairs are sanded flush so they do not show as ridges." },
-      { title: "Priming", text: "Repaired areas are primed so the paint does not look patchy." },
-      { title: "Repainting", text: "The wall is repainted so the repairs blend into the surface." },
+      { title: "Plaster Repair", text: "We repair small areas of damaged plaster and make them good." },
+      { title: "Sanding", text: "We sand the repairs flush so they do not show as ridges." },
+      { title: "Priming", text: "We prime the repaired areas so the paint does not look patchy." },
+      { title: "Repainting", text: "We repaint the wall so the repairs blend into the surface." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the cracks and damage on WhatsApp, with the rooms involved." },
       { title: "Assess and Quote", description: "We assess the cracks, tell you what we see and confirm the price." },
-      { title: "Fill, Sand and Prime", description: "Repairs are filled, sanded and primed." },
-      { title: "Repaint and Check", description: "The wall is repainted and we check the result with you." },
+      { title: "Fill, Sand and Prime", description: "We fill, sand and prime the repairs." },
+      { title: "Repaint and Check", description: "We repaint the wall and check the result with you." },
     ],
     factors: [
       "The number, size and depth of cracks and holes",
@@ -200,7 +200,7 @@ export const paintingSubServices: SubServicePage[] = [
       {
         question: "Do you fix cracks before painting?",
         answer:
-          "Yes. Cracks, dents and damaged plaster are filled and sanded before any paint goes on.",
+          "Yes. We fill and sand the cracks, dents and damaged plaster before any paint goes on.",
       },
       {
         question: "Will the cracks come back?",
@@ -210,12 +210,12 @@ export const paintingSubServices: SubServicePage[] = [
       {
         question: "Will the repair show under the paint?",
         answer:
-          "A repair that is filled, sanded and primed properly blends in. Colour or sheen differences are avoided by repainting the whole wall where needed.",
+          "A repair that we fill, sand and prime properly blends in. Where needed, we repaint the whole wall to avoid differences in colour or sheen.",
       },
       {
         question: "Can you repair large damaged areas of plaster?",
         answer:
-          "We repair small to moderate areas. For larger damage we assess it and tell you what is needed.",
+          "We repair small to moderate areas. For larger damage, we assess it and tell you what it needs.",
       },
       {
         question: "How much does wall repair cost?",

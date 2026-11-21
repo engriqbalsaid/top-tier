@@ -16,8 +16,8 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Warehouse painting services repaint the large interior walls and ceilings of warehouses, storage units and similar buildings. We survey the site, plan access for the heights involved, phase the work around operations and clean and clear the area after the work.",
     intro: [
-      "A warehouse has acres of wall and a ceiling far out of reach. Dust, forklift marks, stains and fading are normal, and a repaint can make the space brighter and easier to keep clean, but the work has to be planned around stock, racking and operations.",
-      "We survey the unit and note surfaces, heights and access, agree which areas can be painted while operations continue and which need to be cleared, treat rust and loose coatings before new paint is applied and build the schedule around operations and any restricted areas. We walk the finished unit with you before we leave. See [[workshop and unit repaint|/services/industrial-painting/workshop-unit-repaint]] for smaller units. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
+      "A warehouse has acres of wall and a ceiling far out of reach. Dust, forklift marks, stains and fading are normal, and a repaint can make the space brighter and easier to keep clean, but we have to plan the work around stock, racking and operations.",
+      "We survey the unit and note surfaces, heights and access, and agree which areas we can paint while operations continue and which you need to clear. We treat rust and loose coatings before applying new paint, and build the schedule around operations and any restricted areas. We walk the finished unit with you before we leave. See [[workshop and unit repaint|/services/industrial-painting/workshop-unit-repaint]] for smaller units. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
     ],
     signs: [
       "Dirty, stained or faded warehouse walls and ceilings",
@@ -29,7 +29,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Site Survey", text: "We survey the unit and note surfaces, heights, access and operating hours." },
       { title: "Access Planning", text: "We plan access equipment for high walls and ceilings before quoting." },
-      { title: "Preparation", text: "Rust and loose coatings are treated, and surfaces are cleaned and prepared before new paint is applied." },
+      { title: "Preparation", text: "We treat rust and loose coatings, and clean and prepare the surfaces before applying new paint." },
       { title: "Walls and Ceilings", text: "Large wall and ceiling surfaces are painted in the coats the surface needs." },
       { title: "Phased Scheduling", text: "We build the schedule around operations and any restricted areas." },
       { title: "Clean-Up and Walkthrough", text: "We clear and clean the area and walk the finished unit with you." },
@@ -37,7 +37,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos and Size", description: "Send photos and the unit size on WhatsApp, with details of operations." },
       { title: "Survey and Quote", description: "We survey the site and quote the scope in writing before work starts." },
-      { title: "Prepare and Paint in Phases", description: "Surfaces are prepared and painted in phases around operations." },
+      { title: "Prepare and Paint in Phases", description: "We prepare and paint the surfaces in phases around operations." },
       { title: "Walk Through", description: "We walk the finished unit with you and clear up." },
     ],
     factors: [
@@ -90,7 +90,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       "Steel frame and railing painting prepares and repaints steel structures, doors and railings in industrial units. We treat rust and loose paint before coating, so the new paint bonds, and plan access for the heights and the operations around the steelwork.",
     intro: [
       "Steel in a warehouse or workshop takes wear: knocks, wheel damage, damp, and in Dubai heat and humidity that encourage corrosion. Paint over rust or loose coating just blisters, so the preparation is the largest part of the job.",
-      "We survey the steelwork, note the condition and access, remove loose paint and treat rust before coating, prime and paint with the coats the surface needs. Work is planned around operations and restricted areas, and we walk the finished steelwork with you. See [[railing and metalwork spraying|/services/spray-painting/railing-metalwork-spraying]] for the spray option on railings and gates. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
+      "We survey the steelwork, note its condition and access, remove loose paint and treat rust before coating, then prime and paint with the coats the surface needs. We plan the work around operations and restricted areas, and walk the finished steelwork with you. See [[railing and metalwork spraying|/services/spray-painting/railing-metalwork-spraying]] for the spray option on railings and gates. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
     ],
     signs: [
       "Rust spots, bubbling or flaking paint on steel frames",
@@ -101,8 +101,8 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Steelwork Survey", text: "We survey the frames, doors and railings, noting condition, rust and access." },
-      { title: "Rust and Loose Paint Treatment", text: "Rust and loose coatings are removed or treated before any new paint is applied." },
-      { title: "Priming", text: "Treated steel is primed so the new coat bonds." },
+      { title: "Rust and Loose Paint Treatment", text: "We remove or treat rust and loose coatings before applying any new paint." },
+      { title: "Priming", text: "We prime the treated steel so the new coat bonds." },
       { title: "Painting", text: "Frames, doors and railings are painted in the coats the surface needs." },
       { title: "Access and Safety", text: "We plan access for the heights and areas involved, and work around operations." },
       { title: "Walkthrough", text: "We walk the finished steelwork with you before we leave." },
@@ -110,7 +110,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos", description: "Send photos of the steelwork and the approximate sizes on WhatsApp." },
       { title: "Survey and Quote", description: "We survey the site and quote the scope in writing before work starts." },
-      { title: "Treat and Paint", description: "Rust is treated, the steel is primed and painted." },
+      { title: "Treat and Paint", description: "We treat the rust, then prime and paint the steel." },
       { title: "Walk Through", description: "We walk the finished steelwork with you and clear up." },
     ],
     factors: [
@@ -162,8 +162,8 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Workshop and unit repaint refreshes smaller industrial units, such as workshops, storage units and light-industrial spaces. We survey the unit, prepare walls, ceilings, doors and steelwork, plan around operations and clean and clear when we finish.",
     intro: [
-      "A small unit gets the same wear as a large warehouse in a smaller space: oil and dust on the walls, scuffs from equipment, doors and shutters knocked about. A repaint brightens the space and makes it easier to keep clean, and it can be done quickly if the work is planned.",
-      "We survey the unit, agree what can be painted while you keep working and what needs clearing, treat rust and loose coatings, and phase the work around operations. Walls, ceilings, doors and steelwork can be done in one visit schedule. We walk the finished unit with you. See [[warehouse wall and ceiling painting|/services/industrial-painting/warehouse-wall-ceiling-painting]] for larger buildings. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
+      "A small unit gets the same wear as a large warehouse in a smaller space: oil and dust on the walls, scuffs from equipment, and knocked doors and shutters. A repaint brightens the space and makes it easier to keep clean, and with good planning we can do it quickly.",
+      "We survey the unit, agree what we can paint while you keep working and what you need to clear, treat rust and loose coatings, and phase the work around operations. We can do walls, ceilings, doors and steelwork in one schedule, and we walk the finished unit with you. See [[warehouse wall and ceiling painting|/services/industrial-painting/warehouse-wall-ceiling-painting]] for larger buildings. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
     ],
     signs: [
       "Oil, dust and scuffs on workshop walls",
@@ -174,16 +174,16 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Unit Survey", text: "We survey the unit and note surfaces, heights, access and operating hours." },
-      { title: "Cleaning and Preparation", text: "Oil, dust and loose coatings are cleaned or treated before painting." },
+      { title: "Cleaning and Preparation", text: "We clean or treat the oil, dust and loose coatings before painting." },
       { title: "Walls and Ceilings", text: "Walls and ceilings are painted for a bright, even finish." },
-      { title: "Doors, Frames and Steelwork", text: "Doors, frames and steelwork are prepared and painted." },
-      { title: "Phased Scheduling", text: "Work is planned around operations and restricted areas." },
+      { title: "Doors, Frames and Steelwork", text: "We prepare and paint the doors, frames and steelwork." },
+      { title: "Phased Scheduling", text: "We plan the work around operations and restricted areas." },
       { title: "Clean-Up", text: "We clean and clear the area after the work." },
     ],
     steps: [
       { title: "Send Photos and Size", description: "Send photos and the unit size on WhatsApp." },
       { title: "Survey and Quote", description: "We survey the site and quote the scope in writing." },
-      { title: "Prepare and Paint", description: "Surfaces are prepared and painted, phased around operations." },
+      { title: "Prepare and Paint", description: "We prepare and paint the surfaces in phases around operations." },
       { title: "Walk Through", description: "We walk the finished unit with you." },
     ],
     factors: [
@@ -207,7 +207,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you clean oil and dust off the walls first?",
         answer:
-          "Yes. Oil, dust and loose coatings are cleaned or treated before painting, because paint will not hold over them.",
+          "Yes. We clean or treat the oil, dust and loose coatings before painting, because paint will not hold over them.",
       },
       {
         question: "Can you paint doors and shutters?",
@@ -233,10 +233,10 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       "Industrial unit handover repaint in Dubai: units repainted before a lease handover, working to your date and lease requirements. Free quote.",
     tagline: "Units repainted before a lease handover",
     quickAnswer:
-      "An industrial handover repaint repairs and repaints a warehouse or workshop unit before the lease is handed back or a new tenant takes it. We check the lease requirements with you, work to your date, treat rust and loose paint and leave the unit clean for the inspection.",
+      "An industrial handover repaint repairs and repaints a warehouse or workshop unit before you hand back the lease or a new tenant moves in. We check the lease requirements with you, work to your date, treat rust and loose paint and leave the unit clean for the inspection.",
     intro: [
       "At the end of an industrial lease the unit often has to be returned in a specific condition. Marks from racking, equipment and partitions, damaged doors and flaking steelwork are common reasons for deductions, and the schedule is tight because the unit has to be empty.",
-      "We ask what your lease requires and your handover date, survey the unit and agree the scope, repair and repaint what is needed, treat rust and loose paint and clean up. Whether a repaint is required depends on your lease, so check it first. See [[workshop and unit repaint|/services/industrial-painting/workshop-unit-repaint]] for routine refreshes, and [[pre-handover office repaint|/services/office-painting/pre-handover-office-repaint]] for offices. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
+      "We ask what your lease requires and your handover date, survey the unit and agree the scope, repair and repaint what is needed, treat rust and loose paint and clean up. Your lease decides whether you need a repaint, so check it first. See [[workshop and unit repaint|/services/industrial-painting/workshop-unit-repaint]] for routine refreshes, and [[pre-handover office repaint|/services/office-painting/pre-handover-office-repaint]] for offices. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
     ],
     signs: [
       "An industrial lease ending",
@@ -248,8 +248,8 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Lease and Date Check", text: "We ask what your lease requires and the handover date, so the scope matches." },
       { title: "Site Survey", text: "We survey the unit and note surfaces, damage and what needs repainting." },
-      { title: "Repairs and Preparation", text: "Marks, holes and damaged surfaces are repaired, and rust and loose paint are treated." },
-      { title: "Repainting", text: "Walls, ceilings, doors and steelwork that need it are repainted." },
+      { title: "Repairs and Preparation", text: "We repair marks, holes and damaged surfaces, and treat rust and loose paint." },
+      { title: "Repainting", text: "We repaint the walls, ceilings, doors and steelwork that need it." },
       { title: "Colour Matching", text: "The colour is matched to the original as closely as we can, or you can confirm it with the landlord first." },
       { title: "Clean for Inspection", text: "We clean and clear the unit for the handover inspection." },
     ],

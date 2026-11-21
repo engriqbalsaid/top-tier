@@ -28,16 +28,16 @@ export const studioPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Wall Check", text: "We check the walls and note marks, cracks and damp before quoting." },
-      { title: "Sequencing", text: "The studio is sequenced so furniture can stay in the room and part of the space stays usable." },
+      { title: "Sequencing", text: "We sequence the studio so furniture can stay in the room and part of the space stays usable." },
       { title: "Preparation", text: "We fill, sand and prime surfaces before the paint goes on." },
       { title: "Walls and Ceiling", text: "Walls and ceiling are painted for an even finish." },
       { title: "Doors, Frames and Skirting", text: "Doors, frames and skirting can be included for sharp edges." },
-      { title: "Protection and Walkthrough", text: "Furniture and floors are covered, and we walk the finished studio with you before we leave." },
+      { title: "Protection and Walkthrough", text: "We cover furniture and floors, and we walk the finished studio with you before we leave." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos or a short video of the studio with its size on WhatsApp." },
       { title: "Quote and Plan", description: "We confirm the scope, the sequence and the price, and check building rules." },
-      { title: "Paint in Sections", description: "The studio is protected, prepared and painted in sections." },
+      { title: "Paint in Sections", description: "We protect, prepare and paint the studio in sections." },
       { title: "Walk Through", description: "We check the finished studio with you and clean up." },
     ],
     factors: [
@@ -101,11 +101,11 @@ export const studioPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Walk-Through", text: "We walk the studio and list marks, holes and damage." },
-      { title: "Filling Holes and Cracks", text: "Holes and small cracks are filled and sanded." },
-      { title: "Spot Repainting", text: "Marked areas are repainted, with advice if a patch would show." },
+      { title: "Filling Holes and Cracks", text: "We fill and sand the holes and small cracks." },
+      { title: "Spot Repainting", text: "We repaint marked areas and tell you if a patch would show." },
       { title: "Full-Wall Option", text: "Where a patch would stand out, we suggest repainting the whole wall." },
-      { title: "Scheduling", text: "Work is planned around your handover and viewing dates." },
-      { title: "Clean-Up", text: "The studio is left clean and ready." },
+      { title: "Scheduling", text: "We plan the work around your handover and viewing dates." },
+      { title: "Clean-Up", text: "We leave the studio clean and ready." },
     ],
     steps: [
       { title: "Send Photos and Dates", description: "Send photos of the marks and your handover dates on WhatsApp." },
@@ -163,7 +163,7 @@ export const studioPaintingSubServices: SubServicePage[] = [
       "Art, photo and yoga studio painting repaints the walls of a studio space with a clean, even finish suited to how the room is used. Tell us whether it is a backdrop wall, a mirrored wall or a calm, neutral space and we plan the preparation, colour and finish accordingly.",
     intro: [
       "A creative or fitness studio asks more of a wall than a home does. A photo studio needs an even, flat backdrop that does not catch the light unevenly, an art studio often wants a neutral wall, and a yoga or dance studio may need a durable finish that withstands marks from bags and equipment.",
-      "We discuss the use with you, choose a suitable colour and finish, prepare the walls carefully and paint with clean, even coverage. Tell us the use and any colour preference. See [[commercial painting|/services/commercial-painting]] if the studio is a business premises with a shopfront or reception. The full service is on our [[studio painting|/services/studio-painting]] page.",
+      "We discuss the use with you, choose a suitable colour and finish, prepare the walls carefully and paint with clean, even coverage. Tell us the use and any colour preference. See [[commercial painting|/services/commercial-painting]] if the studio is a business with a shopfront or reception. The full service is on our [[studio painting|/services/studio-painting]] page.",
     ],
     signs: [
       "A photo studio whose backdrop wall is marked or uneven",
@@ -174,16 +174,16 @@ export const studioPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Understanding the Use", text: "We ask how the studio is used so we can advise on colour, finish and durability." },
-      { title: "Wall Preparation", text: "Walls are filled, sanded and primed for an even surface." },
+      { title: "Wall Preparation", text: "We fill, sand and prime the walls for an even surface." },
       { title: "Backdrop and Neutral Walls", text: "Backdrop and neutral walls are painted for flat, even coverage." },
       { title: "Durable Finishes", text: "Where walls take knocks, we discuss a washable or more durable finish." },
       { title: "Colour Choice", text: "We help choose a colour suited to the activity and the light in the room." },
-      { title: "Protection and Clean-Up", text: "Equipment, floors and furniture are covered, and we clean up afterwards." },
+      { title: "Protection and Clean-Up", text: "We cover equipment, floors and furniture, and we clean up afterwards." },
     ],
     steps: [
       { title: "Tell Us the Use", description: "Send photos, the studio size and how it is used on WhatsApp." },
       { title: "Agree Colour and Finish", description: "We advise on colour and finish and confirm the price." },
-      { title: "Prepare and Paint", description: "The walls are prepared and painted, with equipment protected." },
+      { title: "Prepare and Paint", description: "We prepare and paint the walls and protect the equipment." },
       { title: "Check", description: "We check the finish with you in the studio's lighting." },
     ],
     factors: [
@@ -236,7 +236,7 @@ export const studioPaintingSubServices: SubServicePage[] = [
       "A feature wall in a studio gives a single-room space a focal point and can help separate the sleeping and living areas visually. We choose the wall, advise on colour, prepare and mask it and paint it so it looks deliberate, without repainting the whole studio.",
     intro: [
       "A studio has few walls and one room, so one accent wall carries a lot of weight. It can frame the bed or the sofa, add depth, and visually divide the sleeping area from the living area without partitions. In a small space, colour choice matters: a dark wall can make a studio feel cosier or smaller depending on the light.",
-      "We help you choose the wall and the colour, prepare the surface, mask the edges and paint it. Furniture stays in the room and is protected. For single walls in other rooms see [[feature wall painting|/services/wall-painting/feature-wall-painting]]. The full service is on our [[studio painting|/services/studio-painting]] page.",
+      "We help you choose the wall and the colour, prepare the surface, mask the edges and paint it. Furniture stays in the room, and we protect it. For single walls in other rooms, see [[feature wall painting|/services/wall-painting/feature-wall-painting]]. The full service is on our [[studio painting|/services/studio-painting]] page.",
     ],
     signs: [
       "A plain studio with no focal point",
@@ -247,16 +247,16 @@ export const studioPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Choosing the Wall and Colour", text: "We help you pick the wall and a colour that suits the light and the size of the room." },
-      { title: "Preparation", text: "The wall is filled, sanded and primed so the colour goes on evenly." },
+      { title: "Preparation", text: "We fill, sand and prime the wall so the colour goes on evenly." },
       { title: "Clean Masking", text: "Edges at the ceiling, corners and adjacent walls are masked for sharp lines." },
       { title: "Painting", text: "The colour is applied in the number of coats needed for even coverage." },
-      { title: "Furniture Protection", text: "Furniture stays in the studio, moved and covered, and floors are protected." },
+      { title: "Furniture Protection", text: "Furniture stays in the studio; we move and cover it and protect the floors." },
       { title: "Clean-Up", text: "We clean up and check the wall with you." },
     ],
     steps: [
       { title: "Send a Photo", description: "Send a photo of the studio and any colour ideas on WhatsApp." },
       { title: "Choose and Quote", description: "We advise on the wall and colour and confirm the price." },
-      { title: "Prepare and Paint", description: "The wall is prepared, masked and painted." },
+      { title: "Prepare and Paint", description: "We prepare, mask and paint the wall." },
       { title: "Check", description: "We walk the wall with you before we leave." },
     ],
     factors: [

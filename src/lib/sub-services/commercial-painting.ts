@@ -17,7 +17,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       "Retail shop painting repaints shop and showroom interiors to a clean, consistent finish, with the work planned around trading hours so the space is closed for as short a time as possible. We protect stock, fittings and flooring and inspect the finish with you before reopening.",
     intro: [
       "A shop's walls are part of its brand. Scuffed paint near shelving, marks left by removed displays and uneven patches show under retail lighting, and a tired space affects how customers see the products. But a shop cannot stay closed for long, so the work has to be quick and well planned.",
-      "We survey the premises and note access, ceiling heights and trading hours, agree a schedule that keeps closure short, such as out-of-hours or phased work, and protect stock, fittings and flooring before painting starts. Walls are prepared and painted evenly, and we inspect the finish with you before the shop reopens. For fit-out work see [[renovation and fit-out|/services/renovation-fit-out]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "We survey the premises and note access, ceiling heights and trading hours, agree a schedule that keeps closure short, such as out-of-hours or phased work, and protect stock, fittings and flooring before painting starts. We prepare and paint the walls evenly, and inspect the finish with you before the shop reopens. For fit-out work, see [[renovation and fit-out|/services/renovation-fit-out]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
     ],
     signs: [
       "Scuffed or marked walls around shelving and displays",
@@ -28,16 +28,16 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Premises Survey", text: "We survey the shop, noting access, ceiling height and trading hours." },
-      { title: "Scheduling Around Trading", text: "The schedule is agreed so closure time is as short as possible, using out-of-hours or phased work." },
+      { title: "Scheduling Around Trading", text: "We agree a schedule that keeps closure as short as possible, with out-of-hours or phased work." },
       { title: "Protection", text: "We protect stock, fittings and flooring before painting starts." },
-      { title: "Preparation", text: "Walls are filled, sanded and primed for an even, consistent finish." },
+      { title: "Preparation", text: "We fill, sand and prime the walls for an even, consistent finish." },
       { title: "Walls, Ceilings and Trims", text: "Walls, ceilings, doors and trims are painted to match your scheme." },
       { title: "Inspection", text: "We inspect the finish with you before the space reopens." },
     ],
     steps: [
       { title: "Send Photos and Hours", description: "Send photos, the size of the shop and your trading hours on WhatsApp." },
       { title: "Survey and Quote", description: "We survey larger premises, agree the schedule and confirm the price." },
-      { title: "Protect and Paint", description: "Stock and fittings are covered, then the walls are prepared and painted." },
+      { title: "Protect and Paint", description: "We cover stock and fittings, then prepare and paint the walls." },
       { title: "Inspect and Reopen", description: "We inspect the finish with you before you reopen." },
     ],
     factors: [
@@ -56,7 +56,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you protect stock and fittings?",
         answer:
-          "Yes. Stock, fittings and flooring are protected before painting starts.",
+          "Yes. We protect the stock, fittings and flooring before painting starts.",
       },
       {
         question: "Can you match our brand colours?",
@@ -81,36 +81,36 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     parent: "commercial-painting",
     slug: "restaurant-cafe-painting",
     cardTitle: "Restaurant & Café Painting",
-    title: "Restaurant and Cafe Painting",
+    title: "Restaurant and Café Painting",
     seoTitle: "Restaurant & Café Painting",
     metaDescription:
-      "Restaurant and cafe painting in Dubai: dining areas painted around service hours, with furniture and equipment protected. Free quote.",
+      "Restaurant and café painting in Dubai: dining areas painted around service hours, with furniture and equipment protected. Free quote.",
     tagline: "Dining areas painted around service hours",
     quickAnswer:
-      "Restaurant and cafe painting repaints dining areas and front-of-house walls around your service hours, usually overnight or on quiet days. We protect furniture, fittings and flooring, prepare walls that take steam, grease and knocks and hand the space back ready for service.",
+      "Restaurant and café painting repaints dining areas and front-of-house walls around your service hours, usually overnight or on quiet days. We protect furniture, fittings and flooring, prepare walls that take steam, grease and knocks, and hand the space back ready for service.",
     intro: [
       "A dining room takes more from its walls than most spaces: steam, cooking grease and the knocks of chairs and trolleys. A tired dining room puts customers off, and a restaurant cannot afford to be closed for long, so painting has to be quick and tidy.",
-      "We survey the premises, agree a schedule around service hours, for example overnight or on quiet days, and protect furniture, fittings and flooring. Walls are cleaned and prepared, since grease and dirt stop new paint bonding, and painted with a durable finish. Tell us if your premises have specific requirements for kitchens or food areas, and we confirm what we can do before quoting. For ongoing upkeep see [[commercial maintenance|/services/commercial-maintenance]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "We survey the premises, agree a schedule around service hours, for example overnight or on quiet days, and protect furniture, fittings and flooring. We clean and prepare the walls, because grease and dirt stop new paint bonding, then paint them with a durable finish. Tell us if your premises have specific requirements for kitchens or food areas, and we confirm what we can do before quoting. For ongoing upkeep, see [[commercial maintenance|/services/commercial-maintenance]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
     ],
     signs: [
       "Walls stained by steam, grease or smoke",
       "Scuffs from chairs, trolleys and customers",
       "A dining room that looks tired",
       "A refresh ahead of a relaunch or new menu",
-      "A new lease for a restaurant or cafe unit",
+      "A new lease for a restaurant or café unit",
     ],
     scope: [
-      { title: "Premises Survey", text: "We survey the restaurant or cafe and agree a schedule around service hours." },
-      { title: "Protection", text: "Furniture, fittings, equipment and flooring are protected before painting starts." },
-      { title: "Cleaning and Preparation", text: "Grease and dirt are cleaned off the walls, and surfaces are filled, sanded and primed." },
+      { title: "Premises Survey", text: "We survey the restaurant or café and agree a schedule around service hours." },
+      { title: "Protection", text: "We protect the furniture, fittings, equipment and flooring before painting starts." },
+      { title: "Cleaning and Preparation", text: "We clean grease and dirt off the walls, then fill, sand and prime the surfaces." },
       { title: "Walls and Ceilings", text: "Dining area walls and ceilings are painted with a durable, washable finish where suitable." },
       { title: "Doors, Frames and Trims", text: "Doors, frames and skirting are painted to match." },
-      { title: "Ready for Service", text: "The space is cleaned and checked, so it is ready for the next service." },
+      { title: "Ready for Service", text: "We clean and check the space, so it is ready for the next service." },
     ],
     steps: [
       { title: "Send Photos and Hours", description: "Send photos and your service hours on WhatsApp, and tell us about any specific requirements." },
       { title: "Survey and Quote", description: "We agree the schedule, the finish and the price." },
-      { title: "Protect and Paint", description: "Furniture and equipment are covered, then walls are cleaned, prepared and painted." },
+      { title: "Protect and Paint", description: "We cover furniture and equipment, then clean, prepare and paint the walls." },
       { title: "Hand Back", description: "We clean up, check the finish with you and hand the space back for service." },
     ],
     factors: [
@@ -139,10 +139,10 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you protect furniture and equipment?",
         answer:
-          "Yes. Furniture, fittings and flooring are protected before painting starts.",
+          "Yes. We protect the furniture, fittings and flooring before painting starts.",
       },
       {
-        question: "How much does restaurant and cafe painting cost?",
+        question: "How much does restaurant and café painting cost?",
         answer:
           "It depends on the size, the condition and the timing. We confirm the scope and price before work starts.",
       },
@@ -163,7 +163,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       "Clinic and practice painting gives clinics, dental practices and treatment rooms a quiet, clean finish, with the work planned around appointments and working hours. We use low-odour, washable paint where suitable, protect equipment and furniture and hand each room back clean.",
     intro: [
       "Clinics, dental practices and other treatment spaces need walls that look calm and clean and that stay that way. People are in the space for appointments, so the work has to avoid noise, strong smells and dust, and it must not disturb patients or clients.",
-      "We plan around your hours, working in sections or out of hours, and recommend washable, low-odour emulsions that resist scuffs. Equipment, furniture and flooring are protected, walls are prepared properly and each room is cleaned and checked before handing back. If your premises have specific requirements for treatment areas, tell us and we confirm what we can do. For offices and workplaces, see our [[office painting company|/services/office-painting]] page. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "We plan around your hours, working in sections or out of hours, and recommend washable, low-odour emulsions that resist scuffs. We protect equipment, furniture and flooring, prepare the walls properly, and clean and check each room before handing it back. If your premises have specific requirements for treatment areas, tell us and we confirm what we can do. For offices and workplaces, see our [[office painting company|/services/office-painting]] page. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
     ],
     signs: [
       "Scuffed or marked walls in waiting areas and consulting rooms",
@@ -175,15 +175,15 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Planning Around Appointments", text: "We plan around appointments and working hours, in sections or out of hours." },
       { title: "Low-Odour, Washable Finishes", text: "We recommend washable, low-odour emulsions that resist scuffs and suit professional spaces." },
-      { title: "Protection", text: "Equipment, furniture and flooring are protected before any paint is opened." },
-      { title: "Preparation", text: "Walls are filled, sanded and primed for a clean, even finish." },
+      { title: "Protection", text: "We protect equipment, furniture and flooring before we open any paint." },
+      { title: "Preparation", text: "We fill, sand and prime the walls for a clean, even finish." },
       { title: "Walls, Ceilings and Trims", text: "Walls, ceilings, doors, frames and trims are painted to match." },
-      { title: "Clean Hand-Back", text: "Each room is cleaned and checked before it is handed back." },
+      { title: "Clean Hand-Back", text: "We clean and check each room before we hand it back." },
     ],
     steps: [
       { title: "Send Photos and Hours", description: "Send photos, the premises size and your hours on WhatsApp." },
       { title: "Plan and Quote", description: "We agree the schedule and finish and confirm the price." },
-      { title: "Paint in Sections", description: "Rooms are protected, prepared and painted in turn." },
+      { title: "Paint in Sections", description: "We protect, prepare and paint each room in turn." },
       { title: "Hand Back", description: "We check each room with you and clear up." },
     ],
     factors: [
@@ -207,7 +207,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you protect equipment?",
         answer:
-          "Yes. Equipment, furniture and flooring are covered before any paint is opened.",
+          "Yes. We cover equipment, furniture and flooring before we open any paint.",
       },
       {
         question: "Do you paint treatment rooms?",
@@ -256,7 +256,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     steps: [
       { title: "Send Photos", description: "Send photos of the frontage and exterior walls on WhatsApp." },
       { title: "Inspect and Quote", description: "We inspect, check permissions and access needs and confirm the price." },
-      { title: "Clean, Repair and Paint", description: "The surface is cleaned, repaired, primed and painted." },
+      { title: "Clean, Repair and Paint", description: "We clean, repair, prime and paint the surface." },
       { title: "Check", description: "We check the finish in daylight with you." },
     ],
     factors: [
@@ -280,12 +280,12 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you work without closing the shop?",
         answer:
-          "Often yes. Exterior work can usually be done around trading hours. We agree the plan with you.",
+          "Often, yes. We can usually do exterior work around trading hours, and we agree the plan with you.",
       },
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. Cracks and damaged render are repaired first, because paint will not hold over them.",
+          "Yes. We repair the cracks and damaged render first, because paint will not hold over them.",
       },
       {
         question: "How much does frontage painting cost?",

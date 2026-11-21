@@ -17,7 +17,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       "Door and cabinet spraying gives doors, frames and cabinet fronts a smooth, even finish with no brush marks. We sand and prime the surface, mask everything that should stay clean, spray the coats and check the finish in good light.",
     intro: [
       "Doors and cabinet fronts show brush and roller marks more than almost any other surface, because they are flat, close to eye level and handled daily. Spraying can lay a smoother coat, and it reaches the edges and mouldings of panelled doors that a brush can leave streaky.",
-      "Spraying needs preparation: old finish is sanded, dents filled and the surface primed so the coat bonds well. Overspray travels, so we mask and cover everything that should stay clean, and may spray in a prepared area or on site depending on the job. We advise whether spraying, brushing or rolling suits your doors. See [[door painting|/services/door-painting]] for the brush-and-roller option. The full service is on our [[spray painting|/services/spray-painting]] page.",
+      "Spraying needs preparation: we sand the old finish, fill dents and prime the surface so the coat bonds well. Overspray travels, so we mask and cover everything that should stay clean, and we may spray in a prepared area or on site depending on the job. We advise whether spraying, brushing or rolling suits your doors. See [[door painting|/services/door-painting]] for the brush-and-roller option. The full service is on our [[spray painting|/services/spray-painting]] page.",
     ],
     signs: [
       "Doors and cabinet fronts with visible brush marks or drips",
@@ -28,17 +28,17 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Assessing the Surface", text: "We check the material and condition of the doors or cabinets and whether spraying suits them." },
-      { title: "Sanding and Filling", text: "The old finish is sanded, and dents and gaps are filled." },
-      { title: "Priming", text: "The surface is primed so the sprayed coat bonds well." },
-      { title: "Masking and Protection", text: "Hardware, walls, floors and furniture are masked or covered before spraying." },
+      { title: "Sanding and Filling", text: "We sand the old finish and fill dents and gaps." },
+      { title: "Priming", text: "We prime the surface so the sprayed coat bonds well." },
+      { title: "Masking and Protection", text: "We mask or cover the hardware, walls, floors and furniture before spraying." },
       { title: "Spraying", text: "Coats are sprayed for a smooth, even finish, with colour advice if you need it." },
       { title: "Inspection", text: "The finish is inspected in good light for runs and missed edges before we finish." },
     ],
     steps: [
       { title: "Send Photos and Sizes", description: "Send photos and the number of doors or cabinets on WhatsApp, with the colour you have in mind." },
       { title: "Choose the Method and Quote", description: "We confirm whether spraying suits the job and confirm the price." },
-      { title: "Prepare and Mask", description: "Surfaces are sanded and primed, and surroundings are masked." },
-      { title: "Spray and Inspect", description: "The coats are sprayed and the finish is checked with you." },
+      { title: "Prepare and Mask", description: "We sand and prime the surfaces and mask the surroundings." },
+      { title: "Spray and Inspect", description: "We spray the coats and check the finish with you." },
     ],
     factors: [
       "The number of doors, frames and cabinet fronts",
@@ -89,8 +89,8 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Wall and ceiling spraying coats large, mostly flat interior surfaces quickly and evenly, which suits empty properties, big rooms and high ceilings. It needs thorough masking because overspray travels, so we cover everything that should stay clean, prepare the surfaces and check the finish.",
     intro: [
-      "On big, clear surfaces, such as an empty apartment, a large open room or a high ceiling, spraying can apply paint faster and more evenly than a roller. It works best where the space can be emptied and masked, because fine mist reaches everywhere in a room.",
-      "We check whether the surface and surroundings suit spraying and say so if brushing or rolling would be better. Everything that should stay clean is masked before spraying, surfaces are sanded and primed so the coat bonds well and we inspect the finish in good light before we call it done. See [[wall painting|/services/wall-painting]] and [[apartment painting|/services/apartment-painting]] for the conventional route. The full service is on our [[spray painting|/services/spray-painting]] page.",
+      "On big, clear surfaces, such as an empty apartment, a large open room or a high ceiling, spraying applies paint faster and more evenly than a roller. It works best where we can empty and mask the space, because fine mist reaches everywhere in a room.",
+      "We check whether the surface and surroundings suit spraying, and say so if brushing or rolling would be better. We mask everything that should stay clean before spraying, sand and prime the surfaces so the coat bonds well, and inspect the finish in good light before we call it done. See [[wall painting|/services/wall-painting]] and [[apartment painting|/services/apartment-painting]] for the conventional route. The full service is on our [[spray painting|/services/spray-painting]] page.",
     ],
     signs: [
       "An empty apartment or villa that needs a full repaint",
@@ -101,28 +101,28 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Suitability Check", text: "We check whether the surface and surroundings suit spraying, and say so if brushing or rolling is better." },
-      { title: "Preparation", text: "Walls and ceilings are filled, sanded and primed so the coat bonds well." },
-      { title: "Masking and Protection", text: "Windows, floors, fittings and everything that should stay clean are masked before spraying." },
+      { title: "Preparation", text: "We fill, sand and prime the walls and ceilings so the coat bonds well." },
+      { title: "Masking and Protection", text: "We mask windows, floors, fittings and everything else that should stay clean before spraying." },
       { title: "Spraying", text: "Walls and ceilings are sprayed in coats for an even finish." },
-      { title: "Cutting In and Touch-Ups", text: "Edges and corners are finished by brush where needed for clean lines." },
+      { title: "Cutting In and Touch-Ups", text: "We finish the edges and corners by brush where needed for clean lines." },
       { title: "Inspection", text: "We inspect the finish in good light before we call it done." },
     ],
     steps: [
-      { title: "Send Photos and Sizes", description: "Send photos and the room sizes on WhatsApp, and tell us whether the space can be emptied." },
+      { title: "Send Photos and Sizes", description: "Send photos and the room sizes on WhatsApp, and tell us whether you can empty the space." },
       { title: "Choose the Method and Quote", description: "We confirm whether spraying suits it and confirm the price." },
-      { title: "Prepare and Mask", description: "Surfaces are prepared and surroundings masked." },
-      { title: "Spray and Inspect", description: "Walls and ceilings are sprayed and checked with you." },
+      { title: "Prepare and Mask", description: "We prepare the surfaces and mask the surroundings." },
+      { title: "Spray and Inspect", description: "We spray and check the walls and ceilings with you." },
     ],
     factors: [
       "The size of the area and the ceiling height",
-      "Whether the space can be emptied",
+      "Whether you can empty the space",
       "The amount of masking needed",
       "The condition of the surfaces",
       "The paint and finish chosen",
     ],
     faqs: [
       {
-        question: "What can be spray painted?",
+        question: "What can be spray-painted?",
         answer:
           "Walls, ceilings, doors, cabinets, railings, gates and many metal or wooden items. We check the surface first to confirm spraying suits it.",
       },
@@ -162,7 +162,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Railing and metalwork spraying repaints gates, railings and metal frames by spraying, which reaches bars, bends and joins that a brush struggles with. We treat rust and loose paint first, prime and mask the surroundings, then spray the coats.",
     intro: [
-      "Metal outdoors in Dubai gets sun, heat, humidity and sand, and bare or rusting metal gets worse quickly. Gates and railings are also fiddly shapes: many bars, bends and joins that are slow to brush and leave drips and gaps.",
+      "Metal outdoors in Dubai takes sun, heat, humidity and sand, and bare or rusting metal gets worse quickly. Gates and railings are also fiddly shapes: many bars, bends and joins that are slow to brush and leave drips and gaps.",
       "We assess the metal, remove loose paint and rust, sand and prime so the new coat bonds, mask the surroundings because overspray travels, and spray the coats. We advise whether spraying is the right choice for your gate or railing, or whether brushing is better in a tight spot. See [[steel frame and railing painting|/services/industrial-painting/steel-frame-railing-painting]] for larger industrial work. The full service is on our [[spray painting|/services/spray-painting]] page.",
     ],
     signs: [
@@ -174,35 +174,35 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Assessing the Metal", text: "We check the condition of the metal, the rust and the old coating." },
-      { title: "Rust and Loose Paint Treatment", text: "Rust and loose paint are removed or treated before coating." },
-      { title: "Sanding and Priming", text: "The surface is sanded and primed so the new coat bonds well." },
-      { title: "Masking and Protection", text: "Walls, floors, glass and anything that should stay clean are masked or covered." },
+      { title: "Rust and Loose Paint Treatment", text: "We remove or treat the rust and loose paint before coating." },
+      { title: "Sanding and Priming", text: "We sand and prime the surface so the new coat bonds well." },
+      { title: "Masking and Protection", text: "We mask or cover walls, floors, glass and anything else that should stay clean." },
       { title: "Spraying", text: "Gates, railings and frames are sprayed in coats for an even finish." },
       { title: "Inspection", text: "We inspect the finish in good light before we call it done." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the gates, railings or frames and the approximate lengths on WhatsApp." },
       { title: "Choose the Method and Quote", description: "We confirm whether spraying suits it and confirm the price." },
-      { title: "Prepare and Mask", description: "Rust is treated, the metal is primed and surroundings are masked." },
-      { title: "Spray and Inspect", description: "The metalwork is sprayed and checked with you." },
+      { title: "Prepare and Mask", description: "We treat the rust, prime the metal and mask the surroundings." },
+      { title: "Spray and Inspect", description: "We spray and check the metalwork with you." },
     ],
     factors: [
       "The length and number of gates, railings and frames",
       "The amount of rust and the condition of the old coating",
       "The amount of masking needed nearby",
       "The colour and coating chosen",
-      "Whether pieces can be removed or must be sprayed in place",
+      "Whether we can remove the pieces or must spray them in place",
     ],
     faqs: [
       {
         question: "Can you spray paint gates and railings?",
         answer:
-          "Yes. Gates, railings and metal frames can be prepared and sprayed. We treat rust and loose paint before coating.",
+          "Yes. We can prepare and spray gates, railings and metal frames, and we treat rust and loose paint before coating.",
       },
       {
         question: "Do you remove rust first?",
         answer:
-          "Yes. Rust and loose paint are treated before new paint is applied, because paint will not hold over them.",
+          "Yes. We treat rust and loose paint before applying new paint, because paint will not hold over them.",
       },
       {
         question: "Will overspray damage nearby surfaces?",
@@ -235,8 +235,8 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "Furniture and joinery spraying refreshes the finish on built-in joinery and loose furniture, such as wardrobes, shelving and tables, with smooth coats and no brush marks. We assess whether the piece suits spraying, prepare and prime it and mask the surroundings or spray it elsewhere.",
     intro: [
-      "Sound furniture and joinery often outlive their finish: a wardrobe that is solid but dated, built-in shelving with chipped paint, a table that is marked. Respraying can bring them up to date for far less than replacement, and the smooth finish is hard to match with a brush.",
-      "We check the piece, its material and its condition and whether spraying suits it. Surfaces are sanded and primed, hardware is removed or masked, and we spray in coats, either on site with masking or in a controlled area. If the piece is better replaced or repaired first, we say so. See [[carpentry|/services/carpentry]] for repairs before refinishing. The full service is on our [[spray painting|/services/spray-painting]] page.",
+      "Sound furniture and joinery often outlive their finish: a wardrobe that is solid but dated, built-in shelving with chipped paint, a marked table. Respraying can bring them up to date for far less than replacement, and a brush can't easily match the smooth finish.",
+      "We check the piece, its material and its condition, and whether spraying suits it. We sand and prime the surfaces, remove or mask the hardware, and spray in coats, either on site with masking or in a controlled area. If the piece is better replaced or repaired first, we say so. See [[carpentry|/services/carpentry]] for repairs before refinishing. The full service is on our [[spray painting|/services/spray-painting]] page.",
     ],
     signs: [
       "Built-in wardrobes or shelving with a worn or dated finish",
@@ -247,17 +247,17 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Piece Assessment", text: "We check the material, condition and suitability of each piece for spraying." },
-      { title: "Repairs", text: "Small damage is repaired and dents are filled, and larger repairs are referred to carpentry." },
-      { title: "Sanding and Priming", text: "Old finish is sanded and the piece is primed so the coat bonds well." },
-      { title: "Hardware and Masking", text: "Handles and fittings are removed or masked, and surroundings are protected." },
+      { title: "Repairs", text: "We repair small damage and fill dents, and refer larger repairs to our carpenters." },
+      { title: "Sanding and Priming", text: "We sand the old finish and prime the piece so the coat bonds well." },
+      { title: "Hardware and Masking", text: "We remove or mask handles and fittings and protect the surroundings." },
       { title: "Spraying", text: "Coats are sprayed for a smooth, even finish, on site or in a controlled area." },
       { title: "Inspection", text: "The finish is inspected in good light before we finish." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the pieces and the colour you want on WhatsApp." },
       { title: "Assess and Quote", description: "We confirm whether spraying suits each piece and confirm the price." },
-      { title: "Prepare and Mask", description: "Pieces are repaired, sanded, primed and masked." },
-      { title: "Spray and Inspect", description: "The pieces are sprayed and checked with you." },
+      { title: "Prepare and Mask", description: "We repair, sand, prime and mask the pieces." },
+      { title: "Spray and Inspect", description: "We spray and check the pieces with you." },
     ],
     factors: [
       "The number, size and type of pieces",
@@ -268,7 +268,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     ],
     faqs: [
       {
-        question: "What can be spray painted?",
+        question: "What can be spray-painted?",
         answer:
           "Walls, ceilings, doors, cabinets, railings, gates and many metal or wooden items. We check the surface first to confirm spraying suits it.",
       },

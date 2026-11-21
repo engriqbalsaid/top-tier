@@ -16,7 +16,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     quickAnswer:
       "A villa exterior repaint repaints the outside walls after cleaning and repairing the surface. We inspect for cracks, damp and loose paint, wash and repair, prime where needed and apply weather-resistant coats suited to UV, heat and humidity, then check the finish in daylight.",
     intro: [
-      "Sun, heat, humidity and sand wear exterior paint faster than interior paint. Fading, chalking, peeling and hairline cracks are the signs, and the longer they are left, the more damp can get into the render and the more repair is needed.",
+      "Sun, heat, humidity and sand wear exterior paint faster than interior paint. The signs are fading, chalking, peeling and hairline cracks, and the longer you leave them, the more damp gets into the render and the more repair it needs.",
       "The work starts with the surface, because paint applied over dust, cracks or damp will not last. We inspect the walls, wash them, fill cracks and repair damaged render, prime where needed and apply coats chosen to suit the surface. We confirm access and any scaffolding or equipment needs when we quote. See [[crack and render repair|/services/exterior-painting/crack-render-repair]] for the repair side and [[villa maintenance|/services/villa-maintenance]] for ongoing upkeep. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
     ],
     signs: [
@@ -29,16 +29,16 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Wall Inspection", text: "We inspect the walls for cracks, damp and loose paint." },
       { title: "Washing", text: "Surfaces are washed to remove dust, dirt and loose material before painting." },
-      { title: "Crack and Render Repair", text: "Cracks and damaged render are filled and repaired first." },
-      { title: "Priming and Sealing", text: "Primer and sealer are applied where the surface needs them." },
-      { title: "Weather-Resistant Coats", text: "Weather-resistant exterior coatings designed to handle UV, heat and humidity are applied." },
+      { title: "Crack and Render Repair", text: "We fill and repair the cracks and damaged render first." },
+      { title: "Priming and Sealing", text: "We apply the primer and sealer where the surface needs them." },
+      { title: "Weather-Resistant Coats", text: "We apply weather-resistant exterior coatings made to handle UV, heat and humidity." },
       { title: "Daylight Check", text: "We check the finish in daylight before we finish." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the villa exterior on WhatsApp." },
       { title: "Inspect and Quote", description: "We inspect, agree access and equipment needs and confirm the scope and price." },
-      { title: "Prepare", description: "Surfaces are washed, repaired and primed." },
-      { title: "Paint and Check", description: "The coats are applied and the finish is checked in daylight with you." },
+      { title: "Prepare", description: "We wash, repair and prime the surfaces." },
+      { title: "Paint and Check", description: "We apply the coats and check the finish in daylight with you." },
     ],
     factors: [
       "The size and height of the villa",
@@ -66,7 +66,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "What paint do you use outside?",
         answer:
-          "For exteriors we use weather-resistant coatings designed to handle UV, heat and humidity. We can advise on the best finish during the quotation.",
+          "For exteriors, we use weather-resistant coatings made to handle UV, heat and humidity. We can advise on the best finish during the quotation.",
       },
       {
         question: "How much does a villa exterior repaint cost?",
@@ -90,7 +90,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       "Boundary wall painting repaints compound and villa boundary walls and gates, after cleaning and repairing the surface. These walls take the full weather, so we clean, fill cracks, prime and apply weather-resistant coats, and plan access along the wall's length.",
     intro: [
       "Boundary walls are long, exposed and often neglected. Sun and sand fade the paint, rain streaks and stains appear below copings, and cracks open where the wall has moved. A tired boundary wall makes the whole property look tired from the street.",
-      "We clean the wall, repair cracks and damaged render, prime and paint with weather-resistant coats. Boundary walls, gates and parapets are part of our exterior painting. In compounds, tell us whether the wall is shared or needs approval from management. See [[villa exterior repaint|/services/exterior-painting/villa-exterior-repaint]] for the house itself and [[villa painting|/services/villa-painting]] for interiors. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
+      "We clean the wall, repair cracks and damaged render, then prime and paint with weather-resistant coats. Boundary walls, gates and parapets are part of our exterior painting. In compounds, tell us whether the wall is shared or needs approval from management. See [[villa exterior repaint|/services/exterior-painting/villa-exterior-repaint]] for the house itself and [[villa painting|/services/villa-painting]] for interiors. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
     ],
     signs: [
       "Faded or peeling paint along the boundary wall",
@@ -102,16 +102,16 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Wall Inspection", text: "We inspect the wall for cracks, damp and loose paint along its length." },
       { title: "Cleaning", text: "The wall is washed to remove dust, stains and algae." },
-      { title: "Crack and Render Repair", text: "Cracks and damaged render are repaired first." },
-      { title: "Priming and Painting", text: "The wall is primed and painted with weather-resistant coats." },
+      { title: "Crack and Render Repair", text: "We repair the cracks and damaged render first." },
+      { title: "Priming and Painting", text: "We prime and paint the wall with weather-resistant coats." },
       { title: "Gates and Copings", text: "Gates, copings and capping can be painted to match." },
       { title: "Daylight Check", text: "We check the finish in daylight before we finish." },
     ],
     steps: [
       { title: "Send Photos and Length", description: "Send photos of the wall and its approximate length on WhatsApp." },
       { title: "Inspect and Quote", description: "We inspect, check access and approvals and confirm the price." },
-      { title: "Clean, Repair and Prime", description: "The wall is cleaned, repaired and primed." },
-      { title: "Paint and Check", description: "The coats are applied and checked with you." },
+      { title: "Clean, Repair and Prime", description: "We clean, repair and prime the wall." },
+      { title: "Paint and Check", description: "We apply and check the coats with you." },
     ],
     factors: [
       "The length and height of the wall",
@@ -134,7 +134,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do I need approval for a compound wall?",
         answer:
-          "In compounds, the wall may be shared or subject to management rules. Check, and tell us what applies.",
+          "In compounds, the wall may be shared or covered by management rules. Check, and tell us what applies.",
       },
       {
         question: "Can you match the existing wall colour?",
@@ -174,17 +174,17 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Inspection", text: "We inspect balcony walls and parapets for cracks, damp and loose paint." },
-      { title: "Cleaning", text: "Surfaces are washed and prepared before painting." },
-      { title: "Crack and Render Repair", text: "Cracks and damaged render are repaired first." },
-      { title: "Priming and Painting", text: "Surfaces are primed and painted with weather-resistant coatings." },
+      { title: "Cleaning", text: "We wash and prepare the surfaces before painting." },
+      { title: "Crack and Render Repair", text: "We repair the cracks and damaged render first." },
+      { title: "Priming and Painting", text: "We prime and paint the surfaces with weather-resistant coatings." },
       { title: "Access Planning", text: "We plan access for the height and the building's rules and permissions." },
-      { title: "Water Entry Flags", text: "If we see signs of water getting in, we tell you so it can be checked." },
+      { title: "Water Entry Flags", text: "If we see signs of water getting in, we tell you so someone can check it." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the balconies and parapets and the building name on WhatsApp." },
       { title: "Inspect and Quote", description: "We inspect, agree access and permissions and confirm the price." },
-      { title: "Prepare", description: "Surfaces are washed, repaired and primed." },
-      { title: "Paint and Check", description: "The coats are applied and checked with you." },
+      { title: "Prepare", description: "We wash, repair and prime the surfaces." },
+      { title: "Paint and Check", description: "We apply and check the coats with you." },
     ],
     factors: [
       "The number and size of balconies and parapets",
@@ -207,7 +207,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Will painting stop a leak?",
         answer:
-          "Paint alone does not waterproof a balcony. If water is getting in, we tell you so it can be checked and repaired.",
+          "Paint alone does not waterproof a balcony. If water is getting in, we tell you so someone can check and repair it.",
       },
       {
         question: "Do I need building permission?",
@@ -236,8 +236,8 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       "Exterior crack repair fills cracks and repairs damaged render before painting, because paint will not hold over them, and a crack-bridging paint can then help the finish ride over new hairline cracks. We inspect the cause as far as we can, repair, prime and repaint, and tell you if cracks look like movement or water entry that needs other work.",
     intro: [
       "Exterior render cracks as the building heats, cools and settles, and hairline cracks let in water and dust, which loosen paint and can damage the wall behind. Painting over them hides them for a few weeks, then they reappear through the new paint.",
-      "We inspect the cracks and the render, fill and repair them, prime the repairs and then paint. Wide, repeating or growing cracks may point to movement or moisture, and we tell you if we see signs of this so it can be checked. See [[villa exterior repaint|/services/exterior-painting/villa-exterior-repaint]] for the full repaint and [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] for interior walls. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
-      "Crack-bridging paint is a flexible, elastomeric exterior coating that stretches with the wall, so fine hairline cracks that open and close with Dubai's heat stay covered instead of splitting the paint. Some come as a fine-texture finish, which also hides small surface marks. It is not a fix for wide or growing cracks, which have to be repaired first, but over a properly repaired wall it helps the paint stay sound for longer. Where it suits your wall, we can recommend and apply a crack-bridging system from a recognised paint manufacturer.",
+      "We inspect the cracks and the render, fill and repair them, prime the repairs and then paint. Wide, repeating or growing cracks may point to movement or moisture, and we tell you if we see signs of this so someone can check it. See [[villa exterior repaint|/services/exterior-painting/villa-exterior-repaint]] for the full repaint and [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] for interior walls. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
+      "Crack-bridging paint is a flexible, elastomeric exterior coating that stretches with the wall, so it keeps covering fine hairline cracks that open and close in Dubai's heat instead of splitting. Some come as a fine-texture finish, which also hides small surface marks. It does not fix wide or growing cracks, which need repairing first, but over a properly repaired wall it helps the paint stay sound for longer. Where it suits your wall, we can recommend and apply a crack-bridging system from a recognised paint manufacturer.",
     ],
     signs: [
       "Hairline cracks across exterior render",
@@ -248,24 +248,24 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Crack Inspection", text: "We inspect cracks and the render, judging whether they are cosmetic or may point to movement or water entry." },
-      { title: "Cutting Back", text: "Loose or hollow render is cut back to a sound edge." },
-      { title: "Filling and Repair", text: "Cracks and damaged areas are filled and repaired with suitable materials." },
-      { title: "Priming", text: "Repairs are primed so paint takes evenly." },
+      { title: "Cutting Back", text: "We cut loose or hollow render back to a sound edge." },
+      { title: "Filling and Repair", text: "We fill and repair the cracks and damaged areas with suitable materials." },
+      { title: "Priming", text: "We prime the repairs so paint takes evenly." },
       { title: "Painting", text: "Repaired areas, or the full wall, are painted with weather-resistant coatings." },
       { title: "Flagging Other Work", text: "We tell you if cracks look like they need other work before painting." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the cracks and damaged render on WhatsApp." },
       { title: "Inspect and Quote", description: "We inspect, tell you what we see and confirm the price." },
-      { title: "Repair and Prime", description: "Cracks and render are repaired and primed." },
-      { title: "Paint and Check", description: "The wall is painted and checked with you." },
+      { title: "Repair and Prime", description: "We repair and prime the cracks and render." },
+      { title: "Paint and Check", description: "We paint and check the wall with you." },
     ],
     factors: [
       "The number, length and width of cracks",
       "The extent of damaged render",
       "Whether cracks look cosmetic or structural",
       "Access and height",
-      "Whether the wall is fully repainted",
+      "Whether we repaint the whole wall",
     ],
     faqs: [
       {
@@ -281,7 +281,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you repair large areas of loose render?",
         answer:
-          "We repair small to moderate areas. For larger damage we assess it and tell you what is needed.",
+          "We repair small to moderate areas. For larger damage, we assess it and tell you what it needs.",
       },
       {
         question: "Should the whole wall be repainted after a repair?",
@@ -296,7 +296,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "What is crack-bridging wall paint?",
         answer:
-          "It is a flexible exterior paint that stays elastic after it dries, so it can stretch over fine hairline cracks that open and close as the wall heats and cools. It does not repair cracks; wide or growing cracks still need to be filled and checked first.",
+          "It is a flexible exterior paint that stays elastic after it dries, so it can stretch over fine hairline cracks that open and close as the wall heats and cools. It does not repair cracks; wide or growing cracks still need filling and checking first.",
       },
       {
         question: "Is a fine-texture crack-bridging finish worth it in Dubai?",

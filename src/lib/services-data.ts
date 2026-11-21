@@ -4529,7 +4529,7 @@ export const services: Service[] = [
     process: serviceProcess["spray-painting"],
     faqs: [
       {
-        question: "What can be spray painted?",
+        question: "What can be spray-painted?",
         answer:
           "Walls, ceilings, doors, cabinets, railings, gates and many metal or wooden items. We check the surface first to confirm spraying suits it.",
       },
