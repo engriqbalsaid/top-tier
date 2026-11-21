@@ -127,6 +127,21 @@ export const services: Service[] = [
         answer:
           "For units that run most of the year, a thorough AC clean every three to four months is a sensible schedule, because dust and sand clog filters and coils faster here than in most climates.",
       },
+      {
+        question: "Which types of AC system do you repair?",
+        answer:
+          "Wall-mounted split units, ducted and central systems in villas, the fan coil units that run on district cooling in many apartment towers, and older window units. Each fails in different ways, so tell us which you have, or send a photo, and the technician brings the right parts.",
+      },
+      {
+        question: "Can you repair my AC brand?",
+        answer:
+          "Send a photo of the unit's label with the brand, model and refrigerant type, and we confirm before the visit. If the unit is still under the manufacturer's warranty, contact the brand or its authorised service centre first, because outside repairs can affect the warranty.",
+      },
+      {
+        question: "My AC stopped in the summer heat. What should I do?",
+        answer:
+          "Switch the unit off at the remote and the breaker, check the filter and the breaker, and call or WhatsApp us with a photo. Our [[emergency maintenance|/services/emergency-maintenance]] page explains how we handle urgent breakdowns. We are closed on Sundays.",
+      },
     ],
     relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning", "water-heater"],
     metaDescription:
@@ -236,6 +251,16 @@ export const services: Service[] = [
         answer:
           "Usually not. We work room by room and cover floors and furniture. The AC needs to be off while we work, so we agree the timing with you in advance.",
       },
+      {
+        question: "Does AC duct cleaning actually work?",
+        answer:
+          "It works when the ducts are actually dirty: heavy dust, debris, vermin or visible mould inside them. The U.S. EPA does not recommend routine duct cleaning for every home, so we inspect first and recommend a clean only when we can see a reason. Our guide on [[how often AC ducts should be cleaned|/blog/how-often-clean-ac-ducts-dubai]] explains the signs.",
+      },
+      {
+        question: "Can dirty AC ducts cause mould?",
+        answer:
+          "Dust in ducts can hold moisture, and mould needs moisture to grow. If you can see mould on the vents or inside the ducts, the moisture source, such as a blocked drain or a leak, needs fixing as well as the clean, or the mould comes back.",
+      },
     ],
     relatedSlugs: ["ac-maintenance-repair", "villa-maintenance", "apartment-maintenance", "ac-cleaning"],
     metaTitle: "AC Vent & Duct Cleaning in Dubai: Free Quote",
@@ -330,6 +355,16 @@ export const services: Service[] = [
         question: "Can you upgrade an old fuse box to a modern DB?",
         answer:
           "Yes, we can assess an older fuse box and upgrade it to a modern distribution board where needed.",
+      },
+      {
+        question: "Do you handle electrical emergencies?",
+        answer:
+          "Yes. For a burning smell, sparking, a breaker that will not reset or water near the electrics, switch off at the main breaker if it is safe and call or WhatsApp us. See [[emergency maintenance|/services/emergency-maintenance]]. We are closed on Sundays.",
+      },
+      {
+        question: "Do new circuits need DEWA approval?",
+        answer:
+          "DEWA's regulations require approval of the details of any new or additional electrical installation before the work begins. Like-for-like repairs, such as replacing a socket or a breaker, do not change the installation. We tell you which applies before we quote.",
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "gypsum-false-ceiling", "renovation-fit-out", "villa-maintenance"],
@@ -436,6 +471,21 @@ export const services: Service[] = [
         question: "Can you match existing bathroom fittings?",
         answer:
           "We'll do our best to match existing fittings and finishes, though exact matches depend on what's currently available from suppliers.",
+      },
+      {
+        question: "Do you repair villa water pumps?",
+        answer:
+          "Yes. We repair and replace the booster and transfer pumps that feed villa taps from the storage tank, and check the pressure switch and connections. Low pressure across the whole villa, a pump that cycles on and off, or a noisy pump are the usual signs.",
+      },
+      {
+        question: "Why is my DEWA water bill suddenly high?",
+        answer:
+          "A sudden rise with no change in use often points to a hidden leak. Turn off every tap and appliance, note the water meter, and check it again after two hours. If the reading has moved, book [[leak detection|/services/leak-detection]] so we find the source before opening any wall.",
+      },
+      {
+        question: "Do you offer an emergency plumber in Dubai?",
+        answer:
+          "Yes, for burst pipes, major leaks and overflowing drains. Close the main water valve if you can reach it, then call or WhatsApp us. See [[emergency maintenance|/services/emergency-maintenance]] for how we handle urgent jobs. We are closed on Sundays.",
       },
     ],
     relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection", "villa-maintenance"],
@@ -2431,6 +2481,11 @@ export const services: Service[] = [
         question: "Can you do regular handyman visits for a property I rent out?",
         answer:
           "Yes. Landlords and property managers can book regular visits or add small repairs to a maintenance contract. See our Maintenance Contracts page for details.",
+      },
+      {
+        question: "Can a handyman hang curtains, blinds and TVs?",
+        answer:
+          "Yes. A handyman visit can mount TVs, shelves and mirrors and fit curtain rails, as long as the wall can take the load. For full curtain and blind installation across a home, see our [[curtains and blinds|/services/curtains-blinds]] service.",
       },
     ],
     relatedSlugs: ["carpentry", "plumbing", "electrical"],

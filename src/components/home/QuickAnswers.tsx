@@ -9,7 +9,7 @@ export async function QuickAnswers() {
     {
       question: t("What Is Top Tier Technical Services?"),
       answer: t(
-        "Top Tier Technical Services is a Dubai-based company that maintains and repairs properties. One team covers AC, electrical, plumbing, painting, carpentry and general repairs for villas, apartments, offices and shops, as one-off jobs or on a regular schedule, with a written quotation before any work starts."
+        "Top Tier Technical Services is a Dubai property maintenance company that maintains and repairs homes and businesses. One team covers AC, electrical, plumbing, painting, carpentry and general repairs for villas, apartments, offices and shops, as one-off jobs or on a regular schedule, with a written quotation before any work starts."
       ),
     },
     {

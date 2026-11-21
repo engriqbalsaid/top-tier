@@ -125,6 +125,14 @@ const faqs = [
     answer: tx("It should list the services covered, how many visits you get and when, how quickly the provider responds, and what is charged extra. Our quotation sets out the scope and visit schedule before you commit."),
   },
   {
+    question: tx("Are emergencies covered by a maintenance contract?"),
+    answer: tx("Contract holders get faster response times. Whether urgent call-outs are included, or charged per visit, is set out in your quotation, so you know before you sign. For an urgent problem, call or WhatsApp us; we are closed on Sundays."),
+  },
+  {
+    question: tx("What does a villa maintenance contract cost in Dubai?"),
+    answer: tx("Our villa maintenance page shows typical market ranges for a yearly contract by villa size and scope. We give you an exact written price after assessing your villa."),
+  },
+  {
     question: tx("How do I get started?"),
     answer: tx("Send us a request through the form below or on WhatsApp with your property type and the services you want covered. We will assess the property and send a free written quote."),
   },
