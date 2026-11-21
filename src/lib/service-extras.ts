@@ -79,7 +79,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "ac-duct-cleaning": {
     quickAnswer:
-      "AC duct cleaning removes dust and debris from the supply and return ducts, vents, grilles and diffusers of a ducted or central AC system. Top Tier Technical Services cleans the ductwork and grilles, checks the filter and drain, and tests airflow room by room. We inspect first, so cleaning is recommended only when it will help.",
+      "AC duct cleaning removes dust and debris from the supply and return ducts, vents, grilles and diffusers of a ducted or central AC system. Top Tier Technical Services cleans the ductwork and grilles, checks the filter and drain, and tests airflow room by room. We inspect first and recommend cleaning only when it will help.",
     extraSections: [
       {
         title: "Signs Your AC Ducts Need Attention",
@@ -122,9 +122,9 @@ export const serviceExtras: Record<string, Extras> = {
       "AC cleaning in Dubai washes the filters, coils, blower and drain tray of an AC unit and clears the condensate drain, so the unit cools properly and smells fresh. Top Tier Technical Services cleans split, ducted and central units, indoors and outdoors, and can clean several units in one visit.",
     extraSections: [
       {
-        title: "Split, Ducted or Central: What Gets Cleaned",
+        title: "Split, Ducted or Central: What We Clean",
         paragraphs: [
-          "What is cleaned depends on the type of system. We confirm it when you tell us what you have, and we can combine several units in one visit.",
+          "What we clean depends on the type of system. We confirm it when you tell us what you have, and we can combine several units in one visit.",
         ],
         points: [
           { title: "Split Units", text: "Indoor filter, coil, blower and drain tray, plus the outdoor condenser coil.", icon: Wind },
@@ -133,8 +133,8 @@ export const serviceExtras: Record<string, Extras> = {
           { title: "Several Units, One Visit", text: "Villas and offices with many units can have them all cleaned in one visit.", icon: Home },
         ],
         images: [
-          { src: workPhotos.acFilterDusty, alt: "Split, Ducted or Central: What Gets Cleaned" },
-          { src: workPhotos.acGrilleCeiling, alt: "Split, Ducted or Central: What Gets Cleaned" },
+          { src: workPhotos.acFilterDusty, alt: "Split, Ducted or Central: What We Clean" },
+          { src: workPhotos.acGrilleCeiling, alt: "Split, Ducted or Central: What We Clean" },
         ],
       },
       {
@@ -166,8 +166,8 @@ export const serviceExtras: Record<string, Extras> = {
         ],
         points: [
           { title: "Choose Size and Position", text: "We advise on the unit size for the room and where the indoor and outdoor units should go.", icon: Ruler },
-          { title: "Mount the Units", text: "The indoor unit is fixed to the wall and the outdoor unit is mounted securely.", icon: Wrench },
-          { title: "Connect Pipes, Drain and Power", text: "Refrigerant pipework, the condensate drain and the electrical supply are connected.", icon: Zap },
+          { title: "Mount the Units", text: "We fix the indoor unit to the wall and mount the outdoor unit securely.", icon: Wrench },
+          { title: "Connect Pipes, Drain and Power", text: "We connect the refrigerant pipework, the condensate drain and the electrical supply.", icon: Zap },
           { title: "Test and Hand Over", text: "We test the cooling, show you the controls and remove the old unit if there is one.", icon: CheckCircle2 },
         ],
         images: [
@@ -235,7 +235,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "leak-detection": {
     quickAnswer:
-      "Leak detection in Dubai finds the source of a water leak in walls, floors, ceilings and pipework before anything is opened up or repaired. Top Tier Technical Services traces the cause, repairs leaking pipes, fittings and drains, and reports what was found and fixed. Don't paint over a damp patch until the source is found.",
+      "Leak detection in Dubai finds the source of a water leak in walls, floors, ceilings and pipework before anyone opens up or repairs anything. Top Tier Technical Services traces the cause, repairs leaking pipes, fittings and drains, and reports what we found and fixed. Don't paint over a damp patch until you know its source.",
     extraSections: [
       {
         title: "Suspect a Leak? What to Do While You Wait",
@@ -246,7 +246,7 @@ export const serviceExtras: Record<string, Extras> = {
           { title: "Shut Off the Water", text: "Close the nearest isolation valve, or the main valve, if a pipe is actively leaking.", icon: Droplets },
           { title: "Protect the Area", text: "Move furniture and rugs and catch dripping water so floors and the unit below stay dry.", icon: ShieldAlert },
           { title: "Photograph and Note Times", text: "Take photos and note when the stain or dripping appears. It helps trace the cause.", icon: FileText },
-          { title: "Tell Building Management", text: "If the unit below is affected, let building management know so access can be arranged.", icon: Building2 },
+          { title: "Tell Building Management", text: "If the unit below is affected, tell building management so they can arrange access.", icon: Building2 },
         ],
         images: [
           { src: workPhotos.floorDrain, alt: "Suspect a Leak? What to Do While You Wait" },
@@ -318,10 +318,10 @@ export const serviceExtras: Record<string, Extras> = {
           "A tank stays cleaner for longer if the lid, overflow and fittings are in good condition. These are the simple checks to make.",
         ],
         points: [
-          { title: "Keep the Lid Secure", text: "A damaged or loose lid lets in dust and insects. Report it so it can be fixed.", icon: ShieldAlert },
+          { title: "Keep the Lid Secure", text: "A damaged or loose lid lets in dust and insects. Report it so someone can fix it.", icon: ShieldAlert },
           { title: "Check the Overflow and Inlet", text: "Screens and openings should be intact so nothing can get in.", icon: Search },
           { title: "Watch the Float Valve", text: "A faulty float valve can overfill or underfill the tank.", icon: Wrench },
-          { title: "Look for Cracks and Corrosion", text: "Cracks, leaks and corroded fittings should be reported and repaired.", icon: AlertTriangle },
+          { title: "Look for Cracks and Corrosion", text: "Report cracks, leaks and corroded fittings so they get repaired.", icon: AlertTriangle },
         ],
         images: [
           { src: workPhotos.waterPump, alt: "Keeping Your Tank Clean Between Visits" },
@@ -356,10 +356,10 @@ export const serviceExtras: Record<string, Extras> = {
           "Most pool faults sit in the equipment that moves and filters the water. We repair what we can and tell you honestly when replacing a part is better value. Structural work such as building or resurfacing a pool is outside what we do.",
         ],
         points: [
-          { title: "Pumps", text: "Noisy, leaking or non-circulating pumps are checked, serviced and repaired, or replaced where repair is not worth it.", icon: Wrench },
-          { title: "Filters", text: "Filters are checked, backwashed and repaired so the water is cleaned as it circulates.", icon: Filter },
+          { title: "Pumps", text: "We check, service and repair noisy, leaking or non-circulating pumps, or replace them where repair is not worth it.", icon: Wrench },
+          { title: "Filters", text: "We check, backwash and repair filters so they clean the water as it circulates.", icon: Filter },
           { title: "Circulation and Timers", text: "Weak flow is traced to the pump, filter or pipework. Timer and wiring faults go to our electrical team.", icon: Wind },
-          { title: "Leaks and Pipework", text: "Leaks in the pool's pipework are handled by our plumbing team, so you do not need another contractor.", icon: Droplets },
+          { title: "Leaks and Pipework", text: "Our plumbing team handles leaks in the pool's pipework, so you do not need another contractor.", icon: Droplets },
         ],
       },
       {
@@ -395,7 +395,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "waterproofing": {
     quickAnswer:
-      "Waterproofing in Dubai stops water entering roofs, terraces, balconies and bathrooms by applying membranes and coatings after the source of the leak has been found. Top Tier Technical Services detects the source, repairs cracks, applies the treatment and advises on any ceiling repair needed.",
+      "Waterproofing in Dubai stops water entering roofs, terraces, balconies and bathrooms with membranes and coatings, applied once the source of the leak is known. Top Tier Technical Services finds the source, repairs cracks, applies the treatment and advises on any ceiling repair needed.",
     extraSections: [
       {
         title: "Where Waterproofing Is Needed",
@@ -406,7 +406,7 @@ export const serviceExtras: Record<string, Extras> = {
           { title: "Roofs and Terraces", text: "Flat roofs and terraces take heat, sun and rain and are a common source of leaks.", icon: Home },
           { title: "Balconies and Podiums", text: "Water pooling or seeping at balcony floors and podium decks needs a sealed layer.", icon: Building2 },
           { title: "Bathrooms and Wet Areas", text: "Tiles and grout are not waterproof. The membrane under them does the work.", icon: Droplets },
-          { title: "External Wall Cracks", text: "Cracks in external walls let rain in and are sealed before coating.", icon: AlertTriangle },
+          { title: "External Wall Cracks", text: "Cracks in external walls let rain in, so we seal them before coating.", icon: AlertTriangle },
         ],
         images: [
           { src: workPhotos.showerColumn, alt: "Where Waterproofing Is Needed" },
@@ -440,9 +440,9 @@ export const serviceExtras: Record<string, Extras> = {
           "Most tile faults have a clear cause. Knowing it helps you decide between a small repair and re-tiling.",
         ],
         points: [
-          { title: "Cracked or Chipped Tiles", text: "Individual damaged tiles can often be matched and replaced without redoing the floor.", icon: AlertTriangle },
+          { title: "Cracked or Chipped Tiles", text: "We can often match and replace individual damaged tiles without redoing the floor.", icon: AlertTriangle },
           { title: "Hollow-Sounding Tiles", text: "A hollow sound means the tile has lost its bond. Fixing it early can stop it cracking.", icon: Search },
-          { title: "Discoloured or Cracked Grout", text: "Old grout is removed and replaced so the joints are clean and sealed.", icon: Sparkles },
+          { title: "Discoloured or Cracked Grout", text: "We remove old grout and replace it so the joints are clean and sealed.", icon: Sparkles },
           { title: "Damage After a Leak", text: "We check the source of the water first, so new tiles are not laid over a problem.", icon: Droplets },
         ],
         images: [
@@ -476,7 +476,7 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "False Ceiling Designs for Every Room",
         paragraphs: [
-          "The right false ceiling depends on the room, the ceiling height and how the space is used. These are the designs we are asked for most often in Dubai homes and offices. We agree the design, the lighting layout and the finish with you before any material is ordered, so the ceiling suits the room and your budget.",
+          "The right false ceiling depends on the room, the ceiling height and how you use the space. These are the designs Dubai homes and offices ask us for most often. We agree the design, the lighting layout and the finish with you before ordering any material, so the ceiling suits the room and your budget.",
         ],
         points: [
           { title: "Bedroom", text: "A cove-lit edge and a few recessed lights give calm, even light.", icon: Home },
@@ -493,9 +493,9 @@ export const serviceExtras: Record<string, Extras> = {
         ],
         points: [
           { title: "Hide Wiring and Ductwork", text: "Cables, pipes and ducts sit above the ceiling, leaving a clean, flat surface.", icon: Zap },
-          { title: "Hold Lighting", text: "Cove lighting and recessed lights can be built into the ceiling design.", icon: Lightbulb },
+          { title: "Hold Lighting", text: "We can build cove lighting and recessed lights into the ceiling design.", icon: Lightbulb },
           { title: "Divide Space", text: "Gypsum partitions create rooms or workstations in a fit-out.", icon: Building2 },
-          { title: "Repair After Damage", text: "Water-damaged or cracked sections are patched or replaced and repainted.", icon: Hammer },
+          { title: "Repair After Damage", text: "We patch or replace water-damaged or cracked sections and repaint them.", icon: Hammer },
         ],
         images: [
           { src: workPhotos.wallGreyPendant, alt: "What a Gypsum False Ceiling Can Do" },
@@ -518,7 +518,7 @@ export const serviceExtras: Record<string, Extras> = {
         },
       },
       {
-        title: "Ceiling Problems and How They Are Fixed",
+        title: "Ceiling Problems and How We Fix Them",
         paragraphs: [
           "A ceiling problem often starts above it. We find the cause before repairing the surface.",
         ],
@@ -546,8 +546,8 @@ export const serviceExtras: Record<string, Extras> = {
         ],
         points: [
           { title: "Plan and Quote", text: "We agree the scope with you and put the price in writing before work starts.", icon: FileText },
-          { title: "Coordinate the Trades", text: "Partitions, ceilings, flooring, painting and fittings are sequenced by one team.", icon: Users },
-          { title: "Build and Finish", text: "Work is carried out and finished room by room, with floors and furniture protected.", icon: Hammer },
+          { title: "Coordinate the Trades", text: "One team sequences the partitions, ceilings, flooring, painting and fittings.", icon: Users },
+          { title: "Build and Finish", text: "We carry out and finish the work room by room, with floors and furniture protected.", icon: Hammer },
           { title: "Check and Hand Over", text: "We walk through the finished work with you and fix anything that needs attention.", icon: CheckCircle2 },
         ],
         images: [
@@ -584,9 +584,9 @@ export const serviceExtras: Record<string, Extras> = {
         ],
         points: [
           { title: "A Door That Jams", text: "Worn rollers or a dirty track make sliding doors stiff or noisy.", icon: AlertTriangle },
-          { title: "A Door Off Its Track", text: "The door is refitted and the rollers adjusted or replaced.", icon: Wrench },
-          { title: "Worn Locks and Seals", text: "Locks and seals are replaced so the window closes and seals properly.", icon: ShieldAlert },
-          { title: "Cracked or Broken Glass", text: "Damaged panes are removed and replaced with new glass.", icon: Search },
+          { title: "A Door Off Its Track", text: "We refit the door and adjust or replace the rollers.", icon: Wrench },
+          { title: "Worn Locks and Seals", text: "We replace locks and seals so the window closes and seals properly.", icon: ShieldAlert },
+          { title: "Cracked or Broken Glass", text: "We remove damaged panes and replace them with new glass.", icon: Search },
         ],
       },
       {
@@ -618,7 +618,7 @@ export const serviceExtras: Record<string, Extras> = {
         ],
         points: [
           { title: "Measure the Window", text: "We measure the width and drop so the track or rod is the right length.", icon: Ruler },
-          { title: "Check the Wall", text: "The wall type decides which fixings are used, so we check it on site.", icon: Search },
+          { title: "Check the Wall", text: "The wall type decides which fixings we use, so we check it on site.", icon: Search },
           { title: "Choose Track, Rod or Blind", text: "Each suits a different look and use. We advise on what suits the room.", icon: Wrench },
           { title: "Plan Around Painting", text: "We can take curtains down before painting and refit them afterwards.", icon: PaintRoller },
         ],
@@ -635,7 +635,7 @@ export const serviceExtras: Record<string, Extras> = {
             ["Curtain track", "Heavier curtains and a neat, fitted look", "Fixed to the wall or ceiling"],
             ["Curtain rod", "A more decorative look", "Brackets must suit the wall type"],
             ["Roller blind", "Simple control of light in a compact space", "Fitted inside or outside the window recess"],
-            ["Other blinds", "Rooms where straight, flat coverings are wanted", "Check that they open and sit level"],
+            ["Other blinds", "Rooms that need straight, flat coverings", "Check that they open and sit level"],
           ],
         },
       },
@@ -689,7 +689,7 @@ export const serviceExtras: Record<string, Extras> = {
           "The more you list, the more we can do in one visit. These tips help us plan it.",
         ],
         points: [
-          { title: "Make a List", text: "Write down every small job so they can be grouped into one visit.", icon: FileText },
+          { title: "Make a List", text: "Write down every small job so we can group them into one visit.", icon: FileText },
           { title: "Send Photos", text: "Photos on WhatsApp help us bring the right parts and tools.", icon: PhoneCall },
           { title: "Group by Room", text: "We can work through the property room by room.", icon: Home },
           { title: "Add Regular Visits", text: "Landlords can book regular visits for rental properties.", icon: Clock3 },
@@ -773,7 +773,7 @@ export const serviceExtras: Record<string, Extras> = {
         ],
       },
       {
-        title: "How a Painting Job Is Done",
+        title: "How We Carry Out a Painting Job",
         paragraphs: [
           "Preparation decides how long a paint job lasts, so most of the work happens before the first coat.",
         ],
@@ -785,7 +785,7 @@ export const serviceExtras: Record<string, Extras> = {
             ["Repair", "Fill cracks and dents and sand smooth", "Marks do not show through the paint"],
             ["Prime", "Seal repaired and bare patches", "Paint bonds and dries evenly"],
             ["Paint", "Apply as many coats as the finish needs", "Gives even colour and coverage"],
-            ["Walk through", "Check the finish with you", "Missed spots are fixed before we leave"],
+            ["Walk through", "Check the finish with you", "We fix missed spots before we leave"],
           ],
         },
       },
@@ -818,7 +818,7 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "Matt, Silk or Gloss: Choosing a Paint Finish",
         paragraphs: [
-          "The finish matters as much as the colour. A shinier finish is easier to wipe but shows every dent and roller mark, so we match the finish to the surface and to how the room is used.",
+          "The finish matters as much as the colour. A shinier finish is easier to wipe but shows every dent and roller mark, so we match the finish to the surface and to how you use the room.",
         ],
         table: {
           caption: "Paint finishes and where they suit",
@@ -834,13 +834,13 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "What Affects the Price of a Painting Job",
         paragraphs: [
-          "The price tables above are for standard jobs. Every quote is worked out from the points below, which is why two flats of the same size can be priced differently.",
+          "The price tables above are for standard jobs. We work out every quote from the points below, which is why two flats of the same size can cost different amounts.",
           "For an exact price, send photos of the rooms and the colours you have in mind on WhatsApp or [[request a painting quote|/contact]]. We confirm the scope and the price in writing before any work starts.",
         ],
         points: [
-          { title: "Size of the Property", text: "The number and size of rooms, and whether ceilings, doors and skirting are included.", icon: Ruler },
+          { title: "Size of the Property", text: "The number and size of rooms, and whether the job includes ceilings, doors and skirting.", icon: Ruler },
           { title: "Condition of the Walls", text: "Cracks, holes, stains and damp patches add filling, sanding and primer before painting.", icon: Search },
-          { title: "Height and Access", text: "Double-height walls, stairwells and exteriors need towers or ladders; towers may need lift booking.", icon: Building2 },
+          { title: "Height and Access", text: "Double-height walls, stairwells and exteriors need towers or ladders, and towers may need a lift booking.", icon: Building2 },
           { title: "Colour and Coats", text: "A big colour change, or dark to light, needs more coats than a repaint in the same colour.", icon: PaintRoller },
           { title: "Paint and Finish", text: "White or colour paint, the finish chosen and any decorative or specialist coating.", icon: Sparkles },
           { title: "Furniture and Repairs", text: "Moving and covering furniture, and repairs beyond paint such as gypsum or render.", icon: Armchair },
@@ -888,8 +888,8 @@ export const serviceExtras: Record<string, Extras> = {
         title: "Interior Painting: How We Paint Walls and Ceilings",
         paragraphs: [
           "Interior painting follows a set order, top to bottom: ceilings first, then walls, then doors, frames and skirting, so drips never land on a finished surface.",
-          "Before painting we check each wall in raking light for cracks, dents and old patch repairs, fill and sand them, and seal the repairs and any bare plaster with primer so the new paint dries to an even sheen. Edges are cut in by brush and the walls are then rolled.",
-          "A repaint in a similar colour usually needs two coats; a big colour change, or a strong colour, can need a third. Each coat is left to dry for the time the paint maker sets before the next one goes on, which is why a good room repaint is not rushed into a few hours.",
+          "Before painting, we check each wall in raking light for cracks, dents and old patch repairs, fill and sand them, and seal the repairs and any bare plaster with primer, so the new paint dries to an even sheen. We cut in the edges by brush, then roll the walls.",
+          "A repaint in a similar colour usually needs two coats; a big colour change, or a strong colour, can need a third. We leave each coat to dry for the time the paint maker sets before applying the next, which is why a good room repaint takes more than a few hours.",
           "For whole-property jobs, see [[apartment painting|/services/apartment-painting]] and [[villa painting|/services/villa-painting]]; for a finish with depth, see [[decorative and texture finishes|/services/painting/decorative-feature-walls]].",
         ],
       },
@@ -902,7 +902,7 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "What We Paint in an Apartment",
         paragraphs: [
-          "A flat repaint is more than the walls. This is what is usually included.",
+          "A flat repaint covers more than the walls. This is what it usually includes.",
         ],
         points: [
           { title: "Walls and Ceilings", text: "All walls and ceilings repainted for an even, fresh finish.", icon: PaintRoller },
@@ -927,7 +927,7 @@ export const serviceExtras: Record<string, Extras> = {
             ["Before", "Clear small items and take pictures off the walls", "We can start painting sooner"],
             ["Before", "Tell us about building rules and permits", "We arrange access in advance"],
             ["During", "Keep rooms we are painting clear of people and pets", "The finish dries clean"],
-            ["After", "Walk through each room with us", "Anything missed is fixed before we leave"],
+            ["After", "Walk through each room with us", "We fix anything missed before we leave"],
           ],
         },
       },
@@ -979,10 +979,10 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "Villa Painting Areas at a Glance",
         paragraphs: [
-          "Each area has its own preparation. This table shows what is involved.",
+          "Each area needs its own preparation. This table shows what each involves.",
         ],
         table: {
-          caption: "Villa painting areas and what is involved",
+          caption: "Villa painting areas and what each involves",
           headers: ["Area", "What is involved", "Good to know"],
           rows: [
             ["Interior rooms", "Fill, sand, prime and paint walls and ceilings", "Planned room by room so you can keep using the villa"],
@@ -996,7 +996,7 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "Villa and Townhouse Painting, Inside and Out",
         paragraphs: [
-          "Townhouses are painted the same way as villas, with stairwells, double-height spaces and exterior walls, just on a smaller footprint. We plan a villa or townhouse repaint floor by floor so the rooms you use most are finished first.",
+          "We paint townhouses the same way as villas, with stairwells, double-height spaces and exterior walls, just on a smaller footprint. We plan a villa or townhouse repaint floor by floor, so the rooms you use most are finished first.",
           "Outside, see [[exterior painting|/services/exterior-painting]] for facades and [[boundary wall painting|/services/exterior-painting/boundary-wall-painting]]. Inside, [[door painting|/services/door-painting]] covers doors, frames and skirting, and [[furniture painting|/services/furniture-painting]] covers garden furniture and joinery.",
           "Local villa painting guides: [[Dubai Hills Estate|/services/painting/dubai-hills-estate]], [[Jumeirah|/services/painting/jumeirah]], [[Palm Jumeirah|/areas/painting-services-palm-jumeirah]], [[Al Barsha|/services/painting/al-barsha]] and the townhouses of [[Motor City|/services/painting/motor-city]].",
         ],
@@ -1051,8 +1051,8 @@ export const serviceExtras: Record<string, Extras> = {
           "The contract decides what you are responsible for. These are the jobs we most often do before a handover.",
         ],
         points: [
-          { title: "Repair Marks and Scuffs", text: "Marks left by furniture, pictures and daily use are repaired and painted over.", icon: PaintRoller },
-          { title: "Fill Holes, Cracks and Dents", text: "Damage is filled and sanded so the wall looks clean.", icon: Hammer },
+          { title: "Repair Marks and Scuffs", text: "We repair and paint over marks left by furniture, pictures and daily use.", icon: PaintRoller },
+          { title: "Fill Holes, Cracks and Dents", text: "We fill and sand the damage so the wall looks clean.", icon: Hammer },
           { title: "Touch Up Doors and Skirting", text: "Frames and skirting that show wear are refreshed to match.", icon: Home },
           { title: "Match the Original Colour", text: "We match the landlord's original paint where possible.", icon: Search },
         ],
@@ -1081,7 +1081,7 @@ export const serviceExtras: Record<string, Extras> = {
         title: "End-of-Tenancy and Handover Painting",
         paragraphs: [
           "Move-out painting, end-of-tenancy painting and handover painting are the same job: walls returned to the condition the tenancy contract asks for, usually the original colour, before the keys go back.",
-          "Tenants book it before leaving, and landlords and property managers book it between tenants so the next move-in inspection goes smoothly. Your contract and the check-in report decide what has to be repainted, so send us both with photos of the walls and we quote only what is needed.",
+          "Tenants book it before leaving, and landlords and property managers book it between tenants so the next move-in inspection goes smoothly. Your contract and the check-in report decide what you must repaint, so send us both with photos of the walls and we quote only what you need.",
           "If the flat also needs repairs before handover, our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] covers them in the same visit. For a full repaint, see [[apartment painting|/services/apartment-painting]].",
         ],
       },
@@ -1117,7 +1117,7 @@ export const serviceExtras: Record<string, Extras> = {
           headers: ["Option", "Best for", "Good to know"],
           rows: [
             ["Out of hours", "Offices that cannot be disturbed in the day", "Evening or weekend work"],
-            ["Phased by section", "Teams that can move between areas", "One area is finished before the next starts"],
+            ["Phased by section", "Teams that can move between areas", "We finish one area before starting the next"],
             ["Before a lease handover", "Offices being returned", "Walls repaired and repainted to the lease terms"],
             ["During a quiet period", "Seasonal or part-time offices", "Fewer people to work around"],
           ],
@@ -1196,7 +1196,7 @@ export const serviceExtras: Record<string, Extras> = {
             ["Prepare", "Sand, fill and prime", "Helps the coat bond well"],
             ["Mask", "Cover everything that should stay clean", "Overspray travels, so masking is essential"],
             ["Spray", "Apply even coats", "Gives a smooth finish"],
-            ["Inspect", "Check the finish in good light", "Spots and runs are put right"],
+            ["Inspect", "Check the finish in good light", "We put spots and runs right"],
           ],
         },
       },
@@ -1215,7 +1215,7 @@ export const serviceExtras: Record<string, Extras> = {
           { title: "Warehouses and Storage Units", text: "Large walls and high ceilings repainted with the right access equipment.", icon: Building },
           { title: "Workshops", text: "Walls, doors and steelwork repainted around working areas.", icon: Wrench },
           { title: "Steel Frames and Railings", text: "Rust treated before painting so the coat lasts.", icon: ShieldAlert },
-          { title: "Handover Repaints", text: "Units repainted before a lease is returned.", icon: FileText },
+          { title: "Handover Repaints", text: "We repaint units before a lease ends.", icon: FileText },
         ],
       },
       {
@@ -1228,7 +1228,7 @@ export const serviceExtras: Record<string, Extras> = {
           headers: ["Point", "Why it matters", "How we handle it"],
           rows: [
             ["Surface condition", "Rust and peeling paint need treatment first", "Prepare before painting"],
-            ["Height and access", "High walls cannot be painted safely from the floor", "Plan access equipment in advance"],
+            ["Height and access", "Nobody can paint high walls safely from the floor", "Plan access equipment in advance"],
             ["Operations", "The unit may need to keep working", "Phase the work around operations"],
             ["Site rules", "Industrial areas and free zones have entry rules", "We arrange the access needed"],
             ["Markings", "Floors and areas may need marking", "Line and area marking on request"],
@@ -1244,13 +1244,13 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "Preparing a Villa Exterior",
         paragraphs: [
-          "Exterior paint fails first where preparation was skipped. This is how we prepare.",
+          "Exterior paint fails first where someone skipped the preparation. This is how we prepare.",
         ],
         points: [
-          { title: "Wash the Surface", text: "Dust, sand and algae are washed off so the paint can bond.", icon: Droplets },
-          { title: "Repair Cracks and Plaster", text: "Cracks and damaged render are filled and repaired.", icon: Hammer },
-          { title: "Prime and Seal", text: "Bare patches and repairs are primed and sealed where needed.", icon: ShieldAlert },
-          { title: "Paint the Walls", text: "Coats are applied evenly, including balconies and parapets.", icon: PaintRoller },
+          { title: "Wash the Surface", text: "We wash off dust, sand and algae so the paint can bond.", icon: Droplets },
+          { title: "Repair Cracks and Plaster", text: "We fill and repair cracks and damaged render.", icon: Hammer },
+          { title: "Prime and Seal", text: "We prime and seal bare patches and repairs where needed.", icon: ShieldAlert },
+          { title: "Paint the Walls", text: "We apply the coats evenly, including on balconies and parapets.", icon: PaintRoller },
         ],
         images: [
           { src: workPhotos.villaFacade, alt: "Preparing a Villa Exterior" },
@@ -1260,10 +1260,10 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "Exterior Surfaces We Paint",
         paragraphs: [
-          "Each surface weathers differently. This table shows what is involved.",
+          "Each surface weathers differently. This table shows what each involves.",
         ],
         table: {
-          caption: "Exterior surfaces and what is involved",
+          caption: "Exterior surfaces and what each involves",
           headers: ["Surface", "What is involved", "Good to know"],
           rows: [
             ["Rendered walls", "Wash, repair, prime and paint", "Cracks are repaired first"],
@@ -1307,7 +1307,7 @@ export const serviceExtras: Record<string, Extras> = {
             ["Interior doors", "Sand, fill, prime and paint both sides", "Handles are removed or masked"],
             ["Entrance door", "Prepare and paint with a durable finish", "Sun and weather wear it faster"],
             ["Frames and skirting", "Mask edges and paint", "Clean lines against walls matter most"],
-            ["Cabinet fronts", "Remove hardware, sand and paint", "Dry fully before the doors are closed"],
+            ["Cabinet fronts", "Remove hardware, sand and paint", "Let the paint dry fully before closing the doors"],
           ],
         },
       },
@@ -1320,7 +1320,7 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "Pieces We Repaint",
         paragraphs: [
-          "If the frame is sound, the finish can usually be renewed. These are the pieces we repaint most often.",
+          "If the frame is sound, we can usually renew the finish. These are the pieces we repaint most often.",
         ],
         points: [
           { title: "Garden and Balcony Furniture", text: "Outdoor sets repainted for sun and weather.", icon: Home },
@@ -1414,7 +1414,7 @@ export const serviceExtras: Record<string, Extras> = {
       {
         title: "What We Set Up After Fitting",
         paragraphs: [
-          "A new thermostat is only useful if it is set up properly. This is what we configure.",
+          "A new thermostat only helps if someone sets it up properly. This is what we configure.",
         ],
         table: {
           caption: "Settings configured after fitting a thermostat",
@@ -1431,7 +1431,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "move-in-move-out-maintenance": {
     quickAnswer:
-      "Move-in and move-out maintenance in Dubai gets a property ready to hand over or move into, with wall repairs and painting, AC servicing, plumbing and electrical checks and fixes to doors and fittings. Top Tier Technical Services works to your handover date, sends photo updates to owners and landlords and quotes before work starts.",
+      "Move-in and move-out maintenance in Dubai gets a property ready to hand over or move into: wall repairs and painting, AC servicing, plumbing and electrical checks, and fixes to doors and fittings. Top Tier Technical Services works to your handover date, sends photo updates to owners and landlords, and quotes before work starts.",
     extraSections: [
       {
         title: "A Handover Plan for Tenants and Landlords",
@@ -1440,8 +1440,8 @@ export const serviceExtras: Record<string, Extras> = {
         ],
         points: [
           { title: "Inspect First", text: "We check walls, fittings, AC, plumbing and electrics and list what needs doing.", icon: Search },
-          { title: "Repair and Repaint", text: "Marks, holes and scuffs are repaired and painted over.", icon: PaintRoller },
-          { title: "Service the Systems", text: "AC, plumbing and electrics are checked and put right before the keys change hands.", icon: Wrench },
+          { title: "Repair and Repaint", text: "We repair and paint over marks, holes and scuffs.", icon: PaintRoller },
+          { title: "Service the Systems", text: "We check and put right the AC, plumbing and electrics before the keys change hands.", icon: Wrench },
           { title: "Send Photo Updates", text: "Owners and landlords get photos, so they can approve work without visiting.", icon: FileText },
         ],
         images: [
@@ -1478,16 +1478,16 @@ export const serviceExtras: Record<string, Extras> = {
           "A holiday home has little downtime and no one on site. These are the jobs that keep complaints away.",
         ],
         points: [
-          { title: "AC Between Seasons", text: "Units are serviced and cleaned so guests arrive to cool rooms.", icon: Thermometer },
-          { title: "Hot Water and Leak Checks", text: "Water heaters, taps and pipes are checked, since empty units can develop faults unnoticed.", icon: Droplets },
-          { title: "Quick Repairs Between Bookings", text: "Small electrical, fitting and paint fixes are done during turnarounds.", icon: Clock3 },
-          { title: "Photo Updates for Owners", text: "Owners abroad see what was found and fixed.", icon: Globe },
+          { title: "AC Between Seasons", text: "We service and clean the units so guests arrive to cool rooms.", icon: Thermometer },
+          { title: "Hot Water and Leak Checks", text: "We check water heaters, taps and pipes, because empty units can develop faults that nobody notices.", icon: Droplets },
+          { title: "Quick Repairs Between Bookings", text: "We do small electrical, fitting and paint fixes during turnarounds.", icon: Clock3 },
+          { title: "Photo Updates for Owners", text: "Owners abroad see what we found and fixed.", icon: Globe },
         ],
       },
       {
         title: "Holiday Home Maintenance Routine",
         paragraphs: [
-          "This is a typical routine. Adjust it to how often the unit is booked and how long it sits empty.",
+          "This is a typical routine. Adjust it to how often guests book the unit and how long it sits empty.",
         ],
         table: {
           caption: "Typical holiday home maintenance routine",
@@ -1622,8 +1622,8 @@ export const serviceExtras: Record<string, Extras> = {
         points: [
           { title: "A Lock That Sticks", text: "Dirt or wear in the lock, or a misaligned door, can make it stiff.", icon: AlertTriangle },
           { title: "A Door That Won't Latch", text: "Often the door or frame has shifted, not the lock.", icon: Search },
-          { title: "A Loose or Broken Handle", text: "Handles and latches are replaced or refitted.", icon: Wrench },
-          { title: "Keys Lost or New Home", text: "Locks are changed so old keys no longer work.", icon: ShieldAlert },
+          { title: "A Loose or Broken Handle", text: "We replace or refit handles and latches.", icon: Wrench },
+          { title: "Keys Lost or New Home", text: "We change the locks so old keys no longer work.", icon: ShieldAlert },
         ],
         images: [
           { src: workPhotos.lockCylinder, alt: "Lock Problems and What They Mean" },
@@ -1658,10 +1658,10 @@ export const serviceExtras: Record<string, Extras> = {
           "Most appliance faults have a few common causes. These are the appliances we repair most often.",
         ],
         points: [
-          { title: "Washing Machines", text: "Machines that will not drain, spin or empty are diagnosed and repaired.", icon: Wrench },
+          { title: "Washing Machines", text: "We diagnose and repair machines that will not drain, spin or empty.", icon: Wrench },
           { title: "Dishwashers", text: "Standing water and poor cleaning are traced to the cause.", icon: Droplets },
-          { title: "Fridges and Freezers", text: "Units that are not cooling are checked and repaired.", icon: Thermometer },
-          { title: "Ovens and Cookers", text: "Elements and controls are tested and replaced where needed.", icon: Zap },
+          { title: "Fridges and Freezers", text: "We check and repair units that are not cooling.", icon: Thermometer },
+          { title: "Ovens and Cookers", text: "We test the elements and controls and replace them where needed.", icon: Zap },
         ],
       },
       {

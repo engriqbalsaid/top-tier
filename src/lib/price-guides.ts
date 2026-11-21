@@ -330,7 +330,7 @@ export const priceGuides: Record<string, Section[]> = {
       ],
       [
         "False ceiling cost in Dubai depends mainly on the design. A flat ceiling costs less than one with several levels, curves and built-in lighting. These are indicative rates per square foot.",
-        "The final price also depends on the room size, the lighting and any repair work, so we confirm the scope and the price in a written quote before work starts. Ceiling repairs are quoted per job once we have seen the damage and found the cause of the leak.",
+        "The final price also depends on the room size, the lighting and any repair work, so we confirm the scope and the price in a written quote before work starts. We quote ceiling repairs per job once we have seen the damage and found the cause of the leak.",
       ]
     ),
   ],

@@ -23,7 +23,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "ac-maintenance-repair:dubai-marina": {
     title: "AC Repair in Dubai Marina: What to Know",
     paragraphs: [
-      "Most Marina towers are cooled by a district cooling plant, which means your apartment has fan coil units (FCUs) fed with chilled water from the building instead of split units with their own compressors. When a Marina apartment stops cooling, the cause is usually inside the unit: clogged filters, a dirty coil, a blocked condensate drain, a faulty thermostat or a fan motor — all things we can service and repair in the apartment.",
+      "A district cooling plant cools most Marina towers, so your apartment has fan coil units (FCUs) fed with chilled water from the building instead of split units with their own compressors. When a Marina apartment stops cooling, the cause is usually inside the unit: clogged filters, a dirty coil, a blocked condensate drain, a faulty thermostat or a fan motor. We can service and repair all of these in the apartment.",
       "Sea air and humidity along the waterfront make coils and drain trays collect dust and grime faster, which is why AC cleaning every few months makes a noticeable difference to cooling and smells in Marina apartments.",
       "Most towers ask contractors to register with building management and work within set hours. Tell us your tower and we will arrange access before the visit.",
     ],
@@ -106,7 +106,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Emirates Hills mansions are large, multi-storey homes that often run several ducted AC systems, each with its own outdoor unit. With that much equipment, a planned maintenance schedule matters more than one-off repairs.",
       "We service each system in turn: filters, coils, drain lines, refrigerant levels and condensers, and flag ageing components before they fail in the middle of summer. Duct and coil cleaning also helps with dust and air quality in large homes.",
-      "Visits are arranged around the household's schedule and any estate access rules, and we keep work areas clean and protected throughout.",
+      "We arrange visits around the household's schedule and any estate access rules, and keep work areas clean and protected throughout.",
     ],
     faqs: [
       {
@@ -154,7 +154,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "ac-maintenance-repair:jumeirah-beach-residence": {
     title: "AC Repair in JBR Apartments",
     paragraphs: [
-      "JBR's residential blocks are generally served by central or district cooling, so the AC you control in your flat is a fan coil unit (FCU) running on chilled water rather than a split system. When a JBR apartment stops cooling, the issue is usually the fan coil unit, its filters and coil, the drain line or the thermostat.",
+      "Central or district cooling generally serves JBR's residential blocks, so the AC you control in your flat is a fan coil unit (FCU) running on chilled water rather than a split system. When a JBR apartment stops cooling, the problem is usually the fan coil unit, its filters and coil, the drain line or the thermostat.",
       "Being right on the beach, JBR apartments deal with salty, humid air that speeds up grime and corrosion on AC components. Regular cleaning keeps cooling steady and helps prevent leaks and musty smells.",
       "Many JBR apartments are holiday homes or rentals, so we can coordinate with owners abroad, tenants or property managers and send photo updates after the visit.",
     ],
@@ -179,7 +179,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "AC duct cleaning in Arabian Ranches removes dust and debris from the ducts, vents and grilles of a villa's ducted AC. We open the access points, clean the ductwork and every grille, check the filter and drain, and test the airflow room by room before we leave.",
     paragraphs: [
       "A villa usually has more ductwork than an apartment: longer runs, more vents and often more than one air handling unit. Dust from the desert edge, building work nearby and everyday living all settle inside the ducts over the years. When the AC runs, some of it is blown back into the rooms.",
-      "The signs are easy to spot once you know them: dark streaks or dust around the vents, a room that cools more slowly than the others, a musty smell when the AC starts, or dust returning to furniture a day or two after cleaning. None of these proves the ducts are dirty, because a blocked filter or a faulty unit can cause the same things, so we look inside before recommending anything.",
+      "The signs are easy to spot once you know them: dark streaks or dust around the vents, a room that cools more slowly than the others, a musty smell when the AC starts, or dust returning to furniture a day or two after cleaning. None of these proves the ducts are dirty, because a blocked filter or a faulty unit can cause the same things. We look inside before recommending anything.",
       "On the day, we open the access points, loosen the dust from the duct walls, extract it, and wash and dry the grilles and diffusers. The filter and the condensate drain are checked on the same visit, since a blocked drain is a common cause of water stains near vents. Airflow is tested at each room at the end, so you can feel the difference.",
       "How often to clean ducts depends on the house, the number of occupants and pets, and how much dust builds up. A sensible approach is to inspect first and clean only when the inspection shows dust or other problems worth fixing. Our [[AC duct cleaning service|/services/ac-duct-cleaning]] page explains what a visit includes.",
       "Many Arabian Ranches villas also have outdoor condensers and older indoor units that benefit from a service at the same time. We can combine duct cleaning with [[AC maintenance and repair in Arabian Ranches|/services/ac-maintenance-repair/arabian-ranches]] in one visit, or plan it as part of [[villa maintenance|/services/villa-maintenance/arabian-ranches]].",
@@ -189,13 +189,13 @@ export const areaGuides: Record<string, AreaGuide> = {
         after: 1,
         src: "/images/services/dubai/duct-cleaning-specialist-ventilation-dubai.jpg",
         alt: "Technician fitting insulated ductwork connections on an AC system",
-        caption: "Ductwork is checked from the access points before any cleaning starts.",
+        caption: "We check the ductwork from the access points before any cleaning starts.",
       },
       {
         after: 2,
         src: "/images/work/ac-cleaning/ac-diffuser-removed-for-cleaning-dubai.jpg",
         alt: "Square AC diffuser panel taken down so it can be cleaned",
-        caption: "Diffusers and grilles are taken down, washed and dried.",
+        caption: "We take down, wash and dry the diffusers and grilles.",
       },
       {
         after: 4,
@@ -212,7 +212,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Do you clean the vents and grilles as well as the ducts?",
         answer:
-          "Yes. Supply and return grilles and diffusers are taken down, washed and dried, and the dust behind them is removed. The filter and drain are checked at the same visit.",
+          "Yes. We take down, wash and dry the supply and return grilles and diffusers, and remove the dust behind them. We check the filter and drain on the same visit.",
       },
       {
         question: "How long does duct cleaning take for a villa?",
@@ -380,10 +380,10 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "AC duct cleaning in Al Barsha for ducted and central AC: ducts, vents and grilles cleaned and airflow checked. Free quote on WhatsApp.",
     quickAnswer:
-      "AC duct cleaning in Al Barsha removes dust and debris from the ducts, vents, grilles and diffusers of a ducted or central AC system. Top Tier Technical Services cleans the ductwork and grilles, checks the filter and drain, and tests airflow room by room. We inspect first, so cleaning is recommended only when it helps.",
+      "AC duct cleaning in Al Barsha removes dust and debris from the ducts, vents, grilles and diffusers of a ducted or central AC system. Top Tier Technical Services cleans the ductwork and grilles, checks the filter and drain, and tests airflow room by room. We inspect first and recommend cleaning only when it helps.",
     paragraphs: [
       "Al Barsha has independent villas and low-rise apartment buildings. If your home has ducted or central AC, the ducts, vents, grilles and diffusers collect dust over time, and some of it is blown back into the rooms when the AC runs.",
-      "Dust or dark streaks around the vents, a stale smell when the AC starts, or one room that cools more slowly than the rest can point to dirty ducts, though a blocked filter or a faulty unit causes the same things. We look inside first, then clean the ducts, wash the grilles and diffusers, check the filter and drain, and test the airflow. See our full [[AC duct cleaning|/services/ac-duct-cleaning]] page for the details, or [[AC cleaning|/services/ac-cleaning]] for units without ducts.",
+      "Dust or dark streaks around the vents, a stale smell when the AC starts, or one room that cools more slowly than the rest can point to dirty ducts. A blocked filter or a faulty unit can cause the same signs, though. We look inside first, then clean the ducts, wash the grilles and diffusers, check the filter and drain, and test the airflow. See our full [[AC duct cleaning|/services/ac-duct-cleaning]] page for the details, or [[AC cleaning|/services/ac-cleaning]] for units without ducts.",
     ],
     faqs: [
       {
@@ -489,14 +489,14 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Why does one room in my Mirdif villa cool less than the others?",
         answer:
-          "Common causes are a blocked filter or coil in that unit, low refrigerant, a faulty thermostat or a room that has been extended without enough cooling capacity. We test each cause rather than guess.",
+          "Common causes are a blocked filter or coil in that unit, low refrigerant, a faulty thermostat or a room extended without enough cooling capacity. We test each cause rather than guess.",
       },
     ],
   },
   "ac-maintenance-repair:the-springs-and-the-meadows": {
     title: "AC Service and Repair in The Springs and The Meadows",
     paragraphs: [
-      "The Springs and The Meadows are established townhouse and villa communities built around landscaped lakes. Many homes here have been lived in for years, so some original AC systems are ageing and need more frequent attention: gas top-ups, worn capacitors and fan motors, blocked drains and thorough coil and condenser cleaning.",
+      "The Springs and The Meadows are established townhouse and villa communities around landscaped lakes. Families have lived in many homes here for years, so some original AC systems are ageing and need more frequent attention: gas top-ups, worn capacitors and fan motors, blocked drains, and thorough coil and condenser cleaning.",
       "Outdoor units in smaller gardens and on rooftops collect dust and leaves, which lowers efficiency in summer. Cleaning the condenser along with the indoor filters and coils is one of the simplest ways to restore cooling.",
       "If a system keeps failing, we will give you an honest comparison of repairing it against replacing it, so you are not paying for repeated repairs on a unit that is near the end of its life.",
     ],
@@ -571,7 +571,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Al Barari is a low-density community of gated villas set among landscaped gardens. Garden irrigation and extra moisture around the property make it worth checking exterior walls, sealants, drainage and outdoor fittings more often than in a drier setting.",
       "Many villas here are large and finished to a high specification, with several AC zones, long plumbing runs and finishes that are costly to replace. We protect floors and furniture throughout each visit and keep a record of the work done.",
-      "One team can cover AC, plumbing, electrical, painting and joinery together. See our main [[villa maintenance in Dubai|/services/villa-maintenance]] page for what is included and typical contract prices, or ask for a yearly plan for your Al Barari villa.",
+      "One team can cover AC, plumbing, electrical, painting and joinery together. See our main [[villa maintenance in Dubai|/services/villa-maintenance]] page for what a contract includes and typical prices, or ask for a yearly plan for your Al Barari villa.",
     ],
     faqs: [
       {
@@ -618,7 +618,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Villa maintenance in Damac Hills covers AC, plumbing, electrical, painting and general repairs for villas and townhouses around the golf course. Several AC units, outdoor condensers and exterior paint are the usual focus. Top Tier offers one-off visits and yearly contracts, with a free written quote after we inspect your home.",
     paragraphs: [
       "Damac Hills is a community of villas, townhouses and apartments around a golf course. Larger villas here often run more than one AC system and more than one water heater, so a single inspection across the whole home is the quickest way to see what needs attention first.",
-      "Outdoor AC units and exterior paint are exposed to sun and dust, and gardens and terraces add drainage and fittings to check. Several trades can be lined up for the same day, so a DAMAC Hills home is not disturbed repeatedly.",
+      "Sun and dust hit outdoor AC units and exterior paint, and gardens and terraces add drainage and fittings to check. We can line up several trades for the same day, so we don't disturb a DAMAC Hills home repeatedly.",
       "See our main [[villa maintenance in Dubai|/services/villa-maintenance]] page for what a contract includes and typical prices, or ask us for a yearly plan for your Damac Hills home.",
     ],
     faqs: [
@@ -643,7 +643,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Palm Jumeirah villas sit on a palm-shaped island, so sea air, salt and humidity are part of everyday upkeep. Outdoor AC condensers, metal fittings, sliding doors and exterior paint are the first things to show wear, and the ones we check most closely.",
       "Many villas here are large, with several AC zones and long plumbing runs. A planned schedule catches small leaks and ageing units before a summer breakdown, and we keep a record of every visit.",
-      "Salt air and empty periods are the two things a Palm plan is built around. For packages and typical prices, see our main [[villa maintenance in Dubai|/services/villa-maintenance]] page, or ask for a yearly contract for your Palm Jumeirah villa.",
+      "We build a Palm plan around two things: salt air and empty periods. For packages and typical prices, see our main [[villa maintenance in Dubai|/services/villa-maintenance]] page, or ask for a yearly contract for your Palm Jumeirah villa.",
     ],
     faqs: [
       {
@@ -654,7 +654,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Can you set up a yearly contract for a Palm Jumeirah villa?",
         answer:
-          "Yes. The trades included and how often we visit are set out in the quotation, so you know what you are paying for.",
+          "Yes. The quotation sets out the trades included and how often we visit, so you know what you are paying for.",
       },
     ],
   },
@@ -742,7 +742,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Emirates Hills mansions are large, multi-storey homes that often run several ducted AC systems, each with its own outdoor unit, plus multiple water heaters and long plumbing runs. At that scale a planned maintenance schedule matters more than reacting to faults.",
       "We look after AC, plumbing, electrical, painting and joinery together, flag ageing components before they fail in summer, and keep a record of work done so the next visit starts from the facts.",
-      "Visits are arranged around the household and any estate access rules, and floors, furniture and finishes are protected throughout.",
+      "We arrange visits around the household and any estate access rules, and protect floors, furniture and finishes throughout.",
       "Our page on [[complete villa maintenance|/services/villa-maintenance]] explains how contracts work and what they cover. Emirates Hills owners can also book [[AC service in Emirates Hills|/services/ac-maintenance-repair/emirates-hills]] and [[swimming pool maintenance in Emirates Hills|/services/swimming-pool-maintenance/emirates-hills]] from the same team.",
     ],
     faqs: [
@@ -754,7 +754,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Can I get a yearly maintenance contract for an Emirates Hills villa?",
         answer:
-          "Yes. For large villas we recommend a contract with scheduled visits through the year and priority response if something fails; the scope and price are set out before you sign.",
+          "Yes. For large villas, we recommend a contract with scheduled visits through the year and priority response if something fails. We set out the scope and price before you sign.",
       },
     ],
   },
@@ -788,12 +788,12 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Painting services in Dubai Marina for apartments: walls, ceilings and doors repainted within tower rules, with moisture-resistant finishes. Free quote.",
     quickAnswer:
-      "Painting services in Dubai Marina are mostly apartment interiors: walls, ceilings, doors and skirting repainted within each tower's working hours and approval rules. Waterfront humidity makes preparation and moisture-resistant finishes important, and many jobs are timed around a tenancy change.",
+      "Painting services in Dubai Marina are mostly apartment interiors: we repaint walls, ceilings, doors and skirting within each tower's working hours and approval rules. Waterfront humidity makes preparation and moisture-resistant finishes important, and many jobs fit around a tenancy change.",
     paragraphs: [
       "Most Marina towers ask owners and tenants to notify building management before painting or maintenance work starts, and set permitted working hours and lift-booking rules. Requirements differ from tower to tower, so it is worth checking yours before you book — we plan the job around whatever your building requires.",
       "Sea air, humidity and strong sun are hard on paint in waterfront towers. Good preparation matters more than the paint itself: filling cracks, sanding and priming before the first coat is what stops paint bubbling or peeling, and moisture-resistant finishes suit bathrooms and humid rooms.",
-      "Many Marina painting jobs are timed around a tenancy change, either repainting before handover or before new tenants arrive. Tell us your dates and we will schedule around them, with floors and furniture covered and the apartment left clean.",
-      "Façades and common areas are managed by the tower's management, so apartment painting work focuses on interior walls, ceilings, doors and skirting.",
+      "Many Marina painting jobs fit around a tenancy change, either a repaint before handover or before new tenants arrive. Tell us your dates and we will schedule around them, cover floors and furniture, and leave the apartment clean.",
+      "The tower's management looks after façades and common areas, so apartment painting focuses on interior walls, ceilings, doors and skirting.",
       "For the whole flat, our [[apartment painting|/services/apartment-painting]] page shows what each apartment size includes, and [[move-out painting|/services/move-out-painting]] covers the repaint at the end of a lease. Our other services in the area are on the [[Dubai Marina|/areas/dubai-marina]] page.",
     ],
     faqs: [
@@ -829,7 +829,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "A villa pool in Dubai Hills Estate stays clear and safe only with regular attention. Our pool service covers skimming, brushing, vacuuming, testing and balancing the water, and pump and filter checks, so small problems are caught before they turn into a green pool or a failed pump.",
       "If something is already wrong, such as a noisy or leaking pump, water that isn't circulating, or cloudy or green water, tell us what you see and we will diagnose it first and quote before any work starts.",
       "For problems with the pool shell, tiles or finishes, describe what you see when you contact us and we will confirm whether it is something we can handle before you commit to a visit.",
-      "Many Dubai Hills pools are only a few years old, so a fault may still be covered by the developer or the pool installer's warranty. Check that first; for anything outside warranty, we inspect the pump, filter, valves and pipework in the plant room and tell you whether a part can be repaired or needs replacing.",
+      "Many Dubai Hills pools are only a few years old, so the developer's or pool installer's warranty may still cover a fault. Check that first. For anything outside warranty, we inspect the pump, filter, valves and pipework in the plant room and tell you whether a part can be repaired or needs replacing.",
     ],
     faqs: [
       {
@@ -854,11 +854,11 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Swimming pool repair and maintenance for Jumeirah villas: cleaning, water balancing, pump and filter repairs and help with older pool equipment. Quote first.",
     quickAnswer:
-      "Swimming pool repair and maintenance in Jumeirah covers the private pools of the area's villas, many of them older than those in newer communities: regular cleaning and water balancing, and diagnosis and repair of pumps, filters and circulation problems, with a quote before any work starts.",
+      "Swimming pool repair and maintenance in Jumeirah covers the private pools of the area's villas, many of them older than those in newer communities. We handle regular cleaning and water balancing, and diagnose and repair pumps, filters and circulation problems, with a quote before any work starts.",
     paragraphs: [
       "Villa pools across Jumeirah face the same demands as any pool in Dubai: sun that uses up chlorine, dust and debris in the skimmers, and warm water that lets algae take hold quickly. Regular cleaning, water testing and balancing, and pump and filter checks keep the water clear.",
       "If your pool already has a fault, such as a pump that is noisy or leaking, poor circulation, or green or cloudy water, we diagnose the cause first and quote before any work starts.",
-      "Older Jumeirah villas often have pool equipment that has been replaced piece by piece over the years, so the pump, filter and valves may not match. We check how the system is plumbed before recommending a part, so a new pump suits the filter and pipework it has to work with.",
+      "Owners of older Jumeirah villas have often replaced pool equipment piece by piece over the years, so the pump, filter and valves may not match. We check how the system is plumbed before recommending a part, so a new pump suits the filter and pipework it has to work with.",
     ],
     faqs: [
       {
@@ -880,9 +880,9 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Leak detection in Jumeirah finds hidden water leaks in the area's villas and low-rise buildings: pipes inside walls and floors, underground supply lines in the garden, irrigation leaks and drains. Many Jumeirah villas are decades old, so ageing pipework is often the cause. We trace the source first and quote before repairing.",
     paragraphs: [
-      "Jumeirah is one of Dubai's older residential areas, and many villas still have their original plumbing, sometimes with later extensions and repairs on top. Old joints and pipes buried in walls or under floors can start to weep without any visible drip, and the first sign is often a damp patch, a lifted tile or a water bill that climbs month after month.",
+      "Jumeirah is one of Dubai's older residential areas, and many villas still have their original plumbing, sometimes with later extensions and repairs on top. Old joints and pipes buried in walls or under floors can start to weep without any visible drip. The first sign is often a damp patch, a lifted tile or a water bill that climbs month after month.",
       "Large villa gardens add their own leaks. A cracked underground supply pipe or an irrigation line can leak for weeks before the ground turns soft or a patch of lawn stays unusually green. We isolate the house, the garden and the irrigation in turn to narrow down where the water is going, before anything is dug up.",
-      "Once the source is found, we repair the pipe, fitting or valve, and tell you whether a wall, floor or ceiling needs making good afterwards. For a villa that is often empty, our owner inspections can check for new leaks on a schedule you choose.",
+      "Once we find the source, we repair the pipe, fitting or valve, and tell you whether a wall, floor or ceiling needs making good afterwards. For a villa that is often empty, our owner inspections can check for new leaks on a schedule you choose.",
     ],
     faqs: [
       {
@@ -927,7 +927,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Private pool cleaning, water balancing and pump and filter care for JVC townhouses and villas. Diagnosis first, quote before work.",
     quickAnswer:
-      "Pool maintenance in Jumeirah Village Circle is for the private pools of JVC townhouses and villas: skimming, brushing and vacuuming, testing and balancing the water, and checking the pump and filter. Pools shared by an apartment building are normally looked after by the building, so we focus on pools that belong to your home.",
+      "Pool maintenance in Jumeirah Village Circle covers the private pools of JVC townhouses and villas: skimming, brushing and vacuuming, testing and balancing the water, and checking the pump and filter. Apartment buildings normally look after their shared pools, so we focus on pools that belong to your home.",
     paragraphs: [
       "Private pools in JVC tend to be compact plunge or lap pools in a walled garden, with the pump and filter in a small plant room or cabinet close by. A small pool has less water to dilute sweat, sunscreen and dust, so its chemistry swings faster than a large pool's, and a missed week shows sooner.",
       "Building work is still going on around parts of the community, and the fine dust it raises settles on the water and ends up in the skimmer basket and filter. A filter that clogs quickly is the most common reason a JVC pool turns cloudy even when the chlorine reading looks right, so we check the filter pressure and backwash or clean it on every visit.",
@@ -958,7 +958,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Pool maintenance in Al Barsha covers the private pools of the community's independent villas: regular cleaning, water testing and balancing, and pump and filter care. Many Al Barsha pools and plant rooms are older than those in newer communities, so we pay close attention to worn equipment, leaking valves and filters past their best.",
     paragraphs: [
-      "Al Barsha's villas range from homes built in the early 2000s to more recent rebuilds, and the pools vary just as much. Some were added after the villa was built, with the pump and filter tucked into a corner of the garden rather than a proper plant room. Equipment in the open sun ages faster, so we check seals, unions and the pump motor for leaks and overheating as part of a service.",
+      "Al Barsha's villas range from homes built in the early 2000s to more recent rebuilds, and the pools vary just as much. Some owners added a pool after the villa was built and tucked the pump and filter into a corner of the garden rather than a proper plant room. Equipment in the open sun ages faster, so a service includes checking the seals, unions and pump motor for leaks and overheating.",
       "Large gardens with mature trees are common here, and leaves and flowers are the main source of debris in the water. A full skimmer basket or a pump strainer packed with leaves cuts circulation, which in summer heat is often all it takes for algae to appear. Emptying the baskets and brushing the walls and steps are part of every visit.",
       "If you are renting a villa in Al Barsha, check your tenancy contract for who pays for pool upkeep. We can work for the tenant or the landlord, and send a short report after each visit so both sides can see the state of the pool.",
     ],
@@ -966,12 +966,12 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "My Al Barsha pool pump is old and noisy. Should I replace it?",
         answer:
-          "Not necessarily. Noise often comes from a blocked strainer, air in the system or worn bearings. We diagnose the cause first and quote for a repair or a replacement only if it is needed.",
+          "Not necessarily. Noise often comes from a blocked strainer, air in the system or worn bearings. We diagnose the cause first and quote for a repair, or a replacement only if the pump needs it.",
       },
       {
         question: "Can you give my landlord a report after each visit?",
         answer:
-          "Yes. We can send a short report with what was done and any faults found, which helps when a tenant and landlord share responsibility for the pool.",
+          "Yes. We can send a short report of the work and any faults we found, which helps when a tenant and landlord share responsibility for the pool.",
       },
     ],
   },
@@ -982,9 +982,9 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Pool maintenance in Mirdif looks after the private pools of the area's spacious independent villas: cleaning, testing and balancing the water, and keeping the pump and filter working. With large plots and gardens, debris and irrigation run-off are the main things that upset the water here.",
     paragraphs: [
-      "Mirdif villas sit on larger plots than most Dubai communities, and many pools are surrounded by lawn and planting. Garden irrigation and fertiliser can wash into the pool when sprinklers are set close to the edge, adding nutrients that feed algae. If your pool keeps turning green despite chlorine, we look at where the sprinklers spray as well as at the water itself.",
+      "Mirdif villas sit on larger plots than most Dubai communities, and lawn and planting surround many pools. When sprinklers spray close to the edge, garden irrigation and fertiliser can wash into the pool and add nutrients that feed algae. If your pool keeps turning green despite chlorine, we look at where the sprinklers spray as well as at the water itself.",
       "Mirdif sits under the flight path into Dubai International Airport and close to busy roads, and fine dust settles on the water every day. Regular vacuuming and filter cleaning matter more than extra chemicals for keeping the water clear.",
-      "Families with young children often ask us about safety as well as cleanliness. We keep the water balanced and check that drain and suction covers are fitted and intact, and we remind owners that Dubai Municipality's guidance for private pools asks for the water to be tested before use.",
+      "Families with young children often ask us about safety as well as cleanliness. We keep the water balanced and check that drain and suction covers are fitted and intact. We also remind owners that Dubai Municipality's guidance for private pools asks owners to test the water before use.",
     ],
     faqs: [
       {
@@ -1004,17 +1004,17 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Pool repair and maintenance for private pools in The Springs and The Meadows: pump and filter repairs, cleaning and water balancing. Free quote on WhatsApp.",
     quickAnswer:
-      "Pool maintenance in The Springs and The Meadows covers private pools in the communities' villas and the townhouses that have one: cleaning, water testing and balancing, and pump and filter care. Community pools are run by the master community, so our work is on the pool in your own garden.",
+      "Pool maintenance in The Springs and The Meadows covers private pools in the communities' villas and the townhouses that have one: cleaning, water testing and balancing, and pump and filter care. The master community runs the community pools, so we work on the pool in your own garden.",
     paragraphs: [
-      "The Meadows' larger villas commonly have a private pool, while in The Springs most townhouse owners use the community pools and only some have added a pool of their own. Pools added to a townhouse garden are often small and close to the house, with the pump and filter in a compact enclosure where airflow is limited, so we check that the motor is not overheating and that the enclosure drains properly.",
-      "Both communities are built around landscaped lakes, and the greenery that makes them pleasant also drops leaves, seed pods and pollen into pools. In spring, pollen can leave a yellow film that looks like algae; we tell the two apart before deciding on treatment.",
-      "If you are adding or modifying a pool, community approval is usually needed first. We maintain and repair existing pools, and for structural work we will tell you honestly if it is outside what we do.",
+      "The Meadows' larger villas commonly have a private pool, while most townhouse owners in The Springs use the community pools and only some have added a pool of their own. Pools added to a townhouse garden are often small and close to the house, with the pump and filter in a compact enclosure with little airflow. We check that the motor is not overheating and that the enclosure drains properly.",
+      "Both communities surround landscaped lakes, and the greenery that makes them pleasant also drops leaves, seed pods and pollen into pools. In spring, pollen can leave a yellow film that looks like algae, so we tell the two apart before deciding on treatment.",
+      "If you are adding or modifying a pool, you usually need community approval first. We maintain and repair existing pools, and we tell you honestly if structural work is outside what we do.",
     ],
     faqs: [
       {
         question: "Do you service community pools in The Springs or The Meadows?",
         answer:
-          "Community pools are managed by the master community, so we work on private pools at individual villas and townhouses.",
+          "The master community manages the community pools, so we work on private pools at individual villas and townhouses.",
       },
       {
         question: "Is the yellow film on my pool algae?",
@@ -1032,7 +1032,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Pools in Emirates Hills are usually larger and more complex than elsewhere in Dubai: overflow or infinity edges with a balance tank, spas, fountains and lighting, each with its own pump or valve. More equipment means more to check, and a problem in one part, such as a balance tank running low, can show up somewhere else as a pump drawing air.",
       "Large pools hold a lot of water, so getting the chemistry wrong is expensive to correct. We test before adding anything, record the readings and adjust gradually rather than dosing heavily, which also protects finishes such as natural stone and glass mosaic.",
-      "Many villas here have household staff and security at the gate. We agree visit times in advance, check in on arrival and leave a short report of what was done, so the owner has a record even when they are away.",
+      "Many villas here have household staff and security at the gate. We agree visit times in advance, check in on arrival and leave a short report of the work, so the owner has a record even when they are away.",
     ],
     faqs: [
       {
@@ -1054,7 +1054,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Pool maintenance on Palm Jumeirah looks after the private pools of the frond villas: cleaning, testing and balancing the water, and pump and filter care. Being on the sea, these pools take in more wind-blown sand and salt spray than pools inland, which affects both the water and the equipment.",
     paragraphs: [
-      "Frond villas sit right on the water, and the sea breeze carries fine sand onto the pool deck and into the water most days. Sand sinks to the floor and is pulled into the filter, so vacuuming and filter cleaning are the core of a Palm pool service, more than adding chemicals.",
+      "Frond villas sit right on the water, and the sea breeze carries fine sand onto the pool deck and into the water most days. The sand sinks to the floor and the pump pulls it into the filter, so vacuuming and filter cleaning matter more than chemicals in a Palm pool service.",
       "Salt in the air also settles on metal around the pool: pump housings, ladders, handrails and light fittings. We look for corrosion on fittings and connections during each visit, because a corroded union or clamp is a common cause of slow leaks and air getting into the pump.",
       "Many Palm villas are holiday homes or are empty for part of the year. A pool left without circulation turns green within days in summer, so for owners who are away we can keep a regular schedule and send photos after each visit.",
     ],
@@ -1080,7 +1080,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "On windy days and during sandstorms, Arabian Ranches pools can collect a visible layer of sand in a single afternoon. Fine sand passes through a skimmer and loads the filter, and a filter that is not backwashed or cleaned in time slows the circulation and lets the water turn cloudy. After a storm we vacuum to waste where needed and clean the filter before balancing the water.",
       "Many villas in the original Ranches phases are now well established, and their pool equipment may be original too. Pumps and filters that have run for many years are worth a closer look, and we tell you plainly whether a part is due for replacement or still has life left in it.",
-      "Family pools are used hard in the cooler months and often sit unused in the hottest weeks. We adjust the visit schedule to how the pool is used, rather than a fixed plan, and keep the water balanced year round.",
+      "Families use their pools hard in the cooler months, and the pools often sit unused in the hottest weeks. We adjust the visit schedule to how you use the pool, rather than following a fixed plan, and keep the water balanced year round.",
     ],
     faqs: [
       {
@@ -1111,7 +1111,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Why is there mould in my Dubai Marina bathroom?",
         answer:
-          "Usually because moist air is not being extracted. A weak or failed extract fan, or a door kept closed after showers, lets condensation sit on cold surfaces. We check and repair the fan and treat the affected areas.",
+          "Usually because nothing extracts the moist air. A weak or failed extract fan, or a door kept closed after showers, lets condensation sit on cold surfaces. We check and repair the fan and treat the affected areas.",
       },
       {
         question: "Do you arrange access with my tower management?",
@@ -1156,15 +1156,15 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Apartment maintenance in DAMAC Hills covers repairs and upkeep in the community's newer apartment buildings: AC, plumbing, electrical, doors and fittings, and the snagging issues that tend to surface in the first years after handover. Check whether your developer warranty still covers a defect before you pay for a repair.",
     paragraphs: [
-      "Because most DAMAC Hills apartments are relatively new, many calls are about issues that appear in the first years of use: sealant gaps around baths and showers, doors that drop or rub as the building settles, loose fittings and sockets, and AC units that were never properly commissioned. These are small jobs, but they get worse if left.",
-      "If your unit is still within the developer's defects liability period, a structural or installation defect may be the developer's to fix. We will point out when a fault looks like it may be covered, so you can raise it before paying for a repair.",
+      "Most DAMAC Hills apartments are relatively new, so many calls are about problems that appear in the first years of use. Typical ones are sealant gaps around baths and showers, doors that drop or rub as the building settles, loose fittings and sockets, and AC units nobody commissioned properly. These are small jobs, but they get worse if left.",
+      "If your unit is still within the developer's defects liability period, the developer may have to fix a structural or installation defect. We point out when a fault looks like it may be covered, so you can raise it before paying for a repair.",
       "Owners who bought to rent out often live elsewhere. We can handle the repairs, send photos before and after, and coordinate with your tenant for access so you do not need to be there.",
     ],
     faqs: [
       {
         question: "Is my DAMAC Hills apartment still under warranty?",
         answer:
-          "Check your sale documents for the defects liability period. We will tell you when a fault looks like a defect that may be covered, so you can raise it with the developer first.",
+          "Check your sale documents for the defects liability period. We will tell you when a fault looks like a defect the developer may cover, so you can raise it with them first.",
       },
       {
         question: "Can you deal with my tenant directly?",
@@ -1178,10 +1178,10 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Apartment maintenance in Business Bay: AC, plumbing, electrical and handover repairs in canal-side towers, with visits planned around work hours.",
     quickAnswer:
-      "Apartment maintenance in Business Bay covers repairs inside the area's residential towers: AC fan coil units, plumbing, electrical, doors and fittings. Many residents work long hours and many units are investor-owned, so we plan visits early, late or with a key holder, and arrange building access in advance.",
+      "Apartment maintenance in Business Bay covers repairs inside the area's residential towers: AC fan coil units, plumbing, electrical, doors and fittings. Many residents work long hours and investors own many units, so we plan visits early, late or with a keyholder, and arrange building access in advance.",
     paragraphs: [
       "Business Bay mixes residential and office towers, and residents are often out all day. We offer early-morning and evening slots where the building allows, and can collect keys from a concierge or property manager so a repair can happen while you are at work.",
-      "A large share of Business Bay apartments are owned by investors and let through agents. When a tenant reports a fault, we can inspect, send photos and an itemised quote to the owner or agent, and carry out the repair once approved, so nobody has to coordinate it in person.",
+      "Investors own a large share of Business Bay apartments and let them through agents. When a tenant reports a fault, we can inspect, send photos and an itemised quote to the owner or agent, and carry out the repair once they approve it, so nobody has to coordinate it in person.",
       "Buildings along the canal are mostly on district cooling, and the most common AC complaints are water dripping from the fan coil unit and rooms that stay warm. Both usually trace back to a blocked drain or dirty coil inside the apartment rather than the building's chilled water.",
     ],
     faqs: [
@@ -1193,7 +1193,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Do you send quotes to landlords or agents for approval?",
         answer:
-          "Yes. We inspect, then send photos and an itemised quote to whoever approves the work, and start once it is agreed.",
+          "Yes. We inspect, then send photos and an itemised quote to whoever approves the work, and start once they agree.",
       },
     ],
   },
@@ -1204,7 +1204,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Apartment maintenance in Jumeirah Village Circle covers repairs in the community's many mid-rise apartment buildings: snagging and handover issues in newly completed buildings, AC service and repair, plumbing, electrical, doors and fittings. We work for owners, tenants and property managers across JVC's districts.",
     paragraphs: [
-      "New buildings are still being completed across JVC, and handover is when many small defects come to light: doors that do not close, sealant missing around wet areas, sockets that are loose or not working, and AC units that leak or were left with protective film on the coil. A snagging list fixed early saves bigger repairs later.",
+      "Developers are still completing new buildings across JVC, and handover is when many small defects come to light: doors that do not close, missing sealant around wet areas, loose or dead sockets, and AC units that leak or still have protective film on the coil. Fixing a snagging list early saves bigger repairs later.",
       "Older JVC buildings have their own pattern of faults: split AC units overdue for cleaning, mixer taps and cisterns that drip, and wear from several tenancies. We handle both kinds of building, and can combine several small jobs into a single visit.",
       "JVC's roads and building entrances can be confusing to find, and parking is limited at some buildings. Share your building name and district number when you book, and we will plan the visit so the technician arrives on time.",
     ],
@@ -1226,11 +1226,11 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Apartment maintenance in Jumeirah Lake Towers: AC fan coil units, plumbing, electrical and wear repairs in cluster towers, with access arranged.",
     quickAnswer:
-      "Apartment maintenance in Jumeirah Lake Towers covers repairs inside the cluster towers around the lakes: AC fan coil units, plumbing, electrical, doors and fittings, and the wear that comes with buildings that have been lived in since the late 2000s. We arrange building access and work within each tower's rules.",
+      "Apartment maintenance in Jumeirah Lake Towers covers repairs inside the cluster towers around the lakes: AC fan coil units, plumbing, electrical, doors and fittings. It also covers the wear that comes with buildings people have lived in since the late 2000s. We arrange building access and work within each tower's rules.",
     paragraphs: [
       "Many JLT towers have been occupied for over fifteen years, so original fittings are reaching the end of their life: mixer cartridges that drip, cisterns that keep running, worn door closers and hinges, and light fittings that flicker. Replacing them together often costs less than repeated call-outs.",
       "Most JLT towers run on district cooling, with a fan coil unit in each room or zone. Older units with years of dust on the coil cool poorly and can drip, and a thorough clean of the coil, drain and blower usually restores them without replacing anything.",
-      "JLT towers are grouped into clusters, and each building has its own management and access rules. Tell us your cluster letter and tower when you book, and we will arrange registration with the building before the visit.",
+      "JLT towers sit in clusters, and each building has its own management and access rules. Tell us your cluster letter and tower when you book, and we will arrange registration with the building before the visit.",
     ],
     faqs: [
       {
@@ -1253,9 +1253,9 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "AC duct cleaning in Motor City removes the dust that builds up in the ducts, vents and grilles of the area's apartments and townhouses. We inspect first, clean the ductwork and every grille, check the filter and condensate drain, and test the airflow in each room before we leave.",
     paragraphs: [
-      "Motor City sits next to open land and the Dubai Autodrome, and on windy days fine dust finds its way into homes through doors, windows and the AC's fresh-air intake. Over time it collects inside the ducts and on the vents, and the first sign is often grey streaks around the ceiling grilles or dust settling again soon after cleaning.",
-      "Apartments in Motor City's buildings usually have a ducted unit in a false ceiling serving several rooms, while townhouses have longer runs across two floors. In both, a dirty filter or a blocked return grille is often mistaken for dirty ducts, so we check those first and only recommend full duct cleaning when the inspection shows it is needed.",
-      "If one room in a Motor City townhouse is always warmer, the cause may be a crushed or disconnected flexible duct above the ceiling rather than dirt. We look for this while the ceiling access is open and tell you if a repair is needed.",
+      "Motor City sits next to open land and the Dubai Autodrome, and on windy days fine dust finds its way into homes through doors, windows and the AC's fresh-air intake. Over time, it collects inside the ducts and on the vents, and the first sign is often grey streaks around the ceiling grilles or dust settling again soon after cleaning.",
+      "Apartments in Motor City's buildings usually have a ducted unit in a false ceiling serving several rooms, while townhouses have longer runs across two floors. In both, people often mistake a dirty filter or a blocked return grille for dirty ducts, so we check those first and recommend full duct cleaning only when the inspection shows the ducts need it.",
+      "If one room in a Motor City townhouse is always warmer, the cause may be a crushed or disconnected flexible duct above the ceiling rather than dirt. We look for this while the ceiling access is open and tell you if it needs a repair.",
     ],
     faqs: [
       {
@@ -1301,7 +1301,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "AC duct cleaning in Dubai Hills Estate removes dust from the ducts, vents and grilles of the community's villas, townhouses and apartments. In a community where building work has continued for years, construction dust inside new homes' ducts is one of the most common reasons owners book a clean.",
     paragraphs: [
-      "Dubai Hills Estate has been built in phases, and many homes were handed over while neighbouring plots were still under construction. Fine cement and gypsum dust can enter the ductwork during fit-out or settle in the system afterwards, and it is blown back into the rooms when the AC runs. A first duct clean after moving into a newly handed-over home is a common request.",
+      "Developers have built Dubai Hills Estate in phases, and many homes were handed over while neighbouring plots were still under construction. Fine cement and gypsum dust can enter the ductwork during fit-out or settle in the system afterwards, and the AC blows it back into the rooms when it runs. A first duct clean after moving into a newly handed-over home is a common request.",
       "Villas and townhouses here use ducted systems with ceiling grilles in every room, while apartments usually have a ducted unit above a false ceiling. We inspect the ducts with the access panels open and show you what we find before cleaning.",
       "If your home also needs the AC units serviced, our [[AC maintenance and repair in Dubai Hills Estate|/services/ac-maintenance-repair/dubai-hills-estate]] team can do it on the same visit, so the ducts and the units are both clean.",
     ],
@@ -1324,7 +1324,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Water tank cleaning for Mirdif villas: tanks drained, sediment removed, cleaned and disinfected, and lids and fittings checked. Free quote.",
     quickAnswer:
-      "Water tank cleaning in Mirdif is for the storage tanks that supply many of the area's villas: draining the tank, removing sediment, cleaning and disinfecting the inside, and checking the lid, float valve and fittings. Many Mirdif villas are long established, so their tanks may have years of sediment if they have not been cleaned regularly.",
+      "Water tank cleaning in Mirdif covers the storage tanks that supply many of the area's villas: draining the tank, removing sediment, cleaning and disinfecting the inside, and checking the lid, float valve and fittings. Many Mirdif villas are long-established, so their tanks may hold years of sediment if nobody has cleaned them regularly.",
     paragraphs: [
       "Mirdif villas commonly have a ground or rooftop storage tank that feeds the house. In an older villa, the tank, its lid and the pipework around it may be original, and sediment builds up on the floor of the tank over the years. Signs of a tank that needs attention include sandy or discoloured water at the taps, a smell from the water, and filters or aerators that clog quickly.",
       "We drain the tank, remove the sediment, scrub and rinse the walls and floor, disinfect it and refill it. While it is empty we check the float valve, overflow and outlet, and whether the lid seals properly, since a loose or broken lid lets in dust, insects and sunlight.",
@@ -1350,7 +1350,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Water tank cleaning in Arabian Ranches is for villas that store their water in a tank: we drain it, remove sediment, clean and disinfect the inside and refill it, then check the lid and fittings. Desert dust getting into a poorly sealed tank is the problem we see most in the Ranches.",
     paragraphs: [
-      "Arabian Ranches borders the desert, and fine sand is carried into anything that is not sealed. A tank lid that has warped, cracked or lost its seal lets sand settle in the tank, where it shows up as grit in the taps and wears washers and cartridges faster. Checking and, if needed, replacing the lid is as important as cleaning the tank.",
+      "Arabian Ranches borders the desert, and the wind carries fine sand into anything that is not sealed. A tank lid that has warped, cracked or lost its seal lets sand settle in the tank. It then shows up as grit in the taps and wears washers and cartridges faster, so checking the lid, and replacing it if needed, matters as much as cleaning the tank.",
       "If your villa has a water filter or softener, a tank full of sediment shortens its life. Cleaning the tank first, then changing the filter cartridges, gets the most out of the system.",
       "Not every Ranches villa has a storage tank. If you are not sure whether yours does, or where it is, send us a photo of the plant area and we will tell you before booking.",
     ],
@@ -1375,7 +1375,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Painting services in Dubai Hills Estate cover the villas of Sidra, Maple, Club Villas and the Vistas, and the apartments of Park Heights, Collective and the buildings near Dubai Hills Mall. Common jobs are repainting before moving in or out, feature walls, refreshing walls marked by everyday life and restoring sun-faded exterior surfaces in the same or an approved colour.",
     paragraphs: [
-      "Many Dubai Hills homes were handed over in the last few years with the developer's standard neutral paint. Owners often repaint before moving in to choose their own colours, add a feature wall or cover marks left by the move. Interior work in a new home is usually straightforward, as the walls are in good condition and need only light preparation.",
+      "Developers handed over many Dubai Hills homes in the last few years with standard neutral paint. Owners often repaint before moving in to choose their own colours, add a feature wall or cover marks left by the move. Interior work in a new home is usually straightforward, because the walls are in good condition and need only light preparation.",
       "Exterior walls, boundary walls and garden features face the full afternoon sun, and some colours fade or chalk within a few years. Communities like Dubai Hills usually set rules for exterior colours, so check with the community before changing a colour; repainting in the original colour is normally simpler.",
       "For tenants, many contracts ask for walls to be returned in their original condition. A move-out repaint in the same colour, with marks and holes filled first, is one of the most common painting jobs we do in the community.",
       "Dubai Hills apartments, in buildings such as Park Heights and Collective, are mostly interior work: walls, ceilings and doors repainted within the building's working hours. Townhouses and villas add stairwells, double-height living rooms and boundary walls, which need access equipment and more preparation, so we quote villas and apartments differently.",
@@ -1385,7 +1385,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Can I change the exterior colour of my Dubai Hills villa?",
         answer:
-          "Check with your community first, as exterior colours are usually controlled. Repainting in the existing colour is normally allowed and we can match it.",
+          "Check with your community first, because it usually controls exterior colours. Repainting in the existing colour is normally allowed, and we can match it.",
       },
       {
         question: "Do you repaint Dubai Hills apartments when tenants move out?",
@@ -1407,7 +1407,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Painting services in Al Barsha cover the area's independent villas and low-rise apartment buildings: interior repaints, crack and damp repair before painting, move-in and move-out repaints, and villa exterior and boundary walls. Many properties here are well established, so preparation is a bigger part of the job than in newer communities.",
     paragraphs: [
-      "Walls in an older Al Barsha villa or apartment have usually been painted several times, sometimes with different types of paint. Hairline cracks, flaking patches and old repairs that were never sanded flat show through a new coat, so we scrape, fill, sand and prime the problem areas before painting rather than rolling straight over them.",
+      "Walls in an older Al Barsha villa or apartment have usually had several coats over the years, sometimes in different types of paint. Hairline cracks, flaking patches and old repairs nobody sanded flat show through a new coat, so we scrape, fill, sand and prime the problem areas before painting rather than rolling straight over them.",
       "Damp patches near bathrooms, AC units and external walls are common in older buildings. Painting over them without finding the cause means the stain comes back, so we tell you if the source needs a plumbing or AC repair first.",
       "Al Barsha has a steady turnover of tenants, and move-out repaints are one of our most frequent jobs here: holes filled, marks removed and walls returned to their original colour before the handover inspection. For villa owners, we also repaint exterior and boundary walls faded by the sun.",
       "Independent villas often pair inside work with [[exterior painting|/services/exterior-painting]] of the boundary wall and gate; [[villa painting|/services/villa-painting]] sets out the full scope, and the [[Al Barsha|/areas/al-barsha]] page lists our other services here.",
@@ -1416,7 +1416,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "My Al Barsha apartment has damp patches. Can you just paint over them?",
         answer:
-          "Not if the cause is still there. We check where the damp comes from first; once a leak or AC drain is fixed and the wall has dried, we treat and repaint it.",
+          "Not while the cause is still there. We check where the damp comes from first. Once someone fixes the leak or AC drain and the wall has dried, we treat and repaint it.",
       },
       {
         question: "Do you repaint Al Barsha villas outside as well as inside?",
@@ -1430,11 +1430,11 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Painting services in Jumeirah for older villas and their extensions: crack and render repair, coastal exteriors and full interior repaints. Free quote.",
     quickAnswer:
-      "Painting services in Jumeirah are mostly for the area's established villas, many of them decades old and extended over the years: interior repaints, exterior walls exposed to coastal sun and humidity, and the crack and render repairs these older walls need before any paint goes on.",
+      "Painting services in Jumeirah are mostly for the area's established villas, many of them decades old and extended over the years. Typical jobs are interior repaints, exterior walls exposed to coastal sun and humidity, and the crack and render repairs these older walls need before any paint goes on.",
     paragraphs: [
-      "Jumeirah villas were built over several decades, and many have been extended or remodelled, so one house can have walls of different ages and materials. Where an extension meets the original structure, cracks often open along the joint. We open up and fill these properly before painting, because a crack that is only painted over reappears within months.",
-      "Villas near the beach take both strong sun and humid, salty air. Exterior paint fades and chalks faster on sun-facing walls, and render can blister where moisture is trapped. A coastal exterior job starts with washing the walls, repairing loose render and priming, then a coating suited to the conditions.",
-      "Large Jumeirah villas often have high ceilings, staircases and decorative details such as cornices and arches. We plan safe access for double-height areas and paint detailed work by hand, so a full interior repaint can be finished room by room while you live in the house.",
+      "Builders put up Jumeirah's villas over several decades, and owners have extended or remodelled many of them, so one house can have walls of different ages and materials. Where an extension meets the original structure, cracks often open along the joint. We open up and fill these properly before painting, because a crack that is only painted over reappears within months.",
+      "Villas near the beach take both strong sun and humid, salty air. Exterior paint fades and chalks faster on sun-facing walls, and render can blister where moisture is trapped. We start a coastal exterior job by washing the walls, repairing loose render and priming, then apply a coating suited to the conditions.",
+      "Large Jumeirah villas often have high ceilings, staircases and decorative details such as cornices and arches. We plan safe access for double-height areas and paint detailed work by hand, so we can finish a full interior repaint room by room while you live in the house.",
       "A full repaint usually takes in doors, frames and skirting as well as the walls, see [[door painting|/services/door-painting]]; for the whole house, see [[villa painting|/services/villa-painting]]. Our other Jumeirah services are on the [[Jumeirah|/areas/jumeirah]] page.",
     ],
     faqs: [
@@ -1459,7 +1459,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Pest control in International City treats apartments, shops and restaurants across the country clusters for cockroaches, bed bugs, ants and rodents. Buildings here are low-rise, densely occupied and often rented to several tenants in turn, so we find where the pests come from before treating, then advise what the tenant and the building each need to do.",
     paragraphs: [
-      "International City is made up of low-rise blocks where many flats share walls, drains and service ducts, and units change tenants often. Cockroaches and bed bugs move easily between neighbouring flats in that kind of building, which is why a treatment works best when the whole flat is inspected, not just the kitchen.",
+      "International City is made up of low-rise blocks where many flats share walls, drains and service ducts, and units change tenants often. Cockroaches and bed bugs move easily between neighbouring flats in that kind of building, so a treatment works best when we inspect the whole flat, not just the kitchen.",
       "Ground-floor shops, restaurants and food outlets in the clusters attract pests to the bin areas and drains around the buildings. We treat commercial units outside trading hours where possible and tell owners which entry points to seal.",
       "If neighbouring flats or the building's garbage room are part of the problem, we say so plainly, so you can raise it with the landlord or building management rather than paying for repeat treatments.",
     ],
@@ -1483,7 +1483,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Pest control in Deira covers older apartment buildings, shops, restaurants, warehouses and staff accommodation around the Creek and the souks. Cockroaches and rodents are the most common problems in this dense, older district, so each job starts with finding the entry points and harbourage before any treatment.",
     paragraphs: [
-      "Much of Deira was built decades ago, with tightly packed buildings, shared drainage and ground-floor trading. Older drain lines, gaps around pipes and cluttered store rooms give cockroaches and rodents places to hide, so sealing and clearing are part of the advice we give after treating.",
+      "Builders put up much of Deira decades ago, with tightly packed buildings, shared drainage and ground-floor trading. Older drain lines, gaps around pipes and cluttered store rooms give cockroaches and rodents places to hide, so after treating we advise on sealing and clearing.",
       "Restaurants, groceries and food stores need treatment that fits around trading and stock. We plan visits early, late or on quieter days and treat kitchens, store rooms and drains without contaminating food areas.",
       "Staff accommodation and shared flats need every room treated together; treating one room while pests live on in the next is the usual reason a problem keeps coming back.",
     ],
@@ -1496,7 +1496,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Can you treat a Deira restaurant without closing it?",
         answer:
-          "Usually, yes. We schedule the treatment outside service hours and explain what has to be covered or moved, so the kitchen can reopen as planned.",
+          "Usually, yes. We schedule the treatment outside service hours and explain what you need to cover or move, so the kitchen can reopen as planned.",
       },
     ],
   },
@@ -1533,7 +1533,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Independent villas in Al Barsha are not maintained by a community, so the owner is responsible for pests inside and out. Gardens, outdoor stores, roof water tanks and drains are common sources, and rodents can get in through gaps around garden walls and pipes.",
       "In the older apartment buildings, cockroaches tend to come up through kitchen and bathroom drains and shared shafts. Treating the drains and sealing gaps around pipes helps a flat stay clear between tenants.",
-      "Villas used as offices or clinics, which are common in parts of Al Barsha, can be treated outside working hours.",
+      "We can treat villas used as offices or clinics, which are common in parts of Al Barsha, outside working hours.",
     ],
     faqs: [
       {
@@ -1553,10 +1553,10 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Pest control in Dubai Marina apartments: cockroach, bed bug and ant treatment in towers and holiday lets, with access arranged with your building.",
     quickAnswer:
-      "Pest control in Dubai Marina is mostly treatment inside high-rise apartments and holiday lets: cockroaches coming up through drains and service shafts, ants, and bed bugs brought in with luggage. We arrange access with your tower's management and plan the visit so the flat can be used again the same day where possible.",
+      "Pest control in Dubai Marina is mostly treatment inside high-rise apartments and holiday lets: cockroaches coming up through drains and service shafts, ants, and bed bugs that arrive with luggage. We arrange access with your tower's management and plan the visit so you can use the flat again the same day where possible.",
     paragraphs: [
       "In a tower, pests rarely start in one flat. Cockroaches travel through drains, shared risers and garbage chute rooms, so we treat kitchen and bathroom drains and the gaps around pipes, not just the cupboards where you saw them.",
-      "Many Marina apartments are short-term rentals, where bed bugs arrive in guests' luggage. Owners and operators can book a treatment between bookings, with the room prepared beforehand so it can be cleaned and re-let quickly.",
+      "Many Marina apartments are short-term rentals, where bed bugs arrive in guests' luggage. Owners and operators can book a treatment between bookings and prepare the room beforehand, so it can be cleaned and re-let quickly.",
       "If the source is a shared area such as a chute room or a neighbouring flat, we tell you, so you can ask building management to deal with it.",
     ],
     faqs: [
@@ -1580,7 +1580,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Pest control in Business Bay covers apartments, hotel apartments, offices and food outlets in the towers along the canal. Office pantries and restaurant kitchens attract cockroaches and ants, while apartments and short lets need cockroach and bed bug treatment, so we inspect each unit and time the visit around its use.",
     paragraphs: [
       "Offices in Business Bay usually want pest control done when staff are out. We treat pantries, kitchens, washrooms and drains early in the morning, in the evening or at weekends, as your building allows.",
-      "Cafés and restaurants on the lower floors of the towers need regular treatment of kitchens and drains, planned around service so food areas are protected.",
+      "Cafés and restaurants on the lower floors of the towers need regular treatment of kitchens and drains, planned around service to protect food areas.",
       "In residential towers, as in the rest of Business Bay, pests travel through drains and service shafts, so treating the drains and sealing gaps around pipes matters as much as treating the visible areas.",
     ],
     faqs: [
@@ -1628,14 +1628,14 @@ export const areaGuides: Record<string, AreaGuide> = {
       "AC repair in International City covers apartments, shops and small offices across the country clusters. Most calls are for units that stop cooling, leak water or get noisy after years of heavy summer use. We check which system the building has, find the fault and quote before repairing.",
     paragraphs: [
       "Buildings in International City are a mix of older and newer blocks, and the AC system depends on the building. We check whether your flat has its own split units or takes cooling from a central system before diagnosing, because the fix and who is responsible for it differ.",
-      "Many flats are rented, and AC units often go without regular cleaning between tenants. Dirty filters and coils, blocked drain lines and worn fan motors are the usual causes of weak cooling and water dripping indoors.",
+      "Many flats are rented, and AC units often go without regular cleaning between tenants. The usual causes of weak cooling and water dripping indoors are dirty filters and coils, blocked drain lines and worn fan motors.",
       "Shops and offices on the ground floors run their AC all day. We can service them early or late to avoid closing during business hours.",
     ],
     faqs: [
       {
         question: "Why is water dripping from my International City AC?",
         answer:
-          "Usually the drain line or tray is blocked with dust and sludge, or the coil is iced up from a dirty filter. We clean the drain and coil and check the unit is draining properly.",
+          "Usually, dust and sludge block the drain line or tray, or a dirty filter has iced up the coil. We clean the drain and coil and check the unit drains properly.",
       },
       {
         question: "Do you repair AC for shops in International City?",
@@ -1683,7 +1683,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Why does my Al Barari villa AC leak water?",
         answer:
-          "Most often the condensate drain is blocked, which humidity makes more likely. We clear and flush the drain line, check the tray and pump if fitted, and look for the cause.",
+          "Most often the condensate drain is blocked, and humidity makes that more likely. We clear and flush the drain line, check the tray and pump if fitted, and look for the cause.",
       },
       {
         question: "Do you service ducted AC in Al Barari villas?",
@@ -1699,7 +1699,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Plumbing services in Jumeirah Village Circle cover the community's apartment buildings and its townhouses and villas. Typical jobs are leaks under sinks, dripping mixers, slow shower drains, water heater faults and snags in newly handed-over units, all diagnosed first and quoted before work starts.",
     paragraphs: [
-      "Many JVC buildings were finished recently, and new units often have small plumbing snags: loose connections under basins, mixers that drip, shower drains that empty slowly or toilets that keep running. These are quick fixes, and worth doing before they damage cabinets or flooring.",
+      "Many JVC buildings are recently finished, and new units often have small plumbing snags: loose connections under basins, mixers that drip, shower drains that empty slowly or toilets that keep running. These are quick fixes, and worth doing before they damage cabinets or flooring.",
       "With tenants moving in and out regularly, landlords often book a plumbing check between tenancies to fix leaks and blockages before the next handover inspection.",
       "Townhouses and villas add jobs apartments do not have, such as outdoor taps, garden irrigation connections and the home's own water heater.",
     ],
@@ -1721,10 +1721,10 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Plumber in International City: blocked drains, leaks, low water pressure, water heaters and bathroom repairs for apartments, shops and restaurants.",
     quickAnswer:
-      "Plumbing services in International City cover apartments, shops and restaurants across the country clusters. In these well-used buildings the most common jobs are blocked kitchen and bathroom drains, leaking pipes and fittings, weak water flow and worn water heaters, each checked and quoted before repair.",
+      "Plumbing services in International City cover apartments, shops and restaurants across the country clusters. In these well-used buildings, the most common jobs are blocked kitchen and bathroom drains, leaking pipes and fittings, weak water flow and worn water heaters. We check and quote each one before repairing it.",
     paragraphs: [
-      "Flats in International City are heavily used, often by several people, and kitchen drains block with grease and food waste. We clear the blockage and check the trap and pipework, so it does not recur a week later.",
-      "Worn mixers, cistern parts and water heater thermostats are common in older units. We replace them with parts matched to what is installed and tell you when an old heater is better replaced.",
+      "Several people often share an International City flat, and kitchen drains block with grease and food waste. We clear the blockage and check the trap and pipework, so it does not come back a week later.",
+      "Worn mixers, cistern parts and water heater thermostats are common in older units. We replace them with parts that match what is installed and tell you when an old heater is better replaced.",
       "Restaurants and food outlets on the ground floors need grease-related drain work done quickly and outside service where possible.",
     ],
     faqs: [
@@ -1736,7 +1736,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "Why is the water pressure low in my International City flat?",
         answer:
-          "It can be scale in the mixers or aerators, a partly closed valve, a fault in the flat's pipework or the building's supply. We check the flat side and tell you if the building needs to look at its pumps.",
+          "It can be scale in the mixers or aerators, a partly closed valve, a fault in the flat's pipework or a problem with the building's supply. We check the flat side and tell you if the building needs to look at its pumps.",
       },
     ],
   },
@@ -1796,7 +1796,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Electrical services in International City cover apartments, shops and restaurants across the country clusters. Typical calls are sockets and switches that have stopped working, lights that flicker, breakers that trip under heavy load and new points for appliances, all diagnosed and quoted before the repair.",
     paragraphs: [
-      "Flats in International City are often shared and run several appliances at once: AC units, fridges, water heaters, kettles and washing machines. Overloaded extension leads and adaptors are a common cause of tripping and scorched sockets, so we add properly rated sockets where they are needed instead of more adaptors.",
+      "Several people often share an International City flat and run several appliances at once: AC units, fridges, water heaters, kettles and washing machines. Overloaded extension leads and adaptors are a common cause of tripping and scorched sockets, so we add properly rated sockets where you need them instead of more adaptors.",
       "Shops and restaurants on the ground floors run fridges, display lighting and kitchen equipment all day. We repair faults quickly and can schedule rewiring or new points outside trading hours.",
       "In older units, worn switches, loose connections and tired light fittings are worth replacing before they fail. We tell you which parts are fine to keep.",
     ],
@@ -1804,7 +1804,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         question: "My International City flat's socket is burnt. Is it dangerous?",
         answer:
-          "A scorched socket means a loose connection or an overload, and it should not be used. Switch off that circuit at the board and book a repair; we replace the socket and check the wiring behind it.",
+          "A scorched socket means a loose connection or an overload, so stop using it. Switch off that circuit at the board and book a repair; we replace the socket and check the wiring behind it.",
       },
       {
         question: "Can you add sockets in my International City shop?",
@@ -1818,9 +1818,9 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Villa maintenance in Al Barsha for independent family villas: AC, plumbing, electrical, roof tanks, painting and repairs, as one-off visits or a yearly plan.",
     quickAnswer:
-      "Villa maintenance in Al Barsha looks after independent family villas in Al Barsha 1, 2, 3 and Al Barsha South. With no master community to handle shared systems, the owner is responsible for everything from the roof tank to the boundary wall, so we cover AC, plumbing, electrical, painting and repairs in one visit or on a yearly plan.",
+      "Villa maintenance in Al Barsha looks after independent family villas in Al Barsha 1, 2, 3 and Al Barsha South. No master community handles shared systems here, so the owner is responsible for everything from the roof tank to the boundary wall. We cover AC, plumbing, electrical, painting and repairs in one visit or on a yearly plan.",
     paragraphs: [
-      "Many Al Barsha villas have stood for twenty years or more and have been extended or reworked over time. Pumps, roof water tanks, water heaters and electrical boards from different periods sit side by side, so an inspection comes before any quote.",
+      "Many Al Barsha villas have stood for twenty years or more, and owners have extended or reworked them over time. Pumps, roof water tanks, water heaters and electrical boards from different periods sit side by side, so we inspect before we quote.",
       "Each villa has its own pump and rooftop or underground water tank. Low pressure, noisy pumps and dirty tanks are common calls, and they are easy to include in a regular maintenance visit.",
       "Boundary walls, gates, outdoor majlis areas and flat roofs face the sun every day. Repainting, resealing and waterproofing them before the summer avoids larger repairs later.",
     ],
@@ -1844,7 +1844,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Villa maintenance in Jumeirah Park covers the community's detached Legacy, Regional and Heritage villas: AC, plumbing, electrical, garden lighting, painting and general repairs. With homes now well over a decade old, owners and landlords are moving from fixing breakdowns to planned upkeep, which we offer as one-off visits or a yearly plan.",
     paragraphs: [
-      "Jumeirah Park villas are large, with several AC zones, more than one water heater and long runs of pipework to bathrooms on both floors. A planned visit checks all of them together, so a worn part is replaced before it fails in the summer.",
+      "Jumeirah Park villas are large, with several AC zones, more than one water heater and long runs of pipework to bathrooms on both floors. A planned visit checks all of them together, so we replace a worn part before it fails in the summer.",
       "The three villa styles differ in layout and finishes, and many owners have extended or remodelled. We note how your villa is set up on the first visit, so later visits start from what is actually installed.",
       "Gardens on the bigger plots bring outdoor work too: irrigation leaks near the house, garden and façade lighting, and paint and sealant on exterior walls and pergolas.",
     ],
@@ -1866,7 +1866,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Water leak detection in The Springs and The Meadows: hidden leaks in townhouses and villas traced to the source, from bathrooms to garden pipes.",
     quickAnswer:
-      "Leak detection in The Springs and The Meadows traces hidden water leaks in the communities' townhouses and villas. With homes now around twenty years old, original pipework, bathroom waterproofing and garden supply lines are the usual sources, so we find the exact point of the leak before anything is opened up.",
+      "Leak detection in The Springs and The Meadows traces hidden water leaks in the communities' townhouses and villas. With homes now around twenty years old, the usual sources are the original pipework, bathroom waterproofing and garden supply lines, so we find the exact point of the leak before we open anything up.",
     paragraphs: [
       "In older Springs townhouses, a damp patch on a ground-floor ceiling is often a failed shower tray seal or bathroom waterproofing upstairs rather than a burst pipe. Finding which one it is decides whether the repair is a small reseal or a bathroom that needs re-waterproofing.",
       "A water bill that has risen with no visible leak can point to a pipe under the floor or a garden supply line. We check the meter with everything off, then narrow the leak down to a section of pipe.",
@@ -1914,7 +1914,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Deep cleaning in Mirdif for family villas and apartments: kitchens, bathrooms, floors and majlis areas, move-in and move-out cleans. Scope agreed first.",
     quickAnswer:
-      "Deep cleaning in Mirdif covers the area's large family villas and townhouses and the apartments in Uptown Mirdif and Mirdif Hills. Villas here have big floor areas, majlis rooms and outdoor spaces, so we agree exactly which rooms, floors and areas are included before the clean, and price on that scope.",
+      "Deep cleaning in Mirdif covers the area's large family villas and townhouses and the apartments in Uptown Mirdif and Mirdif Hills. Villas here have big floor areas, majlis rooms and outdoor spaces, so we agree exactly which rooms, floors and areas the clean includes, and price on that scope.",
     paragraphs: [
       "Large Mirdif villas mean large floor areas, often tiled or marble, plus staircases and several bathrooms. Floors, grout and bathroom tiles are where most of the time goes, and where a deep clean shows most.",
       "Majlis rooms, outdoor seating areas and covered parking collect the fine dust that blows in from the desert side of the city. We include them only if you want, so you pay for the areas you use.",
@@ -1938,7 +1938,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     metaDescription:
       "Villa renovation in Al Barari: bathrooms, kitchens, flooring, joinery and interior upgrades, coordinated as one project with the scope agreed upfront.",
     quickAnswer:
-      "Renovation in Al Barari is mostly upgrading large villas: bathrooms, kitchens, flooring, joinery, lighting and interior layouts, coordinated as one project. Al Barari homes have generous glazing, timber details and humid gardens around them, so materials and waterproofing are chosen for that setting and the scope is agreed before work starts.",
+      "Renovation in Al Barari is mostly upgrading large villas: bathrooms, kitchens, flooring, joinery, lighting and interior layouts, coordinated as one project. Al Barari homes have generous glazing, timber details and humid gardens around them, so we choose materials and waterproofing for that setting and agree the scope before work starts.",
     paragraphs: [
       "Bathroom renovation is the most common request here. Removing old finishes, re-waterproofing the wet areas and fitting new sanitaryware is done in that order, because the waterproofing under the tiles is what protects the rooms below.",
       "The humid microclimate of Al Barari's gardens affects timber and joinery. For new doors, wardrobes and kitchen units we use materials and finishes that cope with moisture, and seal joinery near outside doors and glazing.",

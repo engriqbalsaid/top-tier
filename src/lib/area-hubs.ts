@@ -252,7 +252,7 @@ export const areaHubs: AreaHub[] = [
     propertyIntro: "Downtown Dubai is mostly high-rise apartments, where maintenance comes with its own rules.",
     highlights: [
       { icon: FileCheck, title: "Permits Handled", text: "We coordinate access and work permits with building management." },
-      { icon: Clock, title: "Set Working Hours", text: "Work is planned within your tower's permitted hours." },
+      { icon: Clock, title: "Set Working Hours", text: "We plan the work within your tower's permitted hours." },
       { icon: VolumeX, title: "Minimal Disruption", text: "Noise, dust and disruption kept to a minimum." },
       { icon: Building2, title: "Several Units", text: "Landlords can group requests across units into one plan." },
     ],
@@ -292,7 +292,7 @@ export const areaHubs: AreaHub[] = [
         heading: "Electrician in Downtown Dubai",
         icon: Zap,
         summary: "Electrical faults found and fixed, tested before we leave.",
-        points: ["Tripping breakers", "Sockets and switches", "Lighting and fault finding"],
+        points: ["Tripping breakers", "Sockets and switches", "Lighting and fault-finding"],
         places: ["Emaar Square offices", "Standard Chartered Tower", "Claren Towers"],
         href: "/services/electrical",
         linkText: "Electrical works",
@@ -588,7 +588,7 @@ export const areaHubs: AreaHub[] = [
       {
         question: "How much do painting services cost in Palm Jumeirah?",
         answer:
-          "The price depends on the size of the property, how many rooms or walls are painted, the condition of the surfaces and the paint system. We inspect first and send a written quote before any work starts.",
+          "The price depends on the size of the property, how many rooms or walls we paint, the condition of the surfaces and the paint system. We inspect first and send a written quote before any work starts.",
       },
       {
         question: "What paint works best for a sea-facing villa on the Palm?",
@@ -598,7 +598,7 @@ export const areaHubs: AreaHub[] = [
       {
         question: "Do I need approval to repaint my villa exterior on Palm Jumeirah?",
         answer:
-          "A change of exterior colour normally needs approval from your community or the master developer. Repainting in the current colour is usually simpler, and we can match it, but check with your community before the work is booked.",
+          "A change of exterior colour normally needs approval from your community or the master developer. Repainting in the current colour is usually simpler, and we can match it, but check with your community before you book the work.",
       },
       {
         question: "Can you paint my Palm apartment while I am abroad?",

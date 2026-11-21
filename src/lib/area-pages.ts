@@ -309,13 +309,13 @@ export const areaPages: AreaPage[] = [
     aboutHeading: "Family Homes in Mirdif",
     paragraphs: [
       "Mirdif is a long-established family area on the east side of the city, close to the airport, with large villas on independent plots and gated townhouse communities.",
-      "Many villas have been extended or altered over the years, so pipework and wiring can be a mix of old and new. We check this before quoting.",
+      "Owners have extended or altered many villas over the years, so pipework and wiring can be a mix of old and new. We check this before quoting.",
       "Flat roofs, water tanks on the roof and outdoor majlis areas are common here, and all of them need regular care in the summer heat.",
     ],
     places: ["Uptown Mirdif", "Mirdif Hills", "Ghoroob", "Shorooq", "Mirdif villas near City Centre Mirdif"],
     faqs: [
       {
-        question: "My Mirdif villa has been extended. Can you work with the older wiring?",
+        question: "I've extended my Mirdif villa. Can you work with the older wiring?",
         answer:
           "Yes. We trace the circuits first, tell you which parts are safe to keep and which need replacing, and quote before we start.",
       },
@@ -624,7 +624,7 @@ export const areaPages: AreaPage[] = [
     aboutHeading: "Apartments in the Country Clusters",
     paragraphs: [
       "International City is a large area of low-rise apartment buildings grouped into clusters, each designed around a country's architecture.",
-      "Many buildings are owned by investors and rented out, so landlords often need quick, practical repairs between tenancies.",
+      "Investors own and rent out many buildings, so landlords often need quick, practical repairs between tenancies.",
       "Shops and small businesses on the ground floors also need AC, electrical and plumbing work done with little downtime.",
     ],
     places: ["China Cluster", "England Cluster", "France Cluster", "Greece Cluster", "Italy Cluster", "Morocco Cluster", "Persia Cluster", "Russia Cluster", "Spain Cluster", "Emirates Cluster"],
@@ -727,7 +727,7 @@ export const areaPages: AreaPage[] = [
     aboutHeading: "Homes and Businesses in Old Dubai",
     paragraphs: [
       "Bur Dubai sits on the west bank of the Creek, with the Al Fahidi historic quarter, busy residential streets and mixed apartment and office buildings.",
-      "Buildings in Karama and Mankhool are often older and well used, so AC, water heaters and plumbing need regular attention.",
+      "Buildings in Karama and Mankhool are often older and well-used, so AC, water heaters and plumbing need regular attention.",
       "Clinics, offices and shops here usually want work done at short notice and with little disruption to customers.",
     ],
     places: ["Al Mankhool", "Al Karama", "Al Raffa", "Oud Metha", "Umm Hurair", "Al Hamriya", "Al Fahidi"],
@@ -857,7 +857,7 @@ export const areaPages: AreaPage[] = [
     paragraphs: [
       "Al Wasl is an established residential area of independent family villas, set between the Jumeirah coast and Sheikh Zayed Road.",
       "Many villas here are decades old. Their pipes, wiring and roof waterproofing often need more than a patch repair.",
-      "Some villas have been turned into offices, nurseries or clinics, which need work planned around their opening hours.",
+      "Owners have turned some villas into offices, nurseries or clinics, which need work planned around their opening hours.",
     ],
     places: ["Al Wasl villas", "Safa Park area", "Al Wasl Road side", "Box Park area", "Al Satwa edge"],
     faqs: [
@@ -984,8 +984,8 @@ export const areaPages: AreaPage[] = [
     aboutHeading: "Living on the Water",
     paragraphs: [
       "Jumeirah Islands is a community of villa clusters built on man-made islands, each surrounded by lakes and linked by bridges.",
-      "Being surrounded by water raises the humidity, so damp patches, swollen doors and mould in closed rooms are more common than in drier areas.",
-      "Many villas have been extended or renovated, so we check what has changed before we quote for plumbing or electrical work.",
+      "The surrounding water raises the humidity, so damp patches, swollen doors and mould in closed rooms are more common than in drier areas.",
+      "Owners have extended or renovated many villas, so we check what has changed before we quote for plumbing or electrical work.",
     ],
     places: ["Entertainment Foyer villas", "Garden Hall villas", "Master View villas", "Jumeirah Islands Pavilion area", "Lakeside clusters"],
     faqs: [
@@ -1432,7 +1432,7 @@ export const areaPages: AreaPage[] = [
     aboutHeading: "Older Apartments Among the Trees",
     paragraphs: [
       "The Gardens is an established community of low-rise apartment buildings set among lawns and trees, next to Ibn Battuta Mall and the metro.",
-      "The buildings date from the mid-2000s, so plumbing, water heaters and AC units in many flats are original and well used.",
+      "The buildings date from the mid-2000s, so plumbing, water heaters and AC units in many flats are original and well-used.",
       "Green spaces around the buildings bring more insects than in towers, so pest control is a regular request.",
     ],
     places: ["The Gardens buildings", "Ibn Battuta Mall area", "Discovery Gardens edge", "Ibn Battuta metro side"],
