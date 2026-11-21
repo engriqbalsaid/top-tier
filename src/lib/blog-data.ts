@@ -134,7 +134,7 @@ export const blogPosts: BlogPost[] = [
               "You are moving into a villa or apartment and do not know when the tank was last cleaned.",
               "The property has been empty for a long period and the water has been standing.",
               "There has been construction work nearby, which raises dust levels.",
-              "The tank lid was left open or damaged, letting in dust, insects or birds.",
+              "Someone left the tank lid open or damaged, letting in dust, insects or birds.",
             ],
           },
           {
@@ -194,7 +194,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "A tank that has not been cleaned for a long time often has other faults that only show once it is drained: a worn float valve that lets the tank overflow, a cracked or ill-fitting lid, corroded inlet and outlet fittings, or cracks in the tank walls or base.",
+            text: "A tank nobody has cleaned for a long time often has other faults that only show once it is drained: a worn float valve that lets the tank overflow, a cracked or ill-fitting lid, corroded inlet and outlet fittings, or cracks in the tank walls or base.",
           },
           {
             type: "p",
@@ -266,7 +266,7 @@ export const blogPosts: BlogPost[] = [
     keyTakeaways: [
       "Check the simple things first: the mode and temperature setting, the remote's batteries and the filter.",
       "The U.S. Department of Energy says routinely cleaning or replacing filters can lower an air conditioner's energy use by 5–15%.",
-      "Low refrigerant means there is a leak. It should be found and repaired, not just topped up.",
+      "Low refrigerant means there is a leak. Get it found and repaired, not just topped up.",
       "Ice on the pipes or coil, a burning smell, or a tripping breaker are signs to switch the AC off and call a technician.",
     ],
     sections: [
@@ -324,7 +324,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "6. A frozen evaporator coil" },
           {
             type: "p",
-            text: "Ice on the indoor coil or on the copper pipes is usually caused by restricted airflow (a dirty filter or coil) or low refrigerant. Switch the AC to Fan mode or off to let it thaw, then have the cause fixed.",
+            text: "Restricted airflow (a dirty filter or coil) or low refrigerant usually causes ice on the indoor coil or copper pipes. Switch the AC to Fan mode or off to let it thaw, then get the cause fixed.",
           },
           { type: "h3", text: "7. A blocked drain" },
           {
@@ -339,7 +339,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "9. Leaking or blocked ducts" },
           {
             type: "p",
-            text: "In ducted and central systems, cold air can escape through leaking ducts or be held back by dust and debris before it reaches the room. Rooms at the end of a long duct run are usually affected first. Our [[AC duct cleaning|/services/ac-duct-cleaning]] service deals with this.",
+            text: "In ducted and central systems, cold air can escape through leaking ducts, or dust and debris can hold it back before it reaches the room. Rooms at the end of a long duct run usually suffer first. Our [[AC duct cleaning|/services/ac-duct-cleaning]] service deals with this.",
           },
         ],
       },
@@ -373,7 +373,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can low AC gas just be topped up?",
         answer:
-          "Refrigerant doesn't get used up, so low gas means there is a leak. The leak should be found and repaired before the system is recharged, otherwise the gas escapes again.",
+          "Refrigerant doesn't get used up, so low gas means there is a leak. Find and repair the leak before recharging the system, otherwise the gas escapes again.",
       },
       {
         question: "Why does my AC cool at night but not in the afternoon?",
@@ -421,7 +421,7 @@ export const blogPosts: BlogPost[] = [
       "An AC removes moisture from the air, and in humid Dubai weather that is a lot of water to drain away.",
       "A blocked condensate drain line is the most common cause of indoor leaks.",
       "A frozen coil from a dirty filter or low refrigerant can also cause leaks when the ice melts.",
-      "Switch the unit off and protect walls, furniture and electrics until the cause is fixed.",
+      "Switch the unit off and protect walls, furniture and electrics until someone fixes the cause.",
     ],
     sections: [
       {
@@ -449,7 +449,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "3. A unit that isn't level" },
           {
             type: "p",
-            text: "The indoor unit needs a slight fall towards the drain outlet. If it was installed level or tilted the wrong way, or the bracket has moved, water collects at the wrong end and drips out.",
+            text: "The indoor unit needs a slight fall towards the drain outlet. If the installer fitted it level or tilted the wrong way, or the bracket has moved, water collects at the wrong end and drips out.",
           },
           { type: "h3", text: "4. A frozen coil melting" },
           {
@@ -520,7 +520,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Does low gas cause an AC to leak water?",
         answer:
-          "It can. Low refrigerant can make the coil freeze, and when the ice melts the pan can overflow. The refrigerant leak needs to be found and repaired.",
+          "It can. Low refrigerant can make the coil freeze, and when the ice melts, the pan can overflow. A technician needs to find and repair the refrigerant leak.",
       },
       {
         question: "How often should the AC drain line be cleaned?",
@@ -576,7 +576,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Don't poke holes in a bulging ceiling or start opening it yourself. Leave that to whoever is repairing it, once the source has been found.",
+            text: "Don't poke holes in a bulging ceiling or start opening it yourself. Leave that to whoever repairs it, once they have found the source.",
           },
         ],
       },
@@ -628,7 +628,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "The repair always starts with the source, not the ceiling. A plumber traces the leak, for example by checking the bathroom above, the AC drain or the pipework, and fixes it. Only then is the ceiling dried out and repaired. Patching and repainting a stain before the source is fixed just means doing it twice.",
+            text: "The repair always starts with the source, not the ceiling. A plumber traces the leak, for example by checking the bathroom above, the AC drain or the pipework, and fixes it. Only then do we dry out and repair the ceiling. Patching and repainting a stain before fixing the source just means doing it twice.",
           },
           {
             type: "ul",
@@ -641,7 +641,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Because all of these trades are in one team, the source and the damage can be fixed together. Landlords and property managers can [[contact us|/contact]] for an inspection, or see our [[apartment maintenance service|/services/apartment-maintenance]].",
+            text: "Because all these trades work in one team, we can fix the source and the damage together. Landlords and property managers can [[contact us|/contact]] for an inspection, or see our [[apartment maintenance service|/services/apartment-maintenance]].",
           },
         ],
       },
@@ -665,7 +665,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How long does a ceiling take to dry after a leak?",
         answer:
-          "It depends on how much water got in and the ceiling material. The source must be fixed first, and the area should be completely dry before it is repaired and painted.",
+          "It depends on how much water got in and the ceiling material. Fix the source first, and let the area dry completely before repairing and painting it.",
       },
       {
         question: "Why does my ceiling only leak when the AC is on?",
@@ -781,7 +781,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[painting services|/services/painting]], or our [[apartment maintenance|/services/apartment-maintenance]] service if other repairs are needed before the next tenant. [[Contact us|/contact]] for a quote.",
+            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[painting services|/services/painting]], or our [[apartment maintenance|/services/apartment-maintenance]] service if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
           },
         ],
       },
@@ -790,7 +790,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can my landlord deduct painting costs from my security deposit?",
         answer:
-          "That depends on your tenancy contract and on whether the walls are in worse condition than ordinary wear and tear. If you disagree with a deduction, discuss it with your landlord first. Dubai's Rental Disputes Settlement Centre handles disputes that can't be resolved.",
+          "That depends on your tenancy contract and on whether the walls are in worse condition than ordinary wear and tear. If you disagree with a deduction, discuss it with your landlord first. Dubai's Rental Disputes Settlement Centre handles disputes you can't resolve.",
       },
       {
         question: "Do I need to repaint if I only lived there for a year?",
@@ -842,8 +842,8 @@ export const blogPosts: BlogPost[] = [
       "Water at the bottom of a water heater usually comes from one of five places: a leaking fitting or valve above it, the pressure relief valve, the drain valve, water dripping onto it from above, or the tank body itself. The first four can usually be fixed. If the tank body is leaking, the inner tank has corroded through and the heater needs replacing. Switch off the power and close the cold water valve first.",
     keyTakeaways: [
       "Switch off the power to the heater and close the cold water supply valve as soon as you see a leak.",
-      "Leaks from pipe connections, valves and the drain valve can usually be repaired.",
-      "A dripping pressure relief valve is a warning sign. It should never be plugged or capped.",
+      "We can usually repair leaks from pipe connections, valves and the drain valve.",
+      "A dripping pressure relief valve is a warning sign. Never plug or cap it.",
       "A leak from the tank body means the tank has failed, so the heater needs replacing.",
       "In Dubai, a water heater repair typically starts from AED 250 and a replacement from AED 650.",
     ],
@@ -887,7 +887,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "3. The drain valve" },
           {
             type: "p",
-            text: "Many heaters have a drain valve near the bottom. If it isn't fully closed or its washer has worn, it will drip. It can usually be tightened or replaced.",
+            text: "Many heaters have a drain valve near the bottom. If it isn't fully closed or its washer has worn, it drips. We can usually tighten or replace it.",
           },
           { type: "h3", text: "4. Water dripping onto the heater from above" },
           {
@@ -897,7 +897,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "5. The tank body" },
           {
             type: "p",
-            text: "If water is seeping from the tank's casing or the seams, with no leaking fitting or valve above, the inner tank has corroded. A leaking tank can't be repaired reliably, so the heater needs replacing; see [[water heater installation|/services/water-heater/water-heater-installation]] for what that involves.",
+            text: "If water seeps from the tank's casing or seams, with no leaking fitting or valve above, the inner tank has corroded. Nobody can repair a leaking tank reliably, so the heater needs replacing; see [[water heater installation|/services/water-heater/water-heater-installation]] for what that involves.",
           },
         ],
       },
@@ -927,7 +927,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Heaters in a ceiling void are tight to work on. The cold inlet, hot outlet and relief valve are often only reachable through the access panel, and when the panel is too small the technician has to open the gypsum around it, then close and repaint it after the repair. If your heater is up there, tell us when you book so the right ladder and materials come on the first visit. Damaged ceiling boards are repaired by our [[false ceiling team|/services/gypsum-false-ceiling]].",
+            text: "Heaters in a ceiling void are tight to work on. Often the technician can reach the cold inlet, hot outlet and relief valve only through the access panel, and when the panel is too small, they have to open the gypsum around it, then close and repaint it after the repair. If your heater is up there, tell us when you book, so we bring the right ladder and materials on the first visit. Our [[false ceiling team|/services/gypsum-false-ceiling]] repairs damaged ceiling boards.",
           },
           {
             type: "image",
@@ -1048,12 +1048,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Why is my water heater leaking from the bottom?",
         answer:
-          "The most common causes are a loose or corroded pipe fitting, a leaking pressure relief valve, a worn drain valve or a corroded tank. Dry the heater and pipes, then see where fresh water appears. Fitting, valve and drain leaks can usually be repaired, but a leak from the tank body means the heater needs replacing.",
+          "The most common causes are a loose or corroded pipe fitting, a leaking pressure relief valve, a worn drain valve or a corroded tank. Dry the heater and pipes, then see where fresh water appears. We can usually repair fitting, valve and drain leaks, but a leak from the tank body means the heater needs replacing.",
       },
       {
         question: "Can a leaking water heater tank be repaired?",
         answer:
-          "Not reliably. A leak from the tank body means the inner tank has corroded through, and the heater should be replaced. Leaks from fittings and valves can usually be repaired.",
+          "Not reliably. A leak from the tank body means the inner tank has corroded through, and the heater needs replacing. We can usually repair leaks from fittings and valves.",
       },
       {
         question: "Why is my water heater's relief valve dripping?",
@@ -1068,7 +1068,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Why is water dripping from my bathroom ceiling where the geyser is?",
         answer:
-          "If your water heater is installed above the bathroom's false ceiling, a leak from its fittings, relief valve or tank will drip through the ceiling or the access panel. Switch the heater off at its isolator, close the water supply to it and have it checked before the ceiling board is damaged.",
+          "If your water heater sits above the bathroom's false ceiling, a leak from its fittings, relief valve or tank will drip through the ceiling or the access panel. Switch the heater off at its isolator, close the water supply to it and get it checked before the water damages the ceiling board.",
       },
       {
         question: "Who pays for a leaking water heater in a rented apartment in Dubai?",
@@ -1083,7 +1083,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Why is my gas water heater leaking from the bottom?",
         answer:
-          "The usual causes are the same as for an electric heater: a loose fitting, a dripping relief valve or a tank that has corroded through. A little condensation can also collect near the flue on some gas heaters. If you can smell gas, close the gas supply, open windows, keep flames and switches away and call a technician straight away. Do not use the heater until it has been checked.",
+          "The usual causes are the same as for an electric heater: a loose fitting, a dripping relief valve or a tank that has corroded through. A little condensation can also collect near the flue on some gas heaters. If you can smell gas, close the gas supply, open the windows, keep flames and switches away and call a technician straight away. Do not use the heater until someone has checked it.",
       },
       {
         question: "Why is water leaking from the drip tube, drain valve or cold water inlet?",
@@ -1093,7 +1093,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How long can a leaking water heater keep running before it fails?",
         answer:
-          "There is no safe time to count on. A weeping fitting can run for weeks and be repaired, but a leak from the tank body means the tank has failed and the heater should be replaced. Either way, switch off the power and close the cold water supply until a technician has found the source, because water near the electrics and a failing tank are both risks.",
+          "There is no safe time to count on. A weeping fitting can run for weeks and still be repairable, but a leak from the tank body means the tank has failed and the heater needs replacing. Either way, switch off the power and close the cold water supply until a technician has found the source, because water near the electrics and a failing tank are both risks.",
       },
     ],
     sources: [
@@ -1134,7 +1134,7 @@ export const blogPosts: BlogPost[] = [
       "The indoor fan only moves air. The cooling happens when the outdoor unit's compressor runs.",
       "First check the AC is in Cool mode, then check whether the outdoor unit is running.",
       "A humming outdoor unit that won't start often points to a failed capacitor.",
-      "Low refrigerant means a leak, which needs to be found and repaired before recharging.",
+      "Low refrigerant means a leak, which a technician needs to find and repair before recharging.",
     ],
     sections: [
       {
@@ -1191,7 +1191,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "Low refrigerant" },
           {
             type: "p",
-            text: "If the compressor runs but the air is only slightly cool, the system may be low on refrigerant because of a leak. The leak has to be found and repaired, then the system recharged.",
+            text: "If the compressor runs but the air is only slightly cool, the system may be low on refrigerant because of a leak. A technician has to find and repair the leak, then recharge the system.",
           },
           { type: "h3", text: "A very dirty outdoor coil" },
           {
@@ -1205,7 +1205,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "If the AC is set correctly, the breaker is on and the filter is clean, but the outdoor unit still isn't running properly, the remaining causes need a technician with the right test equipment. Switch the AC off in the meantime, as running the indoor fan alone won't cool the room.",
+            text: "If the AC is set correctly, the breaker is on and the filter is clean, but the outdoor unit still isn't running properly, the remaining causes need a technician with the right test equipment. Switch the AC off in the meantime, because running the indoor fan alone won't cool the room.",
           },
           {
             type: "p",
@@ -1228,7 +1228,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can low gas make the fan run without cooling?",
         answer:
-          "Yes. With low refrigerant the air may be only slightly cool or not cool at all. Low refrigerant means there is a leak, which should be repaired before recharging.",
+          "Yes. With low refrigerant, the air may be only slightly cool or not cool at all. Low refrigerant means there is a leak, which a technician should repair before recharging.",
       },
       {
         question: "Why did my AC stop cooling after a power cut?",
@@ -1274,7 +1274,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Because the roof is only tested a few times a year, and a defect that has been growing for months shows up all at once. Summer sun heats and cools the roof surface every day. That movement can crack coatings, open joints and lift membranes long before any rain falls on them.",
+            text: "Because rain tests the roof only a few times a year, a defect that has grown for months shows up all at once. Summer sun heats and cools the roof surface every day. That movement can crack coatings, open joints and lift membranes long before any rain falls on them.",
           },
           {
             type: "p",
@@ -1288,7 +1288,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ul",
             items: [
-              "Damp patches, stains or peeling paint on the ceiling below the roof, especially after rain or after the roof has been washed.",
+              "Damp patches, stains or peeling paint on the ceiling below the roof, especially after rain or after someone has washed the roof.",
               "White salt deposits or a musty smell on the top-floor ceiling or walls.",
               "Cracks, splits or blisters in the membrane, screed or coating.",
               "Edges that are lifting or pulling away where the roof meets a parapet wall, pipe or AC platform.",
@@ -1343,7 +1343,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Which system suits a roof depends on its construction, slope, exposure and how it is used. Water also travels along slabs, so a leak often appears away from where it enters. That is why patching only the stain on the ceiling rarely works.",
+            text: "Which system suits a roof depends on its construction, slope, exposure and use. Water also travels along slabs, so a leak often appears away from where it enters. That is why patching only the stain on the ceiling rarely works.",
           },
         ],
       },
@@ -1356,7 +1356,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[waterproofing service|/services/waterproofing]] inspects and repairs roofs, terraces and balconies, and it can be added to a [[villa maintenance|/services/villa-maintenance]] plan so the roof is checked every year. To book an inspection, [[contact us|/contact]].",
+            text: "Our [[waterproofing service|/services/waterproofing]] inspects and repairs roofs, terraces and balconies, and you can add it to a [[villa maintenance|/services/villa-maintenance]] plan so we check the roof every year. To book an inspection, [[contact us|/contact]].",
           },
         ],
       },
@@ -1431,9 +1431,9 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ul",
             items: [
-              "Registration: every pool in a private villa must be registered with Dubai Municipality before construction or installation, and it can't be altered, for example with a diving board or slide, without approval.",
+              "Registration: you must register every pool in a private villa with Dubai Municipality before construction or installation, and you can't alter it, for example with a diving board or slide, without approval.",
               "Maintenance: the owner or occupier must make sure a competent person maintains the pool and its filtration and disinfection system, and that equipment is serviced according to the manufacturer's instructions.",
-              "Enclosure: the wall or fence around the pool must have a minimum effective height of 1.20 metres. A safety cover or net is recommended as additional protection, not as a replacement.",
+              "Enclosure: the wall or fence around the pool must have a minimum effective height of 1.20 metres. We recommend a safety cover or net as additional protection, not as a replacement.",
               "Chemicals: store and handle them according to the manufacturer's instructions and safety data sheet, in a dedicated storage area with a lock.",
             ],
           },
@@ -1529,7 +1529,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Heat and strong sun use up chlorine quickly, which is why a stabiliser such as cyanuric acid is used and why daily testing matters. Warm water helps algae grow fast, so a pool that is neglected for a few days can turn cloudy or green. Wind and dust bring sand and debris that clog skimmers and filters, and evaporation lowers the water level. Each of these is manageable with a routine, and each is the reason the guidelines ask for daily checks rather than occasional ones.",
+            text: "Heat and strong sun use up chlorine quickly, which is why pools use a stabiliser such as cyanuric acid and why daily testing matters. Warm water helps algae grow fast, so a pool neglected for a few days can turn cloudy or green. Wind and dust bring sand and debris that clog skimmers and filters, and evaporation lowers the water level. A routine handles each of these, and each is why the guidelines ask for daily checks rather than occasional ones.",
           },
         ],
       },
@@ -1557,12 +1557,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do I need to register my villa pool with Dubai Municipality?",
         answer:
-          "Yes. The guidelines say every pool in a private residential villa must be registered with Dubai Municipality before construction or installation. If you are not sure that an existing pool was registered, ask the developer or landlord, or contact Dubai Municipality.",
+          "Yes. The guidelines say you must register every pool in a private residential villa with Dubai Municipality before construction or installation. If you are not sure whether anyone registered an existing pool, ask the developer or landlord, or contact Dubai Municipality.",
       },
       {
         question: "Is a pool cover enough instead of a fence?",
         answer:
-          "No. The guidelines require an enclosure at least 1.20 metres high, and recommend a safety cover or net as additional protection. A safety cover must be removed completely before anyone uses the pool.",
+          "No. The guidelines require an enclosure at least 1.20 metres high, and recommend a safety cover or net as additional protection. Remove a safety cover completely before anyone uses the pool.",
       },
       {
         question: "Can I use bromine instead of chlorine?",
@@ -1609,7 +1609,7 @@ export const blogPosts: BlogPost[] = [
       height: 1277,
     },
     quickAnswer:
-      "There is no official fixed interval for cleaning AC ducts. The U.S. EPA says ducts should be cleaned as needed, not routinely: when there is substantial visible mould, vermin, or ducts clogged with dust and debris. In Dubai, a sensible approach is to inspect the ducts at your yearly AC service and clean them if you find a problem.",
+      "There is no official fixed interval for cleaning AC ducts. The U.S. EPA says to clean ducts as needed, not routinely: when there is substantial visible mould, vermin, or ducts clogged with dust and debris. In Dubai, a sensible approach is to inspect the ducts at your yearly AC service and clean them if you find a problem.",
     keyTakeaways: [
       "The U.S. EPA does not recommend routine duct cleaning. It recommends cleaning when there is visible mould, vermin or ducts clogged with dust and debris.",
       "The EPA also notes that duct cleaning has never been shown to prevent health problems.",
@@ -1622,7 +1622,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "No. We did not find an official fixed interval for homes in Dubai. The U.S. Environmental Protection Agency, in its consumer guidance on duct cleaning, says it does not recommend that air ducts be cleaned routinely, but only as needed. That is why the right question is not how often, but whether your ducts show a reason to be cleaned.",
+            text: "No. We did not find an official fixed interval for homes in Dubai. The U.S. Environmental Protection Agency, in its consumer guidance on duct cleaning, says it does not recommend cleaning air ducts routinely, only as needed. So the right question is not how often, but whether your ducts show a reason for cleaning.",
           },
         ],
       },
@@ -1682,7 +1682,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "The EPA advises caution about extras. If a company offers to apply chemical biocides or sealants inside the ducts, make sure you understand what is being used and why before you agree.",
+            text: "The EPA advises caution about extras. If a company offers to apply chemical biocides or sealants inside the ducts, make sure you understand what they are using and why before you agree.",
           },
         ],
       },
@@ -1695,7 +1695,7 @@ export const blogPosts: BlogPost[] = [
               "Clean or replace the filters regularly. The U.S. Department of Energy says routinely cleaning or replacing filters can lower an air conditioner's energy use by 5 to 15 percent.",
               "Wipe the supply and return grilles and keep them clear of furniture and curtains.",
               "Keep the indoor unit and drain line serviced, so moisture doesn't encourage growth.",
-              "Have the ducts inspected at your yearly AC service. It is a quick check that tells you whether cleaning is needed.",
+              "Have the ducts inspected at your yearly AC service. It is a quick check that tells you whether they need cleaning.",
             ],
           },
           {
@@ -1709,7 +1709,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Should I clean my AC ducts every year?",
         answer:
-          "There is no official rule that says so. The EPA recommends cleaning only when there is visible mould, vermin or heavy dust and debris. An annual inspection at your AC service is a reasonable way to find out whether cleaning is needed.",
+          "No official rule says so. The EPA recommends cleaning only when there is visible mould, vermin or heavy dust and debris. An annual inspection at your AC service is a reasonable way to find out whether the ducts need cleaning.",
       },
       {
         question: "Will cleaning the ducts improve my health?",
@@ -1719,7 +1719,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do I need to clean the ducts after renovation work?",
         answer:
-          "Construction dust can settle in ducts and vents, especially if the AC ran during the work. Inspect the ducts after the work is finished and clean them if you find heavy dust or debris.",
+          "Construction dust can settle in ducts and vents, especially if the AC ran during the work. Inspect the ducts once the work is finished, and clean them if you find heavy dust or debris.",
       },
       {
         question: "Can I clean the vents myself?",
@@ -1839,7 +1839,7 @@ export const blogPosts: BlogPost[] = [
               "The space. Larger tanks are taller or wider, and need room for the pipe connections and for a technician to reach them later.",
               "The electrical supply. Check the heater's rating against the circuit and its protection, and have it installed by a qualified electrician or plumber.",
               "The water supply. Pressure and the quality of the water affect the valves and the life of the tank. Hard water forms scale inside heaters, which our guide on [[hard water and your water heater|/blog/hard-water-dubai-taps-heaters]] explains.",
-              "The brand. Any common brand can be installed; what matters is that the model's first-hour rating suits your use and that it has a proper pressure relief arrangement.",
+              "The brand. We can install any common brand; what matters is that the model's first-hour rating suits your use and that it has a proper pressure relief arrangement.",
             ],
           },
           {
@@ -1914,7 +1914,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "A villa has more systems that you are responsible for than an apartment does: its own roof, water tanks, outdoor areas, often a pool and several AC units. Small faults in any of them cost more the longer they are left. A simple routine splits the work into short checks you can do monthly, and bigger jobs you book once or twice a year.",
+            text: "A villa has more systems that you are responsible for than an apartment does: its own roof, water tanks, outdoor areas, often a pool and several AC units. Small faults in any of them cost more the longer you leave them. A simple routine splits the work into short checks you can do monthly and bigger jobs you book once or twice a year.",
           },
         ],
       },
@@ -2022,7 +2022,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is a maintenance contract worth it for a villa?",
         answer:
-          "It can be, if you would otherwise forget scheduled jobs or want one team to handle several trades. Check what the contract includes, how often visits happen and how emergencies are handled.",
+          "It can be, if you would otherwise forget scheduled jobs or want one team to handle several trades. Check what the contract includes, how often visits happen and how the company handles emergencies.",
       },
     ],
     sources: [
@@ -2062,7 +2062,7 @@ export const blogPosts: BlogPost[] = [
       height: 1200,
     },
     quickAnswer:
-      "Hard water carries dissolved calcium that leaves scale when it is heated or evaporates. The U.S. Geological Survey says the deposits can lower the efficiency of electric water heaters and clog pipes. You see it as white crust on taps and showerheads, weak flow, spotted glass and soap that does not lather well.",
+      "Hard water carries dissolved calcium that leaves scale when the water heats up or evaporates. The U.S. Geological Survey says the deposits can lower the efficiency of electric water heaters and clog pipes. You see it as white crust on taps and showerheads, weak flow, spotted glass and soap that does not lather well.",
     keyTakeaways: [
       "The U.S. Geological Survey classes water as soft up to 60 mg/L of calcium carbonate, moderately hard at 61 to 120, hard at 121 to 180 and very hard above 180.",
       "When hard water is heated it leaves calcium carbonate deposits that can lower the efficiency of electric water heaters and clog pipes.",
@@ -2112,7 +2112,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "Pipes and fittings" },
           {
             type: "p",
-            text: "Over time scale narrows pipes, valves and float valves, which lowers the flow and pressure and makes them stick or wear.",
+            text: "Over time, scale narrows pipes, valves and float valves, which lowers the flow and pressure and makes them stick or wear.",
           },
           { type: "h3", text: "Soap, skin and laundry" },
           {
@@ -2149,7 +2149,7 @@ export const blogPosts: BlogPost[] = [
               "Descale taps, aerators and showerheads regularly, using a product suitable for the finish and following its instructions. Some acids can damage chrome and stone.",
               "Have the water heater inspected and descaled, and flush sediment from the tank, in line with the manufacturer's instructions.",
               "Keep storage tanks clean. Sediment from the tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps.",
-              "Consider a water softener or conditioner on the main supply if the water is very hard. Ask the installer about what it does to the drinking water and how often it needs to be maintained.",
+              "Consider a water softener or conditioner on the main supply if the water is very hard. Ask the installer what it does to the drinking water and how often it needs maintenance.",
               "Choose or replace heaters with hard water in mind, and check that the model's first-hour rating and quality suit your use. Our guide on [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]] covers sizing.",
             ],
           },
@@ -2221,7 +2221,7 @@ export const blogPosts: BlogPost[] = [
     keyTakeaways: [
       "Ask for the company name and trade licence number, then check them with Dubai's Department of Economy and Tourism, or with the free zone if the company is licensed there.",
       "Get the scope, materials and timing in a written quote before work starts.",
-      "DEWA's regulations require the details of any new or additional electrical installation to be approved before the work begins, so changes to circuits are not handyman jobs.",
+      "DEWA's regulations require approval of the details of any new or additional electrical installation before the work begins, so changes to circuits are not handyman jobs.",
       "Under Dubai's tenancy law, tenants may not carry out maintenance works without the landlord's permission.",
     ],
     sections: [
@@ -2260,7 +2260,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Someone who gives only a mobile number and no company name can't be checked this way. That alone is a reason to look elsewhere.",
+            text: "You can't check someone who gives only a mobile number and no company name this way. That alone is a reason to look elsewhere.",
           },
         ],
       },
@@ -2327,12 +2327,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can a handyman do electrical work?",
         answer:
-          "A handyman can do simple like-for-like swaps, such as a socket, switch or light fitting. Changes to circuits, the distribution board or wiring need a qualified electrician, and DEWA's regulations require new or additional installations to be approved before the work starts.",
+          "A handyman can do simple like-for-like swaps, such as a socket, switch or light fitting. Changes to circuits, the distribution board or wiring need a qualified electrician, and DEWA's regulations require approval for new or additional installations before the work starts.",
       },
       {
         question: "Should I pay a handyman upfront?",
         answer:
-          "Avoid paying the full amount in advance. If materials have to be bought first, agree the deposit in writing, and pay the balance when the work is finished and you have checked it. Always ask for an invoice.",
+          "Avoid paying the full amount in advance. If the job needs materials bought first, agree the deposit in writing, and pay the balance when the work is finished and you have checked it. Always ask for an invoice.",
       },
       {
         question: "Do I need my landlord's permission for small repairs?",
@@ -2395,7 +2395,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "The handbook adds that the daily changes are small, and it is the seasonal swings in moisture that cause real problems. In Dubai, summer air outside is humid while the air indoors is cooled and dried by the AC. Doors that separate those two conditions, such as balcony doors, entrance doors and bathroom doors, take the biggest swings and are the ones that stick first.",
+            text: "The handbook adds that the daily changes are small; the seasonal swings in moisture cause the real problems. In Dubai, summer air outside is humid, while the AC cools and dries the air indoors. Doors between those two conditions, such as balcony doors, entrance doors and bathroom doors, take the biggest swings and stick first.",
           },
         ],
       },
@@ -2461,7 +2461,7 @@ export const blogPosts: BlogPost[] = [
               "Keep bathrooms and kitchens ventilated so humid air doesn't build up around the doors.",
               "Fix any leak that is wetting a door, frame or floor, as a door that keeps getting wet will keep swelling.",
               "Don't build up thick coats of paint on the edges. Strip or sand back first if it has built up.",
-              "Let a new door sit in the room for a few days before it is fitted and sealed. The handbook says that wood installed at about the moisture level it will live at is unlikely to change much.",
+              "Let a new door sit in the room for a few days before fitting and sealing it. The handbook says that wood installed at about the moisture level it will live at is unlikely to change much.",
             ],
           },
           {
@@ -2490,7 +2490,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do I need to repaint after fixing a door?",
         answer:
-          "Yes, if wood has been exposed. Bare wood takes up moisture quickly and will swell again. Seal and paint any edge that has been planed or sanded.",
+          "Yes, if the wood is exposed. Bare wood takes up moisture quickly and will swell again. Seal and paint any edge that someone has planed or sanded.",
       },
       {
         question: "My door won't latch. Is it swollen?",
@@ -2566,7 +2566,7 @@ export const blogPosts: BlogPost[] = [
               "If it stays on, turn the appliances back on one at a time. The one that trips it again is the likely culprit.",
               "If it trips with nothing connected, there may be a fault in the wiring or the breaker. Leave it off and call an electrician.",
               "If an appliance trips it every time, stop using that appliance and have it checked or repaired.",
-              "If it only trips when several things run together, the circuit is overloaded. Spread the load, don't run several high-power appliances on one circuit, and ask an electrician about adding a circuit.",
+              "If it trips only when several things run together, the circuit is overloaded. Spread the load, don't run several high-power appliances on one circuit, and ask an electrician about adding a circuit.",
             ],
           },
           {
@@ -2720,7 +2720,7 @@ export const blogPosts: BlogPost[] = [
             type: "ol",
             items: [
               "Switch off every tap and appliance that uses water. This includes the washing machine, dishwasher and any irrigation.",
-              "Note the water meter reading. The U.S. Environmental Protection Agency suggests comparing the meter before and after a two-hour period when no water is being used. If the reading changes at all, you probably have a leak.",
+              "Note the water meter reading. The U.S. Environmental Protection Agency suggests comparing the meter before and after a two-hour period when nobody uses any water. If the reading changes at all, you probably have a leak.",
               "Check the toilets. Put a few drops of food colouring in the tank. If colour shows up in the bowl after 10 minutes, the toilet leaks.",
               "If the meter doesn't move and the stain still gets worse after showers, the waterproofing, the grout or the shower waste is the more likely cause.",
             ],
@@ -2741,7 +2741,7 @@ export const blogPosts: BlogPost[] = [
               "The screed or substrate beneath has cracked from movement, so the membrane cracked with it.",
               "Weak details at the corners, the floor-to-wall joint, the drain and the pipe penetrations, where most failures start.",
               "The membrane stops too low on the shower walls, or is missing in the splash zone.",
-              "It was damaged when the tiles were drilled, chipped or replaced.",
+              "Someone damaged it while drilling, chipping or replacing tiles.",
               "The floor doesn't slope properly to the drain, so water ponds and sits on the surface.",
               "Movement joints or sealant at the corners have failed.",
             ],
@@ -2765,7 +2765,7 @@ export const blogPosts: BlogPost[] = [
               "Let it cure according to the manufacturer's instructions.",
               "Test it. A flood test holds water on the membrane for the time the specification requires and checks that nothing gets through, before any tile goes back.",
               "Re-tile with a suitable adhesive and grout, and use flexible sealant at the corners and movement joints.",
-              "Dry out and repair the ceiling or wall that was stained, once the source is stopped.",
+              "Once the source has stopped, dry out and repair the stained ceiling or wall.",
             ],
           },
           {
@@ -2779,7 +2779,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "In a rented property, Dubai's tenancy law, Law No. 26 of 2007, Article 16, makes the landlord responsible for maintenance and repairs unless the contract says otherwise. In an apartment building a leak from your bathroom can damage the unit below, so report it at once and check your building's rules on who handles it. Don't paint over a stain before the source is found and stopped, or it will come back.",
+            text: "In a rented property, Dubai's tenancy law, Law No. 26 of 2007, Article 16, makes the landlord responsible for maintenance and repairs unless the contract says otherwise. In an apartment building, a leak from your bathroom can damage the unit below, so report it at once and check your building's rules on who handles it. Don't paint over a stain before someone has found and stopped the source, or it will come back.",
           },
           {
             type: "p",
@@ -2797,7 +2797,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can bathroom waterproofing be repaired without removing the tiles?",
         answer:
-          "Sometimes, for cracked sealant joints and small cracks. If the membrane under the tiles has failed, it can't be repaired from above and generally needs to be redone, which means lifting the tiles.",
+          "Sometimes, for cracked sealant joints and small cracks. If the membrane under the tiles has failed, nobody can repair it from above; it generally needs redoing, which means lifting the tiles.",
       },
       {
         question: "Is grout waterproof?",
@@ -2807,7 +2807,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Will the mould go away after the repair?",
         answer:
-          "Mould needs moisture to grow, so it should stop once the source is fixed and the area is dry. Existing mould still has to be cleaned or removed, and porous materials that stay damp may need replacing.",
+          "Mould needs moisture to grow, so it should stop once someone fixes the source and the area is dry. You still have to clean or remove existing mould, and porous materials that stay damp may need replacing.",
       },
       {
         question: "Do I need to waterproof the whole bathroom?",
@@ -2848,7 +2848,7 @@ export const blogPosts: BlogPost[] = [
       height: 1280,
     },
     quickAnswer:
-      "Start with a meter test: switch off every tap and appliance, note the water meter, and check it again after two hours. If the reading has changed, water is leaking somewhere. A plumber then narrows down the location with pressure tests, moisture meters, thermal cameras and acoustic listening devices, so walls are opened only at the exact spot.",
+      "Start with a meter test: switch off every tap and appliance, note the water meter, and check it again after two hours. If the reading has changed, water is leaking somewhere. A plumber then narrows down the location with pressure tests, moisture meters, thermal cameras and acoustic listening devices, so they open walls only at the exact spot.",
     keyTakeaways: [
       "The U.S. EPA says the average household's leaks can waste more than 9,300 gallons of water a year, about 35,000 litres.",
       "A two-hour meter test with all water use off shows whether you have a leak at all.",
@@ -2910,7 +2910,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Water travels along pipes, slabs and walls, so the wet patch is often some distance from the leak. That is why locating the source before cutting anything saves damage. Once the position is known, a small opening gives access, and it can be repaired and closed neatly.",
+            text: "Water travels along pipes, slabs and walls, so the wet patch is often some distance from the leak. That is why locating the source before cutting anything saves damage. Once we know the position, a small opening gives access, and we can repair and close it neatly.",
           },
         ],
       },
@@ -2920,9 +2920,9 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ol",
             items: [
-              "The pipe, joint or fitting is repaired or replaced.",
+              "We repair or replace the pipe, joint or fitting.",
               "The system is pressure tested again to confirm the leak has stopped.",
-              "The wet area is dried out before anything is closed up or painted.",
+              "We dry out the wet area before closing anything up or painting.",
               "The wall, floor or ceiling is repaired and finished.",
               "If the cause is a failed waterproofing layer, rather than a pipe, it goes to a waterproofing repair.",
             ],
@@ -2951,7 +2951,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can a leak be found without damaging walls?",
         answer:
-          "Mostly. Pressure tests, listening devices, moisture meters and thermal cameras can narrow the location a long way before anything is opened. A small opening is usually still needed at the end, to repair the pipe.",
+          "Mostly. Pressure tests, listening devices, moisture meters and thermal cameras can narrow the location a long way before we open anything. We usually still need a small opening at the end to repair the pipe.",
       },
       {
         question: "How accurate is the water meter test?",
@@ -3032,7 +3032,7 @@ export const blogPosts: BlogPost[] = [
             items: [
               "No power: check the isolator switch and the breaker. If the breaker keeps tripping, don't keep resetting it.",
               "A tripped thermal cut-out or overheat protection: some heaters have a reset button, so check the manual.",
-              "A thermostat that has failed or been set too low.",
+              "A thermostat that has failed or is set too low.",
               "A burned-out heating element in an electric heater.",
             ],
           },
@@ -3062,7 +3062,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Leaks come from the tank itself, the inlet and outlet fittings, or the temperature and pressure relief valve. A leak from the bottom of the tank usually means the tank has failed, while a drip from a fitting or the valve can often be repaired. Switch off the power and the water supply to the heater, and have it checked. Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] explains when to repair and when to replace.",
+            text: "Leaks come from the tank itself, the inlet and outlet fittings, or the temperature and pressure relief valve. A leak from the bottom of the tank usually means the tank has failed, while we can often repair a drip from a fitting or the valve. Switch off the power and the water supply to the heater, and get it checked. Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] explains when to repair and when to replace.",
           },
         ],
       },
@@ -3080,7 +3080,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Rumbling or popping noises and cloudy or rusty-looking water often point to sediment and scale in the tank, or to the condition of the tank and its fittings. The U.S. EPA advises flushing the water heater once a year to reduce sediment build-up, which can decrease efficiency. If the water is persistently discoloured or smells, have the heater and the tank supplying it checked. Our guide on [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains how scale forms.",
+            text: "Rumbling or popping noises and cloudy or rusty-looking water often point to sediment and scale in the tank, or to the condition of the tank and its fittings. The U.S. EPA advises flushing the water heater once a year to reduce the sediment build-up that can decrease efficiency. If the water is persistently discoloured or smells, get the heater and the tank supplying it checked. Our guide on [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains how scale forms.",
           },
         ],
       },
@@ -3231,13 +3231,13 @@ export const blogPosts: BlogPost[] = [
             type: "ul",
             items: [
               "Planned visits: how many, how often and roughly when, for example AC servicing before summer and tank cleaning every six months.",
-              "Fault call-outs: whether they are included, how to report a fault, and the response time the company commits to, in writing. Don't assume a response time that isn't stated.",
-              "Emergencies and out-of-hours: whether they are covered and whether there is an extra charge.",
-              "Parts and materials: what is included, what is charged separately, and the approval you give before any extra cost is incurred.",
-              "Labour: whether repairs found during a planned visit are included or quoted separately.",
-              "Reports: a written record after each visit listing what was checked, what was found and what was done.",
+              "Fault call-outs: whether the contract includes them, how to report a fault, and the response time the company commits to in writing. Don't assume a response time the contract doesn't state.",
+              "Emergencies and out-of-hours work: whether the contract covers them and whether there is an extra charge.",
+              "Parts and materials: what the price includes, what costs extra, and the approval you give before any extra cost.",
+              "Labour: whether the contract includes repairs found during a planned visit or quotes them separately.",
+              "Reports: a written record after each visit listing what they checked, found and did.",
               "Access and who attends: the technicians who will come, and how you arrange access to the property.",
-              "Work guarantee: what repairs are covered and for how long.",
+              "Work guarantee: which repairs it covers and for how long.",
             ],
           },
         ],
@@ -3250,11 +3250,11 @@ export const blogPosts: BlogPost[] = [
             items: [
               "A vague promise to maintain everything, with no list of systems or tasks.",
               "No visit schedule, only a statement that they will come when needed.",
-              "No stated response time, or one that is described only verbally.",
+              "No stated response time, or one they give only verbally.",
               "Parts, consumables or call-outs excluded in small print.",
               "Automatic renewal with a long notice period or a penalty for leaving.",
               "No company name, trade licence number or office address.",
-              "A price far below others with no explanation of what is left out.",
+              "A price far below the others, with no explanation of what it leaves out.",
             ],
           },
           {
@@ -3281,7 +3281,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How much does an annual maintenance contract cost in Dubai?",
         answer:
-          "It depends on the property, the number and type of systems and the visit schedule, so we don't give a figure here. Ask for an itemised quote, and compare what is included before you compare the totals.",
+          "It depends on the property, the number and type of systems and the visit schedule, so we don't give a figure here. Ask for an itemised quote, and compare what each one includes before you compare the totals.",
       },
       {
         question: "Is an annual maintenance contract worth it for an apartment?",
@@ -3291,7 +3291,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Does the contract cover emergencies?",
         answer:
-          "Only if it says so. Check whether call-outs are included, what the response time is, and whether out-of-hours work costs extra. Get these answers in writing.",
+          "Only if it says so. Check whether the contract includes call-outs, what the response time is, and whether out-of-hours work costs extra. Get these answers in writing.",
       },
       {
         question: "Can I cancel an annual maintenance contract?",
@@ -3357,7 +3357,7 @@ export const blogPosts: BlogPost[] = [
     keyTakeaways: [
       "Article 21 of Dubai Law No. 26 of 2007 says tenants must return the property in the same condition they received it, except for ordinary wear and tear.",
       "A dated record of the condition at handover, with photos and a written defect list, is your evidence if there is a dispute at move-out.",
-      "Article 16 makes the landlord responsible for maintenance and repairs unless the contract says otherwise, so defects found at handover should be raised before you move in.",
+      "Article 16 makes the landlord responsible for maintenance and repairs unless the contract says otherwise, so raise any defects you find at handover before you move in.",
       "DEWA requires an Ejari number from tenants to activate electricity and water.",
     ],
     sections: [
@@ -3380,7 +3380,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ul",
             items: [
-              "Ejari: DEWA requires tenants to submit their Ejari number to activate electricity and water, so make sure the tenancy contract is registered.",
+              "Ejari: DEWA requires tenants to submit their Ejari number to activate electricity and water, so make sure your tenancy contract is registered.",
               "The tenancy contract and any inventory or condition report from the landlord or agent.",
               "A phone or camera with enough storage for photos and a short video of each room.",
               "The keys, access cards and parking fobs, and a count of each.",
@@ -3427,7 +3427,7 @@ export const blogPosts: BlogPost[] = [
             items: [
               "Run the taps, hot and cold, and check the water pressure.",
               "Check under the sink for damp, stains or drips, and test that the sink drains quickly.",
-              "Test the hob, oven and extractor fan, and the fridge or dishwasher if they are included.",
+              "Test the hob, oven and extractor fan, and the fridge or dishwasher if the property includes them.",
               "Check the cabinets, hinges and drawers.",
             ],
           },
@@ -3544,7 +3544,7 @@ export const blogPosts: BlogPost[] = [
     title: "Cracks in Gypsum False Ceilings: Causes and When to Worry",
     metaTitle: "Gypsum False Ceiling Cracks: Causes and Fixes",
     description:
-      "Why gypsum false ceilings crack, which cracks are harmless and which signal water damage or sagging, and how a cracked false ceiling is repaired properly.",
+      "Why gypsum false ceilings crack, which cracks are harmless and which signal water damage or sagging, and how to repair a cracked false ceiling properly.",
     keyword: "false ceiling dubai",
     published: "2026-11-18",
     updated: "2026-11-18",
@@ -3556,12 +3556,12 @@ export const blogPosts: BlogPost[] = [
       height: 1280,
     },
     quickAnswer:
-      "Thin cracks along gypsum false ceiling joints are usually caused by movement, as the board and its support expand and contract at different rates with temperature and humidity, and they are normally cosmetic. Worry about cracks with stains, bulging, sagging or wet board. These point to a leak or a failing support and need attention quickly.",
+      "Thin cracks along gypsum false ceiling joints usually come from movement, as the board and its support expand and contract at different rates with temperature and humidity, and they are normally cosmetic. Worry about cracks with stains, bulging, sagging or wet board. These point to a leak or a failing support and need attention quickly.",
     keyTakeaways: [
       "The Gypsum Association links joint cracking to gypsum and wood framing expanding and contracting at different rates with temperature and humidity changes.",
       "A hairline crack on a joint line is usually cosmetic. A crack with a stain, a bulge or sagging is not.",
       "The U.S. EPA advises drying water-damaged materials within 24 to 48 hours, and says wallboard may be dried in place only if it isn't obviously swollen and the seams are intact.",
-      "Find and fix the cause before you repaint. A crack that is only filled will usually come back.",
+      "Find and fix the cause before you repaint. A crack that you only fill will usually come back.",
     ],
     sections: [
       {
@@ -3571,9 +3571,9 @@ export const blogPosts: BlogPost[] = [
             type: "ul",
             items: [
               "Movement at the joints: the Gypsum Association explains that cracking at board joints stems from the different rates at which gypsum and the wood framing it is fixed to expand and contract with temperature and humidity changes. The same idea applies to any support that moves differently from the board, and Dubai's hot, humid summers and air-conditioned interiors create those swings.",
-              "Weak or poor jointing: joint tape and compound that were applied thinly or on a damp board can open up.",
+              "Weak or poor jointing: joint tape and compound applied thinly or on a damp board can open up.",
               "Water: a leaking AC drain, a leaking pipe above or a roof leak can soak the board and stain, soften and crack it.",
-              "Overloading or poor support: heavy light fittings, or hangers and framing that are spaced too widely, can make the ceiling flex and sag.",
+              "Overloading or poor support: heavy light fittings, or hangers and framing spaced too widely, can make the ceiling flex and sag.",
               "Vibration or settlement: building movement or heavy work nearby can show up as cracks along joints and corners.",
               "Long, unbroken ceiling runs: wide, continuous ceilings with no movement joints are more likely to crack.",
             ],
@@ -3603,7 +3603,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Worry when cracks come with moisture or movement. Water is the main risk. The U.S. EPA advises drying water-damaged areas and items within 24 to 48 hours to prevent mould growth. For wallboard it says the board may be dried in place if there is no obvious swelling and the seams are intact. If not, it should be removed, discarded and replaced. For ceiling tiles it lists only discard and replace.",
+            text: "Worry when cracks come with moisture or movement. Water is the main risk. The U.S. EPA advises drying water-damaged areas and items within 24 to 48 hours to prevent mould growth. For wallboard, it says you may dry the board in place if there is no obvious swelling and the seams are intact; if not, remove, discard and replace it. For ceiling tiles, it lists only discard and replace.",
           },
           {
             type: "ul",
@@ -3670,7 +3670,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can I just paint over the crack?",
         answer:
-          "Painting alone won't hold. A crack needs to be opened, re-taped and filled, and the cause found, or it will reopen. If there is a stain, find and stop the water first.",
+          "Painting alone won't hold. Open, re-tape and fill the crack, and find the cause, or it will reopen. If there is a stain, find and stop the water first.",
       },
       {
         question: "Is a sagging false ceiling dangerous?",
@@ -3680,7 +3680,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Should wet ceiling board be replaced?",
         answer:
-          "The U.S. EPA says wallboard may be dried in place only if there is no obvious swelling and the seams are intact, and that otherwise it should be removed and replaced. Boards that stayed wet for a long time, or have started to grow mould, generally need replacing.",
+          "The U.S. EPA says you may dry wallboard in place only if there is no obvious swelling and the seams are intact; otherwise, remove and replace it. Boards that stayed wet for a long time, or have started to grow mould, generally need replacing.",
       },
     ],
     sources: [
@@ -3712,7 +3712,7 @@ export const blogPosts: BlogPost[] = [
       height: 1280,
     },
     quickAnswer:
-      "Regrout if the tiles are firmly bonded and only the grout is stained, cracked or missing. Retile if tiles sound hollow, are loose or cracked, or if there is water damage or a failed waterproof layer underneath. Tap the tiles and check for moisture before you decide, because new grout over a hidden problem won't last.",
+      "Regrout if the tiles are firmly bonded and only the grout is stained, cracked or missing. Retile if tiles sound hollow or are loose or cracked, or if there is water damage or a failed waterproof layer underneath. Tap the tiles and check for moisture before you decide, because new grout over a hidden problem won't last.",
     keyTakeaways: [
       "Grout can be replaced on its own when the tiles are sound. Loose, hollow or cracked tiles need re-laying.",
       "Tap each tile. A hollow sound means the tile has lost its bond to the base.",
@@ -3761,7 +3761,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "In a bathroom or shower, retiling is the moment to check the waterproofing. See our guide on [[bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] for the signs it has failed and how a repair is done.",
+            text: "In a bathroom or shower, retiling is the moment to check the waterproofing. See our guide on [[bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] for the signs it has failed and how a repair works.",
           },
         ],
       },
@@ -3829,7 +3829,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can new grout be applied over old grout?",
         answer:
-          "Old grout normally needs to be removed first, so the new grout can bond and fill the joint properly. Applying it over the top gives a thin layer that tends to crack and peel.",
+          "Old grout normally needs removing first, so the new grout can bond and fill the joint properly. Grout applied over the top forms a thin layer that tends to crack and peel.",
       },
       {
         question: "Why does grout keep turning black?",
@@ -3894,7 +3894,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Manufacturers publish technical data sheets for each paint, covering the finish, where it can be used and how it should be applied. They are the best place to see what a particular product is designed to do.",
+            text: "Manufacturers publish a technical data sheet for each paint, covering the finish, where you can use it and how to apply it. It is the best place to see what a particular product is designed to do.",
           },
         ],
       },
@@ -3966,7 +3966,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Repairing the cause matters as much as the paint. Stains and peeling from moisture will return unless the leak is fixed, and cracks need to be filled and primed.",
+            text: "Repairing the cause matters as much as the paint. Stains and peeling from moisture return unless someone fixes the leak, and cracks need filling and priming.",
           },
         ],
       },
@@ -3979,7 +3979,7 @@ export const blogPosts: BlogPost[] = [
               "Prepare the surface: clean, fill cracks, sand and prime before painting.",
               "Fix leaks and damp first, and ventilate kitchens and bathrooms.",
               "Choose a paint and finish suited to the room, such as a more washable finish for kitchens, bathrooms and hallways, and check the data sheet.",
-              "Allow each coat to dry and cure as instructed before it is washed or heavily used.",
+              "Let each coat dry and cure as instructed before washing it or using it heavily.",
               "Use blinds or curtains to limit direct sun on walls, and keep a small tin of the same paint for touch-ups.",
               "Clean gently with a soft cloth and mild detergent rather than scrubbing.",
             ],
@@ -4005,7 +4005,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is it worth repainting just the damaged wall?",
         answer:
-          "Sometimes. A single wall can be repainted well if the colour still matches. If the rest of the paint is faded, the new wall will stand out and repainting the room is a better result.",
+          "Sometimes. A single wall repaints well if the colour still matches. If the rest of the paint is faded, the new wall will stand out, and repainting the room gives a better result.",
       },
       {
         question: "Why is my paint peeling in the bathroom?",
@@ -4048,7 +4048,7 @@ export const blogPosts: BlogPost[] = [
       "ENERGY STAR advises checking the air filter monthly and having a professional do routine maintenance each year before the season.",
       "The U.S. Department of Energy says annual maintenance can improve comfort and efficiency and prolong the unit's life, and that routinely cleaning or replacing filters can lower energy use by 5 to 15 percent.",
       "The DOE says to check the evaporator coil every year and clean it as necessary, and to keep the outdoor unit clear of debris.",
-      "Low refrigerant means a leak. It should be repaired and the system recharged, not just topped up.",
+      "Low refrigerant means a leak. Get it repaired and the system recharged, not just topped up.",
     ],
     sections: [
       {
@@ -4095,12 +4095,12 @@ export const blogPosts: BlogPost[] = [
               "Checking the electrical connections, capacitors, fan motors and compressor.",
               "Checking the thermostat, sensors and controls.",
               "Testing the unit's cooling and airflow, and checking for unusual noise or vibration.",
-              "A short written report of what was checked, found and done, with any repairs you are advised to make.",
+              "A short written report of what they checked, found and did, with any repairs they advise.",
             ],
           },
           {
             type: "p",
-            text: "Ducted systems should have the ducts and diffusers inspected. See our guide on [[how often AC ducts should be cleaned|/blog/how-often-clean-ac-ducts-dubai]] for what to look for.",
+            text: "For ducted systems, have the ducts and diffusers inspected. See our guide on [[how often AC ducts should be cleaned|/blog/how-often-clean-ac-ducts-dubai]] for what to look for.",
           },
         ],
       },
@@ -4121,7 +4121,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "The DOE notes that low refrigerant could mean the unit is leaking, and says to call a trained technician to repair the leak and recharge the system. So a repeated gas top-up is a sign of a leak that needs to be found.",
+            text: "The DOE notes that low refrigerant could mean the unit is leaking, and says to call a trained technician to repair the leak and recharge the system. So a repeated gas top-up is a sign of a leak that needs finding.",
           },
         ],
       },
@@ -4134,7 +4134,7 @@ export const blogPosts: BlogPost[] = [
               "Book all your units together so they are done in one visit, and book early.",
               "Tell the technician about any problems you have noticed.",
               "Ask for the report, and keep it with your maintenance records.",
-              "Agree any extra repairs in writing before they are done.",
+              "We do the agree any extra repairs in writing before they.",
               "Set a reminder to clean the filters every month, as ENERGY STAR advises.",
             ],
           },
@@ -4154,12 +4154,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is included in an AC service?",
         answer:
-          "Cleaning filters and coils, clearing the drain, checking refrigerant and electrical parts, testing cooling and airflow, and a report of what was found. Ask what is included before you book.",
+          "Cleaning filters and coils, clearing the drain, checking refrigerant and electrical parts, testing cooling and airflow, and a report of what they found. Ask what the service includes before you book.",
       },
       {
         question: "Does my AC need gas every year?",
         answer:
-          "No. A sealed system shouldn't lose refrigerant. If it is low, there is a leak, which the Department of Energy says should be repaired by a trained technician before the system is recharged.",
+          "No. A sealed system shouldn't lose refrigerant. If it is low, there is a leak, and the Department of Energy says a trained technician should repair it before recharging the system.",
       },
       {
         question: "Can I clean the filters myself?",
@@ -4169,7 +4169,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is an AC service the same as duct cleaning?",
         answer:
-          "No. A service covers the unit: filters, coils, drain, refrigerant and electrical parts. Duct cleaning covers the ductwork, grilles and diffusers, and it is needed only when the ducts show a problem.",
+          "No. A service covers the unit: filters, coils, drain, refrigerant and electrical parts. Duct cleaning covers the ductwork, grilles and diffusers, and you need it only when the ducts show a problem.",
       },
     ],
     sources: [
@@ -4214,7 +4214,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "There is no official definition of deep cleaning in Dubai, so what is included depends on the company and the checklist you agree. A good one covers these.",
+            text: "There is no official definition of deep cleaning in Dubai, so what it includes depends on the company and the checklist you agree. A good one covers these.",
           },
           {
             type: "ul",
@@ -4251,7 +4251,7 @@ export const blogPosts: BlogPost[] = [
             items: [
               "When you move in or out. See our guide on [[move-in and move-out cleaning|/blog/move-in-move-out-cleaning-dubai]].",
               "After renovation or building work, when fine dust settles on everything and into the vents.",
-              "After a period of heavy dust or sand, or when the home has been closed up for weeks.",
+              "After a period of heavy dust or sand, or when you have closed up the home for weeks.",
               "Before or after guests, a holiday or a season of heavy use.",
               "When grease, limescale or grime won't come off with normal cleaning.",
               "To reduce allergens. The U.S. EPA says dust mites live in mattresses, pillows, carpets, upholstered furniture and bedcovers.",
@@ -4273,7 +4273,7 @@ export const blogPosts: BlogPost[] = [
               "The scope: a written room-by-room checklist, including what is extra, such as sofas, mattresses, carpets, balcony and inside the fridge or oven.",
               "The time and the number of cleaners, and whether the job finishes in one visit.",
               "Who supplies the products and equipment, and what the products are, especially if you have children, pets or allergies.",
-              "Drying time for anything cleaned with water, such as sofas and carpets, and how it will be dried.",
+              "Drying time for anything cleaned with water, such as sofas and carpets, and how the cleaner will dry it.",
               "Access, parking and whether you need to be home.",
               "A walk-through at the end, so you can check the work against the checklist before the team leaves.",
               "The company's trade licence number, which you can check with the authority that issued it. In mainland Dubai that is the Department of Economy and Tourism.",
@@ -4305,12 +4305,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How long does a deep clean take?",
         answer:
-          "It depends on the size of the property, its condition, the number of cleaners and what is included. A written checklist and a team size agreed in advance gives you a realistic estimate.",
+          "It depends on the size of the property, its condition, the number of cleaners and what the clean includes. A written checklist and a team size agreed in advance give you a realistic estimate.",
       },
       {
         question: "Does deep cleaning include sofas, mattresses and carpets?",
         answer:
-          "Not always. These are often separate services, so ask whether they are included. The EPA says dust mites are found in mattresses, carpets and upholstered furniture, so they matter if allergens are a concern.",
+          "Not always. These are often separate services, so ask whether the clean includes them. The EPA says mattresses, carpets and upholstered furniture harbour dust mites, so they matter if allergens are a concern.",
       },
       {
         question: "Does a deep clean disinfect the home?",
@@ -4325,7 +4325,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Will deep cleaning get rid of mould?",
         answer:
-          "Surface mould on hard surfaces can be scrubbed off with detergent and water and dried completely, according to the EPA. If it returns, there is a moisture problem, such as a leak or poor ventilation, that needs fixing.",
+          "According to the EPA, you can scrub surface mould off hard surfaces with detergent and water, then dry them completely. If it returns, there is a moisture problem, such as a leak or poor ventilation, that needs fixing.",
       },
     ],
     sources: [
@@ -4464,7 +4464,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ul",
             items: [
-              "Water tanks: Dubai Municipality advises cleaning and disinfecting water tanks and plumbing at least every six months, using approved companies. Our [[water tank cleaning service|/services/water-tank-cleaning]] can be scheduled.",
+              "Water tanks: Dubai Municipality advises cleaning and disinfecting water tanks and plumbing at least every six months, using approved companies. You can schedule our [[water tank cleaning service|/services/water-tank-cleaning]].",
               "Swimming pool: Dubai Municipality's private pool guidelines ask owners to test pH, chlorine and temperature every day before use and to have a competent person maintain the pool. See our [[pool maintenance checklist|/blog/pool-maintenance-checklist-dubai-villa]].",
               "AC ducts: clean only when there is a reason, as the EPA advises. See [[how often to clean AC ducts|/blog/how-often-clean-ac-ducts-dubai]].",
             ],
@@ -4696,7 +4696,7 @@ export const blogPosts: BlogPost[] = [
       "The U.S. EPA says dust mites are found in mattresses, pillows, carpets, upholstered furniture and bedcovers, and recommends a HEPA-filter vacuum on fabric-covered furniture.",
       "Check the care label before any cleaning. Fabrics and finishes differ, and the wrong method can leave rings, shrink or fade the fabric.",
       "Drying matters. The EPA advises drying wet items within 24 to 48 hours to prevent mould growth.",
-      "Ask a cleaner how the sofa will be dried before you agree to extraction or steam cleaning.",
+      "Before you agree to extraction or steam cleaning, ask the cleaner how they will dry the sofa.",
     ],
     sections: [
       {
@@ -4704,7 +4704,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "There is no official interval. Vacuum a sofa regularly, because dust and skin flakes build up in the fabric. The U.S. EPA says dust mites feed on human skin flakes and are found in mattresses, pillows, carpets, upholstered furniture and bedcovers, and it recommends a vacuum with a HEPA filter on carpet and fabric-covered furniture to reduce dust build-up.",
+            text: "There is no official interval. Vacuum a sofa regularly, because dust and skin flakes build up in the fabric. The U.S. EPA says dust mites feed on human skin flakes and live in mattresses, pillows, carpets, upholstered furniture and bedcovers, and it recommends a vacuum with a HEPA filter on carpet and fabric-covered furniture to reduce dust build-up.",
           },
           {
             type: "p",
@@ -4810,7 +4810,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can leather sofas be steam cleaned?",
         answer:
-          "Leather should not be soaked or cleaned with harsh solvents. It is normally wiped with a suitable cleaner and conditioned. Follow the manufacturer's care instructions.",
+          "Don't soak leather or clean it with harsh solvents. Wipe it with a suitable cleaner and condition it, following the manufacturer's care instructions.",
       },
     ],
     sources: [
@@ -4900,7 +4900,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "Extractor hood and filters" },
           {
             type: "p",
-            text: "Check the manual first. Many metal grease filters can be removed and washed in hot water with a degreaser, but carbon filters usually can't be washed and need replacing. Wipe the hood inside and out, including the fan blades if they are accessible. A noisy or weak extractor may need servicing.",
+            text: "Check the manual first. You can remove many metal grease filters and wash them in hot water with a degreaser, but you usually can't wash carbon filters, which need replacing. Wipe the hood inside and out, including the fan blades if you can reach them. A noisy or weak extractor may need servicing.",
           },
           { type: "h3", text: "Hob" },
           {
@@ -5018,9 +5018,9 @@ export const blogPosts: BlogPost[] = [
       height: 1280,
     },
     quickAnswer:
-      "AC vents are the grilles and diffusers you see in the ceiling, wall or floor. AC ducts are the hidden pipes behind them. You can wipe or vacuum vents yourself when they look dusty, and check the filter monthly. Ducts should be cleaned only when there is visible mould, vermin or heavy dust and debris, according to the U.S. EPA.",
+      "AC vents are the grilles and diffusers you see in the ceiling, wall or floor. AC ducts are the hidden pipes behind them. You can wipe or vacuum vents yourself when they look dusty, and check the filter monthly. According to the U.S. EPA, clean the ducts only when there is visible mould, vermin or heavy dust and debris.",
     keyTakeaways: [
-      "Vents, grilles and diffusers are easy to clean yourself. Ducts need a technician and are cleaned only when there is a reason.",
+      "Vents, grilles and diffusers are easy to clean yourself. Ducts need a technician, and you should clean them only when there is a reason.",
       "The U.S. EPA does not recommend routine duct cleaning. It recommends cleaning when there is substantial visible mould, vermin or ducts clogged with dust and debris.",
       "ENERGY STAR advises checking the air filter once a month, and the U.S. Department of Energy says routinely cleaning or replacing filters can lower energy use by 5 to 15 percent.",
       "Black or musty vents can mean moisture. The EPA says the key to mould control is moisture control.",
@@ -5034,7 +5034,7 @@ export const blogPosts: BlogPost[] = [
             items: [
               "Vents, grilles and diffusers: the visible openings that supply cool air into a room or draw air back to the unit. They collect dust and sometimes marks.",
               "Ducts: the hidden channels above the ceiling or in the walls that carry the air between the AC unit and the vents. They are in ducted and central systems.",
-              "Filters and coils: in the AC unit itself, where air is cleaned and cooled.",
+              "Filters and coils: in the AC unit itself, where the air gets cleaned and cooled.",
             ],
           },
           {
@@ -5068,7 +5068,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "The U.S. EPA does not recommend that ducts be cleaned routinely, only as needed. It lists three reasons to consider it: substantial visible mould growth inside hard-surface ducts, ducts infested with vermin such as rodents or insects, and ducts clogged with excessive dust and debris. The EPA also says duct cleaning has never been shown to actually prevent health problems.",
+            text: "The U.S. EPA does not recommend routine duct cleaning, only cleaning as needed. It lists three reasons to consider it: substantial visible mould growth inside hard-surface ducts, ducts infested with vermin such as rodents or insects, and ducts clogged with excessive dust and debris. The EPA also says nobody has shown that duct cleaning actually prevents health problems.",
           },
           {
             type: "p",
@@ -5108,12 +5108,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is cleaning AC vents the same as cleaning AC ducts?",
         answer:
-          "No. Vents are the visible grilles and diffusers, which you can wipe yourself. Ducts are the hidden channels behind them, which need a technician and are cleaned only when there is a reason, according to the EPA.",
+          "No. Vents are the visible grilles and diffusers, which you can wipe yourself. Ducts are the hidden channels behind them, which need a technician; according to the EPA, clean them only when there is a reason.",
       },
       {
         question: "Can I wash AC vent covers with water?",
         answer:
-          "Removable metal or plastic grilles can usually be washed, rinsed and dried completely before refitting. Check the manufacturer's instructions, and switch the AC off first.",
+          "You can usually wash, rinse and dry removable metal or plastic grilles completely before refitting them. Check the manufacturer's instructions, and switch the AC off first.",
       },
       {
         question: "Why are the edges of my AC vents black?",
@@ -5177,7 +5177,7 @@ export const blogPosts: BlogPost[] = [
       "You cannot know who still holds a key to a lock you did not fit, so changing it when you move in means only the keys you hold will work.",
       "There are three options: re-key the lock, replace the cylinder, or replace the whole lock and handle. The right one depends on the lock and the door.",
       "Tenants should ask the landlord first. Dubai Law No. 26 of 2007 says the tenant may not make changes unless the landlord permits them, and must hand the property back in the condition received, apart from ordinary wear and tear.",
-      "Keep the old lock or cylinder and the receipt, so you can show what was changed and refit the original if the landlord asks.",
+      "Keep the old lock or cylinder and the receipt, so you can show what you changed and refit the original if the landlord asks.",
     ],
     sections: [
       {
@@ -5206,7 +5206,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ul",
             items: [
-              "Re-keying: the lock body stays and the internal pins are changed so the old keys no longer work. It suits a lock that is in good condition. Not every lock can be re-keyed.",
+              "Re-keying: the lock body stays and the locksmith changes the internal pins so the old keys no longer work. It suits a lock in good condition. Not every lock can be re-keyed.",
               "Replacing the cylinder: the part the key goes into is swapped for a new one with new keys. The existing lock body and handle stay on the door, so it is often the neater option when the rest of the lock is fine.",
               "Replacing the whole lock: the right choice if the lock is worn, damaged, loose or of poor quality, or if you want a different type of lock, such as one with a deadbolt.",
             ],
@@ -5240,8 +5240,8 @@ export const blogPosts: BlogPost[] = [
           {
             type: "ol",
             items: [
-              "Get the landlord's or owner's permission in writing if the property is rented.",
-              "Ask whether the building management keeps spare or master keys for your door, and whether it has rules about which locks can be fitted.",
+              "If the property is rented, get the landlord's or owner's permission in writing.",
+              "Ask whether the building management keeps spare or master keys for your door, and whether it has rules about which locks you can fit.",
               "Count the keys you were given and note which doors they open, including the main door, balcony, storeroom, gate and mailbox.",
               "Check the door itself. If it has dropped, swollen or doesn't close squarely, a new lock will still struggle, so have the door looked at too.",
               "Photograph the existing lock before anything is removed.",
@@ -5260,9 +5260,9 @@ export const blogPosts: BlogPost[] = [
             type: "ul",
             items: [
               "Test the new lock from inside and outside several times with the door open and closed.",
-              "Check every key works smoothly and ask for spares to be cut now rather than when you are locked out.",
+              "Check that every key works smoothly, and get spares cut now rather than when you are locked out.",
               "Keep the old lock or cylinder and the receipt somewhere safe.",
-              "Tell your landlord or property manager what was changed and give them a key if your contract says they should hold one.",
+              "Tell your landlord or property manager what you changed, and give them a key if your contract says they should hold one.",
               "Lock the door whenever you leave, even for a short time.",
             ],
           },
@@ -5292,12 +5292,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do I have to give the landlord a key to the new lock?",
         answer:
-          "That is a matter for your tenancy contract and landlord. Tell them what was changed, and ask whether the contract expects them to hold a key.",
+          "That is a matter for your tenancy contract and landlord. Tell them what you changed, and ask whether the contract expects them to hold a key.",
       },
       {
         question: "What should I do with the old lock?",
         answer:
-          "Keep the old lock or cylinder and the receipt. The law says the property must be handed back in the condition received apart from ordinary wear and tear, so having the original makes it easy to refit if the landlord asks.",
+          "Keep the old lock or cylinder and the receipt. The law says you must hand the property back in the condition you received it, apart from ordinary wear and tear, so having the original makes it easy to refit if the landlord asks.",
       },
     ],
     sources: [
