@@ -17,22 +17,22 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
       "A villa AC and electrical check inspects the cooling systems and the electrical installation together in one visit, so one technician can spot faults in both, report them and fix what can be fixed on the day. It suits owners, tenants and landlords who want a clear picture of the villa.",
     intro: [
       "A villa has more to check than an apartment: several AC units, sometimes a mix of split and ducted systems, a distribution board, outdoor sockets and lighting, and often a separate outbuilding. Problems in either system tend to appear in the hottest months, when AC runs hardest and circuits carry the most load.",
-      "We assess both systems in a single visit, which saves arranging two contractors, and keep a record of what we found so nothing is repeated unnecessarily. Where a fault needs more work, we explain what it is and quote before going further. See our [[AC maintenance and repair|/services/ac-maintenance-repair]] and [[electrical services|/services/electrical]] for the detail of each. The full service is on our [[villa maintenance|/services/villa-maintenance]] page.",
+      "We assess both systems in a single visit, which saves arranging two contractors, and keep a record of what we found so nothing gets repeated unnecessarily. Where a fault needs more work, we explain what it is and quote before going further. See our [[AC maintenance and repair|/services/ac-maintenance-repair]] and [[electrical services|/services/electrical]] for the detail of each. The full service is on our [[villa maintenance|/services/villa-maintenance]] page.",
     ],
     signs: [
       "AC units that cool poorly, leak or make noise in different rooms",
       "Breakers that trip or sockets and lights that fail",
-      "A villa that has been empty or is about to be rented out",
+      "A villa that has stood empty or is about to be rented out",
       "A high electricity bill with no clear cause",
       "No record of when the AC or electrics were last checked",
     ],
     scope: [
       { title: "AC Unit Checks", text: "Each indoor and outdoor unit is checked for cooling, airflow, drainage and visible faults." },
       { title: "Distribution Board Check", text: "The distribution board and breakers are inspected for signs of overheating, damage or poor labelling." },
-      { title: "Sockets, Switches and Lights", text: "A sample of sockets, switches and light fittings is checked, and faults are noted." },
-      { title: "Outdoor and Outbuilding Circuits", text: "Outdoor lighting, sockets and any separate outbuilding circuits are included where agreed." },
+      { title: "Sockets, Switches and Lights", text: "We check a sample of sockets, switches and light fittings and note any faults." },
+      { title: "Outdoor and Outbuilding Circuits", text: "We include the outdoor lighting, sockets and any separate outbuilding circuits where agreed." },
       { title: "Report and Priorities", text: "We report what we found and which items matter most, so you can decide what to fix now and what can wait." },
-      { title: "Repairs on the Day", text: "Small faults can be fixed on the visit with your approval; larger ones are quoted first." },
+      { title: "Repairs on the Day", text: "With your approval, we fix small faults on the visit and quote larger ones first." },
     ],
     steps: [
       { title: "Tell Us About the Villa", description: "Tell us the number of AC units, the villa size and any known problems on WhatsApp." },
@@ -56,7 +56,7 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Is the check useful before renting out or moving into a villa?",
         answer:
-          "Yes. It shows what works and what does not, so repairs can be done before the move or the new tenancy.",
+          "Yes. It shows what works and what does not, so you can get repairs done before the move or the new tenancy.",
       },
       {
         question: "Can AC and electrical checks be part of a regular plan?",
@@ -66,7 +66,7 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Do you keep a record of what you found?",
         answer:
-          "Yes. We keep a record of what has been done so nothing is repeated unnecessarily and recurring faults are easy to spot.",
+          "Yes. We keep a record of the work, so nothing gets repeated unnecessarily and recurring faults are easy to spot.",
       },
       {
         question: "How much does a villa AC and electrical check cost?",
@@ -101,10 +101,10 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Exterior Inspection", text: "We walk the exterior and note paintwork, cracks, staining, fixtures and signs of water entry." },
-      { title: "Paint Touch-Ups", text: "Marks, flaking and weathered areas are repaired and touched up, or repainted where the surface needs it." },
-      { title: "Crack and Render Repair", text: "Hairline cracks and small areas of damaged render are repaired before they spread." },
-      { title: "Gates, Railings and Fixtures", text: "Loose or worn gates, railings and outdoor fixtures are adjusted, repaired or replaced." },
-      { title: "Waterproofing Checks", text: "Roofs, balconies and terraces are checked for signs of water entry, and larger problems are reported." },
+      { title: "Paint Touch-Ups", text: "We repair and touch up marks, flaking and weathered areas, or repaint where the surface needs it." },
+      { title: "Crack and Render Repair", text: "We repair the hairline cracks and small areas of damaged render before they spread." },
+      { title: "Gates, Railings and Fixtures", text: "We adjust, repair or replace the loose or worn gates, railings and outdoor fixtures." },
+      { title: "Waterproofing Checks", text: "We check roofs, balconies and terraces for signs of water entry and report larger problems." },
       { title: "Report", text: "We tell you what we found and which items need attention first." },
     ],
     steps: [
@@ -118,13 +118,13 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
       "The condition of the paintwork and render",
       "How many gates, railings and fixtures need work",
       "Whether waterproofing problems are found",
-      "Whether scaffolding or access equipment is needed",
+      "Whether the job needs scaffolding or access equipment",
     ],
     faqs: [
       {
         question: "Do you handle garden or pool maintenance?",
         answer:
-          "Our focus is the villa itself. Private pool care is covered by our pool maintenance service, and we can tell you what we can and cannot take on for gardens.",
+          "Our focus is the villa itself. Our pool maintenance service covers private pool care, and we can tell you what we can and cannot take on in the garden.",
       },
       {
         question: "Can you repaint the whole exterior?",
@@ -134,7 +134,7 @@ export const villaMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Can you fix hairline cracks in the walls?",
         answer:
-          "Often. Hairline cracks in render can be repaired. Wider or growing cracks may point to a bigger problem, and we tell you if so.",
+          "Often. We can repair hairline cracks in render. Wider or growing cracks may point to a bigger problem, and we tell you if so.",
       },
       {
         question: "How often should a villa exterior be checked?",

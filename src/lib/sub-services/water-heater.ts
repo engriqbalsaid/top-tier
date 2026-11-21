@@ -16,8 +16,8 @@ export const waterHeaterSubServices: SubServicePage[] = [
     quickAnswer:
       "Water heater installation in Dubai is fitting a new storage or instant water heater, or replacing an old one, with the water supply, a pressure relief valve and the electrical connection done safely. We help choose a size that matches your hot water demand, remove the old unit and test the new one before we leave.",
     intro: [
-      "A water heater works hard every day, so it is worth getting the size, position and connections right at the start. A unit that is too small runs out of hot water; one that is too large wastes energy keeping water hot. The position matters too: the closer it sits to the taps that use it most, the less water you waste waiting for it to run hot, and the unit has to be somewhere it can be reached for servicing and where any leak will do little harm.",
-      "We confirm the size, position and electrical supply before we quote, so the price reflects the real job. Then we disconnect and remove the old unit, fit the new one, connect the water supply and the pressure relief valve with a drain, connect power through a suitable isolator, and test everything for leaks and heating. Electrical and gas connections are checked on every water heater installation in Dubai, whether it is a new unit for a fit-out or a straight replacement. If your old unit has only just failed, see [[water heater repair in Dubai|/services/water-heater]] first: a failed thermostat or element is often cheaper to fix than replacing the whole heater.",
+      "A water heater works hard every day, so get the size, position and connections right at the start. A unit that is too small runs out of hot water; one that is too large wastes energy keeping water hot. The position matters too: the closer it sits to the taps that use it most, the less water you waste waiting for it to run hot, and it has to sit somewhere you can reach it for servicing and where any leak will do little harm.",
+      "We confirm the size, position and electrical supply before we quote, so the price reflects the real job. Then we disconnect and remove the old unit, fit the new one, connect the water supply and the pressure relief valve with a drain, connect the power through a suitable isolator, and test everything for leaks and heating. We check the electrical and gas connections on every water heater installation in Dubai, whether it is a new unit for a fit-out or a straight replacement. If your old unit has only just failed, see [[water heater repair in Dubai|/services/water-heater]] first: a failed thermostat or element often costs less to fix than a whole new heater.",
     ],
     signs: [
       "The old water heater is leaking from the tank or has failed",
@@ -28,22 +28,22 @@ export const waterHeaterSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Size and Position Advice", text: "We advise on a size that matches how much hot water your household or business really uses, and on a position that suits the pipework and servicing." },
-      { title: "Removing the Old Unit", text: "The old heater is drained, disconnected and removed, and disposed of responsibly as part of the job." },
+      { title: "Removing the Old Unit", text: "We drain, disconnect and remove the old heater, and dispose of it responsibly as part of the job." },
       { title: "Plumbing Connections", text: "The cold supply and hot outlet are connected with suitable fittings and isolating valves so the unit can be shut off for servicing." },
       { title: "Pressure Relief Valve and Drain", text: "A pressure relief valve is fitted with a drain pipe routed to a safe place, and we test that it operates." },
-      { title: "Electrical Connection", text: "Power is connected through a suitable isolator, with the supply isolated before any connection is made and the earth connection checked." },
+      { title: "Electrical Connection", text: "We connect the power through a suitable isolator, isolate the supply before making any connection and check the earth connection." },
       { title: "Testing Before Handover", text: "We fill the unit, check for leaks, confirm it heats, set the temperature and explain how to use it." },
     ],
     steps: [
       { title: "Tell Us About Your Hot Water Use", description: "Say how many people use the hot water, which taps and appliances it feeds, and send a photo of the old unit and its label." },
       { title: "Confirm Size, Position and Supply", description: "We agree the unit size and position, check the pipework and electrical supply, and confirm the price before starting." },
-      { title: "Remove and Fit", description: "The old unit is drained and taken out, and the new one is mounted, connected to water and power, and fitted with its relief valve." },
+      { title: "Remove and Fit", description: "We drain and take out the old unit, then mount the new one, connect it to water and power, and fit its relief valve." },
       { title: "Test and Hand Over", description: "We check for leaks, confirm heating and the relief valve, set the temperature and show you the isolator and controls." },
     ],
     factors: [
       "The type and capacity of the unit",
-      "Whether the old unit's position, pipework and supply can be reused",
-      "Whether a new circuit, isolator or larger breaker is needed",
+      "Whether we can reuse the old unit's position, pipework and supply",
+      "Whether you need a new circuit, isolator or larger breaker",
       "How accessible the location is, for example in a ceiling void or a tight cupboard",
       "Whether the unit is being moved to a new position or replaced where it stood",
     ],
@@ -51,7 +51,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
       {
         question: "What size water heater do I need?",
         answer:
-          "It depends on how many people use hot water, how many bathrooms and appliances it feeds, and how heavily it is used. We recommend a size when we see the property or your details.",
+          "It depends on how many people use hot water, how many bathrooms and appliances it feeds, and how heavily you use it. We recommend a size when we see the property or your details.",
       },
       {
         question: "How much does a water heater replacement cost in Dubai?",
@@ -76,12 +76,12 @@ export const waterHeaterSubServices: SubServicePage[] = [
       {
         question: "Can you move my water heater to a different place?",
         answer:
-          "Often, yes, if the pipework and electrical supply can reach the new position. We confirm what is involved and the price before we start.",
+          "Often, yes, if the pipework and electrical supply can reach the new position. We confirm what the job involves and the price before we start.",
       },
       {
         question: "How much does water heater installation cost in Dubai?",
         answer:
-          "It depends on the type and capacity of the unit, whether the existing pipework and electrical supply can be reused, and how easy the position is to reach. We confirm the size and position first and give a written price before we start.",
+          "It depends on the type and capacity of the unit, whether we can reuse the existing pipework and electrical supply, and how easy the position is to reach. We confirm the size and position first and give a written price before we start.",
       },
       {
         question: "Do you do water heater replacement as well as new installations?",
@@ -110,7 +110,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
       "Thermostat and element replacement in Dubai is swapping the parts that control and produce heat in an electric water heater. The thermostat sets the water temperature and the element heats the water. When either fails, the water may stay cold, overheat or trip the breaker, and the part is replaced with one matched to the unit.",
     intro: [
       "In an electric storage water heater, the heating element is the part that gets hot and the thermostat is the part that decides when to switch it on and off. Both work in hard conditions: constantly heated, sitting in water and exposed to scale. Over time an element can burn out or become coated in scale, and a thermostat can stick, drift or fail.",
-      "We test the parts first, because a tripped safety cut-out or a power problem can look the same. If a part has failed, we replace it with one matched to the unit's rating, drain the tank where needed to reach it, refit and refill the unit, and test heating and the safety devices. Thermostat and element replacement is the most common fix within our wider [[water heater repair in Dubai|/services/water-heater]], and because scale is what usually kills elements here, it pairs well with [[water heater descaling and maintenance|/services/water-heater/descaling-and-maintenance]]. If the tank is corroded or the unit is old, we will tell you if [[replacing the unit|/services/water-heater/water-heater-installation]] is better value than fitting new parts.",
+      "We test the parts first, because a tripped safety cut-out or a power problem can look the same. If a part has failed, we replace it with one matched to the unit's rating, drain the tank where needed to reach it, refit and refill the unit, and test the heating and the safety devices. Thermostat and element replacement is the most common fix within our wider [[water heater repair in Dubai|/services/water-heater]], and because scale usually kills elements here, it pairs well with [[water heater descaling and maintenance|/services/water-heater/descaling-and-maintenance]]. If the tank is corroded or the unit is old, we tell you if [[replacing the unit|/services/water-heater/water-heater-installation]] is better value than fitting new parts.",
     ],
     signs: [
       "The water stays cold or is only lukewarm even though the unit has power",
@@ -120,10 +120,10 @@ export const waterHeaterSubServices: SubServicePage[] = [
       "A test shows the element or thermostat is faulty",
     ],
     scope: [
-      { title: "Testing Before Replacing", text: "Elements and thermostats are tested so a part is replaced because it has failed, not because it was suspected." },
+      { title: "Testing Before Replacing", text: "We test the elements and thermostats, so we replace a part because it has failed, not because we suspect it." },
       { title: "Heating Element Replacement", text: "A failed or scaled-up element is replaced with one matched to the heater's rating and fitting." },
-      { title: "Thermostat Replacement", text: "A faulty thermostat is replaced and set so the water temperature is controlled correctly." },
-      { title: "Draining and Refilling", text: "The tank is drained where needed to reach the part, then refilled and checked for leaks and air before it is switched on." },
+      { title: "Thermostat Replacement", text: "We replace a faulty thermostat and set it so it controls the water temperature correctly." },
+      { title: "Draining and Refilling", text: "Where needed, we drain the tank to reach the part, then refill it and check for leaks and air before switching it on." },
       { title: "Safety Device Check", text: "The safety cut-out and pressure relief valve are checked at the same time, since overheating and faults often involve them." },
       { title: "Test and Temperature Set", text: "We confirm the unit heats, that the temperature is stable and that the breaker holds." },
     ],
@@ -131,7 +131,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
       { title: "Tell Us the Symptoms", description: "Describe what the heater is doing, its age and type, and send a photo of the unit label so we can match parts." },
       { title: "Test the Parts", description: "We isolate the power and test the element, thermostat and cut-out to find the failed part." },
       { title: "Replace and Refill", description: "We replace the failed part, refill the tank and check for leaks, with the price confirmed before work." },
-      { title: "Heat Test and Handover", description: "We switch on, confirm heating and temperature control, and explain what was found." },
+      { title: "Heat Test and Handover", description: "We switch on, confirm the heating and temperature control, and explain what we found." },
     ],
     factors: [
       "Whether the element, thermostat or both have failed",
@@ -164,7 +164,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
       {
         question: "Why does my water get too hot?",
         answer:
-          "A faulty thermostat may fail to switch the element off. This should be fixed promptly, and we also check the safety cut-out and relief valve.",
+          "A faulty thermostat may fail to switch the element off. Get it fixed promptly; we also check the safety cut-out and relief valve.",
       },
       {
         question: "Should I replace the part or the whole heater?",
@@ -188,28 +188,28 @@ export const waterHeaterSubServices: SubServicePage[] = [
       "Water heater descaling and maintenance in Dubai is flushing scale out of the tank, checking the heating element and thermostat, and testing the pressure relief valve and safety cut-out. Scale makes a heater slower and noisier and can shorten its life, and a routine check can catch problems before they become a failure.",
     intro: [
       "Dubai's hard water is the main reason heaters here need regular descaling. Every time a heater warms water, minerals can settle out as scale on the element and the bottom of the tank. A coating of scale makes the element work harder to heat the water, so the heater takes longer, uses more electricity and can run hotter than it should. Scale on the element is also a common reason elements fail, and a build-up in the tank can cause rumbling or banging as water heats.",
-      "A maintenance visit gives the unit a thorough check: we flush the tank to remove loose scale and sediment, inspect the element and thermostat, test the pressure relief valve, check the safety cut-out and the electrical connection, and look for leaks and corrosion. How often this is worth doing depends on your water and how heavily the heater is used, and we advise based on what we find. If a fault turns up, see [[water heater repair in Dubai|/services/water-heater]], and if the heater is past saving, [[water heater installation|/services/water-heater/water-heater-installation]].",
+      "A maintenance visit gives the unit a thorough check: we flush the tank to remove loose scale and sediment, inspect the element and thermostat, test the pressure relief valve, check the safety cut-out and the electrical connection, and look for leaks and corrosion. How often this is worth doing depends on your water and how heavily you use the heater, and we advise based on what we find. If we find a fault, see [[water heater repair in Dubai|/services/water-heater]], and if the heater is past saving, see [[water heater installation|/services/water-heater/water-heater-installation]].",
     ],
     signs: [
       "The heater takes longer to heat than it used to",
       "The tank rumbles, bangs or hisses while heating",
       "Hot water runs out faster than before",
-      "The unit has never been serviced and is several years old",
+      "The unit is several years old and nobody has serviced it",
       "White or gritty flakes appear in the hot water",
     ],
     scope: [
-      { title: "Tank Flushing", text: "The tank is drained and flushed to remove loose scale and sediment from the bottom." },
+      { title: "Tank Flushing", text: "We drain and flush the tank to remove loose scale and sediment from the bottom." },
       { title: "Element and Thermostat Inspection", text: "We look at the heating element for scale and wear, and check the thermostat is working properly." },
-      { title: "Pressure Relief Valve Test", text: "The relief valve is tested and replaced if it does not operate or is leaking." },
-      { title: "Safety Cut-Out and Electrical Check", text: "The safety cut-out and the electrical connection are checked, including the isolator and wiring to the unit." },
+      { title: "Pressure Relief Valve Test", text: "We test the relief valve and replace it if it does not operate or is leaking." },
+      { title: "Safety Cut-Out and Electrical Check", text: "We check the safety cut-out and the electrical connection, including the isolator and wiring to the unit." },
       { title: "Leak and Corrosion Check", text: "We look for leaks at joints and valves and for signs of corrosion on the tank and fittings." },
       { title: "Care Advice", text: "We explain the temperature setting and what to watch for so you can spot problems early." },
     ],
     steps: [
-      { title: "Tell Us About the Heater", description: "Say how old the unit is, whether it has been serviced and what you have noticed, such as noise or slow heating." },
+      { title: "Tell Us About the Heater", description: "Tell us how old the unit is, whether anyone has serviced it and what you have noticed, such as noise or slow heating." },
       { title: "Isolate and Drain", description: "We isolate the power, close the supply and drain the tank so scale and sediment can be flushed out." },
-      { title: "Inspect and Test", description: "The element, thermostat, relief valve and safety devices are inspected and tested." },
-      { title: "Refill and Report", description: "The unit is refilled, checked for leaks and switched on, and we report what we found." },
+      { title: "Inspect and Test", description: "We inspect and test the element, thermostat, relief valve and safety devices." },
+      { title: "Refill and Report", description: "We refill the unit, check for leaks, switch it on and report what we found." },
     ],
     factors: [
       "The size and type of the heater",
@@ -222,12 +222,12 @@ export const waterHeaterSubServices: SubServicePage[] = [
       {
         question: "How often should a water heater be serviced?",
         answer:
-          "It depends on your water, how heavily the heater is used and its age. We can advise on an interval when we inspect it.",
+          "It depends on your water, how heavily you use the heater and its age. We can advise on an interval when we inspect it.",
       },
       {
         question: "How much does water heater descaling and maintenance cost in Dubai?",
         answer:
-          "It depends on the size of the heater, how much scale has built up and how many units are serviced on the visit. We confirm the price before we start, and any part found to need replacing is quoted separately.",
+          "It depends on the size of the heater, how much scale has built up and how many units we service on the visit. We confirm the price before we start, and quote separately for any part that needs replacing.",
       },
       {
         question: "What causes scale in a water heater?",
@@ -242,7 +242,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
       {
         question: "Is it safe to flush the tank myself?",
         answer:
-          "It involves electricity, hot water and pressure, so it is best left to a technician. The power must be isolated first, and the safety valve and element should be checked at the same time.",
+          "It involves electricity, hot water and pressure, so leave it to a technician. They must isolate the power first and check the safety valve and element at the same time.",
       },
       {
         question: "What if you find a fault during maintenance?",

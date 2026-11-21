@@ -17,27 +17,27 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Rooftop water tank cleaning drains the tank, pumps out the sludge, scrubs the walls, floor and lid, disinfects the inside, rinses it and refills it. We also check the lid, overflow and inlet so dust and insects cannot get back in, and report any cracks or corroded fittings.",
     intro: [
       "A rooftop tank sits in the sun and the dust. Sand blows in through gaps, sediment settles on the floor, and warm water encourages biofilm to grow on the walls. Because the tank feeds the taps in the property, what builds up in it matters, and it is easy to forget because nobody sees inside.",
-      "We agree the timing with you first so the supply is off when it suits you, drain the tank and pump out the sludge rather than flushing it down the drains, then scrub every surface, disinfect and rinse before refilling. We check the lid, overflow and inlet and tell you about any damage. For waterproofing problems on the roof see [[waterproofing|/services/waterproofing]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
+      "We agree the timing with you first, so the supply is off when it suits you. We drain the tank and pump out the sludge rather than flushing it down the drains, then scrub every surface, disinfect and rinse before refilling. We check the lid, overflow and inlet and tell you about any damage. For waterproofing problems on the roof, see [[waterproofing|/services/waterproofing]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
     ],
     signs: [
       "Sand or particles in the water from the taps",
       "A musty smell or cloudy or discoloured water",
       "You do not know when the tank was last cleaned",
       "A lid that is damaged, missing or does not close properly",
-      "Algae, slime or sediment visible when the lid is opened",
+      "Algae, slime or sediment you can see when you open the lid",
     ],
     scope: [
-      { title: "Planning the Shut-Off", text: "We agree the timing with you so the supply from the tank is off when it causes least disruption." },
-      { title: "Draining and Sludge Removal", text: "The tank is drained and sludge is pumped out and removed, not flushed into the drains." },
-      { title: "Scrubbing", text: "The walls, floor and lid are scrubbed so every surface is cleaned, not just rinsed." },
-      { title: "Disinfection", text: "The inside of the tank is disinfected and then rinsed before it is refilled." },
-      { title: "Lid, Overflow and Inlet Check", text: "The lid, overflow, inlet and float valve are checked so the tank stays clean afterwards." },
+      { title: "Planning the Shut-Off", text: "We agree the timing with you, so the supply from the tank is off when it causes the least disruption." },
+      { title: "Draining and Sludge Removal", text: "We drain the tank, pump out the sludge and take it away, not flush it into the drains." },
+      { title: "Scrubbing", text: "We scrub the walls, floor and lid, so we clean every surface, not just rinse it." },
+      { title: "Disinfection", text: "We disinfect the inside of the tank, then rinse it before refilling." },
+      { title: "Lid, Overflow and Inlet Check", text: "We check the lid, overflow, inlet and float valve so the tank stays clean afterwards." },
       { title: "Condition Report", text: "We report any cracks, leaks or corroded fittings we find." },
     ],
     steps: [
       { title: "Tell Us About the Tank", description: "Send a photo of the tank and tell us its approximate size and whether it serves a villa or a building on WhatsApp." },
       { title: "Agree Timing and Price", description: "We give you an estimate of how long the supply will be off and confirm the price." },
-      { title: "Drain, Clean and Disinfect", description: "The tank is drained, scrubbed, disinfected and rinsed." },
+      { title: "Drain, Clean and Disinfect", description: "We drain, scrub, disinfect and rinse the tank." },
       { title: "Refill and Check", description: "We refill, check the lid and fittings and report what we found." },
     ],
     factors: [
@@ -89,7 +89,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
     quickAnswer:
       "Ground and underground tank cleaning drains and cleans the large storage tanks at ground level or below it, pumping out sludge, scrubbing the surfaces, disinfecting and rinsing. Access is agreed in advance, and we check the hatch, vents and fittings.",
     intro: [
-      "Villas and buildings in Dubai often store water in a ground or underground tank before it is pumped up to a rooftop tank or distributed. These tanks are bigger than rooftop ones, are harder to reach and are easy to overlook, so sediment can build up for years.",
+      "Villas and buildings in Dubai often store water in a ground or underground tank before pumping it up to a rooftop tank or distributing it. These tanks are bigger than rooftop ones, harder to reach and easy to overlook, so sediment can build up for years.",
       "Underground tanks are also harder to work in, so we agree the access, timing and arrangements first, drain the tank, remove the sludge, clean every surface, disinfect and rinse before refilling. For buildings the work is usually arranged with the owner or management, since the tank serves every unit. We also check hatches, vents and fittings for faults that let dirt in. For roof tanks see [[rooftop tank cleaning|/services/water-tank-cleaning/rooftop-tank-cleaning]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
     ],
     signs: [
@@ -97,24 +97,24 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "A musty smell from the tank or from the water",
       "No record of when the storage tank was last cleaned",
       "A damaged hatch, loose cover or gaps where dust can enter",
-      "A tank serving a building where complaints about water quality have been raised",
+      "A tank serving a building where residents have complained about water quality",
     ],
     scope: [
       { title: "Access and Planning", text: "We agree the access, timing and arrangements for a larger or underground tank before starting." },
-      { title: "Draining and Sludge Removal", text: "The tank is drained and sludge is pumped out and removed rather than flushed into the drains." },
-      { title: "Scrubbing", text: "Walls, floor and any internal surfaces are scrubbed so every surface is cleaned." },
-      { title: "Disinfection and Rinsing", text: "The inside is disinfected and rinsed before refilling." },
-      { title: "Hatch, Vent and Fittings Check", text: "Hatches, vents, inlets, overflows and float valves are checked so dirt cannot get back in." },
+      { title: "Draining and Sludge Removal", text: "We drain the tank, pump out the sludge and take it away rather than flushing it into the drains." },
+      { title: "Scrubbing", text: "We scrub the walls, floor and any internal surfaces, so we clean every surface." },
+      { title: "Disinfection and Rinsing", text: "We disinfect and rinse the inside before refilling." },
+      { title: "Hatch, Vent and Fittings Check", text: "We check the hatches, vents, inlets, overflows and float valves so dirt cannot get back in." },
       { title: "Condition Report", text: "We report any cracks, leaks or corroded fittings we find." },
     ],
     steps: [
       { title: "Tell Us About the Tank", description: "Send photos of the tank and access, its approximate size and what it serves on WhatsApp." },
       { title: "Plan the Work", description: "We agree access, timing and arrangements with you or your building management and confirm the price." },
-      { title: "Drain, Clean and Disinfect", description: "The tank is drained, cleaned, disinfected and rinsed." },
+      { title: "Drain, Clean and Disinfect", description: "We drain, clean, disinfect and rinse the tank." },
       { title: "Refill and Report", description: "We refill, check the fittings and report what we found." },
     ],
     factors: [
-      "The size of the tank and how it is accessed",
+      "The size of the tank and how we reach it",
       "Whether it is a ground-level or underground tank",
       "How much sediment and sludge has built up",
       "Whether the tank serves a villa or a building",
@@ -160,7 +160,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Villa water tank cleaning in Dubai: villa tanks drained, scrubbed, disinfected and checked, often combined with a plumbing check. Free quote.",
     tagline: "Tank cleaning for villas, often combined with a plumbing check",
     quickAnswer:
-      "Villa water tank cleaning cleans and disinfects the tank or tanks that supply a villa, and checks the lid, overflow, inlet and float valve. It is often combined with a plumbing check, since the same visit can spot pipe and fitting faults.",
+      "Villa water tank cleaning cleans and disinfects the tank or tanks that supply a villa, and checks the lid, overflow, inlet and float valve. Owners often combine it with a plumbing check, because the same visit can spot pipe and fitting faults.",
     intro: [
       "A villa usually has at least one tank, and often a roof tank and a ground tank, feeding every tap in the house. Sand, heat and time mean sediment builds up even where the water looks clear, and it is easy to go years without cleaning it.",
       "We clean the tank or tanks, check the fittings and tell you about any faults. Because we are already looking at the water system, villa owners often add a plumbing check and fix small faults such as a worn float valve in the same visit. Regular cleaning can also be part of a villa maintenance plan; see [[villa maintenance|/services/villa-maintenance]] and [[plumbing|/services/plumbing]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
@@ -174,16 +174,16 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "All Villa Tanks", text: "We clean the tank or tanks that supply the villa, whether roof, ground or both." },
-      { title: "Draining and Sludge Removal", text: "Tanks are drained and sludge is pumped out and removed rather than flushed into the drains." },
-      { title: "Scrubbing and Disinfection", text: "Every surface is scrubbed and the inside disinfected and rinsed before refilling." },
-      { title: "Fittings Check", text: "The lid, overflow, inlet and float valve are checked and repaired or replaced with your approval." },
+      { title: "Draining and Sludge Removal", text: "We drain the tanks, pump out the sludge and take it away rather than flushing it into the drains." },
+      { title: "Scrubbing and Disinfection", text: "We scrub every surface, disinfect the inside and rinse it before refilling." },
+      { title: "Fittings Check", text: "We check and repair or replace the lid, overflow, inlet and float valve with your approval." },
       { title: "Optional Plumbing Check", text: "We can add a check of visible plumbing around the tank and pump, and report any faults." },
       { title: "Report", text: "We tell you about any cracks, leaks or corroded fittings we find." },
     ],
     steps: [
       { title: "Tell Us About the Villa", description: "Send photos of the tanks and tell us how many there are and when they were last cleaned on WhatsApp." },
       { title: "Agree Timing and Price", description: "We agree a time when the supply can be off and confirm the price." },
-      { title: "Clean the Tanks", description: "The tanks are drained, scrubbed, disinfected and rinsed." },
+      { title: "Clean the Tanks", description: "We drain, scrub, disinfect and rinse the tanks." },
       { title: "Check and Report", description: "We refill, check the fittings and report what we found, with any plumbing issues noted." },
     ],
     factors: [
@@ -191,7 +191,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "How much sediment has built up",
       "Whether tanks are on the roof, at ground level or both",
       "Whether fittings need repair or replacement",
-      "Whether a plumbing check is added",
+      "Whether you want a plumbing check added",
     ],
     faqs: [
       {
@@ -235,7 +235,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
     quickAnswer:
       "Tank lid and fitting repairs fix or replace the parts that keep a water tank working and clean: the lid, float valve, overflow and inlet. We check each one, repair or replace what is faulty and make sure dust and insects can no longer get in.",
     intro: [
-      "A water tank can be cleaned perfectly, but if the lid is cracked or missing, the overflow is open to insects or the float valve is stuck, it will not stay clean or work properly. A stuck float valve can make a tank overflow and waste water, or fail to fill so that the supply runs short.",
+      "We can clean a water tank perfectly, but if the lid is cracked or missing, the overflow is open to insects or the float valve is stuck, it will not stay clean or work properly. A stuck float valve can make a tank overflow and waste water, or stop it filling so the supply runs short.",
       "We check the lid, float valve, overflow and inlet and repair or replace what is faulty, with your approval. This can be done on its own or on the same visit as a tank cleaning. If the tank itself has a crack or leak, we report it, and see [[waterproofing|/services/waterproofing]] and [[leak detection|/services/leak-detection]] for related problems. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
     ],
     signs: [
@@ -246,11 +246,11 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "A float valve that sticks or is corroded",
     ],
     scope: [
-      { title: "Lid Repair and Replacement", text: "Damaged or ill-fitting lids are repaired or replaced so the tank is properly covered." },
-      { title: "Float Valve", text: "Float valves are adjusted, repaired or replaced so the tank fills to the right level and stops." },
-      { title: "Overflow", text: "Overflow pipes are checked and protected so water has a route out but insects and dust cannot enter." },
-      { title: "Inlet Fittings", text: "Inlet pipes, valves and connections are checked and repaired or replaced where faulty." },
-      { title: "Corroded Parts", text: "Corroded fittings are replaced and we report anything that suggests wider damage." },
+      { title: "Lid Repair and Replacement", text: "We repair or replace damaged or ill-fitting lids so the tank is properly covered." },
+      { title: "Float Valve", text: "We adjust, repair or replace the float valves so the tank fills to the right level and stops." },
+      { title: "Overflow", text: "We check and protect the overflow pipes so water has a route out but insects and dust cannot enter." },
+      { title: "Inlet Fittings", text: "We check and repair or replace the inlet pipes, valves and connections where faulty." },
+      { title: "Corroded Parts", text: "We replace corroded fittings and report anything that suggests wider damage." },
       { title: "Testing", text: "We test the fill level and shut-off after repairs." },
     ],
     steps: [
