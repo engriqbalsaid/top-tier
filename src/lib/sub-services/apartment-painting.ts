@@ -160,7 +160,7 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       "Ceiling and stain repainting for apartments in Dubai: ceilings repainted after leaks have been repaired, with stains sealed. Free quote.",
     tagline: "Ceilings repainted after leaks have been repaired",
     quickAnswer:
-      "Ceiling and stain repainting repaints apartment ceilings marked by leaks, once the leak is repaired and the ceiling is dry. We scrape loose paint, seal the stain so it does not show through, repair cracks and repaint so the ceiling looks even again.",
+      "Ceiling and stain repainting restores apartment ceilings marked by leaks, once the leak is repaired and the ceiling is dry. We scrape loose paint, seal the stain so it does not show through, repair cracks and repaint so the ceiling looks even again.",
     intro: [
       "Leaks from the unit above, a shared pipe or the bathroom upstairs often stain apartment ceilings. Even after the repair, the brown ring stays and bleeds through ordinary paint. Painting before the ceiling is dry or the cause is fixed only buys a few weeks.",
       "We check that the source has been dealt with, usually by building management or a plumber, and that the ceiling is dry. We then prepare, seal the stain and repaint. If you do not yet know the cause, see [[leak detection|/services/leak-detection]], and the painting detail is on [[ceiling and touch-up painting|/services/painting/ceiling-touch-up-painting]]. The full service is on our [[apartment painting|/services/apartment-painting]] page.",

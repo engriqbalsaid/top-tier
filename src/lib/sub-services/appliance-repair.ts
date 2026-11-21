@@ -41,7 +41,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test", description: "We run the machine to check it drains, spins and does not leak, then clean up." },
     ],
     factors: [
-      "The fault, and whether we have to order a part",
+      "The fault and whether we have to order a part",
       "The make and model, and how easily we can find parts",
       "The age and condition of the machine",
       "Whether the plumbing or electrical connection also needs work",
@@ -114,7 +114,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test", description: "We run a cycle to check it fills, cleans and drains, then clean up." },
     ],
     factors: [
-      "The fault, and whether we have to order a part",
+      "The fault and whether we have to order a part",
       "The make and model, and how easily we can find parts",
       "The age and condition of the dishwasher",
       "Whether the sink waste or water supply also needs work",
@@ -187,7 +187,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test and Advise", description: "We confirm it is cooling properly and advise on settings and care." },
     ],
     factors: [
-      "The fault, and whether we have to order a part",
+      "The fault and whether we have to order a part",
       "The make and model, and how easily we can find parts",
       "The age and condition of the appliance",
       "Whether it is a fridge, freezer, or combined unit",
@@ -260,7 +260,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test", description: "We heat the appliance to check it reaches and holds temperature and the controls work." },
     ],
     factors: [
-      "The fault, and whether we have to order a part",
+      "The fault and whether we have to order a part",
       "The make and model, and how easily we can find parts",
       "The age and condition of the appliance",
       "Whether it is electric or gas, built-in or freestanding",

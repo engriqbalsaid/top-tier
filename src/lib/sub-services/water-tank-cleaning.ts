@@ -160,7 +160,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Villa water tank cleaning in Dubai: villa tanks drained, scrubbed, disinfected and checked, often combined with a plumbing check. Free quote.",
     tagline: "Tank cleaning for villas, often combined with a plumbing check",
     quickAnswer:
-      "Villa water tank cleaning cleans and disinfects the tank or tanks that supply a villa, and checks the lid, overflow, inlet and float valve. Owners often combine it with a plumbing check, because the same visit can spot pipe and fitting faults.",
+      "Villa water tank cleaning covers cleaning and disinfecting the tank or tanks that supply a villa, and checks the lid, overflow, inlet and float valve. Owners often combine it with a plumbing check, because the same visit can spot pipe and fitting faults.",
     intro: [
       "A villa usually has at least one tank, and often a roof tank and a ground tank, feeding every tap in the house. Sand, heat and time mean sediment builds up even where the water looks clear, and it is easy to go years without cleaning it.",
       "We clean the tank or tanks, check the fittings and tell you about any faults. Because we are already looking at the water system, villa owners often add a plumbing check and fix small faults such as a worn float valve in the same visit. Regular cleaning can also be part of a villa maintenance plan; see [[villa maintenance|/services/villa-maintenance]] and [[plumbing|/services/plumbing]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",

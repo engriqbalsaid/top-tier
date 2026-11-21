@@ -36,7 +36,7 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
     ],
     steps: [
       { title: "Tell Us About the Sofa", description: "Send a photo and the fabric type if you know it, plus the number of seats. We confirm the price." },
-      { title: "Check and Test", description: "On arrival we check the fabric and stains and test the method on a hidden area." },
+      { title: "Check and Test", description: "On arrival, we check the fabric and stains and test the method on a hidden area." },
       { title: "Clean and Extract", description: "We vacuum, treat and extract the sofa section by section." },
       { title: "Dry and Review", description: "We explain the drying time and show you the result, including any marks that remain." },
     ],

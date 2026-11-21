@@ -87,7 +87,7 @@ export const holidayHomeSubServices: SubServicePage[] = [
       "AC care for holiday rentals in Dubai: AC servicing and cleaning between seasons for holiday homes in JBR, the Marina and elsewhere. Free quote.",
     tagline: "AC units serviced and cleaned to stay reliable",
     quickAnswer:
-      "AC care for rentals services and cleans the AC units in a holiday home, ideally between seasons, so they cool reliably when guests are in. Rental AC runs hard and sits idle in between, so regular servicing and checks prevent the failures that lead to complaints.",
+      "AC care for rentals covers servicing and cleaning the AC units in a holiday home, ideally between seasons, so they cool reliably when guests are in. Rental AC runs hard and sits idle in between, so regular servicing and checks prevent the failures that lead to complaints.",
     intro: [
       "Rental AC has an unusual life. It runs hard when guests are in, often set low and left on, and sits idle between bookings. That combination encourages blocked drains, dirty filters, smells and sudden breakdowns, usually just when a guest has arrived in summer.",
       "We service and clean the units between seasons, check cooling, drainage and airflow and report what we found, coordinating access with owners, managers and building management. Photos go to owners abroad. See [[AC cleaning|/services/ac-cleaning]] and [[AC maintenance and repair|/services/ac-maintenance-repair]]. The full service is on our [[holiday home maintenance|/services/holiday-home-maintenance]] page.",

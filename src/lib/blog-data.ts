@@ -1433,7 +1433,7 @@ export const blogPosts: BlogPost[] = [
             items: [
               "Registration: you must register every pool in a private villa with Dubai Municipality before construction or installation, and you can't alter it, for example with a diving board or slide, without approval.",
               "Maintenance: the owner or occupier must make sure a competent person maintains the pool and its filtration and disinfection system, and that equipment is serviced according to the manufacturer's instructions.",
-              "Enclosure: the wall or fence around the pool must have a minimum effective height of 1.20 metres. We recommend a safety cover or net as additional protection, not as a replacement.",
+              "Enclosure: the wall or fence around the pool must have a minimum effective height of 1.20 metres. A safety cover or net is recommended as additional protection, not as a replacement.",
               "Chemicals: store and handle them according to the manufacturer's instructions and safety data sheet, in a dedicated storage area with a lock.",
             ],
           },
@@ -1800,7 +1800,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "For showers you can estimate it. Multiply the shower's flow rate in litres per minute by the minutes of use and by the number of showers in that hour. As an illustration only, a showerhead using 9 litres a minute for 8 minutes uses 72 litres of water, and two such showers in the hour use 144 litres. That is the total flow, not the hot water alone, because a shower mixes hot water with cold. The heater needs to supply only the hot part, so this figure is an upper bound.",
+            text: "For showers, you can estimate it. Multiply the shower's flow rate in litres per minute by the minutes of use and by the number of showers in that hour. As an illustration only, a showerhead using 9 litres a minute for 8 minutes uses 72 litres of water, and two such showers in the hour use 144 litres. That is the total flow, not the hot water alone, because a shower mixes hot water with cold. The heater needs to supply only the hot part, so this figure is an upper bound.",
           },
           {
             type: "p",
@@ -1809,7 +1809,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "When does a 50 litre heater make sense, and when an 80 litre?",
+        heading: "When does a 50-litre heater make sense, and when does an 80-litre one?",
         blocks: [
           {
             type: "p",
@@ -4134,7 +4134,7 @@ export const blogPosts: BlogPost[] = [
               "Book all your units together so they are done in one visit, and book early.",
               "Tell the technician about any problems you have noticed.",
               "Ask for the report, and keep it with your maintenance records.",
-              "We do the agree any extra repairs in writing before they.",
+              "Agree any extra repairs in writing before they are done.",
               "Set a reminder to clean the filters every month, as ENERGY STAR advises.",
             ],
           },

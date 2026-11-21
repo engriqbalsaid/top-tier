@@ -122,7 +122,7 @@ export const serviceProcess: Record<string, ServiceProcessStep[]> = {
   ),
   "ac-installation": steps(
     ["Tell Us What to Install", "Share the room size, the unit type you want (or want advice on) and whether it replaces an old unit."],
-    ["Survey the Install Point", "We check the indoor and outdoor positions, pipe route, drain line and power supply."],
+    ["Survey the Installation Point", "We check the indoor and outdoor positions, pipe route, drain line and power supply."],
     ["Confirm Unit and Date", "The unit, any extra piping or wiring and the installation date are agreed in the quotation."],
     ["Mount, Connect, Commission", "We mount, pipe, wire and commission the unit, then test it for cooling and drainage."]
   ),
