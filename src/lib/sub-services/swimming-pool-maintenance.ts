@@ -249,7 +249,7 @@ export const swimmingPoolSubServices: SubServicePage[] = [
       { title: "Agreed Schedule", text: "We agree a visit schedule that suits the pool and how it is used, for example weekly." },
       { title: "Cleaning Every Visit", text: "Skimming, brushing, vacuuming and basket emptying are done on every visit." },
       { title: "Water Testing and Balancing", text: "The water is tested and corrected on every visit, so chemicals are added because they are needed." },
-      { title: "Pump and Filter Checks", text: "The pump and filter are checked each time, not only when something goes wrong." },
+      { title: "Pump and Filter Checks", text: "We check the pump and filter on every visit, not only when something goes wrong." },
       { title: "Early Warning", text: "We tell you about leaks, cracked tiles or worn equipment we notice before they get worse." },
       { title: "Combined Villa Care", text: "Pool care can be combined with other villa maintenance so one team handles it all." },
     ],

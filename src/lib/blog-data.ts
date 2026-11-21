@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
     readingMinutes: 7,
     image: {
       src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
-      alt: "Infographic: signs your water tank needs cleaning (foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and schedule regular cleaning every 6 months",
+      alt: "Infographic: signs your water tank needs cleaning (a foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and book a clean every 6 months",
       width: 1536,
       height: 1024,
     },
@@ -91,7 +91,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "image",
             src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
-            alt: "Infographic: signs your water tank needs cleaning (foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and schedule regular cleaning every 6 months",
+            alt: "Infographic: signs your water tank needs cleaning (a foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and book a clean every 6 months",
             width: 1536,
             height: 1024,
             caption: "The four warning signs, and the four steps to take next.",
@@ -601,7 +601,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "Supply and drainage pipes" },
           {
             type: "p",
-            text: "A leaking joint on a water supply pipe drips all the time. A leak on a drainage pipe only drips when water is being used upstairs.",
+            text: "A leaking joint on a water supply pipe drips all the time. A leak on a drainage pipe drips only when someone upstairs uses water.",
           },
           { type: "h3", text: "The roof, terrace or balcony above" },
           {

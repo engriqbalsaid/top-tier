@@ -31,7 +31,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       { title: "Access Planning", text: "We plan access equipment for high walls and ceilings before quoting." },
       { title: "Preparation", text: "Rust and loose coatings are treated, and surfaces are cleaned and prepared before new paint is applied." },
       { title: "Walls and Ceilings", text: "Large wall and ceiling surfaces are painted in the coats the surface needs." },
-      { title: "Phased Scheduling", text: "The schedule is built around operations and any restricted areas." },
+      { title: "Phased Scheduling", text: "We build the schedule around operations and any restricted areas." },
       { title: "Clean-Up and Walkthrough", text: "We clear and clean the area and walk the finished unit with you." },
     ],
     steps: [

@@ -29,7 +29,7 @@ export const studioPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Wall Check", text: "We check the walls and note marks, cracks and damp before quoting." },
       { title: "Sequencing", text: "The studio is sequenced so furniture can stay in the room and part of the space stays usable." },
-      { title: "Preparation", text: "Surfaces are filled, sanded and primed before paint goes on." },
+      { title: "Preparation", text: "We fill, sand and prime surfaces before the paint goes on." },
       { title: "Walls and Ceiling", text: "Walls and ceiling are painted for an even finish." },
       { title: "Doors, Frames and Skirting", text: "Doors, frames and skirting can be included for sharp edges." },
       { title: "Protection and Walkthrough", text: "Furniture and floors are covered, and we walk the finished studio with you before we leave." },

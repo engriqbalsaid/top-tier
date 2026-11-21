@@ -71,7 +71,7 @@ export const pestControlSubServices: SubServicePage[] = [
       {
         question: "How much does cockroach and ant control cost?",
         answer:
-          "It depends on the pest, the size of the property and whether follow-up visits are needed. We confirm the price before any work starts.",
+          "It depends on the pest, the size of the property and whether the treatment needs follow-up visits. We confirm the price before any work starts.",
       },
     ],
     image: sp[0],

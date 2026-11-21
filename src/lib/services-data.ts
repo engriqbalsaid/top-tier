@@ -80,9 +80,9 @@ export const services: Service[] = [
     ],
     approach: [
       "We inspect the unit before quoting, so pricing reflects the actual fault.",
-      "Only correct refrigerant types and manufacturer-recommended parts are used.",
-      "Cooling performance is tested before we consider the job complete.",
-      "Filters, coils and drainage are checked as standard, not just the reported issue.",
+      "We use only the correct refrigerant types and manufacturer-recommended parts.",
+      "We test cooling performance before we consider the job complete.",
+      "We check filters, coils and drainage as standard, not just the reported issue.",
     ],
     subServices: [
       { title: "AC Gas Refilling", description: "Refrigerant gas top-up and pressure checks to restore full cooling power.", image: images.subServices["ac-maintenance-repair"][0] },
@@ -120,12 +120,12 @@ export const services: Service[] = [
       {
         question: "Do you offer AC cleaning in Dubai?",
         answer:
-          "Yes, AC cleaning is part of our service for split, ducted and central systems — we clean the filters, coils, drain tray and blower, and clear the condensate drain, which restores airflow and reduces dust and odours.",
+          "Yes. AC cleaning is part of our service for split, ducted and central systems. We clean the filters, coils, drain tray and blower and clear the condensate drain, which restores airflow and reduces dust and odours.",
       },
       {
         question: "How often does an AC need cleaning in Dubai?",
         answer:
-          "For units running most of the year, a thorough AC cleaning every three to four months is a sensible schedule, since dust and sand clog filters and coils faster here than in most climates.",
+          "For units that run most of the year, a thorough AC clean every three to four months is a sensible schedule, because dust and sand clog filters and coils faster here than in most climates.",
       },
     ],
     relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning", "water-heater"],
@@ -134,11 +134,11 @@ export const services: Service[] = [
     seoSection: {
       title: "AC Maintenance in Dubai's Climate",
       paragraphs: [
-        "Dubai's long, hot summers put constant strain on air conditioning systems, and units that go unserviced tend to lose cooling power, run up electricity bills and break down at the worst possible time. Dust and sand carried in the air also clog filters and coils faster than in most climates, which is why we recommend a proper AC service every three to four months for villas and apartments that run their units almost year-round.",
-        "AC problems rarely show up on their own — a tripping breaker or a unit that won't start is often linked to the property's electrical supply, which is why we also offer [[Electrical Works|/services/electrical]] from the same team. If you manage a villa or building with several units to keep on top of, a [[maintenance contract|/maintenance-contracts]] gives you scheduled visits and priority response instead of waiting until something fails.",
-        "Regular AC cleaning is the simplest way to keep a system efficient: a proper clean of the filters, coils, drain tray and blower restores airflow, reduces the dust and odours that build up in Dubai's climate, and helps catch small faults before they turn into repairs. We offer AC cleaning on its own or as part of a full service for split, ducted and central units.",
+        "Dubai's long, hot summers put constant strain on air conditioning, and units that miss their service tend to lose cooling power, push up electricity bills and break down at the worst time. Dust and sand in the air also clog filters and coils faster than in most climates. That is why we recommend a proper AC service every three to four months for villas and apartments that run their units almost all year.",
+        "AC problems rarely come alone. A tripping breaker or a unit that won't start often links back to the property's electrical supply, which is why the same team also offers [[Electrical Works|/services/electrical]]. If you manage a villa or building with several units, a [[maintenance contract|/maintenance-contracts]] gives you scheduled visits and priority response instead of waiting until something fails.",
+        "Regular AC cleaning is the simplest way to keep a system efficient. A proper clean of the filters, coils, drain tray and blower restores airflow, reduces the dust and odours that build up in Dubai's climate, and helps catch small faults before they turn into repairs. We offer AC cleaning on its own or as part of a full service for split, ducted and central units.",
         "Ducted and central systems also collect dust inside the ductwork itself, which a unit service doesn't reach. Our [[AC duct cleaning|/services/ac-duct-cleaning]] service cleans the ducts, grilles and diffusers so cleaner air reaches every room.",
-        "For AC-only jobs you can also book our dedicated air conditioning brand, [[AC Experts Dubai|https://acexpertsdubai.com]], run by the same Top Tier team — it focuses purely on AC repair, AC cleaning, gas refills and installation across Dubai.",
+        "For AC-only jobs, you can also book our dedicated air conditioning brand, [[AC Experts Dubai|https://acexpertsdubai.com]], run by the same Top Tier team. It focuses only on AC repair, AC cleaning, gas refills and installation across Dubai.",
         "Before the hot months, use our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]] to check the basics yourself and know what a proper service includes.",
         "If the problem is a blank display or a room that never reaches the set temperature, see our [[thermostat installation and replacement|/services/thermostat-installation]] page.",
         "Looking after the AC in a whole house? Our [[villa maintenance|/services/villa-maintenance]] service covers every AC unit in a villa alongside plumbing, electrical and painting, as one-off visits or an annual contract.",
@@ -184,8 +184,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We check how the system is laid out first, so every duct run and vent is included.",
-      "Floors and furniture are covered before any grilles come down.",
-      "Grilles and diffusers are taken down and cleaned, not just wiped in place.",
+      "We cover floors and furniture before any grilles come down.",
+      "We take down and clean grilles and diffusers, not just wipe them in place.",
       "We check the AC unit's filters and drain at the same time, since they affect air quality too.",
     ],
     subServices: [
@@ -244,8 +244,8 @@ export const services: Service[] = [
     seoSection: {
       title: "AC Duct Cleaning in Dubai's Dusty Climate",
       paragraphs: [
-        "Dubai's dust and sand get into AC systems through return grilles, gaps in the ductwork and every time doors and windows are opened. Filters catch some of it, but fine dust settles inside the ducts and builds up over months. When the AC runs, some of that dust is blown back out into the rooms, which is why ducted systems in Dubai often need cleaning more often than people expect.",
-        "Duct cleaning works best alongside a regular AC service. Our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team cleans the unit's filters, coils and drain, while duct cleaning deals with the air path to each room, so combining the two gives the biggest improvement in air quality and airflow.",
+        "Dubai's dust and sand get into AC systems through return grilles, gaps in the ductwork and every open door or window. Filters catch some of it, but fine dust settles inside the ducts and builds up over months. When the AC runs, it blows some of that dust back into the rooms, which is why ducted systems in Dubai often need cleaning more often than people expect.",
+        "Duct cleaning works best alongside a regular AC service. Our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team cleans the unit's filters, coils and drain, and duct cleaning deals with the air path to each room. Together they give the biggest improvement in air quality and airflow.",
         "We clean AC ducts and vents for apartments, villas and offices across Dubai. For properties that want it done on a schedule, duct cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] plan.",
         "Not sure whether your ducts need cleaning? Our guide on [[how often AC ducts should be cleaned in Dubai|/blog/how-often-clean-ac-ducts-dubai]] explains what the U.S. EPA advises and the signs to look for.",
       ],
@@ -263,7 +263,7 @@ export const services: Service[] = [
     description:
       "Electrical repairs, lighting, switches, sockets, DB works and general electrical maintenance for homes and businesses.",
     overview:
-      "Electrical faults are one of the most common — and most serious — issues in Dubai homes and offices, ranging from a single unresponsive socket to a distribution board that keeps tripping. Our technicians diagnose the root cause rather than just treating the symptom, and carry out repairs, upgrades and new installations in line with safe wiring practices. From a quick fix to a full lighting upgrade, we handle electrical work for villas, apartments and commercial units alike.",
+      "Electrical faults are among the most common and most serious problems in Dubai homes and offices, from a single dead socket to a distribution board that keeps tripping. Our technicians diagnose the root cause instead of just treating the symptom, and carry out repairs, upgrades and new installations in line with safe wiring practice. From a quick fix to a full lighting upgrade, we handle electrical work for villas, apartments and commercial units alike.",
     icon: Zap,
     image: images.services.electrical,
     heroImage: images.services.electrical,
@@ -289,9 +289,9 @@ export const services: Service[] = [
     ],
     approach: [
       "Every fault is traced to its root cause, not just the visible symptom.",
-      "Power is safely isolated before any panel or wiring work begins.",
+      "We isolate the power safely before any panel or wiring work begins.",
       "New installations follow correct load calculations, not guesswork.",
-      "The fix is tested and confirmed to hold before we call the job done.",
+      "We test the fix and confirm it holds before we call the job done.",
     ],
     subServices: [
       { title: "Distribution Board (DB) Repair", description: "Inspection and repair of DBs that trip repeatedly or won't reset.", image: images.subServices["electrical"][0] },
@@ -338,8 +338,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Why Electrical Safety Matters in Dubai Properties",
       paragraphs: [
-        "Many older villas and apartments in Dubai still run on distribution boards and wiring that were never upgraded to handle today's load — multiple AC units, kitchen appliances and EV chargers all drawing power from the same panel. Warm sockets, breakers that trip repeatedly or lights that flicker are early warning signs that shouldn't be left unresolved, since electrical faults are one of the more preventable causes of property damage.",
-        "Because AC units are usually the single heaviest load on a home's electrical system, electrical faults and cooling problems often go hand in hand — our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team frequently works alongside our electricians on the same visit. For landlords managing several units, a [[maintenance contract|/maintenance-contracts]] keeps distribution boards and wiring checked before they become a bigger issue.",
+        "Many older villas and apartments in Dubai still run on distribution boards and wiring that nobody upgraded for today's load: several AC units, kitchen appliances and EV chargers all drawing power from the same panel. Warm sockets, breakers that trip repeatedly and flickering lights are early warning signs. Don't leave them, because electrical faults are one of the more preventable causes of property damage.",
+        "AC units are usually the heaviest load on a home's electrical system, so electrical faults and cooling problems often go hand in hand. Our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team often works alongside our electricians on the same visit. For landlords with several units, a [[maintenance contract|/maintenance-contracts]] keeps distribution boards and wiring checked before small faults grow.",
         "A breaker that keeps tripping is a warning, not a nuisance. Our guide on [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] explains the common causes and when to call an electrician.",
         "Electrical safety checks can be part of a regular [[villa maintenance|/services/villa-maintenance]] schedule, alongside AC, plumbing and painting.",
         "If a water heater keeps tripping the breaker, our [[water heater repair|/services/water-heater]] team checks the heating element and wiring together with the electrical connection.",
@@ -386,7 +386,7 @@ export const services: Service[] = [
     approach: [
       "We trace leaks to their source before opening up walls or floors.",
       "Fittings are pressure-tested after installation, not just visually checked.",
-      "Work areas are protected and cleaned up once the job is done.",
+      "We protect the work areas and clean up once the job is done.",
       "We explain what caused the issue, not just how we fixed it.",
     ],
     subServices: [
@@ -405,7 +405,7 @@ export const services: Service[] = [
       {
         question: "What are plumbing works?",
         answer:
-          "Plumbing works is the general term for installing, repairing and replacing the pipes, fittings and fixtures that bring water into a building and take waste out. In practice it covers new installations in a fit-out as well as fixing leaks, blockages and faulty sanitary fittings.",
+          "Plumbing works is the general term for installing, repairing and replacing the pipes, fittings and fixtures that bring water into a building and take waste out. In practice, it covers new installations in a fit-out as well as fixing leaks, blockages and faulty sanitary fittings.",
       },
       {
         question: "Do you offer sanitary pipe installation and repair services in Dubai?",
@@ -494,14 +494,14 @@ export const services: Service[] = [
     seoSection: {
       title: "Common Plumbing Issues in Dubai Homes",
       paragraphs: [
-        "Dubai's water is notably hard, which speeds up limescale build-up in pipes, mixer taps and water heaters compared to softer-water cities. In high-rise apartments, water pressure can also vary a lot floor to floor, while villas are more prone to slow, hidden leaks under tiled floors and behind walls that aren't discovered until a damp patch or a high water bill gives it away.",
-        "Because a hidden leak can quietly damage flooring and paintwork before it's noticed, plumbing issues are often found alongside other repairs — see some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it in the same visit rather than sending a second technician out.",
+        "Dubai's water is notably hard, so limescale builds up in pipes, mixer taps and water heaters faster than in softer-water cities. In high-rise apartments, water pressure can vary a lot from floor to floor. Villas are more prone to slow, hidden leaks under tiled floors and behind walls, which often show only as a damp patch or a high water bill.",
+        "A hidden leak can quietly damage flooring and paintwork before anyone notices it, so plumbing problems often turn up alongside other repairs. See some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it on the same visit instead of sending a second technician.",
         "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles emergency call-outs, leak repairs, drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
         "White crust on taps, clogged showerheads and falling flow can be signs of hard water. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains what to look for and what you can do.",
         "Villa owners can bundle plumbing checks with AC, electrical and painting under one [[villa maintenance contract|/services/villa-maintenance]], with a single point of contact.",
-        "Leaking tanks, valves and connections are covered by our [[water heater repair and installation|/services/water-heater]] service, which also fits replacements.",
+        "Our [[water heater repair and installation|/services/water-heater]] service covers leaking tanks, valves and connections, and it fits replacements too.",
         "Apartment owners and tenants can combine plumbing repairs with AC and electrical work in one visit through our [[apartment maintenance|/services/apartment-maintenance]] service.",
-        "Washroom and leak repairs for offices and shops are covered by our [[commercial maintenance|/services/commercial-maintenance]] service, scheduled around trading hours.",
+        "Our [[commercial maintenance|/services/commercial-maintenance]] service covers washroom and leak repairs for offices and shops, scheduled around trading hours.",
       ],
     },
   },
@@ -517,7 +517,7 @@ export const services: Service[] = [
     description:
       "Interior and exterior painting, touch-ups, villa painting and decorative finishes carried out with clean, tidy workmanship.",
     overview:
-      "Whether it's home painting for a single room, house painting for a whole villa or move out painting before you hand back the keys, a fresh coat of paint is one of the most effective ways to refresh a property, but Dubai's heat and humidity make proper preparation essential for a finish that lasts. Our painters prepare surfaces properly — filling, sanding and priming where needed — before applying interior or exterior paint to villas, apartments and offices. We protect furniture and flooring throughout the job and leave the space clean once finished.",
+      "Whether it's home painting for a single room, house painting for a whole villa or move-out painting before you hand back the keys, a fresh coat of paint is one of the most effective ways to refresh a property. Dubai's heat and humidity make proper preparation essential for a finish that lasts. Our painters fill, sand and prime where needed before applying interior or exterior paint to villas, apartments and offices. We protect furniture and flooring throughout the job and leave the space clean when we finish.",
     icon: PaintRoller,
     image: images.services.painting,
     heroImage: images.paintingHero,
@@ -543,11 +543,11 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "Smooth Finish", description: "Careful surface preparation gives a smoother, longer-lasting result.", icon: Paintbrush },
-      { title: "Protected Furniture", description: "Floors and furniture are covered and protected throughout the job.", icon: Sofa },
+      { title: "Protected Furniture", description: "We cover and protect floors and furniture throughout the job.", icon: Sofa },
       { title: "On-Time Delivery", description: "We plan the work around your schedule and finish within the agreed timeline.", icon: Clock3 },
     ],
     approach: [
-      "Surfaces are properly filled, sanded and primed before any paint goes on.",
+      "We properly fill, sand and prime surfaces before any paint goes on.",
       "Furniture and flooring are covered for the full duration of the job.",
       "We apply the number of coats needed for even coverage, not a fixed minimum.",
       "A final walkthrough catches any missed spots before we call it done.",
@@ -577,7 +577,7 @@ export const services: Service[] = [
       {
         question: "Do you paint occupied villas and apartments?",
         answer:
-          "Yes, we plan the work room by room where needed so occupied properties can continue to be used during painting.",
+          "Yes. Where needed, we plan the work room by room so you can keep using an occupied property during painting.",
       },
       {
         question: "Can you match an existing wall colour?",
@@ -612,12 +612,12 @@ export const services: Service[] = [
       {
         question: "How long does it take to paint an apartment or villa?",
         answer:
-          "A single room can often be finished in a day, while a full apartment typically takes a few days and a villa longer, depending on size, wall condition and drying times between coats. We confirm the timeline in the quotation.",
+          "We can often finish a single room in a day. A full apartment usually takes a few days and a villa longer, depending on its size, the condition of the walls and the drying time between coats. We confirm the timeline in the quotation.",
       },
       {
         question: "What type of paint do you recommend for Dubai?",
         answer:
-          "For interiors we recommend washable, low-odour emulsions that resist scuffs. For exteriors we use weather-resistant coatings designed to handle UV, heat and humidity. We can advise on the best finish for each surface during the quotation.",
+          "For interiors, we recommend washable, low-odour emulsions that resist scuffs. For exteriors, we use weather-resistant coatings made to handle UV, heat and humidity. We can advise on the best finish for each surface during the quotation.",
       },
       {
         question: "Can you paint offices and commercial spaces?",
@@ -627,7 +627,7 @@ export const services: Service[] = [
       {
         question: "Is my furniture protected while you paint?",
         answer:
-          "Yes, furniture and floors are covered and masked off before painting starts, and the area is cleaned once the job is finished.",
+          "Yes. We cover and mask off furniture and floors before painting starts, and we clean the area once the job is finished.",
       },
       {
         question: "Do you repair cracks and damaged walls before painting?",
@@ -646,8 +646,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Choosing the Right Paint for Dubai's Weather",
       paragraphs: [
-        "Exterior walls in Dubai take a beating from intense UV exposure, heat and occasional heavy rain, so a standard interior-grade paint applied outside will fade, crack or peel far faster than it would elsewhere. We use weather-resistant exterior coatings suited to the local climate, and always start with proper surface preparation — filling cracks and treating damp patches — since paint applied over an unprepared wall rarely lasts.",
-        "Painting is one of the most common finishing touches on larger jobs — you'll see it paired with new partitions and flooring in several of our [[renovation and fit-out projects|/services/renovation-fit-out]], and it's also one of the most requested items on a villa refresh checklist ([[see recent work|/projects]]). Whether it's one accent wall or a full exterior repaint, we protect furniture and flooring throughout.",
+        "Exterior walls in Dubai take a beating from intense sun, heat and occasional heavy rain, so interior-grade paint used outside fades, cracks or peels far faster than it would elsewhere. We use weather-resistant exterior coatings suited to the local climate. We always start with proper surface preparation, filling cracks and treating damp patches, because paint on an unprepared wall rarely lasts.",
+        "Painting is one of the most common finishing touches on larger jobs. You'll see it paired with new partitions and flooring in many of our [[renovation and fit-out projects|/services/renovation-fit-out]], and it is one of the most requested items on a villa refresh checklist ([[see recent work|/projects]]). Whether it's one accent wall or a full exterior repaint, we protect furniture and flooring throughout.",
         "Whether you're searching for house painting, villa painting or apartment painting services near you, our painting contractors handle everything from a single bathroom touch-up to a full exterior repaint. We offer same-day quotes and fast scheduling, including move-out painting for tenants and landlords who need a flat or villa repainted before handover.",
         "Dubai's climate creates a specific set of painting problems. Strong UV fades colour, humidity and condensation can cause blistering and mould, sandstorms leave fine dust that spoils a poor finish, and daily heat swings make walls expand and crack. Alkaline plaster and the wrong paint specification make it worse. Our answer is the same each time: repair cracks and damp patches, prime properly, then apply a paint suited to the surface and exposure.",
         "We carry out painting for apartments, villas, townhouses and offices across Dubai, from Dubai Marina, Downtown and Business Bay to JVC, Arabian Ranches and Dubai Hills. Whether it is a single feature wall, a boundary wall, doors and frames, or a full villa repaint, request a free quote and we will get back to you quickly.",
@@ -697,7 +697,7 @@ export const services: Service[] = [
       "We diagnose why a door or cabinet is failing, not just tighten what's loose.",
       "Hardware is matched to the material it's fitted to for a lasting repair.",
       "Custom pieces are measured on site, not estimated from a rough guess.",
-      "Finishes are sanded and sealed to blend with existing woodwork.",
+      "We sand and seal finishes to blend with the existing woodwork.",
     ],
     subServices: [
       { title: "Door Repair & Adjustment", description: "Fixing doors that stick, sag or won't latch properly.", image: images.subServices["carpentry"][0] },
@@ -803,7 +803,7 @@ export const services: Service[] = [
         ],
         points: [
           { title: "Adjust", text: "Doors that stick or won't close are often fixed by adjusting hinges, the frame or the lock, without replacing anything.", icon: Ruler },
-          { title: "Repair", text: "Cabinets, wardrobes and joinery are repaired where possible, including doors, drawers and hardware.", icon: Hammer },
+          { title: "Repair", text: "We repair cabinets, wardrobes and joinery where possible, including doors, drawers and hardware.", icon: Hammer },
           { title: "Replace", text: "If a door or fitting is beyond repair, we replace and fit it, including hinges and locks.", icon: CheckCircle2 },
           { title: "Build to Fit", text: "Custom shelving and partitions are measured on site and built to your exact space.", icon: Wrench },
         ],
@@ -846,13 +846,13 @@ export const services: Service[] = [
     seoSection: {
       title: "Common Carpentry Repairs in Dubai Properties",
       paragraphs: [
-        "Dubai's heat and air conditioning cycles cause wood and MDF fittings to expand and contract more than they would in milder climates, which is a common reason doors start sticking, sagging or failing to latch a year or two after installation. Cabinet hinges and drawer runners in kitchens and wardrobes wear out the same way, especially in rental properties with frequent turnover.",
+        "Dubai's heat and air conditioning make wood and MDF fittings expand and contract more than they would in milder climates. That is a common reason doors start sticking, sagging or failing to latch a year or two after installation. Cabinet hinges and drawer runners in kitchens and wardrobes wear out the same way, especially in rental properties that change tenants often.",
         "If you are looking for a carpenter in Dubai for a single repair, our carpenters can usually visit quickly for door, cabinet and wardrobe fixes. For bigger jobs, such as custom shelving, partitions or a full set of new internal doors, we measure on site and give a written quote before any work starts.",
-        "Carpentry repairs are often bundled with a wider refresh — new shelving alongside a repaint, or wardrobe fixes as part of preparing a unit for a new tenant, which is why it pairs well with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. If you're not sure whether a repair or full replacement makes more sense for your fittings, [[get in touch|/contact]] and we'll advise after a quick inspection.",
+        "Carpentry repairs often form part of a wider refresh: new shelving alongside a repaint, or wardrobe fixes while preparing a unit for a new tenant. That is why carpentry pairs well with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. If you're not sure whether a repair or a full replacement makes more sense for your fittings, [[get in touch|/contact]] and we'll advise after a quick inspection.",
         "Doors that stick or drag in summer are often a humidity problem. Our guide on [[why doors stick and swell in Dubai|/blog/why-doors-stick-swell-dubai]] explains the causes and how a carpenter fixes them.",
-        "Once a piece of furniture is repaired, our [[furniture painting|/services/furniture-painting]] service can give it a fresh finish.",
+        "Once we repair a piece of furniture, our [[furniture painting|/services/furniture-painting]] service can give it a fresh finish.",
         "Doors, cabinets and joinery repairs can be handled in the same visit as other jobs through our [[villa maintenance|/services/villa-maintenance]] service.",
-        "Door, cabinet and fixture repairs in flats are handled through our [[apartment maintenance|/services/apartment-maintenance]] service.",
+        "Our [[apartment maintenance|/services/apartment-maintenance]] service handles door, cabinet and fixture repairs in flats.",
       ],
     },
   },
@@ -869,7 +869,7 @@ export const services: Service[] = [
     description:
       "Water heater repair in Dubai for electric and gas units: no hot water, leaks and tripping heaters diagnosed and fixed.",
     overview:
-      "Hot water is easy to take for granted until it stops working, and water heater faults in Dubai properties range from lukewarm water to a heater that trips the breaker or leaks. Our water heater repair in Dubai covers electric and gas units: we find the fault first, checking the power supply, heating element, thermostat, safety cut-out and pressure relief valve, then repair it with matched parts. Where a unit is beyond economical repair, we tell you honestly and arrange a replacement.",
+      "Hot water is easy to take for granted until it stops. Water heater faults in Dubai properties range from lukewarm water to a heater that trips the breaker or leaks. Our water heater repair in Dubai covers electric and gas units. We find the fault first by checking the power supply, heating element, thermostat, safety cut-out and pressure relief valve, then repair it with matched parts. If a unit is not worth repairing, we tell you honestly and arrange a replacement.",
     icon: Flame,
     image: images.services["water-heater"],
     heroImage: images.services["water-heater"],
@@ -890,14 +890,14 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "Consistent Hot Water", description: "Correctly sized and maintained units deliver reliable performance.", icon: Flame },
-      { title: "Safety Checked", description: "Electrical and pressure components are checked as part of every job.", icon: ShieldCheck },
+      { title: "Safety Checked", description: "We check the electrical and pressure components on every job.", icon: ShieldCheck },
       { title: "Extended Lifespan", description: "Regular maintenance and descaling helps units last longer.", icon: Timer },
     ],
     approach: [
-      "Electrical and gas connections are checked as part of every job, not just the tank.",
-      "Parts are tested before they are replaced, so you only pay for what has failed.",
-      "Pressure relief valves are tested, not assumed to be working.",
-      "Old units are removed and disposed of responsibly.",
+      "We check the electrical and gas connections on every job, not just the tank.",
+      "We test parts before replacing them, so you only pay for what has failed.",
+      "We test pressure relief valves instead of assuming they work.",
+      "We remove old units and dispose of them responsibly.",
     ],
     subServices: [
       { title: "Water Heater Installation", description: "Water heater installation and replacement for electric or gas units.", image: images.subServices["water-heater"][0] },
@@ -940,7 +940,7 @@ export const services: Service[] = [
       {
         question: "Why does my water heater keep tripping the breaker?",
         answer:
-          "This is usually caused by a faulty heating element or wiring issue — our technicians diagnose and repair the cause safely.",
+          "A faulty heating element or a wiring fault usually causes this. Our technicians diagnose and repair the cause safely.",
       },
       {
         question: "Do you service both electric and gas water heaters?",
@@ -950,7 +950,7 @@ export const services: Service[] = [
       {
         question: "How long does a water heater repair take?",
         answer:
-          "Most repairs, such as a thermostat or element swap or a valve replacement, are finished on the first visit once the fault is found. A repair that needs a part ordered in takes longer, and we tell you before we start.",
+          "We finish most repairs, such as a thermostat or element swap or a valve replacement, on the first visit once we find the fault. A repair that needs a part ordered in takes longer, and we tell you before we start.",
       },
       {
         question: "Can you repair the heater and replace it in the same visit if needed?",
@@ -960,12 +960,12 @@ export const services: Service[] = [
       {
         question: "Will a qualified water heater technician handle the job?",
         answer:
-          "Yes, every water heater repair is carried out by an experienced technician who works on both electric and gas units.",
+          "Yes. An experienced technician who works on both electric and gas units carries out every water heater repair.",
       },
       {
         question: "Do you offer emergency water heater repair?",
         answer:
-          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out, and we respond as quickly as we can, although we are closed on Sundays. Switch the heater off at the isolator and close its isolation valve while you wait.",
+          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out as quickly as we can, although we are closed on Sundays. While you wait, switch the heater off at the isolator and close its isolation valve.",
       },
       {
         question: "Do you repair and replace geysers, including Ariston?",
@@ -985,7 +985,7 @@ export const services: Service[] = [
       {
         question: "Do you offer a hot water repair service when there is no hot water at all?",
         answer:
-          "Yes. No hot water is usually a failed element, thermostat or tripped safety cut-out. Our water heater technician diagnoses the fault on the first visit and repairs it, often with a [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]], or replaces the heater if the tank itself has failed.",
+          "Yes. A failed element, a faulty thermostat or a tripped safety cut-out usually causes no hot water. Our water heater technician diagnoses the fault on the first visit and repairs it, often with a [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]], or replaces the heater if the tank itself has failed.",
       },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
@@ -1007,7 +1007,7 @@ export const services: Service[] = [
         },
         {
           title: "Leaking Water Heater",
-          text: "Leaks from fittings, valves or the pressure relief valve can often be repaired. A leak from the tank body itself generally means the tank has failed and the unit needs replacing. See what to check when your [[water heater is leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
+          text: "We can often repair leaks from fittings, valves or the pressure relief valve. A leak from the tank body itself generally means the tank has failed and the unit needs replacing. See what to check when your [[water heater is leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
         },
         {
           title: "Breaker Keeps Tripping",
@@ -1045,7 +1045,7 @@ export const services: Service[] = [
       {
         title: "Water Heaters We Repair",
         paragraphs: [
-          "Dubai homes use several kinds of storage water heater, and the right repair depends on the type and where it is fitted. We repair all of the following, and we confirm the details when you send a photo of the heater's label.",
+          "Dubai homes use several kinds of storage water heater, and the right repair depends on the type and where it sits. We repair all the following types, and we confirm the details when you send a photo of the heater's label.",
         ],
         points: [
           { title: "Vertical Heaters", text: "Upright tanks, usually in a bathroom or utility space.", icon: Flame },
@@ -1063,8 +1063,8 @@ export const services: Service[] = [
           caption: "Typical yearly water heater service in Dubai",
           headers: ["Check", "Typical frequency", "Why it matters"],
           rows: [
-            ["Heating element and thermostat", "Once a year", "Faults are found before there is no hot water"],
-            ["Temperature and pressure relief valve", "Once a year", "The valve is tested, not assumed to be working"],
+            ["Heating element and thermostat", "Once a year", "Faults caught before the hot water stops"],
+            ["Temperature and pressure relief valve", "Once a year", "Valve tested, not assumed to work"],
             ["Anode and connections", "Once a year", "Corrosion and loose connections are caught early"],
             ["Descaling the tank", "Once a year, more often with heavy scale", "Scale makes the heater less efficient and shortens its life"],
             ["Thermostat setting", "Check once a year", "A very high setting raises the risk of scalding"],
@@ -1074,19 +1074,19 @@ export const services: Service[] = [
       {
         title: "Water Heater Replacement in Dubai: Brands, Ceilings and Summer Heat",
         paragraphs: [
-          "Most heaters we replace in Dubai are Ariston, Zenith or Rheem storage tanks, and we fit and repair the other brands found in local homes too. A replacement starts with the label: it gives the capacity, power rating and connection layout, so the new heater fits the existing pipework, isolator and mounting straps without changes to the room.",
-          "Many apartment heaters are horizontal tanks above the bathroom false ceiling. Replacing one means draining it, lowering it through the access opening and lifting the new unit into the same straps, so we check the opening size first and, where needed, open and make good the gypsum around it. In villas, vertical tanks in utility rooms and bathrooms are quicker to change.",
-          "Summer is when weak heaters fail. Supply water from rooftop tanks arrives warm, ceiling voids get very hot, and a heater with a scaled-up element or a tired relief valve is pushed hardest. If your heater is more than a few years old and has started dripping, a yearly service before the summer is cheaper than an emergency replacement in August.",
+          "Most heaters we replace in Dubai are Ariston, Zenith or Rheem storage tanks, and we fit and repair the other brands found in local homes too. A replacement starts with the label. It gives the capacity, power rating and connection layout, so the new heater fits the existing pipework, isolator and mounting straps without changes to the room.",
+          "Many apartment heaters are horizontal tanks above the bathroom false ceiling. Replacing one means draining it, lowering it through the access opening and lifting the new unit into the same straps. We check the opening size first and, where needed, open the surrounding gypsum and make it good. In villas, vertical tanks in utility rooms and bathrooms are quicker to change.",
+          "Summer is when weak heaters fail. Water from rooftop tanks arrives warm, ceiling voids get very hot, and these conditions push a heater with a scaled-up element or a tired relief valve hardest. If your heater is more than a few years old and has started dripping, a yearly service before summer costs less than an emergency replacement in August.",
         ],
       },
     ],
     seoSection: {
       title: "Why Water Heaters Need Repair in Dubai",
       paragraphs: [
-        "Hard water is the main reason water heaters in Dubai fail earlier than expected — mineral scale builds up inside the tank and around the heating element, reducing efficiency and eventually causing units to trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it's a quick job compared to a full replacement. Sediment from a dirty storage tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps too.",
+        "Hard water is the main reason water heaters in Dubai fail earlier than expected. Mineral scale builds up inside the tank and around the heating element, which lowers efficiency and eventually makes units trip or run cold. Regular descaling extends the life of both electric and gas water heaters considerably, and it is a quick job compared with a full replacement. Sediment from a dirty storage tank adds to the problem, so regular [[water tank cleaning|/services/water-tank-cleaning]] helps too.",
         "A failed or leaking water heater can leave a household without hot water and risk water damage, so we handle emergency water heater repair as a priority call-out. Whether it is a geyser in a villa bathroom or a unit serving an office kitchen, we diagnose first and tell you honestly whether repair or replacement makes sense. Most repairs are a failed part, handled through [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]]; where the tank has failed, see [[water heater installation in Dubai|/services/water-heater/water-heater-installation]].",
-        "Because water heaters are part of the same system as the rest of a property's plumbing, issues here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
-        "If you need water heater repair across more than one property, this is often bundled into our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover, so hot water, AC and plumbing checks all happen on the same visit instead of separate call-outs.",
+        "Water heaters are part of the same system as the rest of a property's plumbing, so problems here often overlap with our [[Plumbing Works|/services/plumbing]] service, and we can check both in a single visit. For villas and buildings with several units, we can add water heater checks to a [[maintenance contract|/maintenance-contracts]] so descaling happens on a schedule rather than after a breakdown.",
+        "If you need water heater repair across more than one property, our [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] cover often includes it. Hot water, AC and plumbing checks then happen on the same visit instead of separate call-outs.",
         "For a single geyser job, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] offers same-day water heater installation and replacement for all brands, including Ariston.",
         "Choosing a new heater? See our guide to [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]], and read how [[hard water affects water heaters|/blog/hard-water-dubai-taps-heaters]].",
         "No hot water or a tripping heater? See our guide to the [[six most common water heater faults|/blog/water-heater-repair-dubai-common-faults]] for what to check before you call.",
@@ -1132,7 +1132,7 @@ export const services: Service[] = [
     approach: [
       "We find the actual source of a leak before applying any treatment.",
       "Materials are chosen to suit Dubai's heat, humidity and rainfall patterns.",
-      "Surfaces are properly prepared and dried before membranes are applied.",
+      "We prepare and dry surfaces properly before applying membranes.",
       "We test treated areas before considering the job finished.",
     ],
     subServices: [
@@ -1166,7 +1166,7 @@ export const services: Service[] = [
       {
         question: "How long does waterproofing take to cure?",
         answer:
-          "Curing times vary by material and are explained clearly as part of the quotation.",
+          "Curing times vary by material, and we explain them clearly in the quotation.",
       },
       {
         question: "Can waterproofing be done while a property is occupied?",
@@ -1180,8 +1180,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Why Waterproofing Matters Before Dubai's Rainy Season",
       paragraphs: [
-        "Dubai doesn't get much rain, but when it does, poorly waterproofed roofs, balconies and bathroom floors are where problems show up fastest — water finds the smallest crack and works its way into ceilings and walls over time. Flat roofs and terraces are particularly exposed to UV degradation year-round, which slowly breaks down membranes that were never an issue when first installed.",
-        "Waterproofing is easiest to get right before a leak appears rather than after, and it's often carried out alongside [[Tiling Works|/services/tiling]] when a bathroom or balcony floor needs to come up anyway. If you've noticed a damp patch or discoloured ceiling and aren't sure where the water is coming from, [[contact us|/contact]] for an inspection before it spreads further.",
+        "Dubai doesn't get much rain, but when it does, poorly waterproofed roofs, balconies and bathroom floors show problems fastest. Water finds the smallest crack and works its way into ceilings and walls over time. Sun exposure all year also hits flat roofs and terraces hard, slowly breaking down membranes that worked well when first installed.",
+        "Waterproofing is easiest to get right before a leak appears, and we often do it alongside [[Tiling Works|/services/tiling]] when a bathroom or balcony floor has to come up anyway. If you've noticed a damp patch or a discoloured ceiling and aren't sure where the water is coming from, [[contact us|/contact]] for an inspection before it spreads.",
         "Before the rainy months, read our guide to [[roof waterproofing in Dubai|/blog/roof-waterproofing-dubai]] for the signs to look for and what a proper repair involves.",
         "Stains below a bathroom or tiles coming loose? Our guide to [[bathroom waterproofing in Dubai|/blog/bathroom-waterproofing-dubai]] explains the signs of failure and what a repair involves.",
         "Roof, terrace and bathroom waterproofing checks can be included in a [[villa maintenance|/services/villa-maintenance]] schedule so leaks are caught before they stain ceilings.",
@@ -1200,7 +1200,7 @@ export const services: Service[] = [
     description:
       "Tile replacement, installation, grouting, repairs and flooring works for kitchens, bathrooms and living areas.",
     overview:
-      "Cracked, loose or dated tiling affects both the look and the safety of a floor or wall, and poor installation is one of the most common causes of tiles failing prematurely. Our tilers handle installation, replacement, grouting and repairs for kitchens, bathrooms and living areas, with careful attention to levelling, spacing and surface preparation. Where possible, we can match and replace individual damaged tiles rather than redoing an entire floor.",
+      "Cracked, loose or dated tiles affect both the look and the safety of a floor or wall, and poor installation is one of the most common reasons tiles fail early. Our tilers handle installation, replacement, grouting and repairs for kitchens, bathrooms and living areas, with careful attention to levelling, spacing and surface preparation. Where possible, we match and replace individual damaged tiles rather than redoing an entire floor.",
     icon: Grid3x3,
     image: images.services.tiling,
     heroImage: images.services.tiling,
@@ -1225,10 +1225,10 @@ export const services: Service[] = [
       { title: "Matched Materials", description: "We help source matching tiles for repairs where possible.", icon: Grid3x3 },
     ],
     approach: [
-      "Surfaces are levelled and prepared before a single tile is laid.",
-      "Spacing and alignment are checked continuously, not just at the end.",
+      "We level and prepare surfaces before laying a single tile.",
+      "We check spacing and alignment throughout, not just at the end.",
       "We match grout colour and tile batch as closely as possible for repairs.",
-      "Newly tiled areas are protected until adhesive and grout fully cure.",
+      "We protect newly tiled areas until the adhesive and grout fully cure.",
     ],
     subServices: [
       { title: "Floor Tile Installation", description: "Precise installation of new floor tiles in any material.", image: images.subServices["tiling"][0] },
@@ -1276,8 +1276,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Tiling and Grouting in Dubai Homes",
       paragraphs: [
-        "Grout is usually the first thing to show wear in a Dubai bathroom or kitchen — humidity and regular water contact cause it to discolour, crack and eventually let water through to the surface underneath. Cracked or loose floor tiles are a similar story, often caused by movement in the subfloor rather than the tile itself, which is why a proper repair addresses the cause, not just the visible crack.",
-        "Because failed grout and damaged subfloors are a common source of hidden leaks, tiling work is closely linked to our [[Waterproofing|/services/waterproofing]] service, and we'll flag it if we spot signs of water damage during a tiling job. Take a look at some of our completed [[bathroom and flooring projects|/projects]] for examples of the finish we aim for.",
+        "Grout is usually the first thing to show wear in a Dubai bathroom or kitchen. Humidity and regular contact with water make it discolour, crack and eventually let water through to the surface underneath. Cracked or loose floor tiles are a similar story: movement in the subfloor often causes them, not the tile itself, so a proper repair deals with the cause as well as the visible crack.",
+        "Failed grout and damaged subfloors are a common source of hidden leaks, so our tiling work ties in closely with our [[Waterproofing|/services/waterproofing]] service. If we spot signs of water damage during a tiling job, we tell you. Have a look at some of our completed [[bathroom and flooring projects|/projects]] to see the finish we aim for.",
         "Not sure whether tired tiles need new grout or a full re-lay? Our guide to [[regrouting vs retiling|/blog/regrouting-vs-retiling-dubai]] explains how to tell.",
         "When a bathroom needs new fittings after tiling, our [[plumbing team|/services/plumbing]] fits mixers, toilets, basins and showers.",
       ],
@@ -1296,7 +1296,7 @@ export const services: Service[] = [
     description:
       "False ceiling design, installation and repair in Dubai: gypsum ceilings, cove lighting, partitions and leak repairs.",
     overview:
-      "A false ceiling is one of the fastest ways to modernise a room in Dubai. It hides wiring, AC ducts and pipework and creates space for the cove and recessed lighting a flat ceiling cannot hold. We design, build and finish gypsum false ceilings and partitions for villas, apartments and offices, and we repair existing ceilings damaged by leaks, cracking or age, matching the finish to the surrounding area.",
+      "A false ceiling is one of the fastest ways to modernise a room in Dubai. It hides wiring, AC ducts and pipework, and it makes room for the cove and recessed lighting a flat ceiling cannot hold. We design, build and finish gypsum false ceilings and partitions for villas, apartments and offices. We also repair ceilings damaged by leaks, cracking or age, and match the finish to the surrounding area.",
     icon: PanelsTopLeft,
     image: images.services["gypsum-false-ceiling"],
     heroImage: images.services["gypsum-false-ceiling"],
@@ -1321,7 +1321,7 @@ export const services: Service[] = [
       { title: "Repaired, Not Replaced", description: "Where possible we repair damaged sections rather than a full redo.", icon: Recycle },
     ],
     approach: [
-      "Ceiling designs are planned around your existing lighting and layout.",
+      "We plan ceiling designs around your existing lighting and layout.",
       "We check for moisture or structural issues before closing up a ceiling.",
       "Joints and edges are finished to sit flush with the surrounding surface.",
       "Repairs are colour- and texture-matched to the existing ceiling.",
@@ -1367,7 +1367,7 @@ export const services: Service[] = [
       {
         question: "How much does a false ceiling cost in Dubai?",
         answer:
-          "Indicative rates start from AED 100 per sq ft for a plain gypsum ceiling. A designed ceiling with cove and LED lighting is about AED 120 to 150 per sq ft, a POP decorative ceiling about AED 110 to 170 and a PVC ceiling about AED 130 to 170. Repairs are quoted per job. We confirm the final price in a written quote before work starts.",
+          "Indicative rates start from AED 100 per sq ft for a plain gypsum ceiling. A designed ceiling with cove and LED lighting costs about AED 120 to 150 per sq ft, a POP decorative ceiling about AED 110 to 170 and a PVC ceiling about AED 130 to 170. We quote repairs per job, and we confirm the final price in a written quote before work starts.",
       },
       {
         question: "What is the difference between a gypsum and a POP false ceiling?",
@@ -1382,7 +1382,7 @@ export const services: Service[] = [
       {
         question: "Which false ceiling is best for a kitchen or bathroom?",
         answer:
-          "Moisture-resistant gypsum board or PVC panels are the usual choices, because they cope better with steam and humidity than standard board. Access panels are added where valves, junction boxes or AC units need to be reached later.",
+          "Moisture-resistant gypsum board or PVC panels are the usual choices, because they cope with steam and humidity better than standard board. We add access panels wherever you will need to reach valves, junction boxes or AC units later.",
       },
       {
         question: "Can a false ceiling be added to an existing room?",
@@ -1401,11 +1401,11 @@ export const services: Service[] = [
     seoSection: {
       title: "False Ceilings in Dubai Villas, Apartments and Offices",
       paragraphs: [
-        "False ceilings are one of the most common ways to modernise a room in Dubai — they neatly hide wiring, AC ducting and pipework while creating space for recessed and cove lighting that a flat ceiling can't offer. They're also one of the first places water damage shows up after a roof or pipe leak, appearing as a brown stain or a sagging section long before the source of the leak is obvious.",
-        "A water-damaged section can usually be repaired without redoing the whole ceiling, provided the underlying leak — often electrical conduit or plumbing running above — is fixed first, which is why this work is frequently paired with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. Read more [[about our team|/about]] and how we sequence ceiling, electrical and plumbing work on the same job.",
+        "False ceilings are one of the most common ways to modernise a room in Dubai. They neatly hide wiring, AC ducting and pipework, and they make room for recessed and cove lighting that a flat ceiling can't offer. They are also one of the first places water damage shows after a roof or pipe leak, as a brown stain or a sagging section, long before the source of the leak is obvious.",
+        "We can usually repair a water-damaged section without redoing the whole ceiling, as long as we fix the leak above it first, often electrical conduit or plumbing. That is why we often pair this work with our [[Renovation & Fit-Out|/services/renovation-fit-out]] service. Read more [[about our team|/about]] and how we sequence ceiling, electrical and plumbing work on the same job.",
         "Cracks in a false ceiling are not always harmless. Our guide to [[gypsum false ceiling cracks|/blog/gypsum-false-ceiling-cracks-dubai]] explains which cracks are cosmetic and which point to water or sagging.",
-        "Doors, frames and shelving around a new ceiling or partition are handled by our [[carpentry team|/services/carpentry]].",
-        "For the detail behind each part of the work, see [[false ceiling design and installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]], [[gypsum partitions|/services/gypsum-false-ceiling/gypsum-partitions]], [[cove and recessed lighting|/services/gypsum-false-ceiling/cove-and-recessed-lighting]] and [[ceiling repair after leaks|/services/gypsum-false-ceiling/ceiling-repair-after-leaks]]. The lights and wiring for a new ceiling are done by our [[electrical team|/services/electrical]], and the finished surface is painted by our [[painting team|/services/painting]].",
+        "Our [[carpentry team|/services/carpentry]] handles the doors, frames and shelving around a new ceiling or partition.",
+        "For the detail behind each part of the work, see [[false ceiling design and installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]], [[gypsum partitions|/services/gypsum-false-ceiling/gypsum-partitions]], [[cove and recessed lighting|/services/gypsum-false-ceiling/cove-and-recessed-lighting]] and [[ceiling repair after leaks|/services/gypsum-false-ceiling/ceiling-repair-after-leaks]]. Our [[electrical team|/services/electrical]] fits the lights and wiring for a new ceiling, and our [[painting team|/services/painting]] paints the finished surface.",
       ],
     },
   },
@@ -1420,7 +1420,7 @@ export const services: Service[] = [
     description:
       "Property upgrades, partitions, ceilings, flooring and renovation works coordinated under one team.",
     overview:
-      "Larger renovation and fit-out projects usually involve several trades working together — carpentry, electrical, plumbing, painting and flooring — and coordinating them separately can slow a project down and blur accountability. Top Tier manages this as one team, from partitions and ceilings to flooring and finishing, for villas, apartments, offices and retail spaces. We agree the scope and pricing upfront so you know what to expect before work begins.",
+      "Larger renovation and fit-out projects usually involve several trades working together: carpentry, electrical, plumbing, painting and flooring. Managing them separately can slow a project down and blur accountability. Top Tier runs the work as one team, from partitions and ceilings to flooring and finishing, for villas, apartments, offices and retail spaces. We agree the scope and price upfront, so you know what to expect before work begins.",
     icon: Building2,
     image: images.services["renovation-fit-out"],
     heroImage: images.services["renovation-fit-out"],
@@ -1442,13 +1442,13 @@ export const services: Service[] = [
     benefits: [
       { title: "One Point of Contact", description: "We coordinate the trades so you don't have to manage multiple contractors.", icon: Users },
       { title: "Clear Scope & Pricing", description: "A detailed quotation before work begins, so there are no surprises.", icon: FileText },
-      { title: "Minimal Disruption", description: "Work is planned and sequenced to keep disruption to a minimum.", icon: Clock3 },
+      { title: "Minimal Disruption", description: "We plan and sequence the work to keep disruption to a minimum.", icon: Clock3 },
     ],
     approach: [
       "We agree the full scope and pricing with you before work begins.",
-      "Trades are sequenced so each stage doesn't undo the last.",
+      "We sequence the trades so each stage doesn't undo the last.",
       "You get one point of contact throughout, not separate contractors to manage.",
-      "A final walkthrough confirms every item in the scope was completed.",
+      "A final walkthrough confirms we completed every item in the scope.",
     ],
     subServices: [
       { title: "Partitions & Layout Changes", description: "Reconfiguring a space with new partitions and layouts.", image: images.subServices["renovation-fit-out"][0] },
@@ -1505,11 +1505,11 @@ export const services: Service[] = [
     seoSection: {
       title: "Planning a Renovation or Fit-Out in Dubai",
       paragraphs: [
-        "A renovation almost always touches more than one trade — painting, flooring, partitions and electrical work usually need to happen in a specific order, and projects slow down fast when different contractors aren't coordinated. Office fit-outs in particular tend to run against a lease deadline, so sequencing the work correctly matters as much as the quality of any single trade.",
-        "Because we run painting, carpentry, tiling and electrical teams in-house, we can sequence a renovation as one project instead of juggling separate contractors — our [[Painting Services|/services/painting]] service is one of the trades most commonly bundled into a fit-out. Browse some of our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
+        "A renovation almost always involves more than one trade. Painting, flooring, partitions and electrical work usually have to happen in a set order, and projects slow down fast when separate contractors don't coordinate. Office fit-outs in particular often run against a lease deadline, so the order of work matters as much as the quality of any single trade.",
+        "We run painting, carpentry, tiling and electrical teams in-house, so we can manage a renovation as one project instead of juggling separate contractors. Our [[Painting Services|/services/painting]] are among the trades most often bundled into a fit-out. Browse our completed [[renovation projects|/projects]] to see the range of work, from a single-room refresh to a full office turnover.",
         "After a fit-out, our [[commercial maintenance|/services/commercial-maintenance]] team can look after the premises with scheduled visits.",
         "New bathrooms and kitchens need pipework and fittings. Our [[plumbing team|/services/plumbing]] handles installation and connections.",
-        "New partitions, shelving and built-in joinery are made by our [[carpentry team|/services/carpentry]] and fitted on site.",
+        "Our [[carpentry team|/services/carpentry]] makes new partitions, shelving and built-in joinery and fits them on site.",
       ],
     },
   },
@@ -1545,15 +1545,15 @@ export const services: Service[] = [
       "Reporting any cracks, leaks or corroded fittings",
     ],
     benefits: [
-      { title: "Cleaner Water", description: "Sediment and sludge are removed from the tank, not just stirred up.", icon: Droplets },
+      { title: "Cleaner Water", description: "We remove sediment and sludge from the tank, not just stir them up.", icon: Droplets },
       { title: "Less Strain on Fittings", description: "Less sediment reaching water heaters, filters, taps and mixers.", icon: ShieldCheck },
       { title: "Minimal Downtime", description: "Planned with you so the water supply is off for as short a time as possible.", icon: Timer },
     ],
     approach: [
       "We agree the timing with you first, so the supply is off when it suits the household or building.",
-      "Sludge is pumped out and removed rather than flushed into the drains.",
-      "Every surface of the tank is scrubbed, not just rinsed.",
-      "The lid, overflow and inlet are checked so the tank stays clean after we leave.",
+      "We pump out the sludge and take it away instead of flushing it into the drains.",
+      "We scrub every surface of the tank, not just rinse it.",
+      "We check the lid, overflow and inlet so the tank stays clean after we leave.",
     ],
     subServices: [
       { title: "Rooftop Tank Cleaning", description: "Cleaning and disinfection of rooftop water tanks for villas and buildings.", image: images.subServices["water-tank-cleaning"][0] },
@@ -1586,7 +1586,7 @@ export const services: Service[] = [
       {
         question: "Will I have water during the cleaning?",
         answer:
-          "The supply from the tank is off while it is drained, cleaned and refilled. We agree the timing with you in advance so it causes as little disruption as possible.",
+          "The supply from the tank stays off while we drain, clean and refill it. We agree the timing with you in advance to keep disruption to a minimum.",
       },
       {
         question: "Do you clean water tanks in apartment buildings?",
@@ -1613,7 +1613,7 @@ export const services: Service[] = [
       description:
         "A foul smell or taste, cloudy or discoloured water, visible dirt or sludge, and low water flow are all signs your tank needs attention. Inspect it regularly, have it drained, scrubbed and rinsed, and book a cleaning every six months.",
       src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
-      alt: "Infographic: signs your water tank needs cleaning (foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and schedule regular cleaning every 6 months",
+      alt: "Infographic: signs your water tank needs cleaning (a foul smell or taste, cloudy or discoloured water, visible dirt or sludge, low water flow) and what to do next: inspect, clean, rinse and book a clean every 6 months",
       width: 1536,
       height: 1024,
     },
@@ -1621,7 +1621,7 @@ export const services: Service[] = [
       title: "Why Water Tank Cleaning Matters in Dubai",
       paragraphs: [
         "Dust, sand and heat are hard on stored water. Fine sand gets in through loose lids and vents, sediment settles on the floor of the tank, and warm water encourages biofilm on the walls. Over time that sediment reaches your taps, shower heads and appliances, which is why tank cleaning is one of the simplest ways to protect both water quality and fittings.",
-        "Sediment from a dirty tank also ends up in water heaters, where it adds to the scale that Dubai's hard water already leaves behind, so tank cleaning pairs naturally with our [[Water Heater Services|/services/water-heater]]. If the cleaning shows up a leaking pipe or a faulty float valve, our [[Plumbing Works|/services/plumbing]] team can fix it on the same visit.",
+        "Sediment from a dirty tank also ends up in water heaters, adding to the scale that Dubai's hard water already leaves behind. That is why tank cleaning pairs naturally with our [[Water Heater Services|/services/water-heater]]. If the cleaning reveals a leaking pipe or a faulty float valve, our [[Plumbing Works|/services/plumbing]] team can fix it on the same visit.",
         "We clean water tanks for villas, apartment buildings and commercial properties across Dubai. For villas that want it done on a schedule, tank cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] plan so it happens every year without you having to remember. Not sure if your tank is due? Read our guide to the [[signs your water tank needs cleaning|/blog/signs-your-water-tank-needs-cleaning]].",
       ],
     },
@@ -1663,9 +1663,9 @@ export const services: Service[] = [
       { title: "One Team for the Villa", description: "The same team that maintains your AC, plumbing and electrics.", icon: Home },
     ],
     approach: [
-      "The water is tested on every visit, so chemicals are added because they're needed, not by habit.",
-      "Walls and the tile line are brushed as well as the floor vacuumed, so algae doesn't get a foothold.",
-      "The pump and filter are checked each time, not only when something goes wrong.",
+      "We test the water on every visit, so we add chemicals because the pool needs them, not out of habit.",
+      "We brush the walls and the tile line as well as vacuuming the floor, so algae doesn't get a foothold.",
+      "We check the pump and filter on every visit, not only when something goes wrong.",
       "We tell you about any leaks, cracked tiles or worn equipment we notice before they get worse.",
     ],
     subServices: [
@@ -1684,12 +1684,12 @@ export const services: Service[] = [
       {
         question: "How do I choose a swimming pool maintenance company in Dubai?",
         answer:
-          "Ask what each visit covers, how often the water is tested and balanced, and whether the pump and filter are checked. Dubai Municipality says the owner or occupier must make sure a competent person maintains the pool. Our visits cover cleaning, water testing and balancing, and pump and filter checks, one-off or on a schedule.",
+          "Ask what each visit covers, how often the company tests and balances the water, and whether it checks the pump and filter. Dubai Municipality says the owner or occupier must make sure a competent person maintains the pool. Our visits cover cleaning, water testing and balancing, and pump and filter checks, one-off or on a schedule.",
       },
       {
         question: "How often should a pool be serviced in Dubai?",
         answer:
-          "Most private pools in Dubai need attention every week, and more often in summer when heat and sun use up chlorine quickly. We will suggest a schedule after seeing your pool and how it is used.",
+          "Most private pools in Dubai need attention every week, and more often in summer, when heat and sun use up chlorine quickly. We suggest a schedule after seeing your pool and how you use it.",
       },
       {
         question: "Why is my pool water green or cloudy?",
@@ -1724,7 +1724,7 @@ export const services: Service[] = [
       title: "Keeping a Pool Clear in Dubai's Climate",
       paragraphs: [
         "A pool in Dubai works harder than one in a milder climate. Strong sun breaks chlorine down quickly, water temperatures in summer encourage algae, and sand and dust storms leave fine debris that settles on the floor and clogs filters. Regular cleaning, water testing and filter care are what keep the water clear through the hottest months.",
-        "Pool pumps run for hours every day, so they wear like any other piece of equipment. Electrical faults on a pump or its timer are handled by our [[Electrical Works|/services/electrical]] team, and leaks in the pool's pipework by our [[Plumbing Works|/services/plumbing]] team, so you don't need a separate contractor for each problem.",
+        "Pool pumps run for hours every day, so they wear like any other equipment. Our [[Electrical Works|/services/electrical]] team handles electrical faults on a pump or its timer, and our [[Plumbing Works|/services/plumbing]] team handles leaks in the pool's pipework, so you don't need a separate contractor for each problem.",
         "We look after private pools for villas across Dubai, including communities such as Arabian Ranches, Dubai Hills Estate, Emirates Hills, Mirdif and the Springs and Meadows. Pool care can be combined with a [[villa maintenance|/services/villa-maintenance]] plan so the pool, AC and plumbing are all looked after by one team.",
         "Dubai Municipality sets water quality targets and a testing schedule for private villa pools. Our [[villa pool maintenance checklist|/blog/pool-maintenance-checklist-dubai-villa]] sets them out and adds a daily, weekly and monthly routine.",
       ],
@@ -1770,7 +1770,7 @@ export const services: Service[] = [
       "One technician can assess multiple issues in a single visit.",
       "We keep a record of what's been done so nothing gets repeated unnecessarily.",
       "Scheduling works around your household, not the other way around.",
-      "Recurring issues are flagged so you can decide on a longer-term fix.",
+      "We flag recurring issues so you can decide on a longer-term fix.",
     ],
     subServices: [
       { title: "Villa AC & Electrical Checks", description: "Combined AC and electrical checks across the whole villa.", image: images.subServices["villa-maintenance"][0] },
@@ -1788,12 +1788,12 @@ export const services: Service[] = [
       {
         question: "How much does villa maintenance cost in Dubai?",
         answer:
-          "As a guide, villa maintenance contracts in Dubai typically run about AED 3,000–7,500 a year for a basic 3–4 bedroom villa covering AC, plumbing and electrical checks, AED 8,000–12,000 a year for a standard or premium contract on a 4–5 bedroom villa with more trades and visits, and AED 18,000–25,000 or more when pool and garden care are included. These are market ranges, not fixed prices: the real figure depends on the villa size, the number of AC units, the trades included and how often we visit, so we quote each villa after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
+          "As a guide, villa maintenance contracts in Dubai typically cost about AED 3,000–7,500 a year for a basic 3–4-bedroom villa covering AC, plumbing and electrical checks. A standard or premium contract on a 4–5-bedroom villa with more trades and visits runs about AED 8,000–12,000 a year, and AED 18,000–25,000 or more with pool and garden care. These are market ranges, not fixed prices. The real figure depends on the villa size, the number of AC units, the trades included and how often we visit, so we quote each villa after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
       },
       {
         question: "What does a villa maintenance contract include?",
         answer:
-          "You choose the scope: AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs. The visit schedule and what each visit covers are set out in your quotation, and contract holders get faster response times.",
+          "You choose the scope: AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs. Your quotation sets out the visit schedule and what each visit covers, and contract holders get faster response times.",
       },
       {
         question: "Can you handle multiple issues in one visit?",
@@ -1823,12 +1823,12 @@ export const services: Service[] = [
       {
         question: "Do you offer a handyman for villa repairs?",
         answer:
-          "Yes, small villa repairs such as fittings, doors, leaks and light fixtures are handled as part of our villa maintenance service, without needing a separate contractor for each job.",
+          "Yes. Our villa maintenance service handles small villa repairs such as fittings, doors, leaks and light fixtures, without a separate contractor for each job.",
       },
       {
         question: "Do you offer home maintenance for villas?",
         answer:
-          "Yes, home maintenance for villas is our core villa service — AC, electrical, plumbing, painting, carpentry and general repairs handled by one team, as one-off visits or on a regular schedule.",
+          "Yes. Home maintenance is our core villa service: one team handles AC, electrical, plumbing, painting, carpentry and general repairs, as one-off visits or on a regular schedule.",
       },
       {
         question: "Do you maintain luxury villas?",
@@ -1843,7 +1843,7 @@ export const services: Service[] = [
       {
         question: "What should a villa maintenance checklist in Dubai include?",
         answer:
-          "A practical schedule for a Dubai villa: AC servicing every three to four months and a full AC clean before summer; water heater checks and descaling once a year; water pump, plumbing and leak checks twice a year; electrical board and safety checks once a year; and exterior painting and sealant checks every few years, as sun and sand wear surfaces down faster than in milder climates.",
+          "A practical schedule for a Dubai villa: service the AC every three to four months, with a full AC clean before summer. Check and descale the water heater once a year, and check the water pump, plumbing and leaks twice a year. Inspect the electrical board and safety devices once a year. Check exterior paint and sealants every few years, because sun and sand wear surfaces down faster than in milder climates.",
       },
       {
         question: "Do you offer villa maintenance packages?",
@@ -1871,7 +1871,7 @@ export const services: Service[] = [
         },
         {
           title: "3. Scope and Visits Are Agreed",
-          text: "What each visit covers and how often we come are set out in the quotation, so you know what you are getting before you commit.",
+          text: "The quotation sets out what each visit covers and how often we come, so you know what you are getting before you commit.",
         },
         {
           title: "4. One Point of Contact",
@@ -1879,7 +1879,7 @@ export const services: Service[] = [
         },
         {
           title: "Why Prices Vary",
-          text: "Villa size, the number of AC units, the trades included, whether the pool and garden are covered and the visit frequency all change the scope, so we confirm the exact price in a written quotation after assessing your villa.",
+          text: "Villa size, the number of AC units, the trades included, pool and garden cover and the visit frequency all change the scope. We confirm the exact price in a written quotation after assessing your villa.",
         },
         {
           title: "One-Off or Contract?",
@@ -1910,7 +1910,7 @@ export const services: Service[] = [
       {
         title: "Villa Maintenance Prices in Dubai",
         paragraphs: [
-          "Villa maintenance contract prices in Dubai depend mainly on the size of the villa and whether the pool and garden are covered. The ranges below are typical market figures for a yearly contract, not fixed Top Tier prices. We give you an exact written quotation after assessing your villa.",
+          "Villa maintenance contract prices in Dubai depend mainly on the size of the villa and whether the contract covers the pool and garden. The ranges below are typical market figures for a yearly contract, not fixed Top Tier prices. We give you an exact written quotation after assessing your villa.",
         ],
         table: {
           caption: "Typical yearly villa maintenance contract prices in Dubai (market guide)",
@@ -1927,7 +1927,7 @@ export const services: Service[] = [
       {
         title: "Luxury Villa Maintenance in Dubai",
         paragraphs: [
-          "Larger and higher-specification villas have more to look after: more AC units, longer plumbing runs and finishes that are costly to replace. For these homes we work with a single point of contact, protect floors and furniture throughout each visit, and keep a record of what was done, so the villa stays in the condition it was handed over in.",
+          "Larger and higher-specification villas have more to look after: more AC units, longer plumbing runs and finishes that are costly to replace. For these homes, we work with a single point of contact, protect floors and furniture on every visit, and keep a record of the work, so the villa stays in the condition it was handed over in.",
           "A single team can cover AC, electrical, plumbing, painting, carpentry and general repairs in one visit, which means fewer separate contractors in the house. If you also want the AC ducts looked after, see our [[AC duct cleaning|/services/ac-duct-cleaning]] service, and for the water heaters see [[water heater repair and installation|/services/water-heater]].",
         ],
       },
@@ -1941,11 +1941,11 @@ export const services: Service[] = [
     seoSection: {
       title: "Keeping a Dubai Villa Running Smoothly",
       paragraphs: [
-        "A villa has more to maintain than an apartment — multiple AC units, a larger electrical load, exterior walls exposed to the weather and more plumbing runs across a bigger floor plan. Left unchecked, small issues in one area tend to compound; a slow AC leak can stain a ceiling, and exterior paint left too long can let moisture into the render underneath.",
-        "Because villa maintenance covers several trades at once, our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team is often the starting point for a wider inspection that picks up electrical, plumbing and painting needs in the same visit. A [[maintenance contract|/maintenance-contracts]] is worth considering for villa owners who want scheduled visits rather than reacting to issues as they appear.",
-        "Villas typically run more than one [[water heater|/services/water-heater]] across different wings of the property, so checking these units is usually folded into the same villa maintenance visit as AC and electrical work rather than booked as a separate call-out.",
-        "Villa maintenance in Dubai usually falls into two patterns: one-off visits to fix a specific fault, and a regular schedule that covers AC, plumbing, electrical and painting so problems are caught before they become repairs. Landlords and owners with several villas tend to prefer a schedule, while single-home owners often start with a one-off visit and add scheduled checks later.",
-        "For larger and luxury villas, home maintenance matters even more: bigger floor plans mean more AC units, more plumbing runs and more finishes to protect. We schedule visits around your household, protect floors and furniture throughout, and keep a record of what's been done, so a high-specification villa stays in the condition it was handed over in.",
+        "A villa has more to maintain than an apartment: several AC units, a larger electrical load, exterior walls exposed to the weather and more plumbing across a bigger floor plan. Small problems left unchecked tend to grow. A slow AC leak can stain a ceiling, and exterior paint left too long can let moisture into the render underneath.",
+        "Villa maintenance covers several trades at once, so our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team is often the starting point for a wider inspection that picks up electrical, plumbing and painting needs on the same visit. Villa owners who want scheduled visits rather than reacting to problems as they appear should consider a [[maintenance contract|/maintenance-contracts]].",
+        "Villas often have more than one [[water heater|/services/water-heater]] across different wings, so we usually check these units on the same villa maintenance visit as the AC and electrical work rather than as a separate call-out.",
+        "Villa maintenance in Dubai usually follows one of two patterns: one-off visits to fix a specific fault, or a regular schedule that covers AC, plumbing, electrical and painting and catches problems before they become repairs. Landlords and owners with several villas tend to prefer a schedule. Owners of a single home often start with a one-off visit and add scheduled checks later.",
+        "Home maintenance matters even more for larger and luxury villas: bigger floor plans mean more AC units, more plumbing runs and more finishes to protect. We schedule visits around your household, protect floors and furniture throughout, and keep a record of the work, so a high-specification villa stays in the condition it was handed over in.",
         "Our [[villa maintenance checklist for Dubai|/blog/villa-maintenance-checklist-dubai]] lists what to check every month, every season and every year.",
         "Thinking about a yearly plan? Our guide to [[annual maintenance contracts in Dubai|/blog/annual-maintenance-contract-dubai]] explains what a contract should include and the red flags to avoid.",
         "Looking after an apartment instead of a villa? See our [[apartment maintenance|/services/apartment-maintenance]] page for tenants, owners and landlords.",
@@ -1993,7 +1993,7 @@ export const services: Service[] = [
       "We coordinate directly with building management where access is needed.",
       "Owners abroad receive photo updates before and after the work.",
       "Visits are scheduled to respect tenants' time and privacy.",
-      "Small repairs are handled without requiring a separate call-out.",
+      "We handle small repairs without a separate call-out.",
     ],
     subServices: [
       { title: "Apartment AC Servicing", description: "Regular AC servicing suited to apartment living.", image: images.subServices["apartment-maintenance"][0] },
@@ -2031,12 +2031,12 @@ export const services: Service[] = [
       {
         question: "Do you charge a call-out fee?",
         answer:
-          "Pricing is confirmed as part of your quotation before any work begins.",
+          "We confirm the price in your quotation before any work begins.",
       },
       {
         question: "Do you offer a handyman for apartment repairs?",
         answer:
-          "Yes, small apartment repairs — fixtures, doors, leaks, sockets and similar jobs — are handled as part of our apartment maintenance service, so you don't need a separate handyman for each task.",
+          "Yes. Our apartment maintenance service handles small apartment repairs such as fixtures, doors, leaks and sockets, so you don't need a separate handyman for each task.",
       },
       {
         question: "Do you maintain luxury apartments?",
@@ -2046,7 +2046,7 @@ export const services: Service[] = [
       {
         question: "Do you offer general home maintenance for apartments?",
         answer:
-          "Yes, general home maintenance — AC, plumbing, electrical, painting and small repairs — is handled as part of our apartment maintenance service.",
+          "Yes. Our apartment maintenance service handles general home maintenance: AC, plumbing, electrical, painting and small repairs.",
       },
       {
         question: "Who pays for apartment repairs in Dubai, the tenant or the landlord?",
@@ -2056,7 +2056,7 @@ export const services: Service[] = [
       {
         question: "How much do apartment repair services cost in Dubai?",
         answer:
-          "It depends on the job and the parts needed. We confirm the price before any work starts, and several small repairs can be grouped into one visit to keep the cost down.",
+          "It depends on the job and the parts needed. We confirm the price before any work starts, and we can group several small repairs into one visit to keep the cost down.",
       },
       {
         question: "What are the most common apartment maintenance problems in Dubai?",
@@ -2081,9 +2081,9 @@ export const services: Service[] = [
         { title: "AC Not Cooling", text: "AC faults are the most common apartment complaint in Dubai. Many towers run on district cooling, so the fix is often the fan coil unit, thermostat, filters or drain line inside the apartment rather than a compressor. We service and repair both split units and fan coil units." },
         { title: "Leaks & Burst Pipes", text: "Leaking mixers, failed flexible hoses and pipe bursts behind kitchen and bathroom walls can damage the apartment below. We isolate the leak, repair it and check the surrounding area for hidden water damage." },
         { title: "Blocked Drains & Odours", text: "Slow basins, shower drains and kitchen sinks, plus sewage smells from dried-out traps, are common in older buildings. We clear the blockage properly rather than pushing it further down the line." },
-        { title: "Electrical Faults", text: "Tripping breakers, dead sockets and failed lights are traced back to the cause, whether that is a faulty appliance, a worn breaker or a loose connection at the distribution board." },
+        { title: "Electrical Faults", text: "We trace tripping breakers, dead sockets and failed lights back to the cause, whether a faulty appliance, a worn breaker or a loose connection at the distribution board." },
         { title: "Water Heater Problems", text: "No hot water, a leaking geyser or a heater tripping the power are usually an element, thermostat or valve fault. We repair or replace the unit, sized for the apartment." },
-        { title: "Move-In & Move-Out Repairs", text: "Before handover we repaint walls, fix fittings, service the AC and check plumbing and electrics, so tenants get their deposit back and landlords can re-let the unit without delay." },
+        { title: "Move-In & Move-Out Repairs", text: "Before handover, we repaint walls, fix fittings, service the AC and check plumbing and electrics, so tenants get their deposit back and landlords can re-let the unit without delay." },
       ],
     },
     quickAnswer:
@@ -2092,7 +2092,7 @@ export const services: Service[] = [
       {
         title: "Apartment Maintenance for Every Situation",
         paragraphs: [
-          "Who is asking for the repair changes how it should be handled. Here is how we work with each, so the job fits your situation and not just the fault.",
+          "Who asks for the repair changes how we handle it. Here is how we work with each, so the job fits your situation and not just the fault.",
         ],
         points: [
           { title: "Tenants", text: "Repairs booked around your day, with clear timing and respect for your privacy. We can send the invoice to whoever is responsible under the tenancy contract.", icon: Users },
@@ -2112,15 +2112,15 @@ export const services: Service[] = [
         ],
         points: [
           { title: "Access and Registration", text: "Many towers ask contractors to register with building management before they come in.", icon: Building2 },
-          { title: "Working Hours", text: "Buildings often set the hours when repairs and noisy work are allowed.", icon: Clock3 },
+          { title: "Working Hours", text: "Buildings often set the hours when contractors may carry out repairs and noisy work.", icon: Clock3 },
           { title: "Permits for Larger Jobs", text: "Bigger jobs, such as repainting or fit-out work, may need approval from the building before they start.", icon: FileText },
-          { title: "Lift and Parking", text: "Tell us if a service lift or visitor parking has to be booked, so we arrive with the right access.", icon: PhoneCall },
+          { title: "Lift and Parking", text: "Tell us if you need to book a service lift or visitor parking, so we arrive with the right access.", icon: PhoneCall },
         ],
       },
       {
         title: "Apartment Maintenance Checklist",
         paragraphs: [
-          "Small checks catch most apartment faults early. This is a typical routine for a Dubai apartment. Adjust it to the age of the unit and how often it is occupied.",
+          "Small checks catch most apartment faults early. This is a typical routine for a Dubai apartment. Adjust it to the age of the unit and how often someone lives there.",
         ],
         table: {
           caption: "Typical apartment maintenance routine in Dubai",
@@ -2140,8 +2140,8 @@ export const services: Service[] = [
       title: "Apartment Maintenance for Tenants, Owners and Landlords",
       paragraphs: [
         "Apartments come with their own maintenance pattern — shared building systems, stricter management rules around access and contractors, and a turnover cycle between tenants that needs to happen quickly. AC servicing and plumbing repairs make up the bulk of day-to-day requests, while a full inspection between tenancies helps catch anything a departing tenant didn't report.",
-        "Because apartment jobs often need fast turnaround for owners managing units remotely, we coordinate directly with property managers and can handle [[Plumbing Works|/services/plumbing]] alongside AC and electrical checks in a single visit to minimise the number of access requests needed. If you manage several units, [[get in touch|/contact]] to discuss recurring coverage across your portfolio.",
-        "Inconsistent hot water is one of the most common tenant complaints we're called out for, so [[water heater|/services/water-heater]] repairs and replacements are handled as a standard part of apartment maintenance rather than a separate request.",
+        "Owners who manage apartments remotely often need a fast turnaround, so we coordinate directly with property managers. We can handle [[Plumbing Works|/services/plumbing]] alongside AC and electrical checks in a single visit, which keeps access requests to a minimum. If you manage several units, [[get in touch|/contact]] to discuss recurring cover across your portfolio.",
+        "Inconsistent hot water is one of the most common tenant complaints we attend. That is why we handle [[water heater|/services/water-heater]] repairs and replacements as a standard part of apartment maintenance, not as a separate request.",
         "Moving in? Use our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] to inspect the property room by room and record defects before you sign anything off.",
       ],
     },
@@ -2158,7 +2158,7 @@ export const services: Service[] = [
     description:
       "Technical maintenance for offices, retail units and commercial properties, scheduled to minimise disruption to your business.",
     overview:
-      "Maintenance issues in an office or retail space don't just need fixing — they need fixing without disrupting the business. We provide commercial property maintenance in Dubai, UAE — AC, electrical, plumbing and general maintenance for offices, shops and commercial properties, scheduling work outside business hours where needed and coordinating across multiple units or floors. The goal is a property that keeps running while the work gets done.",
+      "Maintenance problems in an office or retail space need fixing without disrupting the business. We provide commercial property maintenance in Dubai, UAE: AC, electrical, plumbing and general maintenance for offices, shops and commercial properties. We schedule work outside business hours where needed and coordinate across several units or floors, so the property keeps running while we work.",
     icon: Briefcase,
     image: images.services["commercial-maintenance"],
     heroImage: images.services["commercial-maintenance"],
@@ -2183,8 +2183,8 @@ export const services: Service[] = [
       { title: "Scales With You", description: "From a single office to multiple units, the same team can support your growth.", icon: TrendingUp },
     ],
     approach: [
-      "Work can be scheduled outside business hours to avoid disrupting staff or customers.",
-      "One team can be coordinated across multiple units or floors.",
+      "We can schedule work outside business hours so it doesn't disrupt staff or customers.",
+      "One team coordinates the work across several units or floors.",
       "We keep a maintenance history so recurring issues are easy to track.",
       "Response priorities are agreed with you in advance, not decided on the day.",
     ],
@@ -2199,12 +2199,12 @@ export const services: Service[] = [
       {
         question: "What does commercial maintenance in Dubai include?",
         answer:
-          "Commercial maintenance keeps the systems and finishes of an office, shop or business unit working: AC, electrical and plumbing upkeep, painting and general repairs. We carry it out on scheduled visits, work outside business hours where required and coordinate across multiple units and floors, so the business is disrupted as little as possible.",
+          "Commercial maintenance keeps the systems and finishes of an office, shop or business unit working: AC, electrical and plumbing upkeep, painting and general repairs. We carry it out on scheduled visits, work outside business hours where needed and coordinate across several units and floors, so the work disrupts the business as little as possible.",
       },
       {
         question: "Who can handle maintenance for large commercial properties in Dubai?",
         answer:
-          "We provide commercial maintenance for offices, retail units and larger multi-floor properties: AC, electrical and plumbing maintenance, painting and general repairs on scheduled visits, out-of-hours work where required, and coordination across multiple units and floors. Tell us the size of the property and the systems involved and we will propose a visit schedule.",
+          "We provide commercial maintenance for offices, retail units and larger multi-floor properties: AC, electrical and plumbing maintenance, painting and general repairs on scheduled visits, out-of-hours work where needed, and coordination across several units and floors. Tell us the size of the property and the systems involved, and we will propose a visit schedule.",
       },
       {
         question: "Can maintenance be scheduled outside business hours?",
@@ -2309,7 +2309,7 @@ export const services: Service[] = [
       {
         title: "Working Around Your Business Hours",
         paragraphs: [
-          "Downtime costs a business more than a home, so when the work happens matters as much as what is done. These are the arrangements we use most often, agreed with you before the first visit.",
+          "Downtime costs a business more than a home, so when we do the work matters as much as what we do. These are the arrangements we use most often, agreed with you before the first visit.",
         ],
         points: [
           { title: "Before Opening", text: "Early visits to finish routine jobs before staff or customers arrive.", icon: Clock3 },
@@ -2342,9 +2342,9 @@ export const services: Service[] = [
       paragraphs: [
         "Commercial properties have less tolerance for downtime than a home — a broken AC unit or electrical fault during business hours affects staff and customers, not just comfort. Offices and retail units also tend to have more complex electrical loads and higher footfall wear on fittings, finishes and flooring than residential properties.",
         "We work around business hours where possible to minimise disruption, and our [[Electrical Works|/services/electrical]] team is often the first call for commercial clients dealing with tripping breakers or lighting faults. For businesses that can't afford unplanned downtime, a [[maintenance contract|/maintenance-contracts]] gives priority response times and scheduled checks across AC, electrical and plumbing systems.",
-        "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs: scheduled AC servicing and electrical checks catch faults before opening hours are affected, and a single team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
-        "Washroom plumbing for offices and shops is handled by our [[plumbing team|/services/plumbing]], with visits outside business hours where needed.",
-        "Partitions, shelving and door fixes for offices and shops are handled by our [[carpentry team|/services/carpentry]], scheduled around business hours.",
+        "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs. Scheduled AC servicing and electrical checks catch faults before they affect opening hours, and one team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
+        "Our [[plumbing team|/services/plumbing]] handles washroom plumbing for offices and shops, with visits outside business hours where needed.",
+        "Our [[carpentry team|/services/carpentry]] handles partitions, shelving and door fixes for offices and shops, scheduled around business hours.",
       ],
     },
   },
@@ -2359,7 +2359,7 @@ export const services: Service[] = [
     description:
       "Handyman services for homes and offices: fixing doors, sockets, leaks, shelves and fittings, assembling furniture and touching up paint.",
     overview:
-      "A handyman is a skilled all-round technician who takes care of the small repair and fixing jobs around a home or office, so you don't have to book a separate specialist for each one. Our handyman service in Dubai covers door and handle repairs, shelf and TV mounting, furniture assembly, dripping taps and mixers, sockets and light fittings, sealing and paint touch-ups. If a job turns out to need a specialist trade, the same team can take it on, so you keep one point of contact. Send us a photo on WhatsApp and we will tell you what is involved and quote before we visit.",
+      "A handyman is a skilled all-round technician who takes care of the small repair and fixing jobs around a home or office, so you don't have to book a separate specialist for each one. Our handyman service in Dubai covers door and handle repairs, shelf and TV mounting, furniture assembly, dripping taps and mixers, sockets and light fittings, sealing and paint touch-ups. If a job needs a specialist trade, the same team takes it on, so you keep one point of contact. Send us a photo on WhatsApp and we will tell you what the job involves and quote before we visit.",
     icon: Hammer,
     image: images.services["carpentry"],
     heroImage: images.services["carpentry"],
@@ -2385,8 +2385,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We ask for photos first, so we arrive with the right tools and parts.",
-      "Small jobs are grouped into one visit instead of several call-outs.",
-      "Floors and furniture are protected, and we clean up when we finish.",
+      "We group small jobs into one visit instead of several call-outs.",
+      "We protect floors and furniture, and we clean up when we finish.",
       "If a job needs a specialist, the same team handles it so you don't start again.",
     ],
     subServices: [
@@ -2400,7 +2400,7 @@ export const services: Service[] = [
       {
         question: "What does a handyman do in Dubai?",
         answer:
-          "A handyman handles the small repair and fixing jobs around a property: doors and handles, shelves and wall mounting, furniture assembly, minor plumbing and electrical fixes, sealing and paint touch-ups. Larger or specialist work, such as rewiring or a full repaint, is handled by the relevant trade.",
+          "A handyman handles the small repair and fixing jobs around a property: doors and handles, shelves and wall mounting, furniture assembly, minor plumbing and electrical fixes, sealing and paint touch-ups. The relevant trade takes on larger or specialist work, such as rewiring or a full repaint.",
       },
       {
         question: "Can I book a handyman for a single small job?",
@@ -2459,7 +2459,7 @@ export const services: Service[] = [
         },
         {
           title: "Sockets, Switches & Lights",
-          text: "Worn, loose or non-working sockets, switches and light fittings can be replaced safely. Anything involving the distribution board or rewiring goes to our electricians.",
+          text: "We can safely replace worn, loose or dead sockets, switches and light fittings. Anything involving the distribution board or rewiring goes to our electricians.",
         },
         {
           title: "Sealing & Touch-Ups",
@@ -2470,11 +2470,11 @@ export const services: Service[] = [
     seoSection: {
       title: "A Handyman for Homes and Offices in Dubai",
       paragraphs: [
-        "Most homes have a list of small jobs that are not worth calling a specialist for, but add up if left. A handyman visit lets you clear that list in one go: a door that won't close, a shelf waiting to go up, a leaking tap and a flat-pack wardrobe still in its box.",
-        "Because we are a full maintenance company, the handyman is backed by specialist trades. If a small fix turns out to be bigger, our [[Plumbing Works|/services/plumbing]], [[Electrical Works|/services/electrical]] or [[Carpentry Works|/services/carpentry]] teams can take it on without you starting again with a new contractor.",
+        "Most homes have a list of small jobs that don't justify a specialist but add up if left. A handyman visit clears that list in one go: a door that won't close, a shelf waiting to go up, a leaking tap and a flat-pack wardrobe still in its box.",
+        "As a full maintenance company, we back our handyman with specialist trades. If a small fix turns out to be bigger, our [[Plumbing Works|/services/plumbing]], [[Electrical Works|/services/electrical]] or [[Carpentry Works|/services/carpentry]] teams take it on, so you don't start again with a new contractor.",
         "Landlords and property managers can also add regular handyman visits to a [[maintenance contract|/maintenance-contracts]], or look at our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services for ongoing cover.",
         "Not sure who to hire? Our guide to [[choosing a reliable handyman in Dubai|/blog/how-to-choose-handyman-dubai]] explains how to check a licence, what to ask and which jobs need a specialist.",
-        "Small fittings are handled by our handyman team, while heaters that need repair or replacement go to our [[water heater service|/services/water-heater]].",
+        "Our handyman team handles small fittings, while heaters that need repair or replacement go to our [[water heater service|/services/water-heater]].",
         "Offices and shops that want regular small repairs handled can add them to a [[commercial maintenance|/services/commercial-maintenance]] plan.",
       ],
     },
@@ -2494,7 +2494,7 @@ export const services: Service[] = [
     description:
       "Property maintenance in Dubai for villas, apartments and commercial units: AC, plumbing, electrical, painting and repairs from one team.",
     overview:
-      "Property maintenance means keeping a building's systems and finishes in working order so small faults are fixed before they become expensive. In Dubai that mostly means AC, plumbing, electrics, water heaters, paintwork and general repairs. We look after villas, apartments, offices and commercial properties with one licensed team, either as one-off visits or on a planned schedule, so owners, landlords and tenants have a single point of contact for whatever comes up.",
+      "Property maintenance keeps a building's systems and finishes in working order, so you fix small faults before they become expensive. In Dubai, that mostly means AC, plumbing, electrics, water heaters, paintwork and general repairs. One licensed team looks after villas, apartments, offices and commercial properties, either on one-off visits or on a planned schedule. Owners, landlords and tenants get a single point of contact for whatever comes up.",
     icon: Building2,
     image: images.services["villa-maintenance"],
     heroImage: images.services["villa-maintenance"],
@@ -2520,8 +2520,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We agree the scope and pricing before any work starts.",
-      "Preventive visits are planned around your property and your schedule.",
-      "Recurring issues are flagged so you can decide on a longer-term fix.",
+      "We plan preventive visits around your property and your schedule.",
+      "We flag recurring issues so you can decide on a longer-term fix.",
       "You deal with one point of contact, not separate contractors.",
     ],
     subServices: [
@@ -2535,12 +2535,12 @@ export const services: Service[] = [
       {
         question: "What is property maintenance?",
         answer:
-          "Property maintenance is the regular upkeep and repair of a building's systems and finishes, such as AC, plumbing, electrics, water heaters and paintwork, so faults are caught early and the property stays in good condition.",
+          "Property maintenance is the regular upkeep and repair of a building's systems and finishes, such as AC, plumbing, electrics, water heaters and paintwork. It catches faults early and keeps the property in good condition.",
       },
       {
         question: "What does a property maintenance company in Dubai cover?",
         answer:
-          "Typically AC servicing and repair, plumbing and leak repairs, electrical checks, water heater servicing, painting, carpentry and general repairs for villas, apartments and commercial units. We cover all of these with one team.",
+          "Typically, AC servicing and repair, plumbing and leak repairs, electrical checks, water heater servicing, painting, carpentry and general repairs for villas, apartments and commercial units. One team covers all of these.",
       },
       {
         question: "Do you offer property maintenance for landlords with several units?",
@@ -2560,7 +2560,7 @@ export const services: Service[] = [
       {
         question: "How much does property maintenance cost in Dubai?",
         answer:
-          "It depends on the size of the property, the number of AC units, the services included and how often we visit, so we quote each property individually and confirm the scope and price before work starts.",
+          "It depends on the size of the property, the number of AC units, the services included and how often we visit. We quote each property individually and confirm the scope and price before work starts.",
       },
     ],
     relatedSlugs: ["villa-maintenance", "apartment-maintenance", "commercial-maintenance"],
@@ -2588,7 +2588,7 @@ export const services: Service[] = [
     description:
       "AC cleaning for split, ducted and central units in villas, apartments and offices: filters, coils, drain tray and blower cleaned and the drain cleared.",
     overview:
-      "AC cleaning is a deep clean of the parts that collect dust inside an air conditioner: the filters, the indoor and outdoor coils, the drain tray and the blower. In Dubai, where units run for most of the year and sand and dust are constant, a proper clean every three to four months restores airflow, reduces odours and helps stop water leaking from the indoor unit. We clean split, ducted and central units in villas, apartments and offices, and clear the condensate drain on the same visit. Send us a photo of the unit on WhatsApp and we will confirm what is involved before we visit.",
+      "AC cleaning is a deep clean of the parts that collect dust inside an air conditioner: the filters, the indoor and outdoor coils, the drain tray and the blower. In Dubai, units run for most of the year in constant sand and dust. A proper clean every three to four months restores airflow, reduces odours and helps stop water leaking from the indoor unit. We clean split, ducted and central units in villas, apartments and offices, and clear the condensate drain on the same visit. Send us a photo of the unit on WhatsApp and we will confirm what the job involves before we visit.",
     icon: Wind,
     image: images.services["ac-cleaning"],
     heroImage: images.services["ac-cleaning"],
@@ -2615,7 +2615,7 @@ export const services: Service[] = [
     approach: [
       "We clean the whole unit, not just the filter you can see.",
       "The drain line is cleared on the same visit, since a blocked drain causes most leaks.",
-      "Floors and furniture are covered before we start, and we clean up afterwards.",
+      "We cover floors and furniture before we start, and we clean up afterwards.",
       "We tell you about any worn parts or low cooling we notice, before it gets worse.",
     ],
     subServices: [
@@ -2634,7 +2634,7 @@ export const services: Service[] = [
       {
         question: "How often should I clean my AC in Dubai?",
         answer:
-          "For units that run most of the year, a thorough clean every three to four months is a sensible schedule, because dust and sand clog filters and coils faster than in milder climates. Washable filters can be rinsed more often in summer.",
+          "For units that run most of the year, a thorough clean every three to four months is a sensible schedule, because dust and sand clog filters and coils faster than in milder climates. You can rinse washable filters more often in summer.",
       },
       {
         question: "Is AC cleaning the same as an AC service?",
@@ -2692,7 +2692,7 @@ export const services: Service[] = [
       title: "AC Cleaning for Dubai Homes and Offices",
       paragraphs: [
         "Dubai's dust and sand get into AC units quickly, so even a unit that still cools can be running dirty. A regular clean keeps the filters, coils and drain clear, which helps the AC cool properly and keeps the air fresher.",
-        "If cleaning does not fix poor cooling, our [[AC maintenance & repair|/services/ac-maintenance-repair]] team can diagnose the fault, and ducted systems can also have their [[ducts cleaned|/services/ac-duct-cleaning]]. New or replacement units are covered by our [[AC installation|/services/ac-installation]] service.",
+        "If cleaning does not fix poor cooling, our [[AC maintenance & repair|/services/ac-maintenance-repair]] team can diagnose the fault, and we can also [[clean the ducts|/services/ac-duct-cleaning]] of ducted systems. Our [[AC installation|/services/ac-installation]] service covers new and replacement units.",
         "Landlords and property managers can add AC cleaning to a [[maintenance contract|/maintenance-contracts]], so every unit is cleaned on a schedule before the summer peak.",
         "Wondering whether to clean the vents or the ducts? Our guide to [[AC vents vs AC ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]] explains what you can wipe yourself and what needs a technician.",
       ],
@@ -2732,13 +2732,13 @@ export const services: Service[] = [
     benefits: [
       { title: "Correct Sizing", description: "Units matched to the room so they cool without wasting power.", icon: Ruler },
       { title: "Tidy Installation", description: "Neat pipework and a proper drain, with the area cleaned afterwards.", icon: Sparkles },
-      { title: "Old Unit Removed", description: "The old AC is taken away and disposed of responsibly.", icon: Recycle },
+      { title: "Old Unit Removed", description: "We take the old AC away and dispose of it responsibly.", icon: Recycle },
     ],
     approach: [
       "We confirm the position, pipe route and electrical needs before quoting.",
-      "Only correct refrigerant types and manufacturer-recommended parts are used.",
+      "We use only the correct refrigerant types and manufacturer-recommended parts.",
       "The unit is tested for cooling before we consider the job complete.",
-      "If your old unit can be repaired economically, we will say so.",
+      "If we can repair your old unit at a sensible cost, we will say so.",
     ],
     subServices: [
       { title: "New Split AC Installation", description: "Supply and fitting of new wall-mounted split units.", image: images.subServices["ac-installation"][0] },
@@ -2771,7 +2771,7 @@ export const services: Service[] = [
       {
         question: "How do I choose the right AC size?",
         answer:
-          "The right size depends on the room size, sun exposure and how the room is used. We recommend a suitable unit during the quotation, so the AC cools well without wasting power.",
+          "The right size depends on the room size, sun exposure and how you use the room. We recommend a suitable unit during the quotation, so the AC cools well without wasting power.",
       },
       {
         question: "Can you install an AC in a rented apartment?",
@@ -2786,7 +2786,7 @@ export const services: Service[] = [
       title: "AC Installation and Replacement in Dubai",
       paragraphs: [
         "A well-installed AC cools better, runs more quietly and is less likely to leak. That depends on the right unit size, a clean pipe route, a proper drain and a correct electrical connection, which is why installation is worth doing carefully.",
-        "After installation, keep the unit working well with regular [[AC cleaning|/services/ac-cleaning]], and call our [[AC maintenance & repair|/services/ac-maintenance-repair]] team if it ever stops cooling. If new points are needed, our [[electrical team|/services/electrical]] can add them.",
+        "After installation, keep the unit working well with regular [[AC cleaning|/services/ac-cleaning]], and call our [[AC maintenance & repair|/services/ac-maintenance-repair]] team if it ever stops cooling. If you need new points, our [[electrical team|/services/electrical]] can add them.",
         "Renovating? AC installation can be coordinated with our [[renovation & fit-out|/services/renovation-fit-out]] work so the units go in at the right stage.",
       ],
     },
@@ -2803,7 +2803,7 @@ export const services: Service[] = [
     description:
       "Water leak detection and repair for walls, floors, ceilings and pipework in villas and apartments, finding the source before any treatment.",
     overview:
-      "Leak detection is finding exactly where water is escaping from before any repair starts. A hidden leak can quietly damage walls, floors and ceilings and often shows up first as a damp patch, peeling paint, a stain on the ceiling below or a higher water bill. We trace leaks to their source before opening up walls or floors, repair the pipe, fitting or drain responsible, and flag any other damage we find. We work in villas and apartments across Dubai, including coordinating with building management when a leak affects a neighbour.",
+      "Leak detection is finding exactly where water is escaping before any repair starts. A hidden leak can quietly damage walls, floors and ceilings, and it often shows first as a damp patch, peeling paint, a stain on the ceiling below or a higher water bill. We trace leaks to their source before opening up walls or floors, repair the pipe, fitting or drain responsible, and flag any other damage we find. We work in villas and apartments across Dubai and coordinate with building management when a leak affects a neighbour.",
     icon: Droplets,
     image: images.services["leak-detection"],
     heroImage: images.services["leak-detection"],
@@ -2829,9 +2829,9 @@ export const services: Service[] = [
     ],
     approach: [
       "We trace leaks to their source before opening up walls or floors.",
-      "The fix is tested and confirmed to hold before we call the job done.",
+      "We test the fix and confirm it holds before we call the job done.",
       "We explain what caused the leak, not just how we fixed it.",
-      "Recurring issues are flagged so you can decide on a longer-term fix.",
+      "We flag recurring issues so you can decide on a longer-term fix.",
     ],
     subServices: [
       { title: "Hidden Pipe Leaks", description: "Leaks inside walls and floors traced and repaired.", image: images.subServices["leak-detection"][0] },
@@ -2844,12 +2844,12 @@ export const services: Service[] = [
       {
         question: "How do you find a hidden leak in a wall or floor?",
         answer:
-          "We inspect the pipework, fittings, drains and likely sources around the affected area and trace the leak back to where the water is actually coming from before opening up any wall or floor.",
+          "We inspect the pipework, fittings, drains and likely sources around the affected area, and trace the leak back to where the water is actually coming from before opening up any wall or floor.",
       },
       {
         question: "What are the signs of a hidden water leak?",
         answer:
-          "Damp patches, peeling or bubbling paint, a musty smell, a stain on the ceiling, water pooling near a bathroom or kitchen, and a water bill that rises for no clear reason are the most common signs.",
+          "The most common signs are damp patches, peeling or bubbling paint, a musty smell, a stain on the ceiling, water pooling near a bathroom or kitchen, and a water bill that rises for no clear reason.",
       },
       {
         question: "Where do ceiling leaks in Dubai apartments usually come from?",
@@ -2859,12 +2859,12 @@ export const services: Service[] = [
       {
         question: "Can you find a leak without breaking the wall?",
         answer:
-          "We trace the source first and only open up the area where it is needed. We will explain what needs to be opened and why before we start.",
+          "We trace the source first and open up only the area we need to. We explain what we need to open and why before we start.",
       },
       {
         question: "Who pays for a leak from the apartment above?",
         answer:
-          "Tenancy contracts and Dubai's tenancy law decide this, and responsibility is usually settled between the landlords and building management involved. We can give you a report of the cause to support your case.",
+          "Tenancy contracts and Dubai's tenancy law decide this, and the landlords and building management involved usually settle who is responsible. We can give you a report of the cause to support your case.",
       },
       {
         question: "What should I do if a pipe is leaking right now?",
@@ -2890,7 +2890,7 @@ export const services: Service[] = [
         },
         {
           title: "Pipes in Walls and Floors",
-          text: "A leaking joint on a water supply pipe drips all the time. A leak on a drainage pipe only drips when water is being used upstairs.",
+          text: "A leaking joint on a water supply pipe drips all the time. A leak on a drainage pipe drips only when someone upstairs uses water.",
         },
         {
           title: "Roofs, Terraces and Balconies",
@@ -2901,8 +2901,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Water Leak Detection in Dubai Villas and Apartments",
       paragraphs: [
-        "Water finds the smallest gap, so the damp patch you see is often some distance from the real source. Finding that source first is what stops a repair from being done twice.",
-        "Once the leak is found, our [[plumbing team|/services/plumbing]] repairs pipes and fittings, and failed roofs, terraces or bathroom floors are treated by our [[waterproofing service|/services/waterproofing]]. Read our guide on [[what to do about a ceiling leak|/blog/ceiling-water-leak-dubai-apartment]].",
+        "Water finds the smallest gap, so the damp patch you see is often some distance from the real source. Finding that source first is what stops you paying for the same repair twice.",
+        "Once we find the leak, our [[plumbing team|/services/plumbing]] repairs the pipes and fittings, and our [[waterproofing service|/services/waterproofing]] treats failed roofs, terraces or bathroom floors. Read our guide on [[what to do about a ceiling leak|/blog/ceiling-water-leak-dubai-apartment]].",
         "Landlords and property managers can add regular checks to a [[maintenance contract|/maintenance-contracts]].",
         "Want to test for a leak first? Our guide to [[finding hidden water leaks|/blog/water-leak-detection-hidden-leaks-dubai]] explains the meter test and how plumbers locate a leak without breaking walls.",
         "Leaks in flats often affect the unit below, so our [[apartment maintenance|/services/apartment-maintenance]] team coordinates access with building management.",
@@ -2940,9 +2940,9 @@ export const services: Service[] = [
       "Repair of damaged drain fittings",
     ],
     benefits: [
-      { title: "Properly Cleared", description: "The blockage is cleared, not just pushed further down the line.", icon: CheckCircle2 },
+      { title: "Properly Cleared", description: "We clear the blockage instead of pushing it further down the line.", icon: CheckCircle2 },
       { title: "Cause Explained", description: "We tell you what caused the blockage and how to avoid it.", icon: FileText },
-      { title: "Clean Work", description: "Floors are protected and the area is left tidy.", icon: Sparkles },
+      { title: "Clean Work", description: "We protect the floors and leave the area tidy.", icon: Sparkles },
     ],
     approach: [
       "We find where the blockage is before choosing how to clear it.",
@@ -2971,7 +2971,7 @@ export const services: Service[] = [
       {
         question: "Why does my sink keep blocking?",
         answer:
-          "In kitchens it is usually grease and food waste building up in the pipe. In bathrooms it is hair and soap. A blockage that keeps returning can also point to a pipe that sags or has come loose.",
+          "In kitchens, grease and food waste usually build up in the pipe. In bathrooms, it is hair and soap. A blockage that keeps returning can also point to a pipe that sags or has come loose.",
       },
       {
         question: "Can I use chemical drain cleaners?",
@@ -3012,7 +3012,7 @@ export const services: Service[] = [
     description:
       "Assembly of beds, wardrobes, desks and other flat-pack furniture in homes and offices, with tall units fixed to the wall for safety.",
     overview:
-      "Furniture assembly means putting together flat-pack and ready-to-assemble furniture so it is stable, square and safe. We assemble beds, wardrobes, desks, shelving, TV units and office furniture in homes and offices across Dubai, and fix tall units to the wall where needed so they cannot tip. Moving into a new home, setting up an office or refreshing a room are the most common reasons to book. Send a photo or the product name on WhatsApp and we will confirm what is involved before we visit.",
+      "Furniture assembly means putting together flat-pack and ready-to-assemble furniture so it is stable, square and safe. We assemble beds, wardrobes, desks, shelving, TV units and office furniture in homes and offices across Dubai, and fix tall units to the wall where needed so they cannot tip. Moving into a new home, setting up an office or refreshing a room are the most common reasons to book. Send a photo or the product name on WhatsApp and we will confirm what the job involves before we visit.",
     icon: Hammer,
     image: images.services["furniture-assembly"],
     heroImage: images.services["furniture-assembly"],
@@ -3039,7 +3039,7 @@ export const services: Service[] = [
     approach: [
       "We follow the manufacturer's instructions and check the parts before starting.",
       "Tall units are fixed to the wall with fixings suited to the wall type.",
-      "Floors are protected and packaging is cleared on request.",
+      "We protect floors and clear the packaging on request.",
       "Several items can be assembled in a single visit.",
     ],
     subServices: [
@@ -3109,7 +3109,7 @@ export const services: Service[] = [
     description:
       "Handover repairs and touch-ups for tenants and landlords: painting, AC service, plumbing, electrical and fixes done before the keys change hands.",
     overview:
-      "Move-in and move-out maintenance is the set of repairs and touch-ups done between tenancies so a property can be handed back or taken over in good condition. For tenants it means fixing holes, marks and faults before the handover inspection. For landlords it means refreshing the unit so it can be let again without delay. We repaint walls, fix fittings, service the AC and check plumbing and electrics in one coordinated visit, and we can liaise with owners or tenants and send photo updates.",
+      "Move-in and move-out maintenance is the set of repairs and touch-ups between tenancies that lets a property change hands in good condition. For tenants, it means fixing holes, marks and faults before the handover inspection. For landlords, it means refreshing the unit so they can let it again without delay. We repaint walls, fix fittings, service the AC and check plumbing and electrics in one coordinated visit, and we can liaise with owners or tenants and send photo updates.",
     icon: Home,
     image: images.services["move-in-move-out-maintenance"],
     heroImage: images.services["move-in-move-out-maintenance"],
@@ -3135,8 +3135,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We walk through the unit and list what needs doing before quoting.",
-      "Work is planned around your handover or move-in date.",
-      "Floors and fittings are protected, and the unit is left clean.",
+      "We plan the work around your handover or move-in date.",
+      "We protect floors and fittings and leave the unit clean.",
       "We tell you what is wear and tear and what usually needs fixing.",
     ],
     subServices: [
@@ -3150,7 +3150,7 @@ export const services: Service[] = [
       {
         question: "What maintenance should I do before moving out in Dubai?",
         answer:
-          "Fill and repair holes, clean or touch up marks, check that AC, plumbing and electrics work, and fix damaged fittings. Under Dubai's tenancy law the property should be returned in the condition you received it, apart from ordinary wear and tear.",
+          "Fill and repair holes, clean or touch up marks, check that AC, plumbing and electrics work, and fix damaged fittings. Under Dubai's tenancy law, you should hand the property back in the condition you received it, apart from ordinary wear and tear.",
       },
       {
         question: "Do I have to repaint when I move out in Dubai?",
@@ -3190,7 +3190,7 @@ export const services: Service[] = [
         "Handing back or taking over a rental? Our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]] explains what the tenancy law says and what to clean and photograph.",
         "Check that the water heater works before you hand over or move in. Our [[water heater service|/services/water-heater]] can inspect, repair or replace it.",
         "Check taps, drains, toilets and hoses before handover. Our [[plumbing team|/services/plumbing]] can repair what you find.",
-        "Doors, cabinets and fittings can be repaired before handover by our [[carpentry team|/services/carpentry]].",
+        "Our [[carpentry team|/services/carpentry]] can repair doors, cabinets and fittings before handover.",
       ],
     },
   },
@@ -3205,7 +3205,7 @@ export const services: Service[] = [
     description:
       "Maintenance for holiday homes and short-term rentals in Dubai: AC, plumbing, electrical and repairs between guests, with photo updates for owners abroad.",
     overview:
-      "Holiday home maintenance means keeping a short-term rental or second home in good working order so it is ready for the next guest. Units that are empty for long stretches or turned over often tend to develop AC, plumbing and wear problems that are noticed only when a guest complains. We handle AC servicing, plumbing, electrical work, painting touch-ups and small repairs for holiday homes and rentals across Dubai, coordinate access with owners, managers and building management, and send photo updates after each visit.",
+      "Holiday home maintenance keeps a short-term rental or second home in good working order and ready for the next guest. Units that sit empty for long stretches or change guests often tend to develop AC, plumbing and wear problems that nobody notices until a guest complains. We handle AC servicing, plumbing, electrical work, painting touch-ups and small repairs for holiday homes and rentals across Dubai, coordinate access with owners, managers and building management, and send photo updates after each visit.",
     icon: Building2,
     image: images.services["holiday-home-maintenance"],
     heroImage: images.services["holiday-home-maintenance"],
@@ -3231,9 +3231,9 @@ export const services: Service[] = [
     ],
     approach: [
       "We coordinate access with owners, managers or building management.",
-      "Photos are sent before and after the work so owners can approve with confidence.",
-      "Small jobs are grouped into one visit to limit disruption between guests.",
-      "Recurring faults are flagged so owners can plan a longer-term fix.",
+      "We send photos before and after the work so owners can approve it with confidence.",
+      "We group small jobs into one visit to limit disruption between guests.",
+      "We flag recurring faults so owners can plan a longer-term fix.",
     ],
     subServices: [
       { title: "Between-Guest Repairs", description: "Quick repairs and touch-ups between bookings.", image: images.subServices["holiday-home-maintenance"][0] },
@@ -3283,9 +3283,9 @@ export const services: Service[] = [
         "A holiday home earns only when it is ready for guests. Regular servicing and quick repairs protect both your income and your reviews, and photo updates mean you can stay in control from anywhere.",
         "We also look after long-term rentals through our [[apartment maintenance|/services/apartment-maintenance]] and [[villa maintenance|/services/villa-maintenance]] services. For handovers between tenants, see [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]].",
         "For several units, a [[maintenance contract|/maintenance-contracts]] keeps visits scheduled across your portfolio, and [[AC cleaning|/services/ac-cleaning]] before peak season keeps guests comfortable.",
-        "A water heater left switched off or unused between guests should be checked. See our [[water heater repair and maintenance|/services/water-heater]] page.",
-        "Leaks, blocked drains and dripping taps between guests are handled by our [[plumbing team|/services/plumbing]].",
-        "Worn doors, cabinets and fittings between guests are repaired by our [[carpentry team|/services/carpentry]].",
+        "Check a water heater that stayed switched off or unused between guests. See our [[water heater repair and maintenance|/services/water-heater]] page.",
+        "Our [[plumbing team|/services/plumbing]] handles leaks, blocked drains and dripping taps between guests.",
+        "Our [[carpentry team|/services/carpentry]] repairs worn doors, cabinets and fittings between guests.",
       ],
     },
   },
@@ -3301,7 +3301,7 @@ export const services: Service[] = [
     description:
       "Emergency maintenance for leaks, burst pipes, electrical faults, AC failures and no hot water, with call-outs by phone or WhatsApp.",
     overview:
-      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a water heater that is leaking. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai. We are closed on Sundays; enquiries are answered on the next working day.",
+      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a leaking water heater. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai. We are closed on Sundays and answer enquiries on the next working day.",
     icon: ShieldAlert,
     image: images.services["emergency-maintenance"],
     heroImage: images.services["emergency-maintenance"],
@@ -3314,7 +3314,7 @@ export const services: Service[] = [
     ],
     included: [
       "Emergency plumbing and leak repairs",
-      "Electrical fault finding and repairs",
+      "Electrical fault-finding and repairs",
       "AC breakdown call-outs",
       "Water heater leaks and failures",
       "Blocked drains and overflows",
@@ -3328,7 +3328,7 @@ export const services: Service[] = [
     approach: [
       "Call or WhatsApp us and tell us what is happening, with a photo if you can.",
       "We tell you what to switch off or isolate while we make our way.",
-      "The immediate danger is made safe first, then the cause is fixed.",
+      "We make the immediate danger safe first, then fix the cause.",
       "We explain what caused it and what, if anything, still needs doing.",
     ],
     subServices: [
@@ -3342,7 +3342,7 @@ export const services: Service[] = [
       {
         question: "What counts as a maintenance emergency?",
         answer:
-          "A burst pipe or major leak, an electrical fault with a burning smell or repeated tripping, an AC that has stopped in extreme heat, a leaking water heater and overflowing drains are typical emergencies.",
+          "Typical emergencies are a burst pipe or major leak, an electrical fault with a burning smell or repeated tripping, an AC that has stopped in extreme heat, a leaking water heater and an overflowing drain.",
       },
       {
         question: "How do I contact you in an emergency?",
@@ -3377,7 +3377,7 @@ export const services: Service[] = [
       title: "Emergency Maintenance for Dubai Homes and Businesses",
       paragraphs: [
         "In an emergency the priority is to make the situation safe, then fix the cause. Knowing where your main water valve and breaker board are before something goes wrong makes a real difference.",
-        "Depending on the problem, our [[plumbing team|/services/plumbing]], [[electricians|/services/electrical]], [[AC technicians|/services/ac-maintenance-repair]] or [[water heater team|/services/water-heater]] will attend. Hidden or recurring leaks are traced by our [[leak detection|/services/leak-detection]] service.",
+        "Depending on the problem, our [[plumbing team|/services/plumbing]], [[electricians|/services/electrical]], [[AC technicians|/services/ac-maintenance-repair]] or [[water heater team|/services/water-heater]] will attend. Our [[leak detection|/services/leak-detection]] service traces hidden or recurring leaks.",
         "If you would rather avoid emergencies, a [[maintenance contract|/maintenance-contracts]] puts regular checks on a schedule and gives priority response if something fails.",
         "If the problem is a failed or leaking geyser, see our [[water heater repair and replacement|/services/water-heater]] page for what to do while you wait.",
       ],
@@ -3394,7 +3394,7 @@ export const services: Service[] = [
     description:
       "Pest control for villas, apartments and offices in Dubai: inspection, treatment of common household pests and advice on preventing them returning.",
     overview:
-      "Pest control is the inspection and treatment of a property for unwanted insects and rodents, together with advice on stopping them coming back. In Dubai's warm climate, common household pests such as cockroaches, ants, bed bugs, flies, mosquitoes and rodents can appear in villas, apartments, kitchens and offices at any time of year. We inspect the property to find the source and the entry points, treat the affected areas and explain how to prevent a repeat problem. Send us a photo of the pest or the affected area on WhatsApp and we will confirm what is involved and quote before we visit.",
+      "Pest control is the inspection and treatment of a property for unwanted insects and rodents, with advice on stopping them coming back. In Dubai's warm climate, common household pests such as cockroaches, ants, bed bugs, flies, mosquitoes and rodents can appear in villas, apartments, kitchens and offices at any time of year. We inspect the property to find the source and the entry points, treat the affected areas and explain how to prevent a repeat problem. Send us a photo of the pest or the affected area on WhatsApp and we will confirm what the job involves and quote before we visit.",
     icon: ShieldCheck,
     image: images.services["pest-control"],
     heroImage: images.services["pest-control"],
@@ -3421,7 +3421,7 @@ export const services: Service[] = [
     approach: [
       "We inspect first, so the treatment matches the pest and the property.",
       "We tell you how to prepare the property and what to expect afterwards.",
-      "Entry points, drains and damp areas that attract pests are flagged.",
+      "We point out the entry points, drains and damp areas that attract pests.",
       "Follow-up is agreed with you when a pest needs more than one visit.",
     ],
     subServices: [
@@ -3460,7 +3460,7 @@ export const services: Service[] = [
       {
         question: "How much does pest control cost in Dubai?",
         answer:
-          "It depends on the pest, the size of the property and whether follow-up visits are needed. We confirm the price before any work starts.",
+          "It depends on the pest, the size of the property and whether the treatment needs follow-up visits. We confirm the price before any work starts.",
       },
     ],
     relatedSlugs: ["deep-cleaning", "drain-cleaning", "villa-maintenance"],
@@ -3509,7 +3509,7 @@ export const services: Service[] = [
     description:
       "Deep cleaning for villas, apartments and offices in Dubai: kitchens, bathrooms, floors and every room cleaned thoroughly, including move-in and move-out cleans.",
     overview:
-      "Deep cleaning is a thorough, top-to-bottom clean that goes well beyond a regular tidy: kitchens, bathrooms, floors, windows, cupboards and the places that routine cleaning misses. It is most often booked before moving in, after moving out, after renovation or painting, or as a seasonal reset for villas, apartments and offices across Dubai. We agree the scope with you first, protect your belongings, and leave the property clean and ready to use. Send us a few photos on WhatsApp and we will confirm what is involved and quote before we visit.",
+      "Deep cleaning is a thorough, top-to-bottom clean that goes well beyond a regular tidy: kitchens, bathrooms, floors, windows, cupboards and the places routine cleaning misses. Villas, apartments and offices across Dubai book it most often before moving in, after moving out, after renovation or painting, or as a seasonal reset. We agree the scope with you first, protect your belongings, and leave the property clean and ready to use. Send us a few photos on WhatsApp and we will confirm what the job involves and quote before we visit.",
     icon: Sparkles,
     image: images.services["deep-cleaning"],
     heroImage: images.services["deep-cleaning"],
@@ -3535,9 +3535,9 @@ export const services: Service[] = [
     ],
     approach: [
       "We agree the scope room by room before we quote.",
-      "Your belongings and floors are protected while we work.",
-      "We work through each room in a set order, so nothing is missed.",
-      "A final walkthrough confirms everything in the scope was completed.",
+      "We protect your belongings and floors while we work.",
+      "We work through each room in a set order, so we miss nothing.",
+      "A final walkthrough confirms we completed everything in the scope.",
     ],
     subServices: [
       { title: "Kitchen Deep Cleaning", description: "Cabinets, appliances and surfaces cleaned of grease and grime.", image: images.subServices["deep-cleaning"][0] },
@@ -3585,7 +3585,7 @@ export const services: Service[] = [
     seoSection: {
       title: "Deep Cleaning for Dubai Villas, Apartments and Offices",
       paragraphs: [
-        "A deep clean resets a property: grease and limescale are removed, floors and fittings are cleaned properly and the whole space feels fresh. It is most useful at a handover or after building work.",
+        "A deep clean resets a property: we remove grease and limescale, clean floors and fittings properly and leave the whole space feeling fresh. It is most useful at a handover or after building work.",
         "Combine it with repairs through our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]], and refresh walls with our [[painting services|/services/painting]]. Soft furnishings can be cleaned with our [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]].",
         "Landlords and property managers can add cleaning between tenancies to a [[maintenance contract|/maintenance-contracts]].",
         "Not sure what a deep clean covers? Read [[what deep cleaning includes in Dubai|/blog/deep-cleaning-dubai-what-included]], use our [[villa deep cleaning checklist|/blog/villa-deep-cleaning-checklist-dubai]], or see our guide to [[kitchen deep cleaning|/blog/kitchen-deep-cleaning-dubai]].",
@@ -3603,7 +3603,7 @@ export const services: Service[] = [
     description:
       "Sofa, carpet, rug and mattress cleaning for homes and offices in Dubai, removing dirt, stains and odours from soft furnishings.",
     overview:
-      "Sofa and carpet cleaning is the deep cleaning of soft furnishings such as sofas, carpets, rugs, mattresses and curtains to remove dust, stains and odours that normal vacuuming leaves behind. In Dubai, where dust and sand settle into fabric, a periodic deep clean makes furniture look and smell fresher and helps it last longer. We clean soft furnishings in homes and offices across Dubai and tell you beforehand what can be cleaned and what to expect. Send a photo of the item and the stain on WhatsApp and we will quote before we visit.",
+      "Sofa and carpet cleaning is the deep cleaning of soft furnishings such as sofas, carpets, rugs, mattresses and curtains. It removes the dust, stains and odours that normal vacuuming leaves behind. In Dubai, dust and sand settle into fabric, so a periodic deep clean makes furniture look and smell fresher and helps it last longer. We clean soft furnishings in homes and offices across Dubai and tell you beforehand what we can clean and what to expect. Send a photo of the item and the stain on WhatsApp and we will quote before we visit.",
     icon: Sofa,
     image: images.services["sofa-carpet-cleaning"],
     heroImage: images.services["sofa-carpet-cleaning"],
@@ -3630,7 +3630,7 @@ export const services: Service[] = [
     approach: [
       "We check the fabric and the stain before choosing how to clean it.",
       "We tell you what can and cannot be removed before we start.",
-      "Furniture and floors around the work area are protected.",
+      "We protect the furniture and floors around the work area.",
       "We explain drying time so you know when it is ready to use.",
     ],
     subServices: [
@@ -3681,7 +3681,7 @@ export const services: Service[] = [
       paragraphs: [
         "Sofas, rugs and mattresses hold dust, sand and odours long after the rest of a room looks clean. A deep clean refreshes them and is cheaper than replacing furniture.",
         "For whole-property cleaning, see our [[deep cleaning|/services/deep-cleaning]] service, and for handovers our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]].",
-        "Curtains can be cleaned or replaced through our [[curtains and blinds|/services/curtains-blinds]] service.",
+        "Our [[curtains and blinds|/services/curtains-blinds]] service can clean or replace curtains.",
         "Choosing a method for your fabric? Our guide to [[sofa cleaning in Dubai|/blog/sofa-cleaning-dubai-methods-fabrics]] explains the main methods, why drying matters and what to ask a cleaner.",
       ],
     },
@@ -3697,7 +3697,7 @@ export const services: Service[] = [
     description:
       "Locksmith services in Dubai: door lock repair, replacement, new lock fitting and lock changes for homes and offices.",
     overview:
-      "A locksmith repairs, replaces and fits locks so your doors are secure and work smoothly. Common jobs are a lock that sticks or won't turn, a broken handle or latch, changing locks after moving in or losing keys, and fitting new locks on doors, cupboards and gates. We work in villas, apartments and offices across Dubai and match the new lock to your door and its material. Send a photo of the door and lock on WhatsApp and we will tell you what is involved and quote before we visit.",
+      "A locksmith repairs, replaces and fits locks so your doors are secure and work smoothly. Common jobs include a lock that sticks or won't turn, a broken handle or latch, a lock change after moving in or losing keys, and new locks on doors, cupboards and gates. We work in villas, apartments and offices across Dubai and match the new lock to your door and its material. Send a photo of the door and lock on WhatsApp and we will tell you what the job involves and quote before we visit.",
     icon: ShieldCheck,
     image: images.services["locksmith"],
     heroImage: images.services["locksmith"],
@@ -3724,7 +3724,7 @@ export const services: Service[] = [
     approach: [
       "We check whether the problem is the lock, the latch or the door itself.",
       "Hardware is matched to the door so the repair lasts.",
-      "The lock is tested several times before we leave.",
+      "We test the lock several times before we leave.",
       "We tell you honestly whether repairing or replacing makes more sense.",
     ],
     subServices: [
@@ -3792,7 +3792,7 @@ export const services: Service[] = [
       title: "Locksmith Services for Dubai Homes and Offices",
       paragraphs: [
         "A lock is only as good as the door it is fitted to. If the door has dropped or swollen, the lock will struggle however new it is, so we look at both together.",
-        "Door repairs and rehanging are handled by our [[carpentry team|/services/carpentry]], and small fixes and fittings by our [[handyman service|/services/handyman]]. For urgent problems, see our [[emergency maintenance|/services/emergency-maintenance]] page.",
+        "Our [[carpentry team|/services/carpentry]] handles door repairs and rehanging, and our [[handyman service|/services/handyman]] handles small fixes and fittings. For urgent problems, see our [[emergency maintenance|/services/emergency-maintenance]] page.",
         "Landlords can include lock checks between tenancies in a [[maintenance contract|/maintenance-contracts]].",
       ],
     },
@@ -3808,7 +3808,7 @@ export const services: Service[] = [
     description:
       "Appliance repair in Dubai for washing machines, dishwashers, fridges, ovens and other home appliances: faults diagnosed and repaired.",
     overview:
-      "Appliance repair is the diagnosis and repair of household appliances such as washing machines, dishwashers, refrigerators, ovens and cookers. A washer that won't drain, a dishwasher with standing water, a fridge that isn't cooling or an oven that won't heat usually has a specific fault that can be found and fixed, often cheaper than replacing the appliance. We diagnose the fault first, tell you whether repair or replacement makes more sense, and quote before starting. Send a photo of the appliance, its model label and the problem on WhatsApp so we can bring the right parts.",
+      "Appliance repair is the diagnosis and repair of household appliances such as washing machines, dishwashers, refrigerators, ovens and cookers. A washer that won't drain, a dishwasher with standing water, a fridge that isn't cooling or an oven that won't heat usually has a specific fault we can find and fix, often for less than a new appliance. We diagnose the fault first, tell you whether repair or replacement makes more sense, and quote before starting. Send a photo of the appliance, its model label and the problem on WhatsApp so we can bring the right parts.",
     icon: Wrench,
     image: images.services["appliance-repair"],
     heroImage: images.services["appliance-repair"],
@@ -3830,12 +3830,12 @@ export const services: Service[] = [
     benefits: [
       { title: "Diagnosed First", description: "We find the fault before quoting so the price matches the job.", icon: CheckCircle2 },
       { title: "Repair or Replace", description: "We tell you honestly which makes more sense for your appliance.", icon: Recycle },
-      { title: "Plumbing & Electrical Too", description: "Connections are checked by the same team that repairs the appliance.", icon: Users },
+      { title: "Plumbing & Electrical Too", description: "The same team that repairs the appliance checks its connections.", icon: Users },
     ],
     approach: [
       "We ask for the model and photos first, so we bring the right parts.",
       "We check the plumbing and electrical connections as part of every job.",
-      "The appliance is tested before we consider the job complete.",
+      "We test the appliance before we consider the job complete.",
       "If repair is not worthwhile, we will say so.",
     ],
     subServices: [
@@ -3878,8 +3878,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Appliance Repair for Dubai Homes",
       paragraphs: [
-        "A faulty appliance is often a small part rather than a dead machine. Diagnosing the fault first means you pay for the repair that is needed, not a replacement you may not need.",
-        "Appliance problems often involve water or power, so our [[plumbing|/services/plumbing]] and [[electrical|/services/electrical]] teams are on hand if the cause is a leak, a blocked drain or a socket. Small fixes are covered by our [[handyman service|/services/handyman]].",
+        "A faulty appliance often needs a small part rather than a new machine. Because we diagnose the fault first, you pay for the repair you need, not a replacement you may not need.",
+        "Appliance problems often involve water or power, so our [[plumbing|/services/plumbing]] and [[electrical|/services/electrical]] teams step in if the cause is a leak, a blocked drain or a socket. Our [[handyman service|/services/handyman]] covers small fixes.",
         "Landlords can include appliance checks in a [[maintenance contract|/maintenance-contracts]] or our [[apartment maintenance|/services/apartment-maintenance]] cover.",
       ],
     },
@@ -3895,7 +3895,7 @@ export const services: Service[] = [
     description:
       "Installation and fitting of curtains, curtain tracks and blinds in villas, apartments and offices in Dubai.",
     overview:
-      "Curtains and blinds installation covers measuring the window, fitting the track, rod or bracket and hanging the curtains or blinds so they run smoothly and look neat. In Dubai, where sunlight and heat are strong, good window coverings help keep rooms cooler and protect furniture and floors from fading. We install curtains, curtain tracks and blinds in homes and offices, and can remove and refit existing ones during painting or renovation. Send a photo of the windows on WhatsApp and we will confirm what is involved and quote before we visit.",
+      "Curtains and blinds installation covers measuring the window, fitting the track, rod or bracket, and hanging the curtains or blinds so they run smoothly and look neat. In Dubai's strong sun and heat, good window coverings help keep rooms cooler and protect furniture and floors from fading. We install curtains, curtain tracks and blinds in homes and offices, and we can remove and refit existing ones during painting or renovation. Send a photo of the windows on WhatsApp and we will confirm what the job involves and quote before we visit.",
     icon: Home,
     image: images.services["curtains-blinds"],
     heroImage: images.services["curtains-blinds"],
@@ -3922,7 +3922,7 @@ export const services: Service[] = [
     approach: [
       "We measure the windows and check the wall type before fitting.",
       "Fixings are chosen to suit the wall so the track stays secure.",
-      "Floors and furniture are protected, and we clean up afterwards.",
+      "We protect floors and furniture, and we clean up afterwards.",
       "Everything is tested to run smoothly before we leave.",
     ],
     subServices: [
@@ -3966,7 +3966,7 @@ export const services: Service[] = [
       title: "Curtains and Blinds Installation for Dubai Homes and Offices",
       paragraphs: [
         "Curtains and blinds only work well if the track or bracket is level and securely fixed, so careful fitting matters as much as the fabric.",
-        "If you are repainting, we can take curtains down and refit them as part of our [[painting services|/services/painting]]. Other small fittings are handled by our [[handyman service|/services/handyman]].",
+        "If you are repainting, we can take curtains down and refit them as part of our [[painting services|/services/painting]]. Our [[handyman service|/services/handyman]] handles other small fittings.",
         "Moving in? Combine fitting with [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] so everything is ready in one visit.",
       ],
     },
@@ -3982,7 +3982,7 @@ export const services: Service[] = [
     description:
       "CCTV camera installation for villas, apartments, shops and offices in Dubai: cameras fitted, cabled and set up, and faulty systems repaired.",
     overview:
-      "CCTV installation is the supply and fitting of security cameras and recorders so a property can be monitored and footage reviewed. We install and set up cameras for villas, apartments, shops and offices across Dubai, run the cabling neatly, position cameras to cover entrances and key areas, and check that the system records and can be viewed as expected. We can also repair or reconnect faulty systems. Send a photo of the areas you want covered on WhatsApp and we will confirm what is involved and quote before we visit.",
+      "CCTV installation is the supply and fitting of security cameras and recorders so you can monitor a property and review the footage. We install and set up cameras for villas, apartments, shops and offices across Dubai, run the cabling neatly, position cameras to cover entrances and key areas, and check that the system records and that you can view it. We can also repair or reconnect faulty systems. Send a photo of the areas you want covered on WhatsApp and we will confirm what the job involves and quote before we visit.",
     icon: Zap,
     image: images.services["cctv-installation"],
     heroImage: images.services["cctv-installation"],
@@ -4004,12 +4004,12 @@ export const services: Service[] = [
     benefits: [
       { title: "Good Coverage", description: "Cameras positioned to cover entrances and the areas that matter.", icon: ShieldCheck },
       { title: "Neat Cabling", description: "Cables run tidily, with power connected safely.", icon: Zap },
-      { title: "Tested Set-Up", description: "We confirm the system records and can be viewed before we finish.", icon: CheckCircle2 },
+      { title: "Tested Set-Up", description: "We confirm the system records and that you can view it before we finish.", icon: CheckCircle2 },
     ],
     approach: [
       "We walk the property with you to agree camera positions.",
       "Cabling and power are planned to minimise visible wiring.",
-      "Power is isolated before any electrical connection is made.",
+      "We isolate the power before making any electrical connection.",
       "We test recording and viewing before we consider the job complete.",
     ],
     subServices: [
@@ -4033,7 +4033,7 @@ export const services: Service[] = [
       {
         question: "Can I view the cameras on my phone?",
         answer:
-          "Many systems allow remote viewing. We tell you what is possible with the system you choose and set it up where it is supported.",
+          "Many systems allow remote viewing. We tell you what the system you choose can do and set it up where it supports remote viewing.",
       },
       {
         question: "Do I need permission to install CCTV?",
@@ -4053,7 +4053,7 @@ export const services: Service[] = [
       title: "CCTV Installation for Dubai Homes and Businesses",
       paragraphs: [
         "A CCTV system only helps if the cameras cover the right places and record reliably. Careful positioning, tidy cabling and testing are what make a system dependable.",
-        "Cabling and power are handled by our [[electrical team|/services/electrical]], and door security by our [[locksmith service|/services/locksmith]]. Shops and offices can pair installation with [[commercial property maintenance|/services/commercial-maintenance]].",
+        "Our [[electrical team|/services/electrical]] handles cabling and power, and our [[locksmith service|/services/locksmith]] handles door security. Shops and offices can pair installation with [[commercial property maintenance|/services/commercial-maintenance]].",
         "Landlords and property managers can add system checks to a [[maintenance contract|/maintenance-contracts]].",
       ],
     },
@@ -4069,7 +4069,7 @@ export const services: Service[] = [
     description:
       "Aluminium and glass works in Dubai: windows, sliding doors, glass partitions, shower screens and mirrors fitted, repaired and replaced.",
     overview:
-      "Aluminium and glass works cover fitting, repairing and replacing aluminium windows and sliding doors, glass partitions, shower screens, mirrors and glass panels. Common jobs are a sliding door that jams or has come off its track, a cracked glass pane, worn rollers and seals, a new shower screen or a glass partition for an office. We work in villas, apartments and offices across Dubai, measure on site and fit the work neatly. Send a photo of the window, door or glass on WhatsApp and we will confirm what is involved and quote before we visit.",
+      "Aluminium and glass works cover fitting, repairing and replacing aluminium windows and sliding doors, glass partitions, shower screens, mirrors and glass panels. Common jobs include a sliding door that jams or has come off its track, a cracked glass pane, worn rollers and seals, a new shower screen and a glass partition for an office. We work in villas, apartments and offices across Dubai, measure on site and fit the work neatly. Send a photo of the window, door or glass on WhatsApp and we will confirm what the job involves and quote before we visit.",
     icon: PanelsTopLeft,
     image: images.services["aluminium-glass"],
     heroImage: images.services["aluminium-glass"],
@@ -4095,8 +4095,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We measure on site and agree the specification before ordering.",
-      "Worn parts such as rollers and seals are replaced, not just adjusted.",
-      "Glazing is fitted securely, and the area is protected while we work.",
+      "We replace worn parts such as rollers and seals, not just adjust them.",
+      "We fit the glazing securely and protect the area while we work.",
       "We clean up and test every door and window before we leave.",
     ],
     subServices: [
@@ -4139,7 +4139,7 @@ export const services: Service[] = [
     seoSection: {
       title: "Aluminium and Glass Works for Dubai Properties",
       paragraphs: [
-        "Dubai's heat, dust and humidity wear sliding door rollers, seals and locks faster than many people expect, so a door that has started to stick is usually a sign it needs servicing, not replacing.",
+        "Dubai's heat, dust and humidity wear out sliding door rollers, seals and locks faster than many people expect. A door that has started to stick usually needs servicing, not replacing.",
         "For wider building work, our [[renovation and fit-out|/services/renovation-fit-out]] team coordinates glass partitions with ceilings, flooring and painting, and our [[handyman service|/services/handyman]] covers small adjustments.",
         "Landlords can include window and door checks in a [[maintenance contract|/maintenance-contracts]].",
       ],
@@ -4156,7 +4156,7 @@ export const services: Service[] = [
     description:
       "Studio painting in Dubai for studio apartments and studio spaces: walls, ceilings and doors repainted with clean, tidy workmanship.",
     overview:
-      "In a studio, one room does everything, so the walls are always on show and any scuff, stain or uneven patch is hard to ignore. Studio painting covers studio apartments as well as studio spaces such as art, photo, yoga or music rooms. Because there is no spare room to move into, we plan the work around where you will be, protect furniture and floors, and finish the space in sections so it stays usable. Send photos of the walls on WhatsApp and we will advise on preparation and quote before we visit.",
+      "In a studio, one room does everything, so the walls are always on show and any scuff, stain or uneven patch is hard to ignore. Studio painting covers studio apartments as well as studio spaces such as art, photo, yoga or music rooms. There is no spare room to move into, so we plan the work around where you will be, protect furniture and floors, and finish the space in sections so it stays usable. Send photos of the walls on WhatsApp and we will advise on preparation and quote before we visit.",
     icon: Home,
     image: images.services["studio-painting"],
     heroImage: images.services["studio-painting"],
@@ -4178,12 +4178,12 @@ export const services: Service[] = [
     benefits: [
       { title: "Works Around You", description: "The studio is painted in sections so you can keep using the space.", icon: Clock3 },
       { title: "Clean Edges", description: "Careful masking gives sharp lines at ceilings, doors and trims.", icon: Paintbrush },
-      { title: "Furniture Protected", description: "Floors and furniture are covered and cleaned up after.", icon: Sofa },
+      { title: "Furniture Protected", description: "We cover floors and furniture and clean up afterwards.", icon: Sofa },
     ],
     approach: [
       "We check the walls and note marks, cracks and damp before quoting.",
-      "The studio is sequenced so furniture can stay in the room.",
-      "Surfaces are filled, sanded and primed before paint goes on.",
+      "We sequence the studio so furniture can stay in the room.",
+      "We fill, sand and prime surfaces before the paint goes on.",
       "We walk the finished studio with you before we leave.",
     ],
     subServices: [
@@ -4212,7 +4212,7 @@ export const services: Service[] = [
       {
         question: "Can you repaint a studio before a new tenant moves in?",
         answer:
-          "Yes. Repainting between tenancies is a common job. See our move-out painting guidance on the main painting page for what is usually covered.",
+          "Yes. Repainting between tenancies is a common job. See the move-out painting guidance on our main painting page for what it usually covers.",
       },
       {
         question: "How do I get a quote for studio painting?",
@@ -4288,14 +4288,14 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "Out-of-Hours Option", description: "Work can be planned for evenings, weekends or quiet periods.", icon: Clock3 },
-      { title: "Equipment Protected", description: "Desks, screens and flooring are covered and kept clear of paint.", icon: ShieldCheck },
-      { title: "Tidy Handover", description: "Each section is cleaned before your team returns to it.", icon: Sparkles },
+      { title: "Equipment Protected", description: "We cover desks, screens and flooring and keep them clear of paint.", icon: ShieldCheck },
+      { title: "Tidy Handover", description: "We clean each section before your team returns to it.", icon: Sparkles },
     ],
     approach: [
       "We ask about working hours and sensitive areas before quoting.",
       "Work is split into sections so teams can move rather than stop.",
-      "Desks, equipment and floors are covered before any paint is opened.",
-      "Each area is cleaned and checked before it is handed back.",
+      "We cover desks, equipment and floors before we open any paint.",
+      "We clean and check each area before we hand it back.",
     ],
     subServices: [
       { title: "Reception & Meeting Rooms", description: "Client-facing rooms repainted to a clean, professional finish.", image: images.subServices["office-painting"][0] },
@@ -4313,7 +4313,7 @@ export const services: Service[] = [
       {
         question: "Do you protect desks and equipment?",
         answer:
-          "Yes. Desks, equipment and flooring are covered and kept clear of paint, and we clean each area before handing it back.",
+          "Yes. We cover desks, equipment and flooring and keep them clear of paint, and we clean each area before handing it back.",
       },
       {
         question: "Do you paint offices in towers and shared buildings?",
@@ -4399,18 +4399,18 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "Planned Around Trading", description: "Work is scheduled to keep the business open or reopen quickly.", icon: Clock3 },
-      { title: "Suited to Large Areas", description: "Larger walls and higher ceilings are planned and quoted properly.", icon: Building2 },
+      { title: "Suited to Large Areas", description: "We plan and quote larger walls and higher ceilings properly.", icon: Building2 },
       { title: "One Team", description: "Painting can be coordinated with other fit-out work.", icon: Users },
     ],
     approach: [
       "We survey the premises and note access, height and trading hours.",
-      "The schedule is agreed so closure time is as short as possible.",
-      "Stock, fittings and flooring are protected before painting starts.",
+      "We agree the schedule to keep closure time as short as possible.",
+      "We protect stock, fittings and flooring before painting starts.",
       "We inspect the finish with you before the space reopens.",
     ],
     subServices: [
       { title: "Retail Shop & Showroom Painting", description: "Retail interiors repainted to a clean, consistent finish.", image: images.subServices["commercial-painting"][0] },
-      { title: "Restaurant & Cafe Painting", description: "Dining areas painted around service hours.", image: images.subServices["commercial-painting"][1] },
+      { title: "Restaurant & Café Painting", description: "Dining areas painted around service hours.", image: images.subServices["commercial-painting"][1] },
       { title: "Clinic & Practice Painting", description: "Quiet, clean finishes for clinics and practices.", image: images.subServices["commercial-painting"][2] },
       { title: "Commercial Exterior Painting", description: "Exterior walls and shopfronts refreshed.", image: images.subServices["commercial-painting"][3] },
     ],
@@ -4429,7 +4429,7 @@ export const services: Service[] = [
       {
         question: "Can you paint the exterior and frontage?",
         answer:
-          "Yes. Exterior walls and frontage are included, subject to building permissions.",
+          "Yes. We include exterior walls and frontage, subject to building permissions.",
       },
       {
         question: "Do you handle painting as part of a fit-out?",
@@ -4456,7 +4456,7 @@ export const services: Service[] = [
         },
         {
           title: "Trading Hours",
-          text: "The less time you can close, the more the work has to be phased.",
+          text: "The less time you can close, the more we have to phase the work.",
         },
         {
           title: "Building Permissions",
@@ -4474,7 +4474,7 @@ export const services: Service[] = [
         "Paint is part of how a business looks, so commercial painting is as much about timing as finish. The aim is a clean result and a short closure.",
         "We pair painting with our [[office painting|/services/office-painting]] service for offices and with the [[fit-out team|/services/renovation-fit-out]] when new partitions or ceilings are going in.",
         "Exterior and shared areas usually need approval from the landlord or building management, which we can help you plan for.",
-        "Commercial floors can be coated as well as painted. See our [[epoxy flooring|/services/epoxy-flooring]] page for seamless, easy-clean floors in shops, studios and showrooms.",
+        "We can coat commercial floors as well as paint them. See our [[epoxy flooring|/services/epoxy-flooring]] page for seamless, easy-clean floors in shops, studios and showrooms.",
         "For repairs and upkeep beyond painting, see our [[commercial maintenance|/services/commercial-maintenance]] service for offices, shops and showrooms.",
       ],
     },
@@ -4516,8 +4516,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We check whether the surface and surroundings suit spraying.",
-      "Everything that should stay clean is masked before spraying.",
-      "Surfaces are sanded and primed so the coat bonds well.",
+      "We mask everything that should stay clean before spraying.",
+      "We sand and prime surfaces so the coat bonds well.",
       "We inspect the finish in good light before we call it done.",
     ],
     subServices: [
@@ -4602,7 +4602,7 @@ export const services: Service[] = [
     description:
       "Industrial painting in Dubai for warehouses, workshops and factory units: walls, ceilings, doors, steel frames and railings.",
     overview:
-      "Our industrial painting contractors work on warehouses, workshops, storage units and factory buildings across Dubai. These spaces have large walls, high ceilings and surfaces such as steel frames, doors and railings that take heavy wear. We survey the site, agree what can be painted while operations continue, and plan access for the heights involved. Send photos and the size of the unit on WhatsApp and we will tell you what we recommend and quote before we visit.",
+      "Our industrial painting contractors work on warehouses, workshops, storage units and factory buildings across Dubai. These spaces have large walls, high ceilings and surfaces such as steel frames, doors and railings that take heavy wear. We survey the site, agree what we can paint while operations continue, and plan access for the heights involved. Send photos and the size of the unit on WhatsApp and we will tell you what we recommend and quote before we visit.",
     icon: Building,
     image: images.services["industrial-painting"],
     heroImage: images.services["industrial-painting"],
@@ -4622,14 +4622,14 @@ export const services: Service[] = [
       "Cleaning and clearing after the work",
     ],
     benefits: [
-      { title: "Planned Around Operations", description: "Work is phased so the unit can keep running.", icon: Clock3 },
+      { title: "Planned Around Operations", description: "We phase the work so the unit can keep running.", icon: Clock3 },
       { title: "Proper Preparation", description: "Rust, loose paint and dirt are dealt with before coating.", icon: Hammer },
-      { title: "Large Areas Handled", description: "Access, height and area are planned before we start.", icon: Building },
+      { title: "Large Areas Handled", description: "We plan access, height and area before we start.", icon: Building },
     ],
     approach: [
       "We survey the unit and note surfaces, heights and access.",
-      "Rust and loose coatings are treated before new paint is applied.",
-      "The schedule is built around operations and any restricted areas.",
+      "We treat rust and loose coatings before applying new paint.",
+      "We build the schedule around operations and any restricted areas.",
       "We walk the finished unit with you before we leave.",
     ],
     subServices: [
@@ -4698,7 +4698,7 @@ export const services: Service[] = [
         "Industrial paint work is mostly preparation: dealing with rust, loose coatings and dirt so the new coat holds. The painting itself is the shorter part.",
         "Water ingress on roofs and walls should be dealt with first by our [[waterproofing team|/services/waterproofing]], and general upkeep of units can sit with our [[commercial maintenance|/services/commercial-maintenance]] service.",
         "For offices and shop units, see [[commercial painting|/services/commercial-painting]].",
-        "For workshop, warehouse and store floors, our [[epoxy flooring|/services/epoxy-flooring]] service adds a hard-wearing, easy-clean floor coating after the walls are done.",
+        "For workshop, warehouse and store floors, our [[epoxy flooring|/services/epoxy-flooring]] service adds a hard-wearing, easy-clean floor coating once we finish the walls.",
       ],
     },
   },
@@ -4734,12 +4734,12 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "Prepared Properly", description: "Cleaning and repair come before paint, so the finish lasts.", icon: Hammer },
-      { title: "Climate-Aware", description: "The work is planned around Dubai's heat and sun.", icon: ShieldCheck },
+      { title: "Climate-Aware", description: "We plan the work around Dubai's heat and sun.", icon: ShieldCheck },
       { title: "Protects Surfaces", description: "Sealed, painted walls resist weathering better than bare render.", icon: Paintbrush },
     ],
     approach: [
       "We inspect the walls for cracks, damp and loose paint.",
-      "Surfaces are cleaned and repaired before any paint is applied.",
+      "We clean and repair surfaces before applying any paint.",
       "Primer and coats are chosen to suit the surface.",
       "We check the finish in daylight before we finish.",
     ],
@@ -4759,7 +4759,7 @@ export const services: Service[] = [
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. Cracks and damaged render are filled and repaired first, because paint will not hold over them.",
+          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
       },
       {
         question: "Can you paint boundary walls and gates?",
@@ -4791,7 +4791,7 @@ export const services: Service[] = [
         },
         {
           title: "Dust and Sand",
-          text: "Paint applied over dirt does not bond well; walls must be cleaned first.",
+          text: "Paint does not bond well over dirt, so we clean the walls first.",
         },
         {
           title: "Cracks and Damp",
@@ -4807,7 +4807,7 @@ export const services: Service[] = [
       title: "Exterior Painting in Dubai",
       paragraphs: [
         "The outside of a property takes the weather, so preparation matters more than the colour. Repair and cleaning decide how long a repaint lasts.",
-        "Interior work and full-property repaints are covered by our [[painting service|/services/painting]], and [[waterproofing|/services/waterproofing]] deals with water getting into walls and roofs. Villa owners can include exterior upkeep in [[villa maintenance|/services/villa-maintenance]].",
+        "Our [[painting service|/services/painting]] covers interior work and full-property repaints, and our [[waterproofing|/services/waterproofing]] service deals with water getting into walls and roofs. Villa owners can include exterior upkeep in [[villa maintenance|/services/villa-maintenance]].",
         "If you want a regular check on exterior surfaces, a [[maintenance contract|/maintenance-contracts]] can include it.",
       ],
     },
@@ -4845,12 +4845,12 @@ export const services: Service[] = [
     benefits: [
       { title: "Clean Edges", description: "Careful masking and sanding give sharp, neat finishes.", icon: Paintbrush },
       { title: "Fresh Look Fast", description: "New paint on doors and trims lifts a room without a full repaint.", icon: Sparkles },
-      { title: "Repairs Included", description: "Dents and damage are filled before painting.", icon: Hammer },
+      { title: "Repairs Included", description: "We fill dents and damage before painting.", icon: Hammer },
     ],
     approach: [
       "We check the door material and the condition of the old finish.",
-      "Hardware is removed or masked before sanding starts.",
-      "Dents are filled and surfaces primed for good adhesion.",
+      "We remove or mask the hardware before sanding starts.",
+      "We fill dents and prime surfaces so the paint adheres well.",
       "Doors are checked for drips and missed edges before we finish.",
     ],
     subServices: [
@@ -4879,7 +4879,7 @@ export const services: Service[] = [
       {
         question: "Do you paint cabinet fronts?",
         answer:
-          "Yes. Cabinet doors and fronts can be repainted after preparation.",
+          "Yes. We can repaint cabinet doors and fronts after preparing them.",
       },
       {
         question: "How do I get a quote for door painting?",
@@ -4893,7 +4893,7 @@ export const services: Service[] = [
     guide: {
       eyebrow: "Door Guide",
       title: "Getting a Lasting Finish on Doors",
-      description: "Doors are handled constantly, so preparation decides how long the paint lasts.",
+      description: "People handle doors constantly, so preparation decides how long the paint lasts.",
       items: [
         {
           title: "Sand and Key the Surface",
@@ -4909,7 +4909,7 @@ export const services: Service[] = [
         },
         {
           title: "Allow Drying Time",
-          text: "Doors need to dry before they are closed against frames.",
+          text: "Doors need to dry before anyone closes them against their frames.",
         },
       ],
     },
@@ -4917,7 +4917,7 @@ export const services: Service[] = [
       title: "Door Painting in Dubai",
       paragraphs: [
         "Repainting doors and frames is a quick way to refresh a room, especially when the walls are being painted at the same time.",
-        "Our [[painting team|/services/painting]] often does doors alongside wall repainting, and [[spray painting|/services/spray-painting]] suits doors and cabinets where a very smooth finish is wanted. Damaged doors can be repaired by our [[carpentry team|/services/carpentry]].",
+        "Our [[painting team|/services/painting]] often paints doors alongside wall repainting, and [[spray painting|/services/spray-painting]] suits doors and cabinets that need a very smooth finish. Our [[carpentry team|/services/carpentry]] can repair damaged doors.",
         "If the lock or hinge is the real problem, see our [[locksmith service|/services/locksmith]].",
       ],
     },
@@ -4959,14 +4959,14 @@ export const services: Service[] = [
     ],
     approach: [
       "We ask about the building's contractor rules before we quote.",
-      "Rooms are sequenced so beds and living areas stay usable.",
-      "Walls are filled, sanded and primed before painting.",
+      "We sequence the rooms so beds and living areas stay usable.",
+      "We fill, sand and prime walls before painting.",
       "We walk each room with you before we leave.",
     ],
     subServices: [
       { title: "Full Apartment Repaint", description: "Every room painted in one planned job.", image: images.subServices["apartment-painting"][0] },
       { title: "Single Room & Feature Walls", description: "One room or one wall refreshed without a full repaint.", image: images.subServices["apartment-painting"][1] },
-      { title: "Ceiling & Stain Repainting", description: "Ceilings repainted after leaks have been repaired.", image: images.subServices["apartment-painting"][2] },
+      { title: "Ceiling & Stain Repainting", description: "Ceilings repainted once the leak above them is repaired.", image: images.subServices["apartment-painting"][2] },
       { title: "Pre-Tenancy Apartment Repaint", description: "A flat repainted ready for a new tenant.", image: images.subServices["apartment-painting"][3] },
     ],
     process: serviceProcess["apartment-painting"],
@@ -5011,7 +5011,7 @@ export const services: Service[] = [
         },
         {
           title: "Book the Lift",
-          text: "Paint and ladders need lift access, which towers often schedule.",
+          text: "Paint and ladders need access to a lift, which towers often schedule.",
         },
         {
           title: "Decide the Order",
@@ -5026,8 +5026,8 @@ export const services: Service[] = [
     seoSection: {
       title: "Apartment Painting in Dubai",
       paragraphs: [
-        "An apartment repaint is mostly planning: building rules, access and the order of rooms. The painting itself follows once those are settled.",
-        "Our [[painting team|/services/painting]] covers the full range of interior and exterior work, and [[apartment maintenance|/services/apartment-maintenance]] bundles painting with other upkeep. Smaller flats are covered by [[studio painting|/services/studio-painting]].",
+        "An apartment repaint is mostly planning: building rules, access and the order of rooms. The painting follows once we have settled those.",
+        "Our [[painting team|/services/painting]] covers the full range of interior and exterior work, and [[apartment maintenance|/services/apartment-maintenance]] bundles painting with other upkeep. For smaller flats, see [[studio painting|/services/studio-painting]].",
         "If you are handing back the keys, see [[move-out painting|/services/move-out-painting]].",
       ],
     },
@@ -5043,7 +5043,7 @@ export const services: Service[] = [
     description:
       "Villa painting in Dubai: interior, exterior, double-height walls, staircases and boundary walls, planned room by room.",
     overview:
-      "A villa has more to paint than an apartment: double-height walls, staircases, several bedrooms, an exterior and a boundary wall. Villa painting is planned as a project, with the order of rooms, access to high walls and protection of furniture and floors agreed up front. We cover inside and out, and can combine interior and exterior work in one visit schedule. Send photos on WhatsApp for a free quote.",
+      "A villa has more to paint than an apartment: double-height walls, staircases, several bedrooms, an exterior and a boundary wall. We plan villa painting as a project and agree the order of rooms, access to high walls and protection of furniture and floors up front. We cover inside and out, and can combine interior and exterior work in one schedule. Send photos on WhatsApp for a free quote.",
     icon: Home,
     image: images.services["villa-painting"],
     heroImage: images.services["villa-painting"],
@@ -5063,14 +5063,14 @@ export const services: Service[] = [
       "Furniture and floor protection throughout",
     ],
     benefits: [
-      { title: "Planned as a Project", description: "Rooms, access and timing are agreed before work starts.", icon: Clock3 },
+      { title: "Planned as a Project", description: "We agree the rooms, access and timing before work starts.", icon: Clock3 },
       { title: "High Walls Covered", description: "Double-height walls and staircases are planned for properly.", icon: Home },
       { title: "Inside and Out", description: "Interior and exterior work can share one schedule.", icon: CheckCircle2 },
     ],
     approach: [
       "We walk the villa to note high walls, staircases and exterior areas.",
-      "The order of rooms is agreed so the household can keep living there.",
-      "Walls are repaired, sanded and primed before painting.",
+      "We agree the order of rooms so the household can keep living there.",
+      "We repair, sand and prime walls before painting.",
       "We inspect the finish room by room with you.",
     ],
     subServices: [
@@ -5099,7 +5099,7 @@ export const services: Service[] = [
       {
         question: "How long does a villa repaint take?",
         answer:
-          "It depends on the size, the amount of preparation and whether the exterior is included. We confirm an expected duration in the quotation.",
+          "It depends on the size, the amount of preparation and whether the job includes the exterior. We confirm the expected duration in the quotation.",
       },
       {
         question: "How do I get a quote for villa painting?",
@@ -5180,9 +5180,9 @@ export const services: Service[] = [
     ],
     approach: [
       "We look at the wall in daylight to judge marks and unevenness.",
-      "Cracks and dents are filled and sanded before painting.",
+      "We fill and sand cracks and dents before painting.",
       "We match the colour, or help you choose a new one.",
-      "The edges are masked so lines at ceilings and corners stay clean.",
+      "We mask the edges so lines at ceilings and corners stay clean.",
     ],
     subServices: [
       { title: "Feature Wall Painting", description: "An accent wall in a new colour.", image: images.subServices["wall-painting"][0] },
@@ -5205,7 +5205,7 @@ export const services: Service[] = [
       {
         question: "Do you fix cracks before painting?",
         answer:
-          "Yes. Cracks and dents are filled and sanded first, because they show through new paint.",
+          "Yes. We fill and sand cracks and dents first, because they show through new paint.",
       },
       {
         question: "Can you help me choose a colour?",
@@ -5264,7 +5264,7 @@ export const services: Service[] = [
     description:
       "Move-out painting in Dubai for tenants and landlords: walls repainted and marks repaired so the property is ready for handover.",
     overview:
-      "Move-out painting repaints a rented apartment or villa so it can be handed back, or re-let, in clean condition. It matters because wall marks, scuffs and damage are a common reason for deposit disputes. We repaint the walls and ceilings that need it, repair small marks, and work to your handover date. Whether the contract requires repainting depends on your tenancy agreement, so check it first. Send photos and the handover date on WhatsApp for a free quote.",
+      "Move-out painting repaints a rented apartment or villa so you can hand it back, or re-let it, in clean condition. It matters because wall marks, scuffs and damage are a common reason for deposit disputes. We repaint the walls and ceilings that need it, repair small marks and work to your handover date. Your tenancy agreement decides whether repainting is required, so check it first. Send photos and the handover date on WhatsApp for a free quote.",
     icon: Home,
     image: images.services["move-out-painting"],
     heroImage: images.services["move-out-painting"],
@@ -5284,15 +5284,15 @@ export const services: Service[] = [
       "Colour matching to the landlord's original paint where possible",
     ],
     benefits: [
-      { title: "Built Around Your Date", description: "Work is planned backwards from the handover date.", icon: Clock3 },
-      { title: "Handover Ready", description: "Walls are left clean and even for inspection.", icon: CheckCircle2 },
+      { title: "Built Around Your Date", description: "We plan the work backwards from the handover date.", icon: Clock3 },
+      { title: "Handover Ready", description: "We leave the walls clean and even for the inspection.", icon: CheckCircle2 },
       { title: "For Tenants and Landlords", description: "Useful whether you are leaving or re-letting.", icon: Users },
     ],
     approach: [
       "We ask for the handover date and what your tenancy contract requires.",
-      "Marks and damage are repaired before painting.",
+      "We repair marks and damage before painting.",
       "The colour is matched to the original where possible.",
-      "The property is left clean for the inspection.",
+      "We leave the property clean for the inspection.",
     ],
     subServices: [
       { title: "Full Move-Out Repaint", description: "Every wall and ceiling repainted for handover.", image: images.subServices["move-out-painting"][0] },
@@ -5305,7 +5305,7 @@ export const services: Service[] = [
       {
         question: "Do I have to repaint when I move out in Dubai?",
         answer:
-          "It depends on your tenancy contract and the condition of the walls. Check the agreement and the landlord's requirements first. Normal wear is treated differently from damage.",
+          "It depends on your tenancy contract and the condition of the walls. Check the agreement and the landlord's requirements first. Contracts usually treat normal wear differently from damage.",
       },
       {
         question: "Can you repaint in time for my handover date?",
@@ -5342,7 +5342,7 @@ export const services: Service[] = [
         },
         {
           title: "Separate Wear From Damage",
-          text: "Normal wear is treated differently from marks and damage.",
+          text: "Contracts treat normal wear differently from marks and damage.",
         },
         {
           title: "Check the Colour",
@@ -5357,7 +5357,7 @@ export const services: Service[] = [
     seoSection: {
       title: "Move-Out Painting in Dubai",
       paragraphs: [
-        "The aim of move-out painting is a property that passes inspection, not a redecoration. We repaint what needs it and repair what is damaged.",
+        "Move-out painting aims for a property that passes inspection, not a redecoration. We repaint what needs it and repair what is damaged.",
         "Our [[painting team|/services/painting]] handles the work, and [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] adds repairs and checks around it. For flats, see [[apartment painting|/services/apartment-painting]].",
         "Check your tenancy contract first, since it determines what you are responsible for.",
       ],
@@ -5375,7 +5375,7 @@ export const services: Service[] = [
     description:
       "Epoxy flooring and epoxy floor painting in Dubai for studios, showrooms, offices, workshops and garages, with proper surface preparation and a seamless finish.",
     overview:
-      "Epoxy flooring is a resin coating that bonds to a concrete or screeded floor and sets into a hard, seamless surface that is easy to wipe clean. It suits studios, showrooms, offices, workshops, storerooms and garages, where ordinary floor paint would wear through quickly. The result depends far more on preparation than on the coating itself, so we start by checking the floor: its condition, any cracks, signs of damp and the traffic it has to carry. Send photos and the floor size on WhatsApp and we will tell you what we recommend before we quote.",
+      "Epoxy flooring is a resin coating that bonds to a concrete or screeded floor and sets into a hard, seamless surface that is easy to wipe clean. It suits studios, showrooms, offices, workshops, storerooms and garages, where ordinary floor paint wears through quickly. The result depends far more on preparation than on the coating itself, so we start by checking the floor: its condition, any cracks, signs of damp and the traffic it has to carry. Send photos and the floor size on WhatsApp and we will tell you what we recommend before we quote.",
     icon: Layers,
     image: images.services["epoxy-flooring"],
     heroImage: images.services["epoxy-flooring"],
@@ -5401,7 +5401,7 @@ export const services: Service[] = [
     ],
     approach: [
       "We check the floor's condition, cracks and signs of damp before recommending a system.",
-      "The surface is cleaned, ground where needed and patched so the coating can bond.",
+      "We clean the surface, grind it where needed and patch it so the coating can bond.",
       "Coats go on in stages, with the curing time the product needs between them.",
       "We inspect the finished floor in good light and walk it through with you.",
     ],
@@ -5416,22 +5416,22 @@ export const services: Service[] = [
       {
         question: "What is epoxy flooring?",
         answer:
-          "Epoxy flooring is a two-part resin coating applied over a concrete or screeded floor. It sets into a hard, seamless surface that is easier to clean than bare concrete or ordinary floor paint, and it is used in studios, showrooms, offices, workshops, stores and garages.",
+          "Epoxy flooring is a two-part resin coating applied over a concrete or screeded floor. It sets into a hard, seamless surface that is easier to clean than bare concrete or ordinary floor paint. Studios, showrooms, offices, workshops, stores and garages all use it.",
       },
       {
         question: "Is epoxy floor painting the same as epoxy flooring?",
         answer:
-          "People use both terms. Epoxy floor paint is usually a thinner, lighter-duty coating, while an epoxy floor system is built up in thicker coats for heavier use. We recommend one or the other after checking the floor and how it will be used.",
+          "People use both terms. Epoxy floor paint is usually a thinner, lighter-duty coating, while an epoxy floor system builds up thicker coats for heavier use. We recommend one or the other after checking the floor and how you use it.",
       },
       {
         question: "Why does preparation matter so much for an epoxy floor?",
         answer:
-          "A coating can only bond as well as the surface beneath it. Dust, oil, old paint and damp are the usual reasons epoxy lifts, so cleaning, grinding and repair come before any coat is applied.",
+          "A coating can only bond as well as the surface beneath it. Dust, oil, old paint and damp are the usual reasons epoxy lifts, so we clean, grind and repair the floor before we apply any coat.",
       },
       {
         question: "How long does an epoxy floor take?",
         answer:
-          "It depends on the area, the condition of the floor and the product, because each coat needs curing time before the next goes on and before the floor is used. We confirm the schedule when we quote and follow the product's own instructions for curing.",
+          "It depends on the area, the condition of the floor and the product, because each coat needs curing time before the next goes on and before anyone uses the floor. We confirm the schedule when we quote and follow the product's own curing instructions.",
       },
       {
         question: "Can you coat over my existing floor?",
@@ -5486,7 +5486,7 @@ export const services: Service[] = [
         "An epoxy floor is only as good as the work beneath it. Most failures trace back to dust, oil, old coatings or damp in the slab, so we spend our time checking and preparing the floor before the first coat goes on.",
         "Epoxy is often chosen for studios, showrooms and offices that want a clean, uninterrupted floor, and for workshops, stores and garages that need something tougher than paint. For the walls, ceilings and doors in the same space, see our [[commercial painting|/services/commercial-painting]] and [[industrial painting|/services/industrial-painting]] pages, and for tiled floors our [[tiling team|/services/tiling]].",
         "Send photos and the floor size on WhatsApp and we will tell you whether epoxy is the right choice, what preparation it needs and what the job involves, before we start.",
-        "Epoxy floors in offices, studios and shops can be included in a planned [[commercial maintenance|/services/commercial-maintenance]] arrangement, so repairs and recoating are scheduled.",
+        "Offices, studios and shops can include their epoxy floors in a planned [[commercial maintenance|/services/commercial-maintenance]] arrangement, so we schedule repairs and recoating.",
       ],
     },
   },
@@ -5502,7 +5502,7 @@ export const services: Service[] = [
     description:
       "Furniture painting and refinishing in Dubai for outdoor sets, metal and wooden chairs, tables, dressers and shelving, with preparation and a lasting finish.",
     overview:
-      "Good furniture often outlasts its finish. Garden sets fade and chip in the sun, wooden tables pick up marks, and dressers and shelving look dated long before they wear out. Repainting is often cheaper than replacing them, and the result depends on preparation: removing flaking paint, rust and grease, sanding, priming and choosing a coating that suits the material and where the piece will stand. We repaint loose furniture in metal, wood and laminate, on site where that suits the piece. Send photos on WhatsApp and we will tell you which pieces are worth repainting.",
+      "Good furniture often outlasts its finish. Garden sets fade and chip in the sun, wooden tables pick up marks, and dressers and shelving look dated long before they wear out. Repainting often costs less than replacing, and the result depends on preparation: removing flaking paint, rust and grease, sanding, priming and choosing a coating that suits the material and where the piece will stand. We repaint loose furniture in metal, wood and laminate, on site where that suits the piece. Send photos on WhatsApp and we will tell you which pieces are worth repainting.",
     icon: Armchair,
     image: images.services["furniture-painting"],
     heroImage: images.services["furniture-painting"],
@@ -5528,8 +5528,8 @@ export const services: Service[] = [
     ],
     approach: [
       "We check the material, the damage and where the piece will be used.",
-      "Old paint, rust and grease are removed, and dents and chips are filled.",
-      "Pieces are primed and painted in coats, with drying time between them.",
+      "We remove old paint, rust and grease, and fill dents and chips.",
+      "We prime and paint each piece in coats, with drying time between them.",
       "We inspect each piece in good light and check that fittings are refitted.",
     ],
     subServices: [
@@ -5595,7 +5595,7 @@ export const services: Service[] = [
         },
         {
           title: "Rust on Metal",
-          text: "Surface rust can be treated and repainted. Rust that has eaten through the metal usually means replacement.",
+          text: "We can treat and repaint surface rust. Rust that has eaten through the metal usually means replacement.",
         },
         {
           title: "Cracked or Loose Wood",
@@ -5603,7 +5603,7 @@ export const services: Service[] = [
         },
         {
           title: "Cushions and Fabric",
-          text: "Repainting covers the frame, not the upholstery, so cushions and fabric are removed or masked.",
+          text: "Repainting covers the frame, not the upholstery, so we remove or mask cushions and fabric.",
         },
       ],
     },
@@ -5649,13 +5649,13 @@ export const services: Service[] = [
     ],
     benefits: [
       { title: "Fault Check First", description: "We test whether the thermostat is the real problem, so you do not pay to replace a part that works.", icon: CheckCircle2 },
-      { title: "Tidy Fitting", description: "The new thermostat is mounted neatly and the wall is left clean.", icon: Sparkles },
+      { title: "Tidy Fitting", description: "We mount the new thermostat neatly and leave the wall clean.", icon: Sparkles },
       { title: "Clear Settings", description: "We show you how to set the temperature, fan and schedule so you can use it straight away.", icon: Timer },
     ],
     approach: [
       "We check whether the fault is in the thermostat, the wiring or the AC unit.",
-      "Power is isolated before the old thermostat is removed.",
-      "The new thermostat is wired, mounted and set to the right mode for your system.",
+      "We isolate the power before removing the old thermostat.",
+      "We wire and mount the new thermostat and set it to the right mode for your system.",
       "We test that the AC responds and show you the controls.",
     ],
     subServices: [
@@ -5669,7 +5669,7 @@ export const services: Service[] = [
       {
         question: "How do I know if my thermostat is faulty?",
         answer:
-          "Common signs are a blank or flickering display, buttons that do not respond, a room that never reaches the set temperature, or an AC that runs constantly or cycles on and off. The AC unit itself can cause the same symptoms, so we check before replacing anything.",
+          "Common signs are a blank or flickering display, buttons that do not respond, a room that never reaches the set temperature, and an AC that runs constantly or keeps switching on and off. A fault in the AC unit itself can cause the same symptoms, so we check before replacing anything.",
       },
       {
         question: "Can you replace my old thermostat with a digital one?",
@@ -5699,7 +5699,7 @@ export const services: Service[] = [
       {
         question: "How do I get a quote for a thermostat?",
         answer:
-          "Send photos of the thermostat and the AC unit label on WhatsApp. We confirm what is needed and the price before work starts.",
+          "Send photos of the thermostat and the AC unit label on WhatsApp. We confirm what the job needs and the price before work starts.",
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "ac-installation", "electrical", "apartment-maintenance"],
@@ -5724,15 +5724,15 @@ export const services: Service[] = [
         },
         {
           title: "Wrong Mode or Schedule",
-          text: "Check the mode, fan and schedule settings first. Resetting or reprogramming may be all that is needed.",
+          text: "Check the mode, fan and schedule settings first. A reset or new programme may be all the thermostat needs.",
         },
       ],
     },
     seoSection: {
       title: "AC Thermostat Installation in Dubai",
       paragraphs: [
-        "The thermostat is the part of the AC you touch every day, and one of the simpler parts to fix, yet a faulty one is often mistaken for a failing AC. Checking it first can save a more expensive call-out.",
-        "We handle thermostat work alongside our wider [[AC maintenance and repair|/services/ac-maintenance-repair]] service, and fit them for units installed through our [[AC installation|/services/ac-installation]] service. Supply-side electrical faults are covered by our [[electrical team|/services/electrical]].",
+        "The thermostat is the part of the AC you touch every day and one of the simpler parts to fix, yet people often mistake a faulty one for a failing AC. Checking it first can save a more expensive call-out.",
+        "We handle thermostat work alongside our wider [[AC maintenance and repair|/services/ac-maintenance-repair]] service, and fit thermostats for units installed through our [[AC installation|/services/ac-installation]] service. Our [[electrical team|/services/electrical]] covers supply-side electrical faults.",
         "Send a photo of the thermostat and the AC label on WhatsApp and we will tell you what is likely wrong and what the job involves before we visit.",
       ],
     },

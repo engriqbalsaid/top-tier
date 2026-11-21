@@ -29,7 +29,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Premises Survey", text: "We survey the shop, noting access, ceiling height and trading hours." },
       { title: "Scheduling Around Trading", text: "The schedule is agreed so closure time is as short as possible, using out-of-hours or phased work." },
-      { title: "Protection", text: "Stock, fittings and flooring are protected before painting starts." },
+      { title: "Protection", text: "We protect stock, fittings and flooring before painting starts." },
       { title: "Preparation", text: "Walls are filled, sanded and primed for an even, consistent finish." },
       { title: "Walls, Ceilings and Trims", text: "Walls, ceilings, doors and trims are painted to match your scheme." },
       { title: "Inspection", text: "We inspect the finish with you before the space reopens." },
@@ -80,9 +80,9 @@ export const commercialPaintingSubServices: SubServicePage[] = [
   {
     parent: "commercial-painting",
     slug: "restaurant-cafe-painting",
-    cardTitle: "Restaurant & Cafe Painting",
+    cardTitle: "Restaurant & Café Painting",
     title: "Restaurant and Cafe Painting",
-    seoTitle: "Restaurant & Cafe Painting",
+    seoTitle: "Restaurant & Café Painting",
     metaDescription:
       "Restaurant and cafe painting in Dubai: dining areas painted around service hours, with furniture and equipment protected. Free quote.",
     tagline: "Dining areas painted around service hours",
@@ -247,7 +247,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Inspection", text: "We inspect the walls for cracks, damp and loose paint." },
-      { title: "Cleaning and Repair", text: "Surfaces are cleaned and repaired before any paint is applied." },
+      { title: "Cleaning and Repair", text: "We clean and repair surfaces before applying any paint." },
       { title: "Priming", text: "Primer and coats are chosen to suit the surface." },
       { title: "Weather-Resistant Coatings", text: "Exterior walls and frontage are painted with weather-resistant coatings." },
       { title: "Doors, Shutters and Trims", text: "Doors, frames and shutters can be painted to match." },
@@ -270,7 +270,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you paint the exterior and frontage?",
         answer:
-          "Yes. Exterior walls and frontage are included, subject to building permissions.",
+          "Yes. We include exterior walls and frontage, subject to building permissions.",
       },
       {
         question: "Do I need permission to repaint the frontage?",

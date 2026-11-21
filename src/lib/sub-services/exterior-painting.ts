@@ -56,7 +56,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. Cracks and damaged render are filled and repaired first, because paint will not hold over them.",
+          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
       },
       {
         question: "Do you need access from inside the villa?",
@@ -129,7 +129,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. Cracks and damaged render are filled and repaired first, because paint will not hold over them.",
+          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
       },
       {
         question: "Do I need approval for a compound wall?",
@@ -202,7 +202,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks first?",
         answer:
-          "Yes. Cracks and damaged render are filled and repaired first, because paint will not hold over them.",
+          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
       },
       {
         question: "Will painting stop a leak?",
@@ -271,7 +271,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. Cracks and damaged render are filled and repaired first, because paint will not hold over them.",
+          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
       },
       {
         question: "Will the cracks come back?",

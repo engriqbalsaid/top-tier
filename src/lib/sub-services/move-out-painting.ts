@@ -51,7 +51,7 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       {
         question: "Do I have to repaint when I move out in Dubai?",
         answer:
-          "It depends on your tenancy contract and the condition of the walls. Check the agreement and the landlord's requirements first. Normal wear is treated differently from damage.",
+          "It depends on your tenancy contract and the condition of the walls. Check the agreement and the landlord's requirements first. Contracts usually treat normal wear differently from damage.",
       },
       {
         question: "Can you repaint in time for my handover date?",
@@ -105,7 +105,7 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       { title: "Priming and Painting", text: "Repairs are primed and painted, matching the existing colour as closely as we can." },
       { title: "Full-Wall Advice", text: "Where a patch would show, we advise repainting the whole wall." },
       { title: "Doors, Frames and Skirting", text: "Marks on doors, frames and skirting are touched up." },
-      { title: "Clean-Up", text: "The property is left clean for the inspection." },
+      { title: "Clean-Up", text: "We leave the property clean for the inspection." },
     ],
     steps: [
       { title: "Send Photos and Date", description: "Send photos of the marks and the handover date on WhatsApp." },

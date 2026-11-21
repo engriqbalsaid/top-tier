@@ -30,7 +30,7 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       { title: "Building Rules Check", text: "We confirm the building's contractor rules, hours and permits before we come." },
       { title: "Walls and Ceilings", text: "Walls and ceilings in every room are prepared, primed and painted." },
       { title: "Doors, Frames and Skirting", text: "Doors, frames and skirting can be included, with clean, sharp edges." },
-      { title: "Preparation", text: "Walls are filled, sanded and primed before painting." },
+      { title: "Preparation", text: "We fill, sand and prime walls before painting." },
       { title: "Room-by-Room Sequencing", text: "Rooms are done in an agreed order so beds and living areas stay usable." },
       { title: "Protection and Walkthrough", text: "Furniture and floors are covered, and we walk each room with you before we leave." },
     ],
@@ -101,7 +101,7 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Room or Wall Assessment", text: "We look at the room in daylight and agree whether a feature wall, a full room or just one wall is best." },
-      { title: "Preparation", text: "Walls are filled, sanded and primed before painting." },
+      { title: "Preparation", text: "We fill, sand and prime walls before painting." },
       { title: "Colour Choice and Matching", text: "We help choose a colour or match the rest of the flat." },
       { title: "Clean Edges", text: "Ceilings, frames and corners are masked for sharp lines." },
       { title: "Painting", text: "The room or wall is painted in the number of coats needed for even coverage." },

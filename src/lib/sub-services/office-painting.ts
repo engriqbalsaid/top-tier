@@ -56,7 +56,7 @@ export const officePaintingSubServices: SubServicePage[] = [
       {
         question: "Do you protect desks and equipment?",
         answer:
-          "Yes. Desks, equipment and flooring are covered and kept clear of paint, and we clean each area before handing it back.",
+          "Yes. We cover desks, equipment and flooring and keep them clear of paint, and we clean each area before handing it back.",
       },
       {
         question: "Can you match our brand colours?",
@@ -174,7 +174,7 @@ export const officePaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Planning Room by Room", text: "We plan the order of offices and corridors around who is in, and agree timing with you." },
-      { title: "Preparation", text: "Walls are filled, sanded and primed before painting." },
+      { title: "Preparation", text: "We fill, sand and prime walls before painting." },
       { title: "Corridor Walls", text: "Corridor walls are painted with a washable finish that resists scuffs." },
       { title: "Private Offices", text: "Office walls and ceilings are painted, with doors, frames and trims to match." },
       { title: "Protection", text: "Furniture, equipment and floors are covered throughout." },

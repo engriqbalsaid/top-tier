@@ -29,7 +29,7 @@ export const holidayHomeSubServices: SubServicePage[] = [
     scope: [
       { title: "Fast Fault Fixes", text: "Taps, doors, sockets, fittings and other small faults are repaired quickly." },
       { title: "Paint Touch-Ups", text: "Marks and scuffs on walls and doors are touched up so the unit looks fresh." },
-      { title: "Grouped Visits", text: "Small jobs are grouped into one visit to limit disruption between guests." },
+      { title: "Grouped Visits", text: "We group small jobs into one visit to limit disruption between guests." },
       { title: "Access Coordination", text: "We coordinate access with owners, managers or building management." },
       { title: "Photo Updates", text: "Photos are sent before and after the work, so owners can approve with confidence." },
       { title: "Recurring Fault Flags", text: "Faults that keep coming back are flagged for a longer-term fix." },

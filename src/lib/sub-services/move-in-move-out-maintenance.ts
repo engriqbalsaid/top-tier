@@ -31,7 +31,7 @@ export const moveInMoveOutSubServices: SubServicePage[] = [
       { title: "Filling Holes and Cracks", text: "Holes and small cracks are filled, sanded and made good." },
       { title: "Spot Repainting", text: "Repaired and marked areas are repainted so they blend with the surrounding paint." },
       { title: "Doors, Frames and Skirting", text: "Marks on doors, frames and skirting are repaired and touched up." },
-      { title: "Protection and Clean-Up", text: "Floors and fittings are protected, and the unit is left clean." },
+      { title: "Protection and Clean-Up", text: "We protect floors and fittings and leave the unit clean." },
       { title: "Advice on Wear and Tear", text: "We tell you what is normal wear and tear and what usually needs fixing." },
     ],
     steps: [
@@ -177,7 +177,7 @@ export const moveInMoveOutSubServices: SubServicePage[] = [
       { title: "Sockets and Switches", text: "Faulty sockets, switches and covers are replaced and tested." },
       { title: "Tile and Silicone Touch-Ups", text: "Loose tiles are reset and worn silicone is replaced where needed." },
       { title: "Fittings", text: "Curtain rails, shelves, mirrors and other fittings are refitted or repaired." },
-      { title: "Grouped Visit", text: "Small jobs are grouped into one visit instead of several call-outs." },
+      { title: "Grouped Visit", text: "We group small jobs into one visit instead of several call-outs." },
       { title: "Clean-Up", text: "Floors are protected and the unit is left clean." },
     ],
     steps: [

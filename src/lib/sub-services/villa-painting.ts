@@ -29,7 +29,7 @@ export const villaPaintingSubServices: SubServicePage[] = [
     scope: [
       { title: "Villa Walk-Through", text: "We walk the villa to note rooms, high walls, staircases and exterior areas to be included." },
       { title: "Room Order", text: "The order of rooms is agreed so the household can keep living in the villa." },
-      { title: "Repairs and Preparation", text: "Walls are repaired, sanded and primed before painting." },
+      { title: "Repairs and Preparation", text: "We repair, sand and prime walls before painting." },
       { title: "Walls and Ceilings", text: "Walls and ceilings in every room are painted in the number of coats needed for even coverage." },
       { title: "Doors, Frames and Skirting", text: "Doors, frames and skirting can be included for sharp edges." },
       { title: "Protection and Inspection", text: "Furniture and floors are covered throughout, and we inspect each room with you." },

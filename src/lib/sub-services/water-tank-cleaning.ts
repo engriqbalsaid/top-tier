@@ -56,7 +56,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       {
         question: "Will I have water during the cleaning?",
         answer:
-          "The supply from the tank is off while it is drained, cleaned and refilled. We agree the timing with you in advance so it causes as little disruption as possible.",
+          "The supply from the tank stays off while we drain, clean and refill it. We agree the timing with you in advance to keep disruption to a minimum.",
       },
       {
         question: "How long does rooftop tank cleaning take?",

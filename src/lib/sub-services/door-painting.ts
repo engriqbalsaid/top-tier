@@ -249,7 +249,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       { title: "Checking the Cabinets", text: "We check the material and the condition of the fronts and whether repainting suits them." },
       { title: "Hardware", text: "Handles and hinges are removed or masked before sanding starts." },
       { title: "Degreasing and Sanding", text: "Grease is cleaned off and the old finish is sanded so the new coat bonds." },
-      { title: "Filling and Priming", text: "Dents are filled and surfaces primed for good adhesion." },
+      { title: "Filling and Priming", text: "We fill dents and prime surfaces so the paint adheres well." },
       { title: "Painting", text: "Fronts are painted in the coats needed for an even finish." },
       { title: "Final Check", text: "We check for drips and missed edges before we finish." },
     ],
@@ -270,7 +270,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you paint cabinet fronts?",
         answer:
-          "Yes. Cabinet doors and fronts can be repainted after preparation.",
+          "Yes. We can repaint cabinet doors and fronts after preparing them.",
       },
       {
         question: "Will the paint peel?",

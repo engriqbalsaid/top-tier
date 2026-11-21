@@ -174,7 +174,7 @@ export const wallPaintingSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Inspection", text: "We look at the walls in daylight to judge marks, cracks and unevenness." },
-      { title: "Filling and Sanding", text: "Cracks and dents are filled and sanded before painting." },
+      { title: "Filling and Sanding", text: "We fill and sand cracks and dents before painting." },
       { title: "Priming", text: "Surfaces are primed where needed so the paint goes on evenly." },
       { title: "Masked Edges", text: "Edges at the ceiling, skirting, frames and corners are masked for clean lines." },
       { title: "Painting", text: "All walls are painted in the number of coats needed for even coverage." },
