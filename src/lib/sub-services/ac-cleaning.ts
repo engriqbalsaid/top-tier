@@ -14,9 +14,9 @@ export const acCleaningSubServices: SubServicePage[] = [
       "Split AC cleaning in Dubai: filters, coil, blower and drain tray cleaned inside the indoor unit, with floors and furniture protected. Free quote.",
     tagline: "A deep clean of the wall-mounted indoor unit, not just a filter rinse",
     quickAnswer:
-      "Split AC cleaning is a deep clean of the wall-mounted indoor unit: the filters, the cooling coil, the blower and the drain tray. The unit is covered, sprayed and rinsed in place so the dirt and water are caught and carried away, and cooling and airflow are checked afterwards.",
+      "Split AC cleaning is a deep clean of the wall-mounted indoor unit: the filters, the cooling coil, the blower and the drain tray. We cover the unit, spray and rinse it in place so we catch the dirt and water and carry them away, then check cooling and airflow.",
     intro: [
-      "The indoor unit of a split AC pulls room air across a cold coil. Over months, dust and the film of moisture on the coil combine into a grey layer that restricts airflow, causes odours and, eventually, makes the unit drip. Rinsing the filter helps, but the coil and the blower behind it are where most of the dirt collects, and they cannot be reached without cleaning the unit itself.",
+      "The indoor unit of a split AC pulls room air across a cold coil. Over months, dust and the film of moisture on the coil combine into a grey layer that restricts airflow, causes odours and eventually makes the unit drip. Rinsing the filter helps, but most of the dirt collects on the coil and the blower behind it, and only a clean of the unit itself reaches them.",
       "We protect the wall and floor, cover the unit with a collection sheet, clean the coil and blower, and rinse the dirt into a bucket so nothing runs down your wall. The drain tray and line are cleared at the same time. This page covers the indoor unit; the outside part is on [[outdoor AC unit cleaning|/services/ac-cleaning/outdoor-ac-unit-cleaning]], and our main [[AC cleaning|/services/ac-cleaning]] page lists everything included.",
     ],
     signs: [
@@ -27,25 +27,25 @@ export const acCleaningSubServices: SubServicePage[] = [
       "The unit has not had a proper clean for three or four months or more",
     ],
     scope: [
-      { title: "Filter and Front Panel Cleaning", text: "Filters and the front panel are removed, washed and dried, and the louvres are wiped clean." },
-      { title: "Coil Cleaning", text: "The cooling coil behind the filter is cleaned so air can pass through it freely again." },
-      { title: "Blower Wheel Cleaning", text: "The blower wheel is cleaned, since dust on its blades reduces airflow and adds noise and odour." },
-      { title: "Drain Tray and Line Clearing", text: "The drain tray is cleaned and the condensate line is cleared so water leaves the unit and not through the front." },
-      { title: "Protection and Collection", text: "The wall and floor are covered and the unit is wrapped with a sheet so dirty water is collected, not splashed." },
-      { title: "Cooling and Airflow Check", text: "The unit is run after cleaning to check airflow, cooling and that nothing leaks." },
+      { title: "Filter and Front Panel Cleaning", text: "We remove, wash and dry the filters and the front panel, and wipe the louvres clean." },
+      { title: "Coil Cleaning", text: "We clean the cooling coil behind the filter so air can pass through it freely again." },
+      { title: "Blower Wheel Cleaning", text: "We clean the blower wheel, because dust on its blades reduces airflow and adds noise and odour." },
+      { title: "Drain Tray and Line Clearing", text: "We clean the drain tray and clear the condensate line so water leaves through the drain and not through the front of the unit." },
+      { title: "Protection and Collection", text: "We cover the wall and floor and wrap the unit in a sheet, so we collect the dirty water instead of splashing it." },
+      { title: "Cooling and Airflow Check", text: "We run the unit after cleaning to check airflow, cooling and that nothing leaks." },
     ],
     steps: [
       { title: "Tell Us About the Unit", description: "Say how many split units you have and what you have noticed, such as smell, leaks or weak cooling. A photo of the unit helps." },
-      { title: "Cover and Prepare", description: "Furniture and floor below the unit are protected and the collection sheet is fitted before any cleaning starts." },
-      { title: "Clean Coil, Blower and Drain", description: "The coil, blower and drain tray are cleaned and rinsed, with the dirty water caught and taken away." },
-      { title: "Reassemble and Test", description: "Filters and panels go back, the unit is run to check cooling and drainage, and the area is cleaned up." },
+      { title: "Cover and Prepare", description: "We protect the furniture and floor below the unit and fit the collection sheet before any cleaning starts." },
+      { title: "Clean Coil, Blower and Drain", description: "We clean and rinse the coil, blower and drain tray, then catch the dirty water and take it away." },
+      { title: "Reassemble and Test", description: "We refit the filters and panels, run the unit to check cooling and drainage, and clean up the area." },
     ],
     factors: [
       "The number of indoor units",
       "How dirty the coil and blower are",
       "Whether the drain is blocked as well",
       "How easy the unit is to reach, for example above a door or a high wall",
-      "Whether the outdoor units are also being cleaned",
+      "Whether you also want the outdoor units cleaned",
     ],
     faqs: [
       {
@@ -66,7 +66,7 @@ export const acCleaningSubServices: SubServicePage[] = [
       {
         question: "Will it stop my AC leaking?",
         answer:
-          "If the leak is caused by a blocked drain tray or line, yes, we clear them. If it is caused by something else, such as a damaged tray or a pipe fault, we tell you. See [[drain line clearing|/services/ac-cleaning/ac-drain-line-clearing]].",
+          "If a blocked drain tray or line causes the leak, yes, we clear them. If something else causes it, such as a damaged tray or a pipe fault, we tell you. See [[drain line clearing|/services/ac-cleaning/ac-drain-line-clearing]].",
       },
       {
         question: "Can you clean several units in one visit?",
@@ -87,7 +87,7 @@ export const acCleaningSubServices: SubServicePage[] = [
       "Outdoor AC unit cleaning in Dubai: condenser coil and fan washed to remove sand and dust, improving cooling and easing the load on the compressor.",
     tagline: "Condenser coil and fan cleaned of sand and dust so heat can escape",
     quickAnswer:
-      "Outdoor AC unit cleaning is washing the condenser coil and fan of the unit outside, where sand, dust and debris collect. A clean coil lets the system release heat properly, which helps cooling and reduces strain on the compressor.",
+      "Outdoor AC unit cleaning means washing the condenser coil and fan of the unit outside, where sand, dust and debris collect. A clean coil lets the system release heat properly, which helps cooling and reduces strain on the compressor.",
     intro: [
       "The outdoor unit has the job of getting rid of the heat the indoor unit removes from your rooms. It does this by blowing outside air across a coil of thin metal fins. In Dubai those fins pick up sand, dust and sometimes plant debris or grease from the air, and when they clog, the unit cannot shed heat. The compressor then runs hotter and longer for less cooling.",
       "We clean the coil from the inside out where possible, wash the fan and housing, and check that the unit sits level with clear space around it. Because the outdoor unit works with the indoor unit as a pair, many customers book both together; see [[split AC cleaning|/services/ac-cleaning/split-ac-cleaning]] for the indoor side and our [[AC cleaning|/services/ac-cleaning]] page for the full service. If the unit is also low on cooling after cleaning, [[AC gas checks|/services/ac-maintenance-repair/ac-gas-refilling]] are the next step.",
@@ -101,17 +101,17 @@ export const acCleaningSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Coil Washing", text: "The condenser coil is washed with water and cleaner to remove packed-in sand and dust from between the fins." },
-      { title: "Fan and Housing Cleaning", text: "The fan blades, grille and casing are cleaned so air moves freely through the unit." },
-      { title: "Debris Removal Around the Unit", text: "Leaves, dust and debris around the unit are cleared so it can breathe." },
-      { title: "Fin Straightening", text: "Bent fins that block airflow are carefully straightened where possible." },
+      { title: "Fan and Housing Cleaning", text: "We clean the fan blades, grille and casing so air moves freely through the unit." },
+      { title: "Debris Removal Around the Unit", text: "We clear the leaves, dust and debris around the unit so it can breathe." },
+      { title: "Fin Straightening", text: "We carefully straighten bent fins that block airflow where possible." },
       { title: "Visual Check of the Unit", text: "We look for loose mountings, corroded fittings and damaged insulation while we are there." },
-      { title: "Run and Check", text: "The unit is run after cleaning to check the fan, noise and that it cycles normally." },
+      { title: "Run and Check", text: "We run the unit after cleaning to check the fan, noise and that it cycles normally." },
     ],
     steps: [
       { title: "Tell Us Where the Units Are", description: "Say how many outdoor units there are and where, for example on a balcony, roof or ground level." },
       { title: "Make Access Safe", description: "We confirm safe access to each unit and isolate it before cleaning starts." },
-      { title: "Wash Coil and Fan", description: "The coil, fan and housing are washed and rinsed, and surrounding surfaces are protected from the water." },
-      { title: "Restart and Check", description: "The unit is restarted and checked for normal running before we leave." },
+      { title: "Wash Coil and Fan", description: "We wash and rinse the coil, fan and housing, and protect the surrounding surfaces from the water." },
+      { title: "Restart and Check", description: "We restart and check the unit for normal running before we leave." },
     ],
     factors: [
       "The number and size of the outdoor units",
@@ -134,7 +134,7 @@ export const acCleaningSubServices: SubServicePage[] = [
       {
         question: "Can I just hose it down myself?",
         answer:
-          "A light rinse of an easy-to-reach unit can help, but packed-in dust between the fins needs proper washing. Units on roofs or high ledges should be left to a technician, and the power should be isolated first.",
+          "A light rinse of an easy-to-reach unit can help, but dust packed between the fins needs proper washing. Leave units on roofs or high ledges to a technician, and isolate the power first.",
       },
       {
         question: "Will cleaning fix a unit that is not cooling?",
@@ -162,7 +162,7 @@ export const acCleaningSubServices: SubServicePage[] = [
     quickAnswer:
       "AC drain line clearing removes the blockage in the pipe that carries condensate water away from the indoor unit. A blocked line is the most common reason for an air conditioner leaking inside, and clearing it stops the dripping and protects walls and ceilings from damage.",
     intro: [
-      "An air conditioner removes moisture from the air as it cools it. That water collects in a tray under the coil and leaves the building through a small drain pipe. In a humid city that is a lot of water, and the pipe slowly fills with slime, dust and sometimes insects. Once it is blocked, the tray overflows and the water finds its own way out, usually through the front of the unit, down the wall or through the ceiling below.",
+      "An air conditioner removes moisture from the air as it cools it. That water collects in a tray under the coil and leaves the building through a small drain pipe. In a humid city that is a lot of water, and the pipe slowly fills with slime, dust and sometimes insects. Once it blocks, the tray overflows and the water finds its own way out, usually through the front of the unit, down the wall or through the ceiling below.",
       "We trace the drain from the unit to where it ends, clear the blockage and check that water now flows freely, then clean the tray so the problem does not return quickly. If water has already damaged a wall or ceiling, we will tell you what we see; see [[leak detection|/services/leak-detection]] if the source of a leak is unclear. Drain clearing is part of our [[AC cleaning|/services/ac-cleaning]] service and is also done during [[a filter and drain check|/services/ac-duct-cleaning/ac-filter-and-drain-check]] on ducted systems.",
     ],
     signs: [
@@ -174,16 +174,16 @@ export const acCleaningSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Tracing the Drain Line", text: "We follow the drain pipe from the tray to its outlet so we know where the blockage is likely to be." },
-      { title: "Clearing the Blockage", text: "Slime, dust and debris are cleared from the line, and the flow is checked until water runs freely." },
-      { title: "Drain Tray Cleaning", text: "The tray under the coil is cleaned so dirt does not wash straight back into the pipe." },
+      { title: "Clearing the Blockage", text: "We clear slime, dust and debris from the line and check the flow until water runs freely." },
+      { title: "Drain Tray Cleaning", text: "We clean the tray under the coil so dirt does not wash straight back into the pipe." },
       { title: "Checking the Slope and Joints", text: "We look for sagging pipe or loose joints that could cause water to pool and block the line again." },
       { title: "Overflow Protection Check", text: "Where the unit has a float switch or overflow protection, we check that it works." },
-      { title: "Leak Check After Clearing", text: "The unit is run and watched for a while to confirm that water now drains and nothing leaks." },
+      { title: "Leak Check After Clearing", text: "We run and watch the unit for a while to confirm that water now drains and nothing leaks." },
     ],
     steps: [
       { title: "Tell Us Where It Drips", description: "Say which unit leaks and where the water appears. A photo of the stain or drip helps." },
       { title: "Trace the Line", description: "We find the drain pipe, check the tray and work out where the blockage is." },
-      { title: "Clear and Clean", description: "The line is cleared and the tray cleaned, with floors and furniture protected from any water." },
+      { title: "Clear and Clean", description: "We clear the line and clean the tray, with floors and furniture protected from any water." },
       { title: "Run and Watch", description: "The unit is run to confirm water drains away and we advise on any damage or recurring causes." },
     ],
     factors: [

@@ -17,41 +17,41 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       "Duct cleaning removes the dust and sand that settle inside the ductwork of a ducted or central AC system. The ducts are opened at accessible points, loosened with brushes, vacuumed out, and the system is checked for airflow afterwards, with floors and furniture protected throughout.",
     intro: [
       "Air in a ducted system travels through metal or flexible ducts that you never see. In Dubai, fine sand and dust get in through the return air and settle on the inside surfaces, where they build up layer by layer. A thick layer reduces airflow, and some of it is blown back into the rooms each time the system starts. Cleaning means reaching those surfaces, not only wiping the grille you can see.",
-      "This page explains how a duct clean is carried out, so you know what to expect before we arrive. The scope of the service, and what it covers beyond the ducts themselves, is on our main [[AC duct cleaning|/services/ac-duct-cleaning]] page. If you are not sure whether your system is ducted, [[ducted and central AC systems|/services/ac-duct-cleaning/ducted-and-central-ac-systems]] explains how to tell.",
+      "This page explains how we carry out a duct clean, so you know what to expect before we arrive. Our main [[AC duct cleaning|/services/ac-duct-cleaning]] page sets out the scope of the service and what it covers beyond the ducts themselves. If you are not sure whether your system is ducted, [[ducted and central AC systems|/services/ac-duct-cleaning/ducted-and-central-ac-systems]] explains how to tell.",
     ],
     signs: [
       "Dust collects quickly on furniture and surfaces even after cleaning",
       "Vents blow weaker than they used to, or unevenly between rooms",
       "Visible dust or debris sits around the grilles and inside the vents",
       "A musty or stale smell comes from the vents when the AC starts",
-      "The system has never been cleaned since the property was built or the AC installed",
+      "Nobody has cleaned the system since the property was built or the AC installed",
     ],
     scope: [
       { title: "Inspection Before Cleaning", text: "We look inside accessible ducts and at the unit to judge how much build-up there is and where the access points are." },
-      { title: "Protecting Floors and Furniture", text: "Surfaces under the vents are covered before any grille is opened, so dust does not end up in the room." },
-      { title: "Opening and Accessing the Ducts", text: "Ducts are opened at grilles and access points so the inside surfaces can be reached along each run." },
+      { title: "Protecting Floors and Furniture", text: "We cover the surfaces under the vents before opening any grille, so the dust does not end up in the room." },
+      { title: "Opening and Accessing the Ducts", text: "We open the ducts at grilles and access points to reach the inside surfaces along each run." },
       { title: "Brushing and Vacuuming", text: "Loose dust and debris are dislodged with brushes and removed with a vacuum, working along each duct run toward the extraction point." },
-      { title: "Unit and Drain Check", text: "The air handling unit's filters and drain are checked during the visit, since they affect air quality as much as the ducts do." },
-      { title: "Airflow Check Afterwards", text: "Once the ducts are closed up, we check airflow at the vents and leave the area tidy." },
+      { title: "Unit and Drain Check", text: "We check the air handling unit's filters and drain during the visit, because they affect air quality as much as the ducts do." },
+      { title: "Airflow Check Afterwards", text: "Once we close up the ducts, we check the airflow at the vents and leave the area tidy." },
     ],
     steps: [
       { title: "Map the System", description: "Tell us how many rooms and vents you have and where the indoor unit is. We confirm what is accessible before the visit." },
-      { title: "Cover and Open Up", description: "Floors and furniture are protected, then grilles and access panels are opened along the duct runs." },
+      { title: "Cover and Open Up", description: "We protect floors and furniture, then open the grilles and access panels along the duct runs." },
       { title: "Loosen and Extract the Dust", description: "Brushes loosen the build-up from the duct walls while vacuum extraction removes it from the system." },
-      { title: "Close Up and Check Airflow", description: "Panels and grilles are refitted, airflow is checked at the vents and the work area is cleaned." },
+      { title: "Close Up and Check Airflow", description: "We refit the panels and grilles, check the airflow at the vents and clean the work area." },
     ],
     factors: [
       "The number of rooms, vents and duct runs",
       "How accessible the ducts and the indoor unit are above ceilings",
       "How much dust has built up and when the system was last cleaned",
-      "Whether the ducts are rigid metal or flexible, since this affects how they can be cleaned",
+      "Whether the ducts are rigid metal or flexible, which affects how we clean them",
       "Whether grilles, filters or the drain also need cleaning on the same visit",
     ],
     faqs: [
       {
         question: "How is AC duct cleaning actually done?",
         answer:
-          "Ducts are opened at accessible points, the dust inside is loosened with brushes and removed with a vacuum, and airflow is checked afterwards. Floors and furniture are covered beforehand so the room stays clean.",
+          "We open the ducts at accessible points, loosen the dust inside with brushes, remove it with a vacuum and check the airflow afterwards. We cover floors and furniture beforehand so the room stays clean.",
       },
       {
         question: "Will duct cleaning make a mess in my home?",
@@ -66,7 +66,7 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       {
         question: "Can every duct be cleaned?",
         answer:
-          "Ducts we can reach through grilles and access points can be cleaned. We tell you before starting if any section cannot be reached, so you know exactly what is included.",
+          "We can clean the ducts we can reach through grilles and access points. Before starting, we tell you if we cannot reach any section, so you know exactly what the job includes.",
       },
       {
         question: "Does the price depend on the size of the system?",
@@ -95,22 +95,22 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
     signs: [
       "Dark dust lines or streaks show around the edges of the vents",
       "Black or grey spotting appears on the diffuser fins",
-      "Vents are visibly dusty even a short time after being wiped",
+      "Vents look dusty again soon after someone wipes them",
       "Airflow from some vents feels weaker than from others",
       "A stale smell comes from a particular vent when the AC starts",
     ],
     scope: [
-      { title: "Removing the Vents Safely", text: "Diffusers and grilles are taken down carefully, with the surface underneath protected from falling dust." },
-      { title: "Washing and Drying", text: "Each vent is washed, rinsed and dried properly before it is refitted, so no damp dust is left behind." },
-      { title: "Cleaning Behind the Vent", text: "The opening and the first section of duct behind each vent are cleaned, where much of the dust collects." },
-      { title: "Supply and Return Covered", text: "Both the supply diffusers and the return air grilles are cleaned, since return grilles often hold the most dust." },
+      { title: "Removing the Vents Safely", text: "We take down diffusers and grilles carefully and protect the surface underneath from falling dust." },
+      { title: "Washing and Drying", text: "We wash, rinse and dry each vent properly before refitting it, so we leave no damp dust behind." },
+      { title: "Cleaning Behind the Vent", text: "We clean the opening and the first section of duct behind each vent, where much of the dust collects." },
+      { title: "Supply and Return Covered", text: "We clean both the supply diffusers and the return air grilles, because return grilles often hold the most dust." },
       { title: "Filter Check on Return Grilles", text: "Where a return grille holds a filter, we check and clean it, because a clogged filter restricts airflow to every room." },
-      { title: "Refit and Check Airflow", text: "Vents are refitted securely and we check that air is moving through each one." },
+      { title: "Refit and Check Airflow", text: "We refit the vents securely and check that air moves through each one." },
     ],
     steps: [
       { title: "Count the Vents", description: "Tell us roughly how many supply diffusers and return grilles you have and where they are." },
-      { title: "Cover and Remove", description: "Floors and furniture below the vents are protected, then each diffuser and grille is taken down." },
-      { title: "Wash and Clean Behind", description: "Vents are washed and dried while the area behind each one is cleaned." },
+      { title: "Cover and Remove", description: "We protect the floors and furniture below the vents, then take down each diffuser and grille." },
+      { title: "Wash and Clean Behind", description: "We wash and dry the vents while cleaning the area behind each one." },
       { title: "Refit and Check", description: "Vents go back in place and we check airflow before we leave the room tidy." },
     ],
     factors: [
@@ -124,7 +124,7 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       {
         question: "Why do my AC vents get so dirty?",
         answer:
-          "Dust and sand in the air are drawn through the return grilles and pushed through the system, and the surfaces around vents collect them over time. In humid conditions, spotting can also develop on the fins.",
+          "The return grilles draw in dust and sand from the air, the system pushes them through, and the surfaces around the vents collect them over time. In humid conditions, spotting can also develop on the fins.",
       },
       {
         question: "Is wiping the vents enough?",
@@ -157,41 +157,41 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
     title: "Ducted and Central AC Systems",
     seoTitle: "Ducted & Central AC Systems",
     metaDescription:
-      "Ducted and central AC systems in Dubai explained: how they work, how they differ from split units, and how their ducts, vents and indoor unit are cleaned.",
+      "Ducted and central AC systems in Dubai explained: how they work, how they differ from split units, and how we clean their ducts, vents and indoor unit.",
     tagline: "Understanding how your ducted or central cooling works, and what needs cleaning",
     quickAnswer:
       "A ducted or central AC system cools the whole property from one indoor unit, carrying cool air through ducts to vents in each room. Unlike split units, there is no cleaning-friendly unit in every room, so cleaning covers the indoor unit, filters, drain, ducts and vents together.",
     intro: [
-      "Many Dubai villas and larger apartments are cooled by a ducted or central system. One indoor unit, often in a ceiling void or plant cupboard, cools the air and a blower pushes it through ducts to supply vents in each room, while return air comes back through a grille. That makes the system efficient, but it also means dust and moisture have a long path to collect in, and most of that path is out of sight.",
-      "Knowing which type you have helps you pick the right service. Split units are wall-mounted and covered by our [[AC cleaning|/services/ac-cleaning]]; ducted and central systems need the ducts, vents, filters and drain looked after too, which is what [[AC duct cleaning|/services/ac-duct-cleaning]] covers. For faults in these systems, see [[central AC system repair|/services/ac-maintenance-repair/central-ac-system-repair]].",
+      "A ducted or central system cools many Dubai villas and larger apartments. One indoor unit, often in a ceiling void or plant cupboard, cools the air, and a blower pushes it through ducts to supply vents in each room, while return air comes back through a grille. That makes the system efficient, but it also gives dust and moisture a long path to collect in, mostly out of sight.",
+      "Knowing which type you have helps you pick the right service. Split units are wall-mounted, and our [[AC cleaning|/services/ac-cleaning]] covers them. Ducted and central systems also need their ducts, vents, filters and drain looked after, which [[AC duct cleaning|/services/ac-duct-cleaning]] covers. For faults in these systems, see [[central AC system repair|/services/ac-maintenance-repair/central-ac-system-repair]].",
     ],
     signs: [
       "You can see ceiling vents or a return grille but no indoor units on the walls",
       "A large air handling or fan coil unit sits in a ceiling void or cupboard",
-      "The whole property is controlled from one or two thermostats",
+      "One or two thermostats control the whole property",
       "Filters are in a return grille or at the indoor unit and have not been cleaned for months",
       "Rooms are unevenly cooled, or dust settles quickly after cleaning",
     ],
     scope: [
       { title: "How the System Works", text: "We explain the path of the air from the indoor unit through the ducts and vents and back through the return, so you can see where dust collects." },
-      { title: "Indoor Unit and Coil", text: "The indoor unit's filters, coil and blower are checked, since a dirty coil reduces cooling and a dirty blower reduces airflow." },
-      { title: "Ducts and Vents", text: "Accessible ducts, supply diffusers and return grilles are cleaned so cleaner air reaches every room." },
-      { title: "Drain Tray and Condensate Line", text: "The drain tray and condensate line are checked and cleared, because a blocked drain is a common cause of leaks and shut-offs." },
-      { title: "Central and Split Compared", text: "We can tell you which parts of the property are served by ducted or central cooling and which by split units, so each gets the right service." },
+      { title: "Indoor Unit and Coil", text: "We check the indoor unit's filters, coil and blower, because a dirty coil reduces cooling and a dirty blower reduces airflow." },
+      { title: "Ducts and Vents", text: "We clean the accessible ducts, supply diffusers and return grilles so cleaner air reaches every room." },
+      { title: "Drain Tray and Condensate Line", text: "We check and clear the drain tray and condensate line, because a blocked drain is a common cause of leaks and shut-offs." },
+      { title: "Central and Split Compared", text: "We can tell you which parts of the property have ducted or central cooling and which have split units, so each gets the right service." },
       { title: "A Schedule That Fits", text: "We suggest how often each part should be looked at, based on what we find in your system." },
     ],
     steps: [
       { title: "Identify the System Type", description: "Send photos of the vents, grilles and any indoor unit, or let us visit, so we can confirm whether it is ducted, central or split." },
       { title: "Inspect Unit, Ducts and Vents", description: "We check the accessible parts of the system and note how much dust and moisture build-up there is." },
       { title: "Agree What to Clean", description: "We recommend which parts need attention, such as filters, vents, ducts or the drain, and confirm the price before starting." },
-      { title: "Clean and Check Airflow", description: "Agreed parts are cleaned and airflow is checked at the vents afterwards." },
+      { title: "Clean and Check Airflow", description: "We clean the agreed parts and check the airflow at the vents afterwards." },
     ],
     factors: [
       "The size of the property and the number of vents",
       "Where the indoor unit is and how easy it is to reach",
       "The age of the system and when it was last cleaned",
       "Whether the system has one unit or several zones",
-      "Whether repairs are needed alongside cleaning",
+      "Whether the system needs repairs alongside the cleaning",
     ],
     faqs: [
       {
@@ -202,12 +202,12 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       {
         question: "What is the difference between ducted and split AC?",
         answer:
-          "A split unit cools one room from a wall-mounted indoor unit. A ducted or central system cools several rooms from one indoor unit through ducts. Split units are cleaned unit by unit; ducted systems also need their ducts and vents cleaned.",
+          "A split unit cools one room from a wall-mounted indoor unit. A ducted or central system cools several rooms from one indoor unit through ducts. We clean split units one by one; ducted systems also need their ducts and vents cleaned.",
       },
       {
         question: "Do ducted systems need more maintenance than split units?",
         answer:
-          "They need different care. The indoor unit, filters and drain should be checked regularly, and the ducts and vents cleaned from time to time as dust builds up.",
+          "They need different care. Check the indoor unit, filters and drain regularly, and clean the ducts and vents from time to time as dust builds up.",
       },
       {
         question: "What if only one room is warm?",
@@ -236,7 +236,7 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       "An AC filter and drain check is cleaning or replacing the air filters and making sure the drain tray and condensate line flow freely. A dirty filter reduces airflow and cooling, and a blocked drain is a common cause of water leaking from the indoor unit.",
     intro: [
       "Filters and the drain are the two parts of an air conditioner that most often cause everyday problems. The filter catches dust before it reaches the coil. When it clogs, airflow drops, the coil can freeze and the unit cools less. The drain carries away the water the coil removes from humid air. When it blocks, water backs up and drips from the unit or trips a safety switch.",
-      "We check both on the same visit: filters cleaned or replaced if they are worn, and the drain tray and condensate line cleared and checked for flow. This is usually part of a wider [[duct and unit clean|/services/ac-duct-cleaning]] or an [[AC cleaning|/services/ac-cleaning]], and it is a sensible quick check between full cleans.",
+      "We check both on the same visit: we clean the filters or replace worn ones, and clear the drain tray and condensate line and check the flow. This is usually part of a wider [[duct and unit clean|/services/ac-duct-cleaning]] or an [[AC cleaning|/services/ac-cleaning]], and it is a sensible quick check between full cleans.",
     ],
     signs: [
       "Water drips from the indoor unit or ceiling AC",
@@ -246,17 +246,17 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       "The filters have not been cleaned for several months",
     ],
     scope: [
-      { title: "Filter Cleaning", text: "Washable filters are cleaned and dried properly and refitted in the right position." },
+      { title: "Filter Cleaning", text: "We clean and dry washable filters properly and refit them in the right position." },
       { title: "Filter Replacement Advice", text: "If a filter is torn, worn or beyond cleaning, we tell you and advise on replacing it." },
-      { title: "Drain Tray Cleaning", text: "Dirt and slime are removed from the drain tray so water can flow out as designed." },
-      { title: "Condensate Line Clearing", text: "The pipe that carries water away is cleared where it is blocked and checked for a steady flow." },
+      { title: "Drain Tray Cleaning", text: "We remove the dirt and slime from the drain tray so water can flow out as designed." },
+      { title: "Condensate Line Clearing", text: "We clear the pipe that carries water away where it is blocked and check it for a steady flow." },
       { title: "Airflow Check", text: "With the filters back in place, we check airflow from the unit before we finish." },
       { title: "Care Tips", text: "We show you how to check and clean easy-to-reach filters between visits." },
     ],
     steps: [
       { title: "Tell Us the Symptom", description: "Say whether it is leaking, weak airflow or both, and which units are affected." },
       { title: "Check Filters and Drain", description: "We look at each filter and test the drain tray and line for flow." },
-      { title: "Clean and Clear", description: "Filters are cleaned and the drain is cleared, with floors and furniture protected." },
+      { title: "Clean and Clear", description: "We clean the filters and clear the drain, with floors and furniture protected." },
       { title: "Confirm Airflow and Flow", description: "We run the unit to check airflow and that water now drains away." },
     ],
     factors: [
@@ -264,7 +264,7 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
       "Whether the drain is accessible or runs inside a wall or ceiling",
       "How blocked the drain line is",
       "Whether filters are washable or need replacing",
-      "Whether a wider clean is needed after the check",
+      "Whether the check shows you need a wider clean",
     ],
     faqs: [
       {

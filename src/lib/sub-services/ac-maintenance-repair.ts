@@ -14,9 +14,9 @@ export const acMaintenanceSubServices: SubServicePage[] = [
       "AC gas refilling in Dubai: pressure checks, leak checks and refrigerant top-up for split, ducted and central units that are not cooling. Free quote.",
     tagline: "Refrigerant checked, leaks found and gas topped up to the unit's specification",
     quickAnswer:
-      "AC gas refilling is topping up the refrigerant in an air conditioner whose gas level has dropped, after checking pressures and looking for the leak that caused the loss. The sealed system should not normally lose gas, so a unit that needs regular refills usually has a leak that should be found.",
+      "AC gas refilling tops up the refrigerant in an air conditioner whose gas level has dropped, after checking pressures and looking for the leak that caused the loss. A sealed system should not normally lose gas, so a unit that needs regular refills usually has a leak worth finding.",
     intro: [
-      "An air conditioner moves heat using refrigerant that circulates in a sealed circuit. In normal running that gas is not used up, which is why a unit that has lost its cooling because of low gas almost always has a leak somewhere: a joint, a pipe connection, a flare nut or the coil. Refilling alone can bring the cooling back for a while, but if the leak is not found the gas will drain away again and the compressor works harder in the meantime.",
+      "An air conditioner moves heat with refrigerant that circulates in a sealed circuit. Normal running doesn't use that gas up, so a unit that has lost cooling because of low gas almost always has a leak somewhere: a joint, a pipe connection, a flare nut or the coil. Refilling alone can bring the cooling back for a while, but unless we find the leak, the gas drains away again and the compressor works harder in the meantime.",
       "We start with pressure and temperature checks to confirm that low gas really is the problem, because weak cooling can just as easily come from dirty filters, a failing capacitor or a blocked coil. If gas is low we look for the leak, repair it where it is accessible, and top the system up with the refrigerant type the unit is designed for. Gas work sits alongside our wider [[AC maintenance and repair|/services/ac-maintenance-repair]] service, and a dirty coil can mimic a gas problem, so we often recommend an [[AC cleaning|/services/ac-cleaning]] first.",
     ],
     signs: [
@@ -27,9 +27,9 @@ export const acMaintenanceSubServices: SubServicePage[] = [
       "Your electricity bill has risen without a change in how you use the AC",
     ],
     scope: [
-      { title: "Pressure and Temperature Checks", text: "Readings from the system are taken first to confirm whether the refrigerant level is really the cause of the poor cooling." },
+      { title: "Pressure and Temperature Checks", text: "We take readings from the system first to confirm whether low refrigerant really causes the poor cooling." },
       { title: "Leak Checking", text: "We inspect joints, connections and the coils for signs of a leak, so the gas loss is dealt with and not just masked." },
-      { title: "Leak Repair Where Accessible", text: "Loose flare connections and accessible joints are tightened or re-made, and we tell you if the leak is in a part that needs replacing." },
+      { title: "Leak Repair Where Accessible", text: "We tighten or remake loose flare connections and accessible joints, and tell you if the leak is in a part that needs replacing." },
       { title: "Refrigerant Top-Up to Specification", text: "The system is charged with the refrigerant type shown on the unit, to the level it is designed for, not simply until it feels cold." },
       { title: "Coil and Filter Check", text: "Dirty filters and coils are checked at the same time, since they cause the same symptoms and put extra load on the compressor." },
       { title: "Cooling Test Before We Leave", text: "We measure cooling after the work and listen for abnormal noise before we consider the job complete." },
@@ -37,12 +37,12 @@ export const acMaintenanceSubServices: SubServicePage[] = [
     steps: [
       { title: "Describe the Weak Cooling", description: "Tell us the unit type and age, how long it has been weak and whether you have noticed ice or hissing. A photo of the unit label helps us confirm the refrigerant type." },
       { title: "Measure Before Refilling", description: "A technician takes pressure and temperature readings to confirm low gas, and rules out airflow and electrical causes first." },
-      { title: "Find and Fix the Leak", description: "We look for the source of the gas loss and repair what can be repaired, then explain what we found and what it will cost before charging." },
+      { title: "Find and Fix the Leak", description: "We look for the source of the gas loss and repair what we can, then explain what we found and what it will cost before charging." },
       { title: "Charge and Test", description: "Gas is added to the specification for the unit, and we check cooling, pressures and noise before leaving." },
     ],
     factors: [
-      "The refrigerant type the unit uses and how much is needed",
-      "Whether a leak is found and whether it can be repaired or needs a part replaced",
+      "The refrigerant type the unit uses and how much it needs",
+      "Whether we find a leak, and whether we can repair it or need to replace a part",
       "The type and size of the unit, such as a small split or a large ducted system",
       "How easy the pipework and outdoor unit are to reach",
       "Whether dirty coils or filters also need cleaning to restore cooling",
@@ -56,7 +56,7 @@ export const acMaintenanceSubServices: SubServicePage[] = [
       {
         question: "My AC is not cooling. Is it definitely the gas?",
         answer:
-          "Not necessarily. Dirty filters, a blocked coil, a failing capacitor or a faulty fan can cause the same symptom. We take readings before adding any gas, so you only pay for refrigerant if it is actually needed.",
+          "Not necessarily. Dirty filters, a blocked coil, a failing capacitor or a faulty fan can cause the same symptom. We take readings before adding any gas, so you only pay for refrigerant the unit actually needs.",
       },
       {
         question: "Do you use the right gas for my unit?",
@@ -71,7 +71,7 @@ export const acMaintenanceSubServices: SubServicePage[] = [
       {
         question: "How much does AC gas refilling cost?",
         answer:
-          "It depends on the refrigerant type, how much is needed and whether a leak has to be repaired. We confirm the price before any gas is added.",
+          "It depends on the refrigerant type, how much the unit needs and whether we have to repair a leak. We confirm the price before adding any gas.",
       },
     ],
     image: sp[0],
@@ -90,7 +90,7 @@ export const acMaintenanceSubServices: SubServicePage[] = [
       "Central AC system repair is diagnosing and fixing faults in ducted or central cooling: the air handling or fan coil unit, blower, controls, drainage and the ducts and vents that carry cool air to each room. We find the cause first, then repair or replace the failed part.",
     intro: [
       "Central and ducted systems cool the whole property from one set of equipment, so a single fault can affect every room, or only the far ones. The usual causes are a blocked filter or coil, a failed blower motor or capacitor, a thermostat or control fault, a blocked condensate drain that trips the unit, or restricted airflow in the ducts. Because the equipment is often above a ceiling or in a plant cupboard, problems can build up for a long time before anyone notices.",
-      "We check the whole system, from the thermostat and the indoor unit to the supply and return air and the drain, so the repair addresses the real fault and not only the room that complains. In buildings with a chilled-water supply, if the fault turns out to be on the building's supply and not in your unit, we will tell you so you can take it up with building management. Related work includes [[AC duct cleaning|/services/ac-duct-cleaning]] and a general [[AC service|/services/ac-maintenance-repair]].",
+      "We check the whole system, from the thermostat and the indoor unit to the supply and return air and the drain, so the repair addresses the real fault and not only the room that complains. In buildings with a chilled-water supply, if the fault is on the building's supply rather than in your unit, we tell you so you can take it up with building management. Related work includes [[AC duct cleaning|/services/ac-duct-cleaning]] and a general [[AC service|/services/ac-maintenance-repair]].",
     ],
     signs: [
       "Some rooms are cool while others stay warm",
@@ -101,24 +101,24 @@ export const acMaintenanceSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Fault Diagnosis Across the System", text: "We check the thermostat, indoor unit, blower, supply and return air and the outdoor unit in turn, instead of guessing which part has failed." },
-      { title: "Blower, Motor and Capacitor Repair", text: "Failed blower motors, fan bearings and run capacitors are repaired or replaced when they are the cause of weak airflow or tripping." },
+      { title: "Blower, Motor and Capacitor Repair", text: "We repair or replace failed blower motors, fan bearings and run capacitors when they cause weak airflow or tripping." },
       { title: "Controls and Thermostat Faults", text: "We check thermostats and control wiring when the system does not respond, cycles on and off, or cools the wrong zone." },
-      { title: "Drain and Leak Problems", text: "Blocked condensate drains and overflowing drain trays are cleared so water stops dripping from the ceiling unit." },
+      { title: "Drain and Leak Problems", text: "We clear the blocked condensate drains and overflowing drain trays so water stops dripping from the ceiling unit." },
       { title: "Airflow and Duct Checks", text: "We look at filters, vents and accessible ductwork for blockages that restrict airflow to the rooms that are not cooling." },
-      { title: "Performance Check After Repair", text: "Cooling and airflow are checked room by room after the repair, and any worn parts we noticed are reported." },
+      { title: "Performance Check After Repair", text: "We check cooling and airflow room by room after the repair and report any worn parts we noticed." },
     ],
     steps: [
       { title: "Tell Us Which Rooms Are Affected", description: "Describe where cooling is weak, any noise or leaking, and when it started. Photos of the indoor unit and thermostat help." },
-      { title: "Inspect the Whole System", description: "A technician checks the unit, controls, airflow and drain, and finds the fault before any parts are ordered." },
+      { title: "Inspect the Whole System", description: "A technician checks the unit, controls, airflow and drain, and finds the fault before ordering any parts." },
       { title: "Agree the Repair", description: "We explain what has failed, whether it should be repaired or replaced, and confirm the price before starting." },
-      { title: "Repair and Check Room by Room", description: "After the repair, we confirm airflow and cooling in the rooms that were affected and note anything that needs attention." },
+      { title: "Repair and Check Room by Room", description: "After the repair, we confirm airflow and cooling in the affected rooms and note anything that needs attention." },
     ],
     factors: [
       "The type of system: ducted split, package unit or fan coil units on a chilled-water supply",
-      "Which part has failed and whether it can be repaired or must be replaced",
+      "Which part has failed, and whether we can repair it or must replace it",
       "How easy the indoor unit is to reach above ceilings or in a plant cupboard",
       "The number of zones or units affected",
-      "Whether duct or filter cleaning is needed alongside the repair",
+      "Whether the system also needs duct or filter cleaning",
     ],
     faqs: [
       {

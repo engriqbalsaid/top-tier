@@ -17,7 +17,7 @@ export const cctvSubServices: SubServicePage[] = [
       "Home CCTV installation means fitting security cameras and a recorder at your villa or apartment so you can watch the entrances and outdoor areas and review footage later. We agree camera positions with you, run the cabling, set up recording and viewing, and test it before we leave.",
     intro: [
       "A home CCTV system is only as useful as the places its cameras can see. In a villa that usually means the front door and gate, the garage or driveway, the back garden and any side passage. In an apartment it is more often the entrance door, a balcony and the hallway just inside the door. We start from what you want to see, not from a fixed number of cameras.",
-      "We install the cameras, run the cabling, connect power and set up the recorder so footage is saved and can be played back. Where the system supports it, we also set up viewing on your phone. If you are renting, check with your landlord first, and in a building with shared corridors follow the building management's rules. Our [[CCTV installation service|/services/cctv-installation]] page covers the wider service, and [[CCTV cabling and power|/services/cctv-installation/cctv-cabling-and-power]] explains how the wiring side is handled.",
+      "We install the cameras, run the cabling, connect the power and set up the recorder so it saves footage you can play back. Where the system supports it, we also set up viewing on your phone. If you are renting, check with your landlord first, and in a building with shared corridors, follow the building management's rules. Our [[CCTV installation service|/services/cctv-installation]] page covers the wider service, and [[CCTV cabling and power|/services/cctv-installation/cctv-cabling-and-power]] explains how we handle the wiring.",
     ],
     signs: [
       "There is no camera at the front door, gate or garage",
@@ -30,14 +30,14 @@ export const cctvSubServices: SubServicePage[] = [
       { title: "Entrance and Gate Cameras", text: "Cameras aimed at the front door, gate and driveway so faces and vehicles are in frame, not just the sky and the wall." },
       { title: "Garden and Perimeter Cover", text: "Cameras for the garden, side passages and the back of the villa, positioned so they are not pointed at a neighbour's private space." },
       { title: "Garage and Parking Areas", text: "Cover for garage doors and parking spots, with the camera placed where the door and the car both stay in view." },
-      { title: "Recorder and Storage Set-Up", text: "A recorder is connected and configured so footage is saved and can be played back by date and time." },
+      { title: "Recorder and Storage Set-Up", text: "We connect and configure a recorder so it saves footage you can play back by date and time." },
       { title: "Phone and Remote Viewing", text: "Where the system supports it, we set up viewing on your phone and show you how to find and replay footage." },
-      { title: "Neat Cabling and Safe Power", text: "Cables are run tidily and power is connected safely, with the supply isolated before any electrical connection." },
+      { title: "Neat Cabling and Safe Power", text: "We run the cables tidily and connect the power safely, isolating the supply before any electrical connection." },
     ],
     steps: [
       { title: "Tell Us What You Want to See", description: "Send photos of the entrances and outdoor areas on WhatsApp, or let us walk the property with you, and say which spots worry you most." },
       { title: "Agree Camera Positions", description: "We recommend how many cameras you need and where they should go, then confirm the price before any work starts." },
-      { title: "Install, Cable and Connect", description: "Cameras are fitted, cabling is run and hidden where practical, and power and the recorder are connected." },
+      { title: "Install, Cable and Connect", description: "We fit the cameras, run the cabling and hide it where practical, and connect the power and recorder." },
       { title: "Test Recording and Viewing", description: "We check every camera's picture, confirm recording works and that you can view footage, then show you how to use it." },
     ],
     factors: [
@@ -90,7 +90,7 @@ export const cctvSubServices: SubServicePage[] = [
       "Shop and office CCTV installation means fitting cameras and a recorder so a business can monitor its entrance, till or reception, stock areas and back-of-house spaces, and review footage if something happens. We plan coverage with you, install and cable the system, and test recording and viewing.",
     intro: [
       "A business needs cameras in different places from a home. In a shop the important views are usually the entrance, the till or counter, the shop floor and the stockroom. In an office they are the reception, the main door, shared areas and any room where equipment or documents are kept. We plan coverage around those areas and how staff and customers actually move through the space.",
-      "We fit the cameras, run the cabling, connect power and set up the recorder so footage is saved and can be played back. Work can be arranged outside trading hours where possible so the business stays open. Some commercial premises in Dubai have to meet security-system requirements set by the authorities, so check what applies to your activity and tell us the specification you are given. Our [[commercial property maintenance|/services/commercial-maintenance]] team can also look after the building around the system.",
+      "We fit the cameras, run the cabling, connect the power and set up the recorder so it saves footage you can play back. We can work outside trading hours where possible, so the business stays open. The authorities require some commercial premises in Dubai to meet security-system requirements, so check what applies to your activity and tell us the specification you receive. Our [[commercial property maintenance|/services/commercial-maintenance]] team can also look after the building around the system.",
     ],
     signs: [
       "There is no camera on the entrance or at the till or counter",
@@ -102,21 +102,21 @@ export const cctvSubServices: SubServicePage[] = [
     scope: [
       { title: "Entrance and Till Cover", text: "Cameras positioned on the door and the payment counter so customers and transactions are in clear view." },
       { title: "Shop Floor and Stockroom", text: "Cover for aisles, display areas and storerooms, placed so blind spots behind shelving are kept to a minimum." },
-      { title: "Reception and Open-Plan Offices", text: "Cameras for reception, shared areas and corridors, chosen so staff areas are covered without pointing at desks unnecessarily." },
-      { title: "Recorder, Storage and Playback", text: "A recorder sized for the number of cameras, set up so footage can be searched and played back by date and time." },
+      { title: "Reception and Open-Plan Offices", text: "Cameras for reception, shared areas and corridors, chosen to cover staff areas without pointing at desks unnecessarily." },
+      { title: "Recorder, Storage and Playback", text: "A recorder sized for the number of cameras, set up so you can search and play back footage by date and time." },
       { title: "Remote Viewing for Owners", text: "Where the system supports it, owners and managers can view cameras from a phone or computer." },
       { title: "Installation Around Trading Hours", text: "Work is planned to disrupt the business as little as possible, including out-of-hours visits where practical." },
     ],
     steps: [
       { title: "Share the Layout and Priorities", description: "Send photos or a floor plan, or let us visit, and tell us which areas matter most: entrance, till, stock or back-of-house." },
       { title: "Plan Cameras and Recorder", description: "We recommend camera positions and a recorder, and confirm the price in writing before any work starts." },
-      { title: "Install Without Stopping Trade", description: "Cameras and cabling are installed around your opening hours, with cables hidden where the ceiling and walls allow." },
+      { title: "Install Without Stopping Trade", description: "We install the cameras and cabling around your opening hours, with cables hidden where the ceiling and walls allow." },
       { title: "Test and Hand Over", description: "We check every picture, confirm recording and viewing work, and show the owner or manager how to review footage." },
     ],
     factors: [
       "The size of the premises and the number of camera positions needed",
       "Ceiling type and the route available for cabling",
-      "How long footage needs to be kept, which affects the recorder's storage",
+      "How long you need to keep footage, which affects the recorder's storage",
       "Whether the work has to happen outside trading hours",
       "Any security-system requirements that apply to your type of business",
     ],
@@ -134,12 +134,12 @@ export const cctvSubServices: SubServicePage[] = [
       {
         question: "Do I need approval for CCTV in a commercial unit?",
         answer:
-          "Check your lease and the building or mall management's rules, and find out whether your type of business has security-system requirements set by the authorities. We can fit to the specification you are given.",
+          "Check your lease and the building or mall management's rules, and find out whether the authorities set security-system requirements for your type of business. We can fit to the specification you receive.",
       },
       {
         question: "Can I view my shop cameras remotely?",
         answer:
-          "Many systems allow remote viewing from a phone or computer. We explain what is supported by the system you choose and set it up where available.",
+          "Many systems allow remote viewing from a phone or computer. We explain what the system you choose supports and set it up where available.",
       },
       {
         question: "Can you replace an old system?",
@@ -160,9 +160,9 @@ export const cctvSubServices: SubServicePage[] = [
       "CCTV cabling and power in Dubai: neat cable runs, safe power connections and tidy terminations for new or existing camera systems. Free quote.",
     tagline: "Neat wiring and a safe power connection for every camera",
     quickAnswer:
-      "CCTV cabling and power is the wiring that connects each camera to the recorder and to a power supply. Good cabling is tidy, protected and correctly terminated, and power is connected safely, because most CCTV faults trace back to poor cables, loose connectors or bad power.",
+      "CCTV cabling and power is the wiring that connects each camera to the recorder and to a power supply. Good cabling is tidy, protected and correctly terminated, and the power connection is safe, because most CCTV faults trace back to poor cables, loose connectors or bad power.",
     intro: [
-      "Cameras get the attention, but the cables behind them decide whether a system works reliably. Each camera needs a route for its video signal and a source of power. Depending on the system, that is a network cable that also carries power, a coaxial cable with a separate power lead, or a wireless camera that still needs a power source. Whatever the type, the cable has to be protected, terminated properly and kept away from damage.",
+      "Cameras get the attention, but the cables behind them decide whether a system works reliably. Each camera needs a route for its video signal and a source of power. Depending on the system, that is a network cable that also carries power, a coaxial cable with a separate power lead, or a wireless camera that still needs a power source. Whatever the type, the cable needs protection, proper terminations and a route away from damage.",
       "We plan the cable routes before drilling, run and fix the cables neatly, connect the connectors and power supplies, and isolate power before any electrical connection. This is useful for a new installation, for tidying up an exposed or messy older one, or when a camera has stopped working because of a cable fault. Cabling and power sit alongside our [[electrical works|/services/electrical]] and our [[CCTV installation service|/services/cctv-installation]].",
     ],
     signs: [
@@ -174,23 +174,23 @@ export const cctvSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Route Planning", text: "We agree the cable route first, so cables follow walls, trunking or ceiling voids instead of crossing open spaces." },
-      { title: "Cable Running and Fixing", text: "Cables are run and fixed neatly, protected where they pass outside or through walls, and hidden where the structure allows." },
-      { title: "Connector Termination", text: "Connectors are fitted and checked so the signal reaches the recorder cleanly and the joints are not loose." },
-      { title: "Power Supplies and Connections", text: "Power is connected safely, with the supply isolated before any electrical connection and adaptors placed sensibly." },
-      { title: "Weather and Heat Protection", text: "Outdoor runs and joints are protected from sun, dust and moisture, which are common causes of faults on exposed cameras." },
+      { title: "Cable Running and Fixing", text: "We run and fix the cables neatly, protect them where they pass outside or through walls, and hide them where the structure allows." },
+      { title: "Connector Termination", text: "We fit and check the connectors so the signal reaches the recorder cleanly and no joint is loose." },
+      { title: "Power Supplies and Connections", text: "We connect the power safely, with the supply isolated before any electrical connection and adaptors placed sensibly." },
+      { title: "Weather and Heat Protection", text: "We protect outdoor runs and joints from sun, dust and moisture, which commonly cause faults on exposed cameras." },
       { title: "Tidy-Up of Existing Cabling", text: "We can neaten exposed or messy cabling and replace damaged cables on an existing system." },
     ],
     steps: [
       { title: "Survey the Routes", description: "We look at where the cameras and recorder are or will be, and where cables can run with the least visible wiring." },
-      { title: "Isolate and Prepare", description: "Power is isolated before any electrical connection, and routes are prepared before cables are fixed." },
-      { title: "Run, Terminate and Connect", description: "Cables are run and fixed, connectors are fitted, and each camera is connected to the recorder and power." },
-      { title: "Test Every Camera", description: "Each camera's picture and power are checked, and the recorder is confirmed to be saving footage." },
+      { title: "Isolate and Prepare", description: "We isolate the power before any electrical connection and prepare the routes before fixing the cables." },
+      { title: "Run, Terminate and Connect", description: "We run and fix the cables, fit the connectors, and connect each camera to the recorder and power." },
+      { title: "Test Every Camera", description: "We check each camera's picture and power and confirm the recorder is saving footage." },
     ],
     factors: [
       "The distance between cameras and the recorder",
       "Whether cables can go through trunking, ceiling voids or have to run on the surface",
-      "Whether the cabling is new or an existing run is being repaired or extended",
-      "How many cameras and power points are involved",
+      "Whether we are running new cabling or repairing or extending an existing run",
+      "How many cameras and power points the job involves",
       "Indoor or outdoor routes, since outdoor runs need extra protection",
     ],
     faqs: [
@@ -207,7 +207,7 @@ export const cctvSubServices: SubServicePage[] = [
       {
         question: "Is it safe to connect camera power myself?",
         answer:
-          "Low-voltage camera power is simpler than mains wiring, but any connection to the mains supply should be done by a qualified electrician. Our [[electrical works|/services/electrical]] team handles that.",
+          "Low-voltage camera power is simpler than mains wiring, but only a qualified electrician should make a connection to the mains supply. Our [[electrical works|/services/electrical]] team handles that.",
       },
       {
         question: "Can you extend an existing system with more cameras?",
@@ -234,10 +234,10 @@ export const cctvSubServices: SubServicePage[] = [
       "CCTV repair in Dubai: cameras with no picture, systems that are not recording, faulty cables and connections diagnosed and fixed. Free quote.",
     tagline: "Faulty cameras and connections diagnosed and put right",
     quickAnswer:
-      "CCTV repair is finding and fixing why a camera has no picture, a recorder is not saving footage, or a system cannot be viewed. Common causes are cable or connector faults, power problems, a failed camera or a recorder or network setting. We diagnose the cause first and confirm the price before repairing.",
+      "CCTV repair finds and fixes why a camera has no picture, a recorder is not saving footage, or you cannot view a system. Common causes are cable or connector faults, power problems, a failed camera, or a recorder or network setting. We diagnose the cause first and confirm the price before repairing.",
     intro: [
-      "When a CCTV system fails, it often fails quietly: a camera goes dark, the recorder stops saving, or the phone app cannot connect, and nobody notices until footage is needed. Most faults come from a small number of causes: a damaged cable, a loose or corroded connector, a power supply that has failed, a camera damaged by heat or water, or a recorder or network setting that has changed.",
-      "We check the whole chain from camera to cable to power to recorder, find where the fault is, and tell you what is needed before we repair. Repairs can include re-terminating connectors, replacing a cable or power supply, replacing a camera, and getting the recorder and viewing working again. If the system is old or poorly positioned, we will tell you whether repair or [[a new installation|/services/cctv-installation]] makes more sense. Cabling faults are covered further under [[CCTV cabling and power|/services/cctv-installation/cctv-cabling-and-power]].",
+      "When a CCTV system fails, it often fails quietly: a camera goes dark, the recorder stops saving, or the phone app cannot connect, and nobody notices until they need the footage. Most faults come from a few causes: a damaged cable, a loose or corroded connector, a failed power supply, a camera damaged by heat or water, or a recorder or network setting that has changed.",
+      "We check the whole chain from camera to cable to power to recorder, find where the fault is, and tell you what the repair needs before we start. Repairs can include re-terminating connectors, replacing a cable or power supply, replacing a camera, and getting the recorder and viewing working again. If the system is old or poorly positioned, we tell you whether repair or [[a new installation|/services/cctv-installation]] makes more sense. Our page on [[CCTV cabling and power|/services/cctv-installation/cctv-cabling-and-power]] covers cabling faults in more detail.",
     ],
     signs: [
       "One or more cameras show no picture or a black or flickering image",
@@ -248,8 +248,8 @@ export const cctvSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Fault Diagnosis", text: "We check the camera, cable, power supply and recorder in turn to find where the fault is, instead of swapping parts at random." },
-      { title: "Cable and Connector Repair", text: "Damaged cables are repaired or replaced and loose or corroded connectors are re-terminated." },
-      { title: "Power Supply Replacement", text: "A failed or overloaded power supply is replaced and the connection checked." },
+      { title: "Cable and Connector Repair", text: "We repair or replace damaged cables and re-terminate loose or corroded connectors." },
+      { title: "Power Supply Replacement", text: "We replace a failed or overloaded power supply and check the connection." },
       { title: "Camera Replacement", text: "If a camera has failed because of age, heat or water, we replace it and set it up to match the rest of the system." },
       { title: "Recorder and Settings Check", text: "We check that the recorder is saving, that the disk is working, and that time, date and recording settings are correct." },
       { title: "Remote Viewing Restored", text: "Where the system supports it, we get viewing from a phone or computer working again." },
@@ -271,12 +271,12 @@ export const cctvSubServices: SubServicePage[] = [
       {
         question: "Why has my CCTV camera stopped showing a picture?",
         answer:
-          "Common causes are a damaged cable, a loose or corroded connector, a failed power supply or a faulty camera. We check each in turn and tell you what is needed before we repair.",
+          "Common causes are a damaged cable, a loose or corroded connector, a failed power supply or a faulty camera. We check each in turn and tell you what the repair needs before we start.",
       },
       {
         question: "My recorder is not saving footage. What could be wrong?",
         answer:
-          "It may be a disk fault, a full disk, a changed recording setting or a power problem. We check the recorder and its disk and tell you what is needed.",
+          "It may be a disk fault, a full disk, a changed recording setting or a power problem. We check the recorder and its disk and tell you what it needs.",
       },
       {
         question: "Is it better to repair or replace an old CCTV system?",

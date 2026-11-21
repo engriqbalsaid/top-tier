@@ -28,10 +28,10 @@ export const carpentrySubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Diagnosing the Fault", text: "We look at how the door hangs and where it rubs to work out whether the hinges, door, frame or latch is at fault." },
-      { title: "Hinge Repair and Replacement", text: "Loose hinges are re-secured with the right fixings, and worn or bent hinges are replaced." },
-      { title: "Planing and Trimming", text: "Where a swollen door catches, the edge is trimmed and the cut edge sealed." },
-      { title: "Latch and Strike Plate Alignment", text: "The latch and strike plate are adjusted or repositioned so the door catches without force." },
-      { title: "Frame Repairs", text: "Split or damaged door frames are repaired where possible, and we tell you if replacement is better." },
+      { title: "Hinge Repair and Replacement", text: "We re-secure loose hinges with the right fixings and replace worn or bent ones." },
+      { title: "Planing and Trimming", text: "Where a swollen door catches, we trim the edge and seal the cut." },
+      { title: "Latch and Strike Plate Alignment", text: "We adjust or reposition the latch and strike plate so the door catches without force." },
+      { title: "Frame Repairs", text: "We repair split or damaged door frames where possible, and tell you if replacement is better." },
       { title: "Refitting and Replacing Doors", text: "Doors that are beyond repair can be replaced with a new door fitted to the frame." },
     ],
     steps: [
@@ -43,9 +43,9 @@ export const carpentrySubServices: SubServicePage[] = [
     factors: [
       "Whether the problem is the hinges, door, frame or latch",
       "The door material and thickness",
-      "Whether trimming and re-finishing the door edge is needed",
+      "Whether the door edge needs trimming and refinishing",
       "Whether the frame is damaged",
-      "Whether the door should be repaired or replaced",
+      "Whether to repair or replace the door",
     ],
     faqs: [
       {
@@ -61,7 +61,7 @@ export const carpentrySubServices: SubServicePage[] = [
       {
         question: "Is it better to repair or replace a damaged door?",
         answer:
-          "It depends on the damage. Many doors can be repaired, but a badly warped or split door may be better replaced, and we tell you honestly.",
+          "It depends on the damage. We can repair many doors, but a badly warped or split door may be better replaced, and we tell you honestly.",
       },
       {
         question: "Do you fit wooden doors and door frames?",
@@ -87,10 +87,10 @@ export const carpentrySubServices: SubServicePage[] = [
       "Cabinet and wardrobe repair in Dubai: kitchen and wardrobe doors, hinges, drawers and panels repaired, with finishes matched. Free quote.",
     tagline: "Repairing damaged kitchen and wardrobe cabinetry",
     quickAnswer:
-      "Cabinet and wardrobe repair fixes sagging doors, broken hinges, stuck or collapsed drawers, damaged panels and loose carcasses in kitchens and wardrobes. We repair what can be saved, replace parts that cannot and blend the finish with the existing woodwork.",
+      "Cabinet and wardrobe repair fixes sagging doors, broken hinges, stuck or collapsed drawers, damaged panels and loose carcasses in kitchens and wardrobes. We repair what we can save, replace the parts we cannot and blend the finish with the existing woodwork.",
     intro: [
-      "Kitchen cabinets and wardrobes work hard. Doors are opened and closed dozens of times a day, drawers carry heavy loads, and kitchens add steam, grease and moisture. Hinges loosen, drawer runners wear out, edges swell and panels peel or chip.",
-      "We diagnose why a unit is failing, repair or replace the worn parts and match the hardware to the material it is fixed to, since screws in weakened board need different treatment from screws in solid timber. Finishes are sanded and sealed to blend with what is already there. If the problem is a flat-pack unit that has come apart, see [[furniture assembly|/services/furniture-assembly]]. The full service is on our [[carpentry|/services/carpentry]] page.",
+      "Kitchen cabinets and wardrobes work hard. People open and close the doors dozens of times a day, drawers carry heavy loads, and kitchens add steam, grease and moisture. Hinges loosen, drawer runners wear out, edges swell and panels peel or chip.",
+      "We diagnose why a unit is failing, repair or replace the worn parts and match the hardware to the material it fixes into, because screws in weakened board need different treatment from screws in solid timber. We sand and seal the finishes to blend with what is already there. If a flat-pack unit has come apart, see [[furniture assembly|/services/furniture-assembly]]. The full service is on our [[carpentry|/services/carpentry]] page.",
     ],
     signs: [
       "A cabinet or wardrobe door that sags, will not close or hangs crooked",
@@ -101,15 +101,15 @@ export const carpentrySubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Door and Hinge Repair", text: "Doors are re-hung and hinges re-fixed or replaced, with the screw holes repaired where the board has crumbled." },
-      { title: "Drawer Repair", text: "Drawer runners, fronts and bases are repaired or replaced so drawers slide and carry weight properly." },
-      { title: "Panel and Edge Repair", text: "Chipped, swollen or peeling panels and edges are repaired or replaced where we can match them." },
-      { title: "Shelf and Carcass Repair", text: "Sagging shelves and loose carcasses are reinforced and re-fixed to the wall." },
-      { title: "Handles and Fittings", text: "Handles, catches and soft-close fittings are replaced and aligned." },
-      { title: "Finishing", text: "Repairs are sanded and sealed or touched up to blend with the existing finish." },
+      { title: "Drawer Repair", text: "We repair or replace the drawer runners, fronts and bases so drawers slide and carry weight properly." },
+      { title: "Panel and Edge Repair", text: "We repair or replace the chipped, swollen or peeling panels and edges where we can match them." },
+      { title: "Shelf and Carcass Repair", text: "We reinforce sagging shelves and re-fix loose carcasses to the wall." },
+      { title: "Handles and Fittings", text: "We replace and align the handles, catches and soft-close fittings." },
+      { title: "Finishing", text: "We sand and seal or touch up the repairs to blend with the existing finish." },
     ],
     steps: [
       { title: "Send Photos", description: "Send photos of the damage and the units on WhatsApp, and tell us what is wrong." },
-      { title: "Diagnose", description: "We check the units, explain what can be repaired and confirm the price." },
+      { title: "Diagnose", description: "We check the units, explain what we can repair and confirm the price." },
       { title: "Repair", description: "With your agreement, we repair or replace the faulty parts, protecting floors and contents." },
       { title: "Test and Finish", description: "We check every door and drawer, finish the repairs and clean up." },
     ],
@@ -118,13 +118,13 @@ export const carpentrySubServices: SubServicePage[] = [
       "The number of doors, drawers and panels needing work",
       "Whether replacement parts or matching panels are available",
       "How accessible the units are, especially built-in ones",
-      "Whether the finish has to be matched or re-done",
+      "Whether we need to match or redo the finish",
     ],
     faqs: [
       {
         question: "Do you repair kitchen and wardrobe cabinets?",
         answer:
-          "Yes. We repair doors, hinges, drawers, shelves and panels in kitchen cabinets and wardrobes, and replace parts that cannot be saved.",
+          "Yes. We repair doors, hinges, drawers, shelves and panels in kitchen cabinets and wardrobes, and replace the parts we cannot save.",
       },
       {
         question: "Can you fix a hinge that has pulled out of the door?",
@@ -144,7 +144,7 @@ export const carpentrySubServices: SubServicePage[] = [
       {
         question: "How much does cabinet and wardrobe repair cost?",
         answer:
-          "It depends on the damage and how many units are involved. We confirm the price before any work starts.",
+          "It depends on the damage and how many units need work. We confirm the price before any work starts.",
       },
     ],
     image: sp[1],
@@ -160,9 +160,9 @@ export const carpentrySubServices: SubServicePage[] = [
       "Custom shelving and partitions in Dubai: built-to-fit shelving, alcove units and partitions measured on site and fitted. Free quote.",
     tagline: "Built-to-fit shelving and partitions for any space",
     quickAnswer:
-      "Custom shelving and partitions are made and fitted to the exact dimensions of your space, such as alcoves, walls, offices and rooms. We measure on site, agree the design and materials with you, build the piece and fit it level and secure.",
+      "We make custom shelving and partitions to the exact dimensions of your space, such as alcoves, walls, offices and rooms. We measure on site, agree the design and materials with you, build the piece and fit it level and secure.",
     intro: [
-      "Ready-made shelving rarely fits an awkward alcove or a wall with a socket in the wrong place, and standard units waste space. Joinery built to measure uses the space properly and can be finished to match the room, whether that is a wall of shelves, display units, a desk area or a partition to divide a room.",
+      "Ready-made shelving rarely fits an awkward alcove or a wall with a socket in the wrong place, and standard units waste space. Joinery built to measure uses the space properly, and we can finish it to match the room, whether you want a wall of shelves, display units, a desk area or a partition to divide a room.",
       "We measure on site rather than estimating from a rough guess, agree the design, materials and finish with you and fit the work so it is level and firmly fixed. We choose fixings to suit the wall type, which matters for anything heavy such as bookshelves. Partitions in rented or managed buildings may need landlord or building approval first. For glass options see [[glass partitions|/services/aluminium-glass/glass-partitions]]. The full service is on our [[carpentry|/services/carpentry]] page.",
     ],
     signs: [
@@ -176,21 +176,21 @@ export const carpentrySubServices: SubServicePage[] = [
       { title: "Measuring On Site", text: "We measure the space, check walls, sockets and obstacles and agree what will fit." },
       { title: "Design and Materials", text: "We agree the layout, materials and finish with you, taking the load and use of the shelving into account." },
       { title: "Building the Joinery", text: "Shelving, units and partitions are made to the measured dimensions." },
-      { title: "Fixing and Levelling", text: "The work is fitted level and plumb, with fixings chosen for the wall type and the weight it will carry." },
+      { title: "Fixing and Levelling", text: "We fit the work level and plumb, with fixings chosen for the wall type and the weight it will carry." },
       { title: "Partitions", text: "Timber partitions and screens are fitted to divide rooms or offices, subject to any building approval needed." },
-      { title: "Finishing", text: "Surfaces are sanded and sealed or painted to suit the room." },
+      { title: "Finishing", text: "We sand and seal or paint the surfaces to suit the room." },
     ],
     steps: [
       { title: "Tell Us What You Need", description: "Send photos of the space and an idea of what you would like on WhatsApp." },
       { title: "Measure and Agree", description: "We measure on site, agree the design, materials and finish and confirm the price." },
-      { title: "Build and Fit", description: "The shelving or partition is made and fitted, with floors and furniture protected." },
+      { title: "Build and Fit", description: "We make and fit the shelving or partition, with floors and furniture protected." },
       { title: "Finish and Check", description: "We finish the surfaces, check it is level and secure and clean up." },
     ],
     factors: [
       "The size and complexity of the piece",
       "The materials and finish chosen",
       "The weight the shelving has to carry",
-      "The wall type and how it has to be fixed",
+      "The wall type and how we have to fix the piece to it",
       "Whether landlord or building approval is needed for a partition",
     ],
     faqs: [

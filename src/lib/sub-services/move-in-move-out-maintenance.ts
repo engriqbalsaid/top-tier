@@ -188,7 +188,7 @@ export const moveInMoveOutSubServices: SubServicePage[] = [
     ],
     factors: [
       "The number and type of faults",
-      "Whether parts need to be ordered",
+      "Whether we need to order parts",
       "The handover or move-in date",
       "Whether larger work such as carpentry is needed",
       "The size of the unit",

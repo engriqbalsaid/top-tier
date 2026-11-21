@@ -16,8 +16,8 @@ export const applianceRepairSubServices: SubServicePage[] = [
     quickAnswer:
       "Washing machine repair diagnoses why a machine will not drain, spin, fill or run quietly, or why it is leaking, and fixes the fault. We check the plumbing and electrical connections as well as the machine, and tell you honestly if repair is not worthwhile.",
     intro: [
-      "Many washing machine faults come from a few places: a blocked pump or filter that stops draining, a worn drum bearing or belt that makes noise and affects spinning, a failed door seal or hose that leaks, or a fault in the controls. The symptom usually points to the cause, which is why we diagnose before repairing.",
-      "We ask for the model and a photo of the fault first, then check the machine and the connections around it, since a slow drain or a loose hose is sometimes in the plumbing rather than the machine. If it is not worth repairing, we tell you. For blocked waste lines see [[drain cleaning|/services/drain-cleaning]]. The full service is on our [[appliance repair|/services/appliance-repair]] page.",
+      "Most washing machine faults come from a few places: a blocked pump or filter that stops draining, a worn drum bearing or belt that makes noise and affects spinning, a failed door seal or hose that leaks, or a fault in the controls. The symptom usually points to the cause, which is why we diagnose before repairing.",
+      "We ask for the model and a photo of the fault first, then check the machine and the connections around it, because a slow drain or a loose hose is sometimes in the plumbing rather than the machine. If it is not worth repairing, we tell you. For blocked waste lines, see [[drain cleaning|/services/drain-cleaning]]. The full service is on our [[appliance repair|/services/appliance-repair]] page.",
     ],
     signs: [
       "Water left in the drum after the cycle",
@@ -27,12 +27,12 @@ export const applianceRepairSubServices: SubServicePage[] = [
       "An error code appears or the machine will not start",
     ],
     scope: [
-      { title: "Fault Diagnosis", text: "We run through the symptoms and test the machine to find the fault before any part is replaced." },
-      { title: "Drain Pump and Filter", text: "The pump, filter and waste hose are checked and cleared where blocked or faulty." },
+      { title: "Fault Diagnosis", text: "We run through the symptoms and test the machine to find the fault before replacing any part." },
+      { title: "Drain Pump and Filter", text: "We check and clear the pump, filter and waste hose where they are blocked or faulty." },
       { title: "Leaks and Seals", text: "Door seals, hoses and connections are checked to find where water is escaping." },
       { title: "Drum, Bearings and Belt", text: "Noise and spin faults are checked at the drum, bearings, belt and suspension." },
-      { title: "Controls and Door Lock", text: "Error codes, the door lock and control faults are checked and repaired where possible." },
-      { title: "Connections Check", text: "The water inlet, waste connection and power supply are checked, since faults can start there." },
+      { title: "Controls and Door Lock", text: "We check error codes, the door lock and the controls, and repair faults where possible." },
+      { title: "Connections Check", text: "We check the water inlet, waste connection and power supply, because faults can start there." },
     ],
     steps: [
       { title: "Tell Us the Problem", description: "Send the model, a photo or video of the fault and any error code on WhatsApp." },
@@ -41,8 +41,8 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test", description: "We run the machine to check it drains, spins and does not leak, then clean up." },
     ],
     factors: [
-      "The fault, and whether a part has to be ordered",
-      "The make and model, and how easily parts can be found",
+      "The fault, and whether we have to order a part",
+      "The make and model, and how easily we can find parts",
       "The age and condition of the machine",
       "Whether the plumbing or electrical connection also needs work",
       "Whether the machine is front-loading or top-loading",
@@ -89,7 +89,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
     quickAnswer:
       "Dishwasher repair diagnoses why a dishwasher leaves standing water, does not clean properly, leaks or will not complete a cycle, and fixes the fault. We check the water and waste connections too, and say so if repair is not worthwhile.",
     intro: [
-      "A dishwasher depends on water going in, being heated and sprayed, and going out again. A fault at any of those stages shows up as standing water, dishes that stay dirty, a leak on the floor or a cycle that stops. Often the cause is a clogged filter, a blocked spray arm or a drain problem rather than a major failure.",
+      "A dishwasher depends on water going in, being heated and sprayed, and going out again. A fault at any of those stages shows up as standing water, dishes that stay dirty, a leak on the floor or a cycle that stops. The cause is often a clogged filter, a blocked spray arm or a drain problem rather than a major failure.",
       "We start by asking about the symptoms and the model, then check the machine and the sink waste and water supply connections it relies on. We tell you the fault and the cost before repairing. For a blocked sink waste see [[kitchen sink unblocking|/services/drain-cleaning/kitchen-sink-unblocking]], and for the supply side see [[plumbing|/services/plumbing]]. The full service is on our [[appliance repair|/services/appliance-repair]] page.",
     ],
     signs: [
@@ -100,12 +100,12 @@ export const applianceRepairSubServices: SubServicePage[] = [
       "A bad smell or a gurgling sound from the sink when it runs",
     ],
     scope: [
-      { title: "Fault Diagnosis", text: "We check the symptoms and test the dishwasher to find the fault before any part is replaced." },
-      { title: "Filters and Drain", text: "The filter, drain pump and waste connection are checked and cleared where they are blocked." },
+      { title: "Fault Diagnosis", text: "We check the symptoms and test the dishwasher to find the fault before replacing any part." },
+      { title: "Filters and Drain", text: "We check and clear the filter, drain pump and waste connection where they are blocked." },
       { title: "Spray Arms and Jets", text: "Spray arms and jets are checked for blockages that stop water reaching the dishes." },
       { title: "Door Seal and Leaks", text: "The door seal, hoses and connections are checked to find where water is escaping." },
-      { title: "Heating and Controls", text: "The heating element, controls and cycle faults are checked and repaired where possible." },
-      { title: "Plumbing and Power Check", text: "The water inlet, sink waste connection and power supply are checked." },
+      { title: "Heating and Controls", text: "We check the heating element, controls and cycle, and repair faults where possible." },
+      { title: "Plumbing and Power Check", text: "We check the water inlet, sink waste connection and power supply." },
     ],
     steps: [
       { title: "Tell Us the Problem", description: "Send the model, a photo or video and what the dishwasher is doing on WhatsApp." },
@@ -114,8 +114,8 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test", description: "We run a cycle to check it fills, cleans and drains, then clean up." },
     ],
     factors: [
-      "The fault, and whether a part has to be ordered",
-      "The make and model, and how easily parts can be found",
+      "The fault, and whether we have to order a part",
+      "The make and model, and how easily we can find parts",
       "The age and condition of the dishwasher",
       "Whether the sink waste or water supply also needs work",
       "Whether it is built in or freestanding",
@@ -134,7 +134,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       {
         question: "Can you repair a built-in dishwasher without removing the kitchen?",
         answer:
-          "Usually the dishwasher can be slid out for access. We check how it is installed before the visit if you send photos.",
+          "We can usually slide the dishwasher out for access. If you send photos, we check how it is installed before the visit.",
       },
       {
         question: "Is it worth repairing an older dishwasher?",
@@ -175,10 +175,10 @@ export const applianceRepairSubServices: SubServicePage[] = [
     scope: [
       { title: "Cooling Diagnosis", text: "We check temperatures, controls and airflow to find why the appliance is not cooling properly." },
       { title: "Door Seals", text: "Door gaskets are checked for gaps and wear that let warm air in and cause ice and sweating." },
-      { title: "Fans, Thermostat and Controls", text: "Evaporator and condenser fans, the thermostat and control board are tested." },
-      { title: "Defrost and Ice Build-Up", text: "The defrost system and drain are checked where ice or water build-up is the problem." },
-      { title: "Condenser and Ventilation", text: "The condenser area and surrounding ventilation are checked and cleaned where dust is limiting cooling." },
-      { title: "Power Supply Check", text: "The socket and power supply are checked, since an unstable supply can cause faults." },
+      { title: "Fans, Thermostat and Controls", text: "We test the evaporator and condenser fans, the thermostat and the control board." },
+      { title: "Defrost and Ice Build-Up", text: "We check the defrost system and drain where ice or water builds up." },
+      { title: "Condenser and Ventilation", text: "We check and clean the condenser area and surrounding ventilation where dust limits cooling." },
+      { title: "Power Supply Check", text: "We check the socket and power supply, because an unstable supply can cause faults." },
     ],
     steps: [
       { title: "Tell Us the Problem", description: "Send the make, model, a photo or video and when the problem started on WhatsApp." },
@@ -187,8 +187,8 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test and Advise", description: "We confirm it is cooling properly and advise on settings and care." },
     ],
     factors: [
-      "The fault, and whether a part has to be ordered",
-      "The make and model, and how easily parts can be found",
+      "The fault, and whether we have to order a part",
+      "The make and model, and how easily we can find parts",
       "The age and condition of the appliance",
       "Whether it is a fridge, freezer, or combined unit",
       "Whether the power supply or ventilation around it needs attention",
@@ -247,11 +247,11 @@ export const applianceRepairSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Fault Diagnosis", text: "We test the appliance to find why it is not heating or controlling the temperature properly." },
-      { title: "Heating Elements", text: "Oven and grill elements are tested and replaced where they have failed." },
-      { title: "Thermostat and Sensor", text: "The thermostat and temperature sensor are checked where the temperature is wrong or uneven." },
-      { title: "Door Seal and Hinges", text: "The door seal, hinges and latch are checked where heat is escaping or the door does not close." },
-      { title: "Hob and Controls", text: "Hob rings, knobs, timers and control faults are checked and repaired where possible." },
-      { title: "Supply Check", text: "The power supply, isolator and connections are checked, since faults can start there." },
+      { title: "Heating Elements", text: "We test and replace the oven and grill elements where they have failed." },
+      { title: "Thermostat and Sensor", text: "We check the thermostat and temperature sensor where the temperature is wrong or uneven." },
+      { title: "Door Seal and Hinges", text: "We check the door seal, hinges and latch where heat escapes or the door does not close." },
+      { title: "Hob and Controls", text: "We check hob rings, knobs, timers and controls, and repair faults where possible." },
+      { title: "Supply Check", text: "We check the power supply, isolator and connections, because faults can start there." },
     ],
     steps: [
       { title: "Tell Us the Problem", description: "Send the make, model and a photo or description of what the oven or cooker is doing on WhatsApp." },
@@ -260,8 +260,8 @@ export const applianceRepairSubServices: SubServicePage[] = [
       { title: "Test", description: "We heat the appliance to check it reaches and holds temperature and the controls work." },
     ],
     factors: [
-      "The fault, and whether a part has to be ordered",
-      "The make and model, and how easily parts can be found",
+      "The fault, and whether we have to order a part",
+      "The make and model, and how easily we can find parts",
       "The age and condition of the appliance",
       "Whether it is electric or gas, built-in or freestanding",
       "Whether the supply or circuit to the appliance also needs work",

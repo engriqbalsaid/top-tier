@@ -16,7 +16,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
     quickAnswer:
       "Apartment AC servicing cleans and checks the units in an apartment so they cool well and drain properly, with visits arranged around tenants and building access rules. We coordinate with building management where needed and report what we found.",
     intro: [
-      "AC runs for much of the year in Dubai, and apartments add their own complications: units are often tucked into small spaces, drain lines run through shared structures, and building management may need notice before a technician can enter or use the lift. Missed servicing shows up as weak cooling, smells and leaks.",
+      "AC runs for much of the year in Dubai, and apartments add their own complications: units often sit in small spaces, drain lines run through shared structures, and building management may need notice before a technician can enter or use the lift. Missed servicing shows up as weak cooling, smells and leaks.",
       "We service the units, check drainage and airflow, coordinate access with building management and respect tenants' time and privacy. Owners abroad get photo updates. For the technical side see [[AC cleaning|/services/ac-cleaning]] and [[AC maintenance and repair|/services/ac-maintenance-repair]]. The full service is on our [[apartment maintenance|/services/apartment-maintenance]] page.",
     ],
     signs: [
@@ -27,31 +27,31 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
       "An apartment about to be let, or one that has been empty",
     ],
     scope: [
-      { title: "Unit Cleaning", text: "Filters and indoor units are cleaned so air flows freely and cooling improves." },
-      { title: "Drainage Check", text: "Drain lines and pans are checked and cleared to reduce leaks and smells." },
-      { title: "Operation Check", text: "Cooling, thermostat and fan operation are tested and any faults noted." },
-      { title: "Access Coordination", text: "We coordinate with building management where access, parking or lift booking is required." },
+      { title: "Unit Cleaning", text: "We clean the filters and indoor units so air flows freely and cooling improves." },
+      { title: "Drainage Check", text: "We check and clear the drain lines and pans to reduce leaks and smells." },
+      { title: "Operation Check", text: "We test the cooling, thermostat and fan and note any faults." },
+      { title: "Access Coordination", text: "We coordinate with building management where you need access, parking or a lift booking." },
       { title: "Tenant-Friendly Scheduling", text: "Visits are scheduled to respect tenants' time and privacy." },
       { title: "Photo Updates", text: "Owners abroad get photos before and after the work." },
     ],
     steps: [
       { title: "Tell Us About the Apartment", description: "Tell us the number of units, building and any problems on WhatsApp." },
       { title: "Arrange Access", description: "We agree a time with you or your tenant and coordinate with building management where needed." },
-      { title: "Service the Units", description: "The AC units are cleaned, checked and tested." },
+      { title: "Service the Units", description: "We clean, check and test the AC units." },
       { title: "Report", description: "We report what we found, with photos where useful, and quote for any repairs." },
     ],
     factors: [
       "The number and type of AC units",
       "How long since the last servicing",
       "Building access rules and any permits needed",
-      "Whether repairs are needed beyond servicing",
+      "Whether the unit needs repairs beyond servicing",
       "Whether servicing is one-off or regular",
     ],
     faqs: [
       {
         question: "Can you coordinate access with my building's management?",
         answer:
-          "Yes. We coordinate directly with building management where access is needed, so owners and tenants do not have to chase it.",
+          "Yes. We coordinate directly with building management where we need access, so owners and tenants do not have to chase it.",
       },
       {
         question: "Can you service the AC while the tenant is living there?",
@@ -66,7 +66,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
       {
         question: "How often should an apartment AC be serviced?",
         answer:
-          "Regular servicing before and during the hot months helps. We suggest a schedule after seeing the units and how they are used.",
+          "Regular servicing before and during the hot months helps. We suggest a schedule after seeing the units and how you use them.",
       },
       {
         question: "How much does apartment AC servicing cost?",
@@ -90,7 +90,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
       "Apartment plumbing and electrical repairs fix everyday faults inside a unit, such as leaking taps and mixers, blocked drains, failing sockets and tripping breakers. We coordinate access with building management, send photo updates to owners abroad and handle small repairs without a separate call-out.",
     intro: [
       "Apartment faults can affect neighbours as well as the unit itself: a leak can reach the flat below, and an electrical fault in a shared building raises safety concerns. Fixing them promptly, and in a way that respects building rules, matters.",
-      "We repair plumbing and electrical faults inside the unit, coordinate access with building management, and flag anything that may be a shared-system or building responsibility so it can be reported properly. For larger work see [[plumbing|/services/plumbing]], [[leak detection|/services/leak-detection]] and [[electrical services|/services/electrical]]. The full service is on our [[apartment maintenance|/services/apartment-maintenance]] page.",
+      "We repair plumbing and electrical faults inside the unit, coordinate access with building management, and flag anything that may be a shared-system or building responsibility, so you can report it properly. For larger work, see [[plumbing|/services/plumbing]], [[leak detection|/services/leak-detection]] and [[electrical services|/services/electrical]]. The full service is on our [[apartment maintenance|/services/apartment-maintenance]] page.",
     ],
     signs: [
       "A dripping tap, leaking mixer or running toilet",
@@ -100,11 +100,11 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
       "A blocked sink, shower or floor drain",
     ],
     scope: [
-      { title: "Taps, Mixers and Toilets", text: "Dripping taps, loose mixers and faulty toilet fittings are repaired or replaced." },
+      { title: "Taps, Mixers and Toilets", text: "We repair or replace the dripping taps, loose mixers and faulty toilet fittings." },
       { title: "Leak Checks", text: "We look for the source of leaks and tell you if the cause is inside the unit or in a shared part of the building." },
-      { title: "Drain Clearing", text: "Blocked sinks, showers and floor drains are cleared." },
-      { title: "Sockets, Switches and Lights", text: "Faulty sockets, switches and lights are replaced and tested." },
-      { title: "Breaker Faults", text: "Tripping breakers are traced, and faults found are repaired or reported." },
+      { title: "Drain Clearing", text: "We clear the blocked sinks, showers and floor drains." },
+      { title: "Sockets, Switches and Lights", text: "We replace and test the faulty sockets, switches and lights." },
+      { title: "Breaker Faults", text: "We trace tripping breakers and repair or report the faults we find." },
       { title: "Access and Updates", text: "We coordinate access with building management and send photo updates to owners." },
     ],
     steps: [
@@ -115,7 +115,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
     ],
     factors: [
       "The nature of the fault and whether it is inside the unit",
-      "Whether parts need to be ordered",
+      "Whether we need to order parts",
       "Building access rules and permits",
       "Whether several small repairs can be done in one visit",
       "Whether a leak involves neighbouring units",
@@ -124,7 +124,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Do you handle small repairs, not just large jobs?",
         answer:
-          "Yes. Small repairs are handled without a separate call-out, and several can be done in one visit.",
+          "Yes. We handle small repairs without a separate call-out, and we can do several in one visit.",
       },
       {
         question: "Who pays for apartment repairs in Dubai, the tenant or the landlord?",
@@ -174,11 +174,11 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
     ],
     scope: [
       { title: "Inspection with Photos", text: "We inspect the unit and send photos of its condition, including any problems." },
-      { title: "Quote Before Work", text: "We describe what is needed and quote, so you can approve before anything is done." },
+      { title: "Quote Before Work", text: "We describe what the job needs and quote, so you can approve it before we do anything." },
       { title: "Access Coordination", text: "We coordinate with tenants and building management for access." },
-      { title: "Repairs", text: "Approved repairs are carried out, with photos before and after." },
+      { title: "Repairs", text: "We carry out the approved repairs, with photos before and after." },
       { title: "Regular Checks", text: "We can visit on a schedule to check the unit and flag issues early." },
-      { title: "Clear Reporting", text: "You receive a summary of what was found and done, in plain language." },
+      { title: "Clear Reporting", text: "You receive a plain-language summary of what we found and did." },
     ],
     steps: [
       { title: "Tell Us About the Unit", description: "Send the building, unit details and what you would like checked on WhatsApp." },
@@ -188,7 +188,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
     ],
     factors: [
       "How often inspections are needed",
-      "Whether the unit is occupied or empty",
+      "Whether someone lives in the unit or it is empty",
       "The amount of repair work found",
       "Building access arrangements",
       "Whether this becomes a regular arrangement",
