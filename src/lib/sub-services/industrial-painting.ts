@@ -11,13 +11,14 @@ export const industrialPaintingSubServices: SubServicePage[] = [
     title: "Warehouse Painting Services",
     seoTitle: "Warehouse Painting Services",
     metaDescription:
-      "Warehouse painting services in Dubai: walls and ceilings repainted, with access planned for heights and work phased around operations. Free quote.",
+      "Warehouse painting in Dubai: walls, ceilings and steelwork repainted, high bays reached safely and work phased around operations. Survey and written quote.",
     tagline: "Large interior surfaces repainted",
     quickAnswer:
       "Warehouse painting services repaint the large interior walls and ceilings of warehouses, storage units and similar buildings. We survey the site, plan access for the heights involved, phase the work around operations and clean and clear the area after the work.",
     intro: [
       "A warehouse has acres of wall and a ceiling far out of reach. Dust, forklift marks, stains and fading are normal, and a repaint can make the space brighter and easier to keep clean, but we have to plan the work around stock, racking and operations.",
       "We survey the unit and note surfaces, heights and access, and agree which areas we can paint while operations continue and which you need to clear. We treat rust and loose coatings before applying new paint, and build the schedule around operations and any restricted areas. We walk the finished unit with you before we leave. See [[workshop and unit repaint|/services/industrial-painting/workshop-unit-repaint]] for smaller units. The full service is on our [[industrial painting|/services/industrial-painting]] page.",
+      "We cover warehouses and storage units across Dubai, including Al Quoz, Ras Al Khor, Al Qusais, Jebel Ali and Dubai Investments Park. Steel columns, frames and shutters can be painted in the same job; see [[steel frame and railing painting|/services/industrial-painting/steel-frame-railing-painting]]. Floors need a different system, covered on our [[epoxy flooring|/services/epoxy-flooring]] page, and the outside of the building on [[commercial exterior painting|/services/commercial-painting/frontage-exterior-walls-painting]].",
     ],
     signs: [
       "Dirty, stained or faded warehouse walls and ceilings",
@@ -72,6 +73,21 @@ export const industrialPaintingSubServices: SubServicePage[] = [
         question: "How much does warehouse painting cost?",
         answer:
           "It depends on the area, the heights and the condition. We survey the site and quote the scope in writing before work starts.",
+      },
+      {
+        question: "Do you paint warehouse floors as well?",
+        answer:
+          "Floors need a different system from walls and ceilings. We can quote [[epoxy flooring|/services/epoxy-flooring]] for warehouse and workshop floors during the same survey.",
+      },
+      {
+        question: "How long does it take to paint a warehouse?",
+        answer:
+          "It depends on the floor area, the ceiling height and how much of the space can be cleared at once. After the survey we give you a written schedule, phased around operations, before work starts.",
+      },
+      {
+        question: "Which paint do you use on warehouse walls and ceilings?",
+        answer:
+          "We choose the system for each surface: emulsion on plastered and block walls, and primers and enamels on metal, with rust treated first. The products are named in the quotation.",
       },
     ],
     image: sp[0],

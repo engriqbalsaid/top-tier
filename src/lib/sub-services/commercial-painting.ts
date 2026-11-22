@@ -8,16 +8,17 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     parent: "commercial-painting",
     slug: "shop-showroom-painting",
     cardTitle: "Retail Shop & Showroom Painting",
-    title: "Retail Shop and Showroom Painting",
+    title: "Retail Shop and Showroom Painting Services",
     seoTitle: "Retail Shop Painting Services",
     metaDescription:
-      "Retail shop painting services in Dubai: shop and showroom interiors repainted to a clean, consistent finish around trading hours. Free quote.",
+      "Retail shop painting services in Dubai for mall units, high-street shops and showrooms: out-of-hours work, stock protected, brand colours matched. Free quote.",
     tagline: "Retail interiors repainted to a clean, consistent finish",
     quickAnswer:
       "Retail shop painting repaints shop and showroom interiors to a clean, consistent finish, with the work planned around trading hours so the space is closed for as short a time as possible. We protect stock, fittings and flooring and inspect the finish with you before reopening.",
     intro: [
       "A shop's walls are part of its brand. Scuffed paint near shelving, marks left by removed displays and uneven patches show under retail lighting, and a tired space affects how customers see the products. But a shop cannot stay closed for long, so the work has to be quick and well planned.",
       "We survey the premises and note access, ceiling heights and trading hours, agree a schedule that keeps closure short, such as out-of-hours or phased work, and protect stock, fittings and flooring before painting starts. We prepare and paint the walls evenly, and inspect the finish with you before the shop reopens. For fit-out work, see [[renovation and fit-out|/services/renovation-fit-out]]. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "We paint shops in malls and on high streets across Dubai. Mall units follow the mall's contractor rules, usually a work permit and set working hours, often at night, so tell us the mall and we plan around them. For shopfronts and outside walls, see [[commercial exterior painting|/services/commercial-painting/frontage-exterior-walls-painting]].",
     ],
     signs: [
       "Scuffed or marked walls around shelving and displays",
@@ -72,6 +73,16 @@ export const commercialPaintingSubServices: SubServicePage[] = [
         question: "How much does shop and showroom painting cost?",
         answer:
           "It depends on the size, the condition and the timing. We survey larger premises before quoting.",
+      },
+      {
+        question: "Can you paint a shop inside a Dubai mall?",
+        answer:
+          "Yes. Malls set their own contractor rules, such as work permits and night-time working hours. Tell us the mall and the unit, and we plan the work around its requirements.",
+      },
+      {
+        question: "How long does it take to repaint a shop?",
+        answer:
+          "Small units can often be repainted out of hours in a short window, while larger shops and showrooms are painted in phases. We confirm the timing in writing after the survey.",
       },
     ],
     image: sp[0],
@@ -230,13 +241,14 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     title: "Commercial Exterior Painting",
     seoTitle: "Commercial Exterior Painting Services",
     metaDescription:
-      "Commercial exterior painting services in Dubai: shopfronts, frontages and outside walls cleaned, repaired and repainted, subject to building permissions.",
+      "Commercial exterior painting in Dubai: shopfronts, offices and warehouse walls cleaned, cracks repaired and repainted in UV-resistant coatings. Free quote.",
     tagline: "Exterior walls and shopfronts refreshed",
     quickAnswer:
       "Commercial exterior painting refreshes shopfronts and the outside walls of commercial premises. We clean and repair the surface first, then paint with weather-resistant coatings, subject to building permissions, and plan the work around trading hours.",
     intro: [
       "The frontage is a business's first impression, and it takes the sun, dust and humidity. Faded, stained or peeling paint outside signals neglect before a customer has stepped in.",
       "We inspect the walls, clean them, repair cracks and loose paint, prime where needed and apply weather-resistant coatings suited to UV, heat and humidity. Exterior work on commercial buildings is usually subject to permissions from the landlord, the building owner or authorities, so tell us what applies and we plan around it. See [[exterior painting|/services/exterior-painting]] for the full exterior service. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "We repaint the outside of shops, showrooms, offices, warehouses and other commercial buildings across Dubai. Where the render has fine hairline cracks, a crack-bridging coating helps the new finish stay sound; see [[exterior crack repair and crack-bridging paint|/services/exterior-painting/crack-render-repair]]. For the inside of large units, see [[warehouse painting|/services/industrial-painting/warehouse-wall-ceiling-painting]].",
     ],
     signs: [
       "Faded, chalking or peeling exterior paint",
@@ -291,6 +303,16 @@ export const commercialPaintingSubServices: SubServicePage[] = [
         question: "How much does frontage painting cost?",
         answer:
           "It depends on the size, access and condition. We confirm the scope and price before work starts.",
+      },
+      {
+        question: "What paint is best for commercial exterior walls in Dubai?",
+        answer:
+          "An exterior coating made for strong sun, heat and humidity, applied over a clean, repaired and primed surface. Walls with hairline cracks can take a flexible crack-bridging coating, and textured finishes help hide small surface marks. We recommend the system after inspecting the wall.",
+      },
+      {
+        question: "Do you paint the outside of warehouses and industrial buildings?",
+        answer:
+          "Yes, within the access and permissions the site allows. We survey the building, plan access for the height and quote in writing.",
       },
     ],
     image: sp[3],

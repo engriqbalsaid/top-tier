@@ -92,9 +92,11 @@ export async function generateMetadata(
       t("{service} in {area}", { service: name, area: shortArea }),
     ])
     .flatMap((option) => (withoutBrackets(option) !== option ? [option, withoutBrackets(option)] : [option]));
-  const title =
-    titleOptions.find((option) => option.length <= 49) ??
-    titleOptions.reduce((shortest, option) => (option.length < shortest.length ? option : shortest));
+  const handWrittenTitle = getAreaGuide(foundService.slug, foundArea.slug)?.metaTitle;
+  const title = handWrittenTitle
+    ? t(handWrittenTitle)
+    : (titleOptions.find((option) => option.length <= 49) ??
+      titleOptions.reduce((shortest, option) => (option.length < shortest.length ? option : shortest)));
   const description = areaMetaDescription(lang, service, area);
   const areaHeroImage = areaPhotos[area.slug]?.[0].src ?? images.areas[area.slug] ?? service.heroImage;
 

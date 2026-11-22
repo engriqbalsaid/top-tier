@@ -303,6 +303,11 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
         answer:
           "On walls that keep developing hairline cracks in the sun, it often is: the flexible coat covers fine cracks and the light texture hides small surface marks. On smooth, sound walls a standard exterior paint may be enough. We recommend one or the other after seeing the wall.",
       },
+      {
+        question: "What is the difference between fine-texture and heavy-texture crack-bridging finishes?",
+        answer:
+          "Both are flexible exterior coatings with a texture. A fine texture gives a smoother look and hides small marks; a heavy texture is coarser and hides more unevenness in the render. Both bridge fine hairline cracks once the wall is repaired, and we help you choose based on the wall and the look you want.",
+      },
     ],
     image: sp[3],
     related: ["waterproofing", "painting", "villa-maintenance"],

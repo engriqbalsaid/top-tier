@@ -217,6 +217,10 @@ export const movedAreaPages: Record<string, string> = {
   "ac-maintenance-repair:downtown-dubai": "/areas/downtown-dubai-maintenance-services",
   // Painting on Palm Jumeirah: one painting page for the island, designed like the area hubs.
   "painting:palm-jumeirah": "/areas/painting-services-palm-jumeirah",
+  // Removed apartment page that Search Console still showed for "property maintenance
+  // palm jumeirah": the Palm area page lists every service on the island, so it is the
+  // closer match than the Dubai-wide apartment page.
+  "apartment-maintenance:palm-jumeirah": "/areas/palm-jumeirah",
 };
 
 export function movedAreaPage(serviceSlug: string, areaSlug: string): string | undefined {

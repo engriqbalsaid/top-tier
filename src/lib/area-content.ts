@@ -15,6 +15,9 @@ export interface AreaGuide {
   faqs: { question: string; answer: string }[];
   // Replaces the template meta description for this page.
   metaDescription?: string;
+  // Replaces the template title (keep it under ~49 characters: " | Top Tier" is appended).
+  // Use it when Search Console shows the page ranking for a wording the template misses.
+  metaTitle?: string;
 }
 
 // Hand-written, area-specific content for service+area pages that need to be
@@ -22,6 +25,8 @@ export interface AreaGuide {
 export const areaGuides: Record<string, AreaGuide> = {
   "ac-maintenance-repair:dubai-marina": {
     title: "AC Repair in Dubai Marina: What to Know",
+    metaDescription:
+      "AC repair in Dubai Marina for district-cooled towers: fan coil units, thermostats, drain leaks and AC cleaning, with building access arranged. Free quote.",
     paragraphs: [
       "A district cooling plant cools most Marina towers, so your apartment has fan coil units (FCUs) fed with chilled water from the building instead of split units with their own compressors. When a Marina apartment stops cooling, the cause is usually inside the unit: clogged filters, a dirty coil, a blocked condensate drain, a faulty thermostat or a fan motor. We can service and repair all of these in the apartment.",
       "Sea air and humidity along the waterfront make coils and drain trays collect dust and grime faster, which is why AC cleaning every few months makes a noticeable difference to cooling and smells in Marina apartments.",
@@ -404,6 +409,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Arabian Ranches is one of Dubai's older villa communities, and many homes are still running AC systems that have been in place for years. Older split and ducted units need more attention: refrigerant top-ups, worn capacitors and fan motors, and thorough coil and condenser cleaning.",
       "Outdoor condensing units in villa gardens collect sand and leaves, which cuts efficiency in summer. Cleaning them, along with indoor coils and filters, is one of the simplest ways to restore cooling and reduce bills.",
       "If an ageing system keeps breaking down, we will give you a straight comparison of repairing it versus replacing it.",
+      "AC is usually the first item on a wider plan for an older Ranches villa; see [[villa maintenance in Arabian Ranches|/services/villa-maintenance/arabian-ranches]] for plumbing, electrical and painting in the same visit.",
     ],
     faqs: [
       {
@@ -706,12 +712,17 @@ export const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Yes. We walk the villa room by room and outside, list what needs repair now and what can wait, and quote it together so you can plan the work.",
       },
+      {
+        question: "Which parts of Arabian Ranches do you cover?",
+        answer:
+          "All of Arabian Ranches, Arabian Ranches 2 and Arabian Ranches 3. In the original Ranches that includes Alvorada, Savannah, Mirador, Saheel, Al Reem and Palmera, and in Ranches 2 it includes Rosa, Rasha, Yasmin, Samara, Lila and Casa.",
+      },
     ],
   },
   "villa-maintenance:dubai-hills-estate": {
     title: "Villa Maintenance in Dubai Hills Estate",
     metaDescription:
-      "Villa maintenance in Dubai Hills Estate for newer villas and townhouses: AC, plumbing, electrical, snagging and painting, one-off or on a yearly plan. Free quote.",
+      "Villa maintenance in Dubai Hills Estate for newer villas and townhouses: AC, plumbing, electrical, snagging and painting, one-off or yearly. Free quote.",
     quickAnswer:
       "Villa maintenance in Dubai Hills Estate looks after the community's newer villas and townhouses: AC servicing, plumbing and electrical faults, snagging items that appear after handover, and painting. Book a one-off visit or a yearly plan, quoted in writing after an inspection; check first whether anything is still under developer warranty.",
     paragraphs: [
@@ -744,6 +755,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "We look after AC, plumbing, electrical, painting and joinery together, flag ageing components before they fail in summer, and keep a record of work done so the next visit starts from the facts.",
       "We arrange visits around the household and any estate access rules, and protect floors, furniture and finishes throughout.",
       "Our page on [[complete villa maintenance|/services/villa-maintenance]] explains how contracts work and what they cover. Emirates Hills owners can also book [[AC service in Emirates Hills|/services/ac-maintenance-repair/emirates-hills]] and [[swimming pool maintenance in Emirates Hills|/services/swimming-pool-maintenance/emirates-hills]] from the same team.",
+      "Emirates Hills is the gated community of large private villas around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers. It is not the same as the newer Dubai Hills Estate, which has its own [[villa maintenance page|/services/villa-maintenance/dubai-hills-estate]].",
     ],
     faqs: [
       {
@@ -755,6 +767,11 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can I get a yearly maintenance contract for an Emirates Hills villa?",
         answer:
           "Yes. For large villas, we recommend a contract with scheduled visits through the year and priority response if something fails. We set out the scope and price before you sign.",
+      },
+      {
+        question: "Can you look after an Emirates Hills villa while the owner is abroad?",
+        answer:
+          "Yes. We agree a visit plan with the owner or property manager, work with the household staff on site, and send a short report with photos after each visit.",
       },
     ],
   },
@@ -780,6 +797,11 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can you prepare a villa in The Springs for new tenants?",
         answer:
           "Yes. We carry out move-in and move-out checks, repairs and touch-up painting so the villa is ready before the tenancy starts.",
+      },
+      {
+        question: "Which parts of The Springs and The Meadows do you cover?",
+        answer:
+          "All of them: Springs 1 to 15 and Meadows 1 to 9, from the Springs townhouses to the larger Meadows villas.",
       },
     ],
   },
@@ -821,8 +843,9 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "swimming-pool-maintenance:dubai-hills-estate": {
     title: "Swimming Pool Repair and Maintenance in Dubai Hills Estate",
+    metaTitle: "Swimming Pool Repair in Dubai Hills Estate",
     metaDescription:
-      "Swimming pool repair and maintenance in Dubai Hills Estate: pump and filter repairs, leaks, cloudy or green water, and regular cleaning for villa pools. Quote first.",
+      "Swimming pool repair in Dubai Hills Estate: pump and filter repairs, leaks, cloudy or green water, and regular cleaning for villa pools. Quote first.",
     quickAnswer:
       "Swimming pool repair in Dubai Hills Estate deals with the faults that stop a villa pool working: noisy or leaking pumps, filters that no longer hold pressure, poor circulation and cloudy or green water. We diagnose the cause first, quote before any work, and can keep the pool on a regular cleaning and balancing schedule afterwards.",
     paragraphs: [
@@ -830,6 +853,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "If something is already wrong, such as a noisy or leaking pump, water that isn't circulating, or cloudy or green water, tell us what you see and we will diagnose it first and quote before any work starts.",
       "For problems with the pool shell, tiles or finishes, describe what you see when you contact us and we will confirm whether it is something we can handle before you commit to a visit.",
       "Many Dubai Hills pools are only a few years old, so the developer's or pool installer's warranty may still cover a fault. Check that first. For anything outside warranty, we inspect the pump, filter, valves and pipework in the plant room and tell you whether a part can be repaired or needs replacing.",
+      "We cover private villa pools across Dubai Hills Estate, including Sidra, Golf Place, Club Villas, Fairway Vistas and Parkway Vistas. For the rest of the villa, our [[villa maintenance in Dubai Hills Estate|/services/villa-maintenance/dubai-hills-estate]] covers AC, plumbing and electrical work in the same visit.",
     ],
     faqs: [
       {
@@ -846,6 +870,11 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can you repair a pool pump in Dubai Hills Estate?",
         answer:
           "Yes. We check whether the noise, leak or loss of pressure comes from the pump, its seals, the strainer or a valve, and quote for the repair or a replacement pump before starting.",
+      },
+      {
+        question: "Is Dubai Hills Estate the same as Emirates Hills?",
+        answer:
+          "No. Dubai Hills Estate is the newer community between Al Khail Road and Umm Suqeim Street, around the Dubai Hills golf course. Emirates Hills is the older gated community next to The Springs and The Meadows. We cover both; see [[swimming pool repair in Emirates Hills|/services/swimming-pool-maintenance/emirates-hills]].",
       },
     ],
   },
@@ -1001,6 +1030,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "swimming-pool-maintenance:the-springs-and-the-meadows": {
     title: "Private Pool Maintenance in The Springs and The Meadows",
+    metaTitle: "Pool Maintenance & Repair in Springs & Meadows",
     metaDescription:
       "Pool repair and maintenance for private pools in The Springs and The Meadows: pump and filter repairs, cleaning and water balancing. Free quote on WhatsApp.",
     quickAnswer:
@@ -1009,6 +1039,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "The Meadows' larger villas commonly have a private pool, while most townhouse owners in The Springs use the community pools and only some have added a pool of their own. Pools added to a townhouse garden are often small and close to the house, with the pump and filter in a compact enclosure with little airflow. We check that the motor is not overheating and that the enclosure drains properly.",
       "Both communities surround landscaped lakes, and the greenery that makes them pleasant also drops leaves, seed pods and pollen into pools. In spring, pollen can leave a yellow film that looks like algae, so we tell the two apart before deciding on treatment.",
       "If you are adding or modifying a pool, you usually need community approval first. We maintain and repair existing pools, and we tell you honestly if structural work is outside what we do.",
+      "For the rest of the home, see [[villa maintenance in The Springs and The Meadows|/services/villa-maintenance/the-springs-and-the-meadows]].",
     ],
     faqs: [
       {
@@ -1021,18 +1052,25 @@ export const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Not always. Pollen from the surrounding planting can form a yellow film in spring. We check before treating, since pollen needs filtering and skimming rather than heavy chemicals.",
       },
+      {
+        question: "Do you repair private pools in The Springs and The Meadows?",
+        answer:
+          "Yes. We repair pumps, filters, valves and circulation faults, clear cloudy or green water, and set up regular cleaning and balancing visits for private pools across Springs 1 to 15 and Meadows 1 to 9. We quote before any repair.",
+      },
     ],
   },
   "swimming-pool-maintenance:emirates-hills": {
     title: "Swimming Pool Maintenance for Emirates Hills Villas",
+    metaTitle: "Swimming Pool Repair in Emirates Hills",
     metaDescription:
-      "Swimming pool contractor for Emirates Hills villas: maintenance and repair of large pools, overflow edges, pumps, filters and water features. Quote first.",
+      "Swimming pool repair in Emirates Hills: pumps, filters, leaks, overflow edges and water features in large villa pools. We diagnose first, then quote.",
     quickAnswer:
       "As a swimming pool contractor in Emirates Hills, we look after large private villa pools, often with water features, multiple pumps or a separate spa. A visit covers cleaning, testing and balancing the water, and checking the pumps, filters and any features, with the work planned around the household and the property's staff.",
     paragraphs: [
       "Pools in Emirates Hills are usually larger and more complex than elsewhere in Dubai: overflow or infinity edges with a balance tank, spas, fountains and lighting, each with its own pump or valve. More equipment means more to check, and a problem in one part, such as a balance tank running low, can show up somewhere else as a pump drawing air.",
       "Large pools hold a lot of water, so getting the chemistry wrong is expensive to correct. We test before adding anything, record the readings and adjust gradually rather than dosing heavily, which also protects finishes such as natural stone and glass mosaic.",
       "Many villas here have household staff and security at the gate. We agree visit times in advance, check in on arrival and leave a short report of the work, so the owner has a record even when they are away.",
+      "Emirates Hills is the gated villa community around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers. It is a different community from the newer Dubai Hills Estate. Many of its pools have been running for years, so repairs often involve ageing pumps, valves and pipework in the plant room. For the rest of the villa, see [[villa maintenance in Emirates Hills|/services/villa-maintenance/emirates-hills]].",
     ],
     faqs: [
       {
@@ -1044,6 +1082,16 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can you work with our household staff and security?",
         answer:
           "Yes. We agree visit times in advance, follow the gate procedure and leave a report after each visit for the owner.",
+      },
+      {
+        question: "Do you repair swimming pools in Emirates Hills, or only clean them?",
+        answer:
+          "We repair the faults our pool service covers: pumps, filters, valves, circulation problems, leaks at the equipment and cloudy or green water. We diagnose the cause and quote before any work. For shell, tile or structural problems, send photos and we will confirm whether we can help before a visit.",
+      },
+      {
+        question: "Why is my Emirates Hills pool losing water?",
+        answer:
+          "Some loss is evaporation, especially in summer. A steady drop usually points to a leak at the pump, valves, pipework, balance tank or shell. We check the plant room and equipment first, and tell you if the shell needs a specialist leak test.",
       },
     ],
   },
@@ -1081,6 +1129,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "On windy days and during sandstorms, Arabian Ranches pools can collect a visible layer of sand in a single afternoon. Fine sand passes through a skimmer and loads the filter, and a filter that is not backwashed or cleaned in time slows the circulation and lets the water turn cloudy. After a storm we vacuum to waste where needed and clean the filter before balancing the water.",
       "Many villas in the original Ranches phases are now well established, and their pool equipment may be original too. Pumps and filters that have run for many years are worth a closer look, and we tell you plainly whether a part is due for replacement or still has life left in it.",
       "Families use their pools hard in the cooler months, and the pools often sit unused in the hottest weeks. We adjust the visit schedule to how you use the pool, rather than following a fixed plan, and keep the water balanced year round.",
+      "For the rest of the villa, our [[villa maintenance in Arabian Ranches|/services/villa-maintenance/arabian-ranches]] covers AC, plumbing, electrical and painting, and the pool can join the same plan.",
     ],
     faqs: [
       {
