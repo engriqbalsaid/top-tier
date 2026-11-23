@@ -41,10 +41,10 @@ export const blogPosts: BlogPost[] = [
     title: "Signs Your Water Tank Needs Cleaning and What to Do Next",
     metaTitle: "Signs Your Water Tank Needs Cleaning in Dubai",
     description:
-      "Musty smell, cloudy water, sludge or low flow? Signs your water tank needs cleaning, how often Dubai Municipality advises it and what cleaning involves.",
+      "Signs your water tank needs cleaning: musty smell, cloudy water, sludge, low flow. Spot a dirty water tank, plan maintenance and when to clean it in Dubai.",
     keyword: "water tank cleaning",
     published: "2026-10-22",
-    updated: "2026-10-22",
+    updated: "2026-11-23",
     readingMinutes: 7,
     image: {
       src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
@@ -53,12 +53,13 @@ export const blogPosts: BlogPost[] = [
       height: 1024,
     },
     quickAnswer:
-      "Your water tank needs cleaning if the water smells or tastes musty, looks cloudy or discoloured, carries sand or sludge, or tank-fed taps lose pressure. Dubai Municipality advises residents to clean and disinfect water tanks and plumbing at least every six months, using a company it has approved.",
+      "A dirty water tank gives itself away: the water smells or tastes musty, looks cloudy or discoloured, carries sand or sludge, or tank-fed taps lose pressure. These are the signs your water tank needs cleaning. Dubai Municipality advises cleaning and disinfecting water tanks at least every six months, using an approved company.",
     keyTakeaways: [
       "The four warning signs are a foul smell or taste, cloudy or discoloured water, visible dirt or sludge, and low water flow.",
       "Dubai Municipality advises cleaning and disinfecting water tanks at least every six months, using approved companies.",
       "In a 2017 study of 40 household water tanks in Dubai, 18 had bacteria levels beyond accepted standards.",
       "A proper clean drains the tank, removes sludge, scrubs and disinfects every surface, then refills it. It is also a chance to fix lids, float valves and leaks.",
+      "Between cleans, water tank maintenance is simple: keep the lid closed and secure, keep vents and overflow screens intact, and watch the water at the tap.",
     ],
     sections: [
       {
@@ -103,6 +104,29 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "How can you tell if your water tank is dirty?",
+        blocks: [
+          {
+            type: "p",
+            text: "If you think you have a dirty water tank, you can often check without going near the water. A tank in good condition has a sealed lid, clear water without a smell and no film or sludge. A water tank dirty on the inside usually shows at least one of the following.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Fill a clear glass from a tank-fed tap and hold it to the light. Look for cloudiness, a yellow or brown tint, sand or flecks. Let it stand and see whether sediment settles.",
+              "Smell the water, and note any musty, earthy or chemical taste.",
+              "Look at the access hatch from outside. If the lid is cracked, loose or missing, or you can see dust, insects or bird droppings around it, assume the inside has been affected.",
+              "If the hatch can be opened safely by the person responsible for the tank, use a torch to look for slime on the walls, floating debris or sludge on the floor. Don't climb into the tank: it is a confined space.",
+              "Compare a tank-fed tap with a tap fed directly from the mains, if you have one.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the tank is dirty, it needs a proper clean and disinfection, not just a rinse. Our [[water tank cleaning service|/services/water-tank-cleaning]] covers [[rooftop tanks|/services/water-tank-cleaning/rooftop-tank-cleaning]], [[underground tanks|/services/water-tank-cleaning/ground-underground-tank-cleaning]] and [[villa tanks|/services/water-tank-cleaning/villa-water-tank-cleaning]].",
+          },
+        ],
+      },
+      {
         heading: "Why do water tanks in Dubai get dirty so quickly?",
         blocks: [
           {
@@ -140,6 +164,30 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "If a property has more than one tank, such as an underground tank feeding a rooftop tank, each one needs cleaning. Cleaning only the rooftop tank leaves the source of the sediment in place.",
+          },
+        ],
+      },
+      {
+        heading: "How do you maintain a water tank between cleans?",
+        blocks: [
+          {
+            type: "p",
+            text: "Water tank maintenance is mostly about keeping dirt out and noticing changes early. Cleaning every six months, as Dubai Municipality advises, is the baseline. Between cleans:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Keep the lid closed, intact and secure. A missing or cracked lid is the quickest way for dust, insects and birds to get in. Our [[tank lid fitting and repair|/services/water-tank-cleaning/tank-lid-fitting-repairs]] page covers this.",
+              "Check that vents and overflow pipes have intact screens.",
+              "Look for leaks, damp patches and corroded fittings around the tank and the pipework.",
+              "Make sure the float valve shuts the inlet when the tank is full, so the tank doesn't overflow.",
+              "Run a glass test from a tank-fed tap now and then, and act on any change in smell, taste or colour.",
+              "Keep a record of the last clean and the company's report, so you know when the next one is due.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For a villa, put tank cleaning in your [[villa maintenance checklist|/blog/villa-maintenance-checklist-dubai]] so it doesn't depend on someone remembering.",
           },
         ],
       },
@@ -190,6 +238,34 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "What should a water tank cleaning notice to residents say?",
+        blocks: [
+          {
+            type: "p",
+            text: "If you manage a building, or you are a landlord with several tenants, a notice before the work avoids complaints and makes sure nobody is caught without water. A clear water tank cleaning notice to residents should include:",
+          },
+          {
+            type: "ul",
+            items: [
+              "The date, the start time and the expected duration of the water cut.",
+              "Which tank, block, floors or units are affected.",
+              "Why the work is being done: routine cleaning and disinfection of the water tanks, which Dubai Municipality advises at least every six months.",
+              "The name of the cleaning company and a contact number for the building office.",
+              "What residents should do: store enough water for drinking and cooking beforehand, avoid using taps, toilets and appliances during the cut, and run the taps for a short while when the supply returns until the water runs clear.",
+              "Who to contact if the water looks cloudy or discoloured after the work.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A short sample notice: Water tank cleaning. The water supply to Building A will be off on [date] from [start time] to [end time] while our water tanks are cleaned and disinfected by [company]. Please store enough water beforehand. When the supply returns, run your taps until the water runs clear, and contact the building office if you notice any problem. Thank you for your patience.",
+          },
+          {
+            type: "p",
+            text: "Give residents as much notice as you can, and confirm the time with the cleaning company first so the notice is accurate. In an apartment building the tanks usually serve every unit, which is why management arranges the cleaning. Our [[apartment maintenance service|/services/apartment-maintenance]] and [[villa maintenance service|/services/villa-maintenance]] can include scheduled tank cleaning.",
+          },
+        ],
+      },
+      {
         heading: "What if water tank cleaning uncovers other problems?",
         blocks: [
           {
@@ -208,6 +284,26 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: "How do I know if my water tank is dirty?",
+        answer:
+          "Look for a musty or earthy smell or taste, cloudy or discoloured water, sand or sludge in a glass, grit in aerators and shower heads, and lower flow at the taps. A cracked, loose or missing lid is another warning. If the tank-fed water shows these signs and the mains-fed water does not, the tank is the likely cause.",
+      },
+      {
+        question: "What does a clean water tank look like?",
+        answer:
+          "The water is clear with no smell, there is no slime on the walls or sludge on the floor, the lid is sealed and the vents and overflow have screens. If you can't see inside, judge it by the water at the tap and the date of the last professional clean.",
+      },
+      {
+        question: "How do I maintain a water tank?",
+        answer:
+          "Keep the lid closed and secure, check vent and overflow screens, watch for leaks and a faulty float valve, and have the tank cleaned and disinfected at least every six months by an approved company, as Dubai Municipality advises. Keep a record of each clean.",
+      },
+      {
+        question: "What should a water tank cleaning notice to residents include?",
+        answer:
+          "The date and time of the water cut and how long it will last, which areas are affected, why the work is happening, the cleaning company and a contact number, what residents should do beforehand and afterwards, and who to contact if the water looks discoloured.",
+      },
       {
         question: "How often should I clean my water tank in Dubai?",
         answer:
@@ -244,7 +340,7 @@ export const blogPosts: BlogPost[] = [
         url: "https://doi.org/10.4491/eer.2016.051",
       },
     ],
-    relatedServiceSlugs: ["water-tank-cleaning", "plumbing", "waterproofing"],
+    relatedServiceSlugs: ["water-tank-cleaning", "plumbing", "waterproofing", "villa-maintenance", "apartment-maintenance"],
   },  {
     slug: "why-is-my-ac-not-cooling",
     title: "Why Is My AC Not Cooling? 9 Common Causes in Dubai Homes",
@@ -401,13 +497,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "split-ac-leaking-water-indoor-unit",
-    title: "Water Leaking From Your Split AC Indoor Unit: Causes and What to Do",
-    metaTitle: "Split AC Leaking Water Indoors: Causes & Fixes",
+    title: "Why Is My Split AC Leaking Water Inside? Indoor Unit Causes and Fixes",
+    metaTitle: "Split AC Leaking Water Inside? Causes & Fixes",
     description:
-      "Water dripping from your split AC's indoor unit? The common causes, from blocked drains to frozen coils, what to do first and when to call a technician.",
-    keyword: "water leakage from ac",
+      "Split AC leaking water inside? Why water drips from the indoor unit, how to fix it, what to check first and when to call an AC technician in Dubai.",
+    keyword: "water leaking from split ac indoor unit",
     published: "2026-10-27",
-    updated: "2026-10-27",
+    updated: "2026-11-23",
     readingMinutes: 6,
     image: {
       src: "https://images.unsplash.com/photo-1759772238012-9d5ad59ae637?auto=format&fit=crop&w=1600&h=1067&q=80",
@@ -416,25 +512,26 @@ export const blogPosts: BlogPost[] = [
       height: 1067,
     },
     quickAnswer:
-      "A split AC leaks water indoors when the condensate can't drain away. The most common cause is a drain line blocked by dust and slime. Other causes are a cracked or overflowing drain pan, a unit that isn't level, a frozen coil melting, or pipes that sweat because their insulation is damaged.",
+      "Water leaking from a split AC indoor unit means the condensate can't drain away. The most common cause is a drain line blocked by dust and slime. Others are a cracked or overflowing drain pan, a unit that isn't level, a dirty filter, a frozen coil melting, or pipes that sweat through damaged insulation.",
     keyTakeaways: [
       "An AC removes moisture from the air, and in humid Dubai weather that is a lot of water to drain away.",
       "A blocked condensate drain line is the most common cause of indoor leaks.",
       "A frozen coil from a dirty filter or low refrigerant can also cause leaks when the ice melts.",
+      "Where the water appears helps: dripping from the bottom or down the wall usually points to the drain, while ice on the pipes points to the filter or refrigerant.",
       "Switch the unit off and protect walls, furniture and electrics until someone fixes the cause.",
     ],
     sections: [
       {
-        heading: "Why does a split AC produce water at all?",
+        heading: "Why is my split AC leaking water inside the room?",
         blocks: [
           {
             type: "p",
-            text: "As warm, humid air passes over the cold indoor coil, moisture condenses on it, just like water forming on a cold glass. That water drips into a drain pan and runs out through a drain pipe. In humid weather, especially near the coast in areas like Dubai Marina, JBR and Palm Jumeirah, a unit can produce a lot of water. Any blockage quickly turns into a leak.",
+            text: "A split AC removes moisture from the air as it cools it. As warm, humid air passes over the cold indoor coil, moisture condenses on it, just like water forming on a cold glass. That water drips into a drain pan and runs out through a drain pipe. In humid weather, especially near the coast in areas like Dubai Marina, JBR and Palm Jumeirah, a unit can produce a lot of water. When the drain can't carry it away, the water leaks out of the indoor unit instead. Whether you call it a split AC, a split type aircon or a split system air conditioner, water leaking inside has the same few causes.",
           },
         ],
       },
       {
-        heading: "What causes water to leak from the indoor unit?",
+        heading: "Why does water drip from a split AC indoor unit?",
         blocks: [
           { type: "h3", text: "1. A blocked drain line" },
           {
@@ -466,6 +563,29 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Drain pipes need to fall all the way to where they discharge. A section that sags, rises or has come apart inside the trunking will leak.",
           },
+          { type: "h3", text: "7. A dirty filter or coil" },
+          {
+            type: "p",
+            text: "The U.S. Department of Energy says a clogged filter restricts airflow and reduces the unit's ability to cool. Less airflow over the coil makes it colder and more likely to ice up, and dirt on the coil adds to the slime in the drain. Our guide to a [[split AC that is not cooling while the fan runs|/blog/split-ac-not-cooling-fan-running]] covers related faults.",
+          },
+        ],
+      },
+      {
+        heading: "Where is the water leaking from, and what does it mean?",
+        blocks: [
+          {
+            type: "p",
+            text: "The place the water appears gives you a first clue. These are guides, not certainties, so a technician should confirm the cause.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Dripping from the bottom edge of the unit or running down the wall below it: usually an overflowing drain pan, a blocked drain line or a unit that isn't level.",
+              "Water dripping from the front of the unit or the air outlet: often a dirty filter or coil, a frozen coil melting, or a pan that has overflowed. If you see ice, switch the unit off and leave it to thaw.",
+              "Dripping from the pipe trunking or the pipes: often damaged or missing insulation on the copper pipes, or a loose or split drain pipe.",
+              "Stains on the ceiling or wall near the unit: a slow leak that has been going on for some time. See our guide on [[what to do about a ceiling leak|/blog/ceiling-water-leak-dubai-apartment]].",
+            ],
+          },
         ],
       },
       {
@@ -478,12 +598,35 @@ export const blogPosts: BlogPost[] = [
               "Move furniture and electrical items away, and put a towel or container under the unit.",
               "Check the filter. If it is clogged, clean it.",
               "Look for ice on the pipes. If there is ice, leave the unit off to thaw.",
-              "Book a technician to clear and flush the drain line and find the cause.",
+              "Book a technician to clear and flush the drain line and find the cause. Our [[AC drain line clearing|/services/ac-cleaning/ac-drain-line-clearing]] page explains what that involves.",
             ],
           },
           {
             type: "p",
             text: "Don't keep running a leaking AC. Water running down a wall can damage paint, plaster and the wall itself, and water near sockets is a safety risk. If water is coming through the ceiling rather than the AC, see [[what to do about a ceiling leak|/blog/ceiling-water-leak-dubai-apartment]].",
+          },
+        ],
+      },
+      {
+        heading: "How do you fix water dripping from a split AC indoor unit?",
+        blocks: [
+          {
+            type: "p",
+            text: "Some of the first steps are safe to do yourself, and the lasting fix is usually a technician's job.",
+          },
+          {
+            type: "ul",
+            items: [
+              "You can switch the AC off, protect the area, clean or replace a clogged filter and leave an iced-up unit to thaw.",
+              "A technician clears and flushes the drain line, cleans the drain pan and the coil, and checks that the drain pipe falls correctly all the way to its outlet.",
+              "They check that the indoor unit is level, with a slight fall towards the drain outlet, and adjust the bracket if it has moved.",
+              "They replace torn or missing pipe insulation and refit any loose pipe.",
+              "If the coil is freezing, they check the airflow and the refrigerant, and repair any leak. See our guide on [[why an AC stops cooling|/blog/why-is-my-ac-not-cooling]] for the signs of low refrigerant.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A leak that returns after a drain has been cleared points to another cause, such as a cracked pan, a drain that sags or a level problem. Our [[AC cleaning service|/services/ac-cleaning]] includes clearing the condensate drain line.",
           },
         ],
       },
@@ -502,6 +645,31 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: "Why is my split AC leaking water inside?",
+        answer:
+          "Because the condensate the unit removes from the air can't drain away. The usual cause is a drain line blocked by dust and slime. Others are a cracked or overflowing pan, a unit that isn't level, a dirty filter or frozen coil, and pipes sweating through damaged insulation.",
+      },
+      {
+        question: "What is the reason for water dripping from an AC indoor unit?",
+        answer:
+          "The water the coil collects from the air can't drain away, so it leaks out of the indoor unit. The usual reason is a blocked drain line, and other reasons are a cracked or overflowing pan, an unlevel unit, a dirty filter or frozen coil, or damaged pipe insulation.",
+      },
+      {
+        question: "Why is water dripping from the front of my split AC?",
+        answer:
+          "Often a dirty filter or coil, a frozen coil melting, or a drain pan that has overflowed. Switch the unit off, clean the filter and, if there is ice, leave it to thaw. If it drips again, have a technician check the drain and the coil.",
+      },
+      {
+        question: "Can a dirty filter make a split AC leak water?",
+        answer:
+          "Yes. A clogged filter restricts airflow, which can make the coil freeze, and when the ice melts the pan can overflow. Dust passing the filter also builds the slime that blocks the drain.",
+      },
+      {
+        question: "How do I fix water dripping from my split AC indoor unit?",
+        answer:
+          "Switch it off, clean the filter and let any ice thaw. The lasting fix is usually a technician clearing and flushing the drain line, cleaning the pan and coil, and checking the level and pipe insulation.",
+      },
       {
         question: "Is it safe to use an AC that is leaking water?",
         answer:
@@ -683,13 +851,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "move-out-painting-dubai",
-    title: "Move-Out Painting in Dubai: What Tenants and Landlords Need to Know",
-    metaTitle: "Move-Out Painting in Dubai: A Guide for Tenants",
+    title: "Move Out Painting in Dubai: End of Tenancy Painting for Tenants and Landlords",
+    metaTitle: "Move Out Painting in Dubai: End of Tenancy Guide",
     description:
-      "Moving out in Dubai? When repainting is needed, what Dubai's tenancy law says about wear and tear, and how to plan the painting before handover.",
+      "Move out painting in Dubai: what end of tenancy painting involves, what the tenancy law says about wear and tear and how to plan it before handover.",
     keyword: "move out painting dubai",
     published: "2026-10-29",
-    updated: "2026-10-29",
+    updated: "2026-11-23",
     readingMinutes: 6,
     image: {
       src: "/images/painting/move-out-painting-empty-apartment-dubai.jpg",
@@ -698,7 +866,7 @@ export const blogPosts: BlogPost[] = [
       height: 588,
     },
     quickAnswer:
-      "Under Dubai's tenancy law, a tenant must hand the property back in the condition they received it, except for ordinary wear and tear. Whether you need to repaint depends on your tenancy contract and the walls' condition. Holes, stains, marks and colour changes usually need fixing before handover.",
+      "Move out painting in Dubai, or end of tenancy painting, is the repair and repainting of walls before handover. Under Dubai's tenancy law, a tenant must return the property in the condition received, except for ordinary wear and tear. Whether you must repaint depends on your contract and the walls' condition.",
     keyTakeaways: [
       "Article 21 of Dubai Law No. 26 of 2007 requires tenants to return the property in the condition they received it, except for ordinary wear and tear.",
       "Many tenancy contracts include specific terms about repainting, so check yours first.",
@@ -707,7 +875,7 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: "Do you have to repaint when moving out in Dubai?",
+        heading: "Do you have to do move out painting in Dubai?",
         blocks: [
           {
             type: "p",
@@ -716,6 +884,29 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Your tenancy contract matters too. Many contracts include a clause about repainting or about deductions from the security deposit for painting, so read yours before you decide. This article is general information, not legal advice. If you and your landlord disagree, Dubai's Rental Disputes Settlement Centre handles tenancy disputes.",
+          },
+        ],
+      },
+      {
+        heading: "What is end of tenancy painting, and what does it include?",
+        blocks: [
+          {
+            type: "p",
+            text: "End of tenancy painting is the work done on the walls of a rented apartment or villa before it is handed back or re-let. It is usually a mix of repair and repainting:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Filling and sanding holes from nails, screws and wall fixings.",
+              "Priming stains so they don't show through the new paint.",
+              "Touching up marks and scuffs, or repainting whole walls and ceilings.",
+              "Matching the original colour, and returning any coloured walls to it.",
+              "Working to the handover date, with time for the paint to dry and the smell to clear.",
+            ],
+          },
+          {
+            type: "p",
+            text: "There are two main routes. A [[full move-out repaint|/services/move-out-painting/full-move-out-repaint]] covers every wall and ceiling. [[Marks and scuff touch-ups|/services/move-out-painting/marks-scuff-touch-ups]] repair and repaint only the marked areas, which costs less and often meets handover expectations, though a patch can show against aged paint. A repaint of the whole wall often looks better when the original paint has faded.",
           },
         ],
       },
@@ -781,12 +972,31 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[painting services|/services/painting]], or our [[apartment maintenance|/services/apartment-maintenance]] service if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
+            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[move-out painting service|/services/move-out-painting]] and our [[between-tenancy repaint|/services/move-out-painting/between-tenancy-repaint]] page, or our [[apartment maintenance|/services/apartment-maintenance]] service if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
+          },
+          {
+            type: "p",
+            text: "Before the handover inspection, use our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] to look for other defects, and ask for [[handover inspection prep|/services/move-out-painting/handover-inspection-prep]] if you want a final check of marks and small defects. Our guide on [[how long interior paint lasts in Dubai|/blog/how-long-does-interior-paint-last-dubai]] helps landlords decide when a repaint is due.",
           },
         ],
       },
     ],
     faqs: [
+      {
+        question: "What is end of tenancy painting?",
+        answer:
+          "It is the repair and repainting of walls before a rented property is handed back or re-let. It usually means filling holes, priming stains and touching up or repainting walls so the property is back in the condition the tenant received it, apart from ordinary wear and tear.",
+      },
+      {
+        question: "Is move out painting the tenant's or the landlord's responsibility in Dubai?",
+        answer:
+          "It depends on your tenancy contract and the condition of the walls. Dubai Law No. 26 of 2007 requires the tenant to return the property in the condition received, except for ordinary wear and tear, and makes the landlord responsible for maintenance unless otherwise agreed. Check the contract and agree it with your landlord.",
+      },
+      {
+        question: "How much of the property needs move out painting?",
+        answer:
+          "It depends on the marks. A touch-up may be enough when only a few areas are marked. A full repaint is better when marks are widespread or the original paint has faded and a patch would show.",
+      },
       {
         question: "Can my landlord deduct painting costs from my security deposit?",
         answer:
@@ -819,7 +1029,7 @@ export const blogPosts: BlogPost[] = [
         url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
       },
     ],
-    relatedServiceSlugs: ["painting", "apartment-maintenance", "villa-maintenance"],
+    relatedServiceSlugs: ["move-out-painting", "painting", "apartment-maintenance", "villa-maintenance"],
   },
   {
     slug: "water-heater-leaking-from-bottom",
@@ -1120,12 +1330,12 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "split-ac-not-cooling-fan-running",
     title: "Split AC Not Cooling but the Fan Is Running: What It Means",
-    metaTitle: "Split AC Fan Running but Not Cooling? Causes",
+    metaTitle: "Split AC Not Cooling but Fan Is Running: Fix",
     description:
-      "Indoor fan blowing but no cold air from your split AC? It usually means the outdoor unit isn't working. The common causes and what you can safely check.",
+      "Split AC not cooling but fan is running? It usually means the outdoor unit isn't working. The common causes and what you can safely check.",
     keyword: "split ac not cooling but fan is running",
     published: "2026-10-31",
-    updated: "2026-10-31",
+    updated: "2026-11-23",
     readingMinutes: 5,
     image: {
       src: "https://images.unsplash.com/photo-1757219525975-03b5984bc6e8?auto=format&fit=crop&w=1600&h=1067&q=80",
@@ -2997,13 +3207,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "water-heater-repair-dubai-common-faults",
-    title: "Water Heater Repair in Dubai: The 6 Most Common Faults",
-    metaTitle: "Water Heater Repair in Dubai: 6 Common Faults",
+    title: "Electric Water Heater Repair in Dubai: The 6 Most Common Faults and How to Fix Them",
+    metaTitle: "Electric Water Heater Repair in Dubai: Fixes",
     description:
-      "No hot water, lukewarm water, leaks, a tripping breaker, noise or water that is too hot? The six most common water heater faults and what to check first.",
-    keyword: "water heater repair dubai",
+      "Electric water heater repair in Dubai: how to fix water heater faults such as no hot water, leaks and a tripping breaker. What to check first.",
+    keyword: "electric water heater repair",
     published: "2026-11-14",
-    updated: "2026-11-14",
+    updated: "2026-11-23",
     readingMinutes: 7,
     image: {
       src: "/images/water-heater/installation.jpg",
@@ -3012,9 +3222,9 @@ export const blogPosts: BlogPost[] = [
       height: 1200,
     },
     quickAnswer:
-      "The six most common water heater faults are no hot water, water that is not hot enough, leaks, a tripping breaker, noise or discoloured water, and water that is too hot. Many come down to power, the thermostat, the heating element, scale or a failed valve. Switch off and call a technician for leaks, tripping or burning smells.",
+      "Electric water heater repair usually comes down to six faults: no hot water, water that is not hot enough, leaks, a tripping breaker, noise or discoloured water, and water that is too hot. Most trace to power, the thermostat, the element, scale or a failed valve. To fix a water heater safely, switch off and call a technician for leaks.",
     keyTakeaways: [
-      "No hot water is usually a power, thermostat or heating element problem.",
+      "No hot water is usually a power, thermostat or heating element problem, and each of these can be tested and fixed.",
       "Leaks and a repeatedly tripping breaker need a technician. Don't keep resetting or using the heater.",
       "The U.S. EPA advises flushing the tank once a year and checking the temperature and pressure valve at least once a year.",
       "The U.S. Consumer Product Safety Commission recommends a thermostat setting of 120°F (49°C) to reduce tap water scalds.",
@@ -3103,6 +3313,47 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "How do you fix a water heater?",
+        blocks: [
+          {
+            type: "p",
+            text: "To fix a water heater safely, start with what you can check yourself, then leave the electrical and sealed parts to a technician.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Safe to check: the isolator switch and the breaker, a reset button on the thermal cut-out if your manual shows one, the thermostat setting, and any water around the heater. Switch the heater off before looking closer.",
+              "A technician tests and replaces a failed thermostat or heating element. Our [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]] page explains the work.",
+              "A technician repairs or replaces leaking fittings and a faulty temperature and pressure relief valve.",
+              "A technician checks the wiring, terminals and earth leakage when the breaker trips. Our [[electrical service|/services/electrical]] can check the circuit if the fault is in the supply.",
+              "Descaling and flushing remove sediment and scale from the tank and element. See our [[descaling and maintenance|/services/water-heater/descaling-and-maintenance]] page.",
+              "If the tank itself has failed, the fix is replacement, because a leaking tank can't be repaired.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Don't open the heater's electrical cover, and don't keep resetting a breaker that trips.",
+          },
+        ],
+      },
+      {
+        heading: "Is electric water heater repair worth it, or should you replace it?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Repair when one part has failed, such as a thermostat, element or valve, and the heater is fairly young.",
+              "Replace when the tank leaks, or when an older heater keeps failing and repairs add up.",
+              "Replace, or resize, when the heater is too small for the household. See our guide on [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]].",
+            ],
+          },
+          {
+            type: "p",
+            text: "We diagnose first and tell you which makes more sense before any work starts. Our [[water heater service|/services/water-heater]] covers repair and replacement of electric water heaters.",
+          },
+        ],
+      },
+      {
         heading: "How can you prevent water heater faults?",
         blocks: [
           {
@@ -3123,6 +3374,21 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: "How do I fix a water heater that is not heating?",
+        answer:
+          "Check the isolator and breaker first, then look for a reset button on the thermal cut-out and check the thermostat setting. If the power is on and there is still no hot water, the thermostat or heating element needs testing, which is a technician's job.",
+      },
+      {
+        question: "What does electric water heater repair involve?",
+        answer:
+          "A technician diagnoses the fault, tests the power supply, thermostat and element, and then replaces the failed part, repairs a fitting or valve, or descales the tank. If the tank leaks, replacement is usually the answer.",
+      },
+      {
+        question: "Can I repair an electric water heater myself?",
+        answer:
+          "You can check the isolator, breaker, reset button and thermostat setting. Anything involving the electrics, the element or the tank should be left to a technician.",
+      },
       {
         question: "Can I reset my water heater myself?",
         answer:
@@ -5312,6 +5578,1520 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedServiceSlugs: ["locksmith", "carpentry", "move-in-move-out-maintenance"],
+  },
+  {
+    slug: "ac-gas-filling-station-near-me-dubai",
+    title: "AC Gas Filling Station Near Me? How AC Gas Refilling Works in Dubai",
+    metaTitle: "AC Gas Filling Station Near Me: How It Works",
+    description:
+      "Searching for an AC gas filling station near me? You don't need one. A technician refills AC gas at your home. How it works and when it is needed in Dubai.",
+    keyword: "ac gas filling station near me",
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/ac-gas-refill-pressure-gauges-dubai.jpg",
+      alt: "Technician connecting pressure gauges to an AC unit for gas refilling",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Searching for an AC gas filling station near me? There isn't one to drive to. AC gas, or refrigerant, is topped up at your property by a technician who connects gauges to the unit. A sealed AC does not use refrigerant up, so a low charge usually means a leak to fix first.",
+    keyTakeaways: [
+      "You don't take your AC anywhere for gas. A technician comes to the property, checks the system and charges it on site.",
+      "The U.S. Department of Energy says low or leaking refrigerant is a common AC problem and advises calling a trained technician to repair the leak and recharge the system.",
+      "Weak cooling is not always a gas problem. A clogged filter or a blocked drain can cause similar symptoms, so a proper diagnosis comes first.",
+      "Ask whether the leak will be checked, which refrigerant your unit uses and what the written quote covers before work begins.",
+    ],
+    sections: [
+      {
+        heading: "Is there an AC gas filling station near me?",
+        blocks: [
+          {
+            type: "p",
+            text: "No. People search for an AC gas filling station because they are used to filling a car at a fuel station, but an air conditioner does not work that way. The refrigerant stays sealed inside the AC's copper pipes, compressor and coils. To add gas, a technician brings the equipment to your home or office, connects gauges to the outdoor unit and checks the system before and after charging.",
+          },
+          {
+            type: "p",
+            text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] includes gas pressure checks and refrigerant gas charging for split and central AC units across Dubai, and our page on [[AC gas refilling|/services/ac-maintenance-repair/ac-gas-refilling]] explains what the visit involves.",
+          },
+        ],
+      },
+      {
+        heading: "Does an AC use up its gas?",
+        blocks: [
+          {
+            type: "p",
+            text: "No. Refrigerant is not a fuel that is burned off. It circulates in a closed loop, absorbing heat indoors and releasing it outdoors. If the level has dropped, the likely reason is a leak somewhere in that loop, at a joint, a flare connection or the coil. The U.S. Department of Energy lists low or leaking refrigerant among common air conditioner problems and says to call a trained technician to repair the leak and recharge the system.",
+          },
+          {
+            type: "p",
+            text: "That is why topping up gas without finding the leak is a short-term fix at best. If the leak is not repaired, the unit loses cooling again and the gas escapes.",
+          },
+        ],
+      },
+      {
+        heading: "What are the signs your AC needs gas?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The AC runs but the air from the vents is not as cold as it used to be.",
+              "The room takes much longer to cool down, or never reaches the set temperature.",
+              "Ice forms on the indoor coil or on the thicker copper pipe.",
+              "The outdoor unit runs constantly but cooling stays weak.",
+            ],
+          },
+          {
+            type: "p",
+            text: "These signs can point to low refrigerant, but they can also come from other faults. The Department of Energy notes that a clogged filter restricts airflow and reduces the unit's ability to cool, and that a clogged drain is a separate problem. Check the filter first. Our guide on [[why an AC is not cooling|/blog/why-is-my-ac-not-cooling]] covers the other common causes, and if only the indoor fan is running, read about a [[split AC not cooling while the fan is running|/blog/split-ac-not-cooling-fan-running]].",
+          },
+        ],
+      },
+      {
+        heading: "How does AC gas refilling work?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "The technician checks the unit, the filter, the airflow and the temperature difference across the indoor coil.",
+              "Gauges are connected to read the system pressures, and the pipes and joints are checked for signs of a leak.",
+              "If a leak is found, it is repaired before any gas goes in.",
+              "The system is charged with the refrigerant type stated on the unit's rating label, and the amount is checked against the readings.",
+              "The AC is run to confirm the air is cold, the pressures are steady and the outdoor unit is working normally.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Different units use different refrigerants, and they should not be mixed, so the type on the label matters. Send us a photo of the label with your request so we know what the unit takes.",
+          },
+        ],
+      },
+      {
+        heading: "What should you ask before booking AC gas refilling?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Will the system be checked for leaks, and what happens if one is found?",
+              "Which refrigerant does my unit use, and is it the one that will be added?",
+              "What does the written quote include, and is it confirmed before work starts?",
+              "Will the filter and the outdoor unit be checked at the same visit?",
+            ],
+          },
+          {
+            type: "p",
+            text: "Keeping the filter clean also protects cooling. ENERGY STAR advises checking the air filter once a month. For the full routine before the hot months, see our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]]. To ask about a gas refill, send a photo of the unit and its label and [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Where can I get AC gas filled in Dubai?",
+        answer:
+          "AC gas is filled at your property by a technician, not at a station. They connect gauges to the outdoor unit, check for leaks and charge the system on site.",
+      },
+      {
+        question: "Why does my AC need gas again after a refill?",
+        answer:
+          "Because refrigerant is not used up, a unit that needs gas again usually has a leak. The leak has to be found and repaired, or the new gas escapes as well.",
+      },
+      {
+        question: "Can I refill the AC gas myself?",
+        answer:
+          "It is not a job to do yourself. The U.S. Department of Energy advises calling a trained technician to repair a refrigerant leak and recharge the system, and the correct type and amount depend on the unit.",
+      },
+      {
+        question: "How do I know if my AC problem is gas or something else?",
+        answer:
+          "Check the filter first, because a clogged filter restricts airflow and weakens cooling. Weak cooling, ice on the pipes or an outdoor unit that runs without cooling can point to low refrigerant, but only gauges and a leak check can confirm it.",
+      },
+      {
+        question: "What should I send when I ask for an AC gas refill?",
+        answer:
+          "A photo of the indoor unit, a photo of the outdoor unit's rating label with the refrigerant type, and a short description of the problem. This lets us bring the right equipment.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+    ],
+    relatedServiceSlugs: ["ac-maintenance-repair", "ac-cleaning"],
+  },
+  {
+    slug: "ac-outdoor-unit-repair-dubai",
+    title: "AC Outdoor Unit Repair in Dubai: Common Faults and What to Check",
+    metaTitle: "AC Outdoor Unit Repair in Dubai: Faults & Checks",
+    description:
+      "AC outdoor unit repair in Dubai: signs of a fault, what you can safely check, what a technician fixes and when cleaning is enough. Know before you call.",
+    keyword: "ac outdoor unit repair",
+    published: "2026-12-02",
+    updated: "2026-12-02",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/outdoor-ac-unit-lifting-installation-dubai.jpg",
+      alt: "Technicians handling an AC outdoor unit on site in Dubai",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "AC outdoor unit repair matters because the outdoor unit holds the compressor, condenser coil and fan, so when it fails the indoor unit may blow air but not cool. Check for a tripped breaker, a blocked unit and a dirty filter. Compressor, capacitor, fan and refrigerant faults need a technician.",
+    keyTakeaways: [
+      "The outdoor unit does the heavy work of removing heat, so many cooling failures start there.",
+      "You can safely check the breaker, clear debris around the unit and clean the indoor filter. Leave the electrical parts and the refrigerant to a technician.",
+      "ENERGY STAR says keeping indoor and outdoor units clear of dust and debris is vital for the best performance.",
+      "The Department of Energy warns that compressor and fan controls wear out when a system switches on and off too often.",
+    ],
+    sections: [
+      {
+        heading: "What does the AC outdoor unit do?",
+        blocks: [
+          {
+            type: "p",
+            text: "In a split or central AC, the outdoor unit contains the compressor, the condenser coil and a fan. The compressor moves refrigerant around the system. The condenser coil releases the heat collected indoors, and the fan blows air across it. If any of these parts fails, the indoor unit can keep blowing air while the air itself stays warm. That is the situation covered in our guide on a [[split AC not cooling while the fan is running|/blog/split-ac-not-cooling-fan-running]].",
+          },
+        ],
+      },
+      {
+        heading: "What are the signs of an AC outdoor unit fault?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The outdoor unit does not start, or starts and stops again within seconds.",
+              "The outdoor fan is not spinning while the AC is on.",
+              "The unit makes a loud, grinding or rattling noise.",
+              "The breaker trips when the AC starts.",
+              "The indoor unit blows air but it is not cold.",
+              "Ice forms on the pipes or the outdoor coil.",
+              "Water or oil stains show around the pipe connections.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What can you check before calling for AC outdoor unit repair?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Check the breaker or isolator for the AC. If it has tripped, switch it back on once. If it trips again, leave it off and call a technician.",
+              "Look at the outdoor unit from a safe distance. Clear leaves, plastic and other debris from around it, keeping the airflow free on all sides.",
+              "Check the indoor filter. The Department of Energy says a clogged filter restricts airflow and reduces the unit's ability to cool.",
+              "Set the thermostat to cool and confirm it is reading the right temperature.",
+              "Note what you hear and see, and take a photo of the unit and its rating label.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Don't open the outdoor unit's cover, and don't keep resetting a breaker that trips. The electrical parts inside can be dangerous, and a breaker that keeps tripping is a warning that should be investigated.",
+          },
+        ],
+      },
+      {
+        heading: "Which outdoor unit faults need a technician?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Capacitor or start-component failure: the fan or compressor hums but does not start.",
+              "Fan motor faults: the fan is slow, noisy or stopped.",
+              "Compressor problems: the unit trips, overheats or runs without cooling.",
+              "Refrigerant leaks: the Department of Energy says to call a trained technician to repair the leak and recharge the system. See our guide on [[AC gas filling in Dubai|/blog/ac-gas-filling-station-near-me-dubai]].",
+              "Control board faults: the unit behaves erratically or ignores the thermostat.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] covers compressor, capacitor and circuit board repairs, gas pressure checks and fault diagnosis for split and central AC units. We diagnose first and quote before starting.",
+          },
+        ],
+      },
+      {
+        heading: "Is cleaning the outdoor unit enough?",
+        blocks: [
+          {
+            type: "p",
+            text: "Sometimes. ENERGY STAR says keeping units clear of dust and debris is vital for the best performance, and a coil clogged with dust forces the unit to work harder. If the unit is dirty but otherwise runs normally, cleaning the condenser coil may be all it needs. Our [[outdoor AC unit cleaning|/services/ac-cleaning/outdoor-ac-unit-cleaning]] page explains what that involves. If the unit has a mechanical or electrical fault, cleaning will not cure it.",
+          },
+          {
+            type: "p",
+            text: "The Department of Energy also notes that compressor and fan controls can wear out when a system turns on and off too frequently, so if your AC cycles constantly, have it checked rather than waiting for a breakdown. For routine care before summer, use our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]]. To book a diagnosis, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why is my AC outdoor unit not turning on?",
+        answer:
+          "Common reasons are a tripped breaker, a failed capacitor, a faulty control board or a seized fan or compressor. Check the breaker once, and if the unit still does not start, switch the AC off and call a technician.",
+      },
+      {
+        question: "Is it safe to clean the outdoor unit myself?",
+        answer:
+          "You can clear leaves and debris from around it, with the power off. Washing the coil, opening the cover or touching the electrical parts is best left to a technician.",
+      },
+      {
+        question: "Why does my outdoor unit keep tripping the breaker?",
+        answer:
+          "A tripping breaker can point to an electrical fault, a failing compressor or fan motor, or a dirty coil making the unit work too hard. Leave the AC off and have it inspected.",
+      },
+      {
+        question: "Can an outdoor unit be repaired, or does it need replacing?",
+        answer:
+          "Many faults, such as capacitors, fan motors, control boards and leaks, can be repaired. Replacement makes more sense when the compressor has failed on an old unit or repeated faults make repair poor value. We tell you honestly which is better.",
+      },
+      {
+        question: "What should I send for an AC outdoor unit repair?",
+        answer:
+          "A photo of the outdoor unit, a photo of its rating label, a short video or description of the noise or fault, and the unit's age if you know it.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+    ],
+    relatedServiceSlugs: ["ac-maintenance-repair", "ac-cleaning"],
+  },
+  {
+    slug: "air-conditioner-duct-cleaning-near-me-dubai",
+    title: "Air Conditioner Duct Cleaning Near Me in Dubai: How to Choose a Company",
+    metaTitle: "Air Conditioner Duct Cleaning Near Me: Dubai",
+    description:
+      "Looking for air conditioner duct cleaning near me in Dubai? What a proper duct clean includes, the questions to ask and the warning signs to watch for.",
+    keyword: "air conditioner duct cleaning near me",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/duct-cleaning-specialist-ventilation-dubai.jpg",
+      alt: "Specialist cleaning an air conditioner duct system",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "When you search for air conditioner duct cleaning near me, judge the company by its method, not its distance. A proper duct clean inspects the system first, opens access points, uses HEPA or outside-exhausting vacuums, protects your home and comes with a written scope and cost, according to the U.S. EPA.",
+    keyTakeaways: [
+      "Distance matters less than process. Ask what the company will do, not only how soon it can arrive.",
+      "The EPA says a provider should open access ports, inspect the system, use vacuums that exhaust outside or HEPA vacuums, and protect carpets and furnishings.",
+      "Get a written agreement with the total cost and scope before work begins, and compare estimates.",
+      "The EPA says duct cleaning has never been shown to prevent health problems, so clean ducts for a reason, such as visible mould, vermin or heavy debris.",
+    ],
+    sections: [
+      {
+        heading: "Do you need air conditioner duct cleaning at all?",
+        blocks: [
+          {
+            type: "p",
+            text: "Only ducted and central AC systems have ducts. A split AC blows air straight from the indoor unit, so for those the filter, grille and coil matter. If you do have ducts, the U.S. EPA does not recommend routine cleaning. It lists substantial visible mould, vermin infestation and ducts clogged with dust and debris as reasons to clean, and notes that duct cleaning has never been shown to actually prevent health problems.",
+          },
+          {
+            type: "p",
+            text: "Read our guides on [[how often AC ducts should be cleaned|/blog/how-often-clean-ac-ducts-dubai]] and on [[AC vents versus AC ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]] first, so you know whether you need the work.",
+          },
+        ],
+      },
+      {
+        heading: "What should a proper duct cleaning include?",
+        blocks: [
+          {
+            type: "p",
+            text: "According to the EPA, a service provider who cleans your ducts should:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Open access ports or doors so the whole system can be cleaned and inspected.",
+              "Inspect the system before cleaning.",
+              "Use vacuum equipment that exhausts particles outside the home, or HEPA vacuuming equipment if the vacuum exhausts inside.",
+              "Protect carpets and furnishings during the work.",
+              "Use well-controlled brushing of duct surfaces together with contact vacuum cleaning to loosen dust.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[AC duct cleaning service|/services/ac-duct-cleaning]] covers the supply and return ducts, the grilles and diffusers, the filters and the drain tray and condensate drain, with floors and furniture protected while we work.",
+          },
+        ],
+      },
+      {
+        heading: "What should you ask when choosing air conditioner duct cleaning near me?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Have you cleaned systems like mine, and can you give references?",
+              "What will you do to protect my home, family and pets during the work?",
+              "Will you inspect first, and can you show me the problem you are proposing to fix?",
+              "Will you give me a written agreement with the total cost and the scope before work begins?",
+              "If you charge by the hour, how many hours or days will the job take?",
+            ],
+          },
+          {
+            type: "p",
+            text: "The EPA suggests getting estimates from at least three providers and checking references. That applies to any company, however close it is to you.",
+          },
+        ],
+      },
+      {
+        heading: "What are the warning signs when choosing a duct cleaner?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Claims that duct cleaning will definitely prevent illness. The EPA says it has never been shown to prevent health problems.",
+              "Pressure to apply chemical biocides or sealants inside your ducts. The EPA says you should fully understand the pros and cons before agreeing.",
+              "Reports of mould you are not shown. The EPA advises asking the provider to show you any mould they say exists.",
+              "No inspection and no written scope or cost before work starts.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which do you need: duct cleaning, vent cleaning or AC cleaning?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Duct cleaning: the hidden supply and return ducts of a ducted or central system, done when there is visible mould, vermin or heavy dust and debris.",
+              "Vent and grille cleaning: the visible openings, which you can often wipe yourself. Our guide on [[AC vents versus AC ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]] explains the difference.",
+              "AC cleaning: the filters, coil, blower, drain tray and outdoor unit, which every AC type needs and which keeps cooling working.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The Department of Energy notes that a clogged filter restricts airflow, and ENERGY STAR advises checking the air filter once a month. Start there before you pay for anything bigger. A company that recommends full duct cleaning without looking at the filter, coil and drain first is worth questioning.",
+          },
+        ],
+      },
+      {
+        heading: "What does near me mean for duct cleaning in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Nearby helps with scheduling, but it says nothing about quality. Our technicians work across Dubai, so the useful questions are about method and scope. Tell us your property type, whether the AC is ducted or central, and how many vents you have, ideally with a photo of a grille, and we can say what is involved. To start, [[contact us|/contact]]. If you only need vents and filters cleaned, our [[AC cleaning service|/services/ac-cleaning]] may be enough.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I find air conditioner duct cleaning near me in Dubai?",
+        answer:
+          "Look for companies that work in your area, then judge them on method: an inspection first, access points opened, HEPA or outside-exhausting vacuums, protection for your home and a written scope and cost.",
+      },
+      {
+        question: "Does every AC need duct cleaning?",
+        answer:
+          "No. Split ACs have no ducts. For ducted or central systems, the EPA does not recommend routine cleaning, only when there is visible mould, vermin or ducts clogged with dust and debris.",
+      },
+      {
+        question: "Should I get more than one quote?",
+        answer:
+          "Yes. The EPA advises getting estimates from at least three providers, checking references and asking for a written agreement with the total cost and scope.",
+      },
+      {
+        question: "Is duct cleaning the same as cleaning the vents?",
+        answer:
+          "No. Vents and grilles are the visible openings you can wipe yourself. Ducts are the hidden channels behind them, which need specialist equipment.",
+      },
+      {
+        question: "Do you inspect before cleaning the ducts?",
+        answer:
+          "Yes. We inspect first, clean what needs cleaning and confirm the quote before work starts.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: Should you have the air ducts in your home cleaned?",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned",
+      },
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["ac-duct-cleaning", "ac-cleaning"],
+  },
+  {
+    slug: "ac-cleaning-in-jvc-dubai",
+    title: "AC Cleaning in JVC, Dubai: What to Expect for Apartments and Townhouses",
+    metaTitle: "AC Cleaning in JVC, Dubai: What to Expect",
+    description:
+      "AC cleaning in JVC, Dubai: what is cleaned, how often to do it, what to prepare in an apartment or townhouse and what to send us to get a quote.",
+    keyword: "ac cleaning in jvc",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/ac-cleaning-technician-washing-split-unit-dubai.jpg",
+      alt: "Technician washing a split AC indoor unit during an AC cleaning visit",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "AC cleaning in JVC covers the indoor filters, coil, blower and drain tray, plus the outdoor unit and the condensate drain. Apartments and townhouses in Jumeirah Village Circle usually have split units, so several can be cleaned in one visit. ENERGY STAR advises checking filters once a month.",
+    keyTakeaways: [
+      "AC cleaning covers the filters, coil, blower, drain tray, outdoor condenser coil and the drain line, not only the visible grille.",
+      "Jumeirah Village Circle has mid-rise apartment buildings and townhouse clusters, so jobs range from one or two split units to several in one home.",
+      "ENERGY STAR says to check the air filter once a month and to keep indoor and outdoor units clear of dust and debris.",
+      "Send a photo of each unit and the number of units, and we can quote for the whole home.",
+    ],
+    sections: [
+      {
+        heading: "What does AC cleaning in JVC include?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Indoor unit: filters, coil, blower and drain tray cleaned.",
+              "Outdoor unit: the condenser coil cleaned of dust and debris.",
+              "Drain line: the condensate line cleared so water drains away.",
+              "Performance check: airflow and cooling checked after cleaning.",
+              "Unit types: split, ducted and central AC units.",
+              "Several units in a single visit.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[AC cleaning service|/services/ac-cleaning]] works in Jumeirah Village Circle and across Dubai. See our page for the [[Jumeirah Village Circle area|/areas/jumeirah-village-circle]] for the services we offer there.",
+          },
+        ],
+      },
+      {
+        heading: "Why does the AC in a JVC apartment or townhouse need cleaning?",
+        blocks: [
+          {
+            type: "p",
+            text: "Cooling runs for much of the year in Dubai, so filters and coils collect dust. The U.S. Department of Energy says a clogged filter restricts airflow and reduces the unit's ability to cool, and a clogged drain is a separate problem it asks you to check. ENERGY STAR adds that keeping indoor and outdoor units clear of dust and debris is vital for the best performance.",
+          },
+          {
+            type: "p",
+            text: "In the mid-rise apartment buildings and townhouse clusters of Jumeirah Village Circle, a home often has more than one split unit, one for the living room and one for each bedroom, so it helps to have them all cleaned together.",
+          },
+        ],
+      },
+      {
+        heading: "How often should you have the AC cleaned in JVC?",
+        blocks: [
+          {
+            type: "p",
+            text: "There is no single interval. ENERGY STAR advises checking the air filter once a month and cleaning or replacing it if it is dirty. A professional clean of the coils, drain and outdoor unit is usually timed before the hot months, as our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]] explains. Clean sooner if airflow is weak, the unit smells musty, or water drips from the indoor unit. Water is covered in our guide on a [[split AC leaking water|/blog/split-ac-leaking-water-indoor-unit]].",
+          },
+        ],
+      },
+      {
+        heading: "What does AC cleaning fix, and what does it not?",
+        blocks: [
+          {
+            type: "p",
+            text: "Cleaning helps with weak airflow, a musty smell, a dusty indoor unit and a drain that backs up. ENERGY STAR warns that a neglected filter can increase energy costs and damage equipment, leading to early failure, so cleaning also protects the unit. It will not fix a refrigerant leak, a failed fan or a faulty compressor.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Weak cooling after a clean: have the gas level and the outdoor unit checked. See our guides on [[AC gas filling in Dubai|/blog/ac-gas-filling-station-near-me-dubai]] and [[AC outdoor unit repair|/blog/ac-outdoor-unit-repair-dubai]].",
+              "Ducted or central system with visible mould or heavy dust: see our guide on [[air conditioner duct cleaning|/blog/air-conditioner-duct-cleaning-near-me-dubai]].",
+              "Water dripping inside: the drain line or tray is the likely cause, which is part of the clean.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you prepare for the visit?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Clear space around each indoor unit so the technician can reach it, and move delicate furniture away.",
+              "Note how many AC units you have and where they are.",
+              "Check how the technician will reach the outdoor units, whether on a balcony, a roof or at ground level, and ask the building management if access has to be arranged.",
+              "Tell us about any problem: weak cooling, noise, smell or leaks.",
+              "Be available, or arrange access, for the whole visit.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you get an AC cleaning quote in JVC?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send us a photo of each indoor unit, the number of units, whether any are ducted or central, and your building or community in JVC. We confirm the price before work starts. For faults beyond cleaning, such as weak cooling after a clean or a suspected gas leak, our [[AC maintenance and repair service|/services/ac-maintenance-repair]] diagnoses the cause. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you offer AC cleaning in JVC?",
+        answer:
+          "Yes. We clean split, ducted and central AC units in apartments and townhouses in Jumeirah Village Circle and across Dubai.",
+      },
+      {
+        question: "How many AC units can be cleaned in one visit?",
+        answer:
+          "Several. Multi-unit cleaning in a single visit is part of the service, so tell us how many units you have and we will quote for all of them.",
+      },
+      {
+        question: "Does AC cleaning include the outdoor unit?",
+        answer:
+          "Yes. We clean the outdoor condenser coil as well as the indoor filters, coil, blower, drain tray and drain line.",
+      },
+      {
+        question: "How often should I clean my AC filters?",
+        answer:
+          "ENERGY STAR advises checking the air filter once a month and cleaning or changing it when it is dirty.",
+      },
+      {
+        question: "My AC is still not cooling well after cleaning. What now?",
+        answer:
+          "The problem may be a gas leak, a faulty fan or a compressor fault rather than dirt. Our AC maintenance and repair service diagnoses the cause and tells you whether it can be repaired.",
+      },
+    ],
+    sources: [
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
+      {
+        label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
+        url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["ac-cleaning", "ac-maintenance-repair"],
+  },
+  {
+    slug: "oven-repair-in-dubai",
+    title: "Oven Repair in Dubai: Why Your Oven Won't Heat and What Can Be Fixed",
+    metaTitle: "Oven Repair in Dubai: Won't Heat? Causes & Fixes",
+    description:
+      "Oven repair in Dubai: why an oven won't heat, heats unevenly or won't switch on, what you can check safely and what a technician can repair or replace.",
+    keyword: "oven repair in dubai",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/oven-element-multimeter-testing-dubai.jpg",
+      alt: "Technician testing an oven heating element with a multimeter",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Oven repair in Dubai usually comes down to one part: the heating element, thermostat or temperature sensor, door seal, fan or control board. Check the isolator and that no clock or lock setting is blocking heat, then call a technician. If a gas oven smells of gas, leave and call for help.",
+    keyTakeaways: [
+      "Most oven faults are a single failed part, such as an element, sensor, thermostat, fan or control board, which a technician can often replace.",
+      "You can safely check the isolator switch, the controls and the door seal. Don't open the back or sides of an electric oven.",
+      "For a gas oven, a gas smell means leave the property and call your gas supplier or Civil Defence on 997, according to Gulf News.",
+      "Never leave cooking unattended. NFPA says unattended cooking is by far the leading factor in cooking fires.",
+    ],
+    sections: [
+      {
+        heading: "Why is my oven not heating?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "No power: the oven's isolator switch or breaker is off, or the plug is loose.",
+              "A failed heating element: the top or bottom element no longer glows or heats, a common fault in electric ovens.",
+              "A faulty thermostat or temperature sensor: the oven heats too little, too much or switches off early.",
+              "A worn door seal: heat escapes, so the oven is slow to heat or uneven.",
+              "A failed fan: a fan oven that heats unevenly or makes a noise.",
+              "A control board or timer fault: the display is blank, the oven ignores settings or shows an error code.",
+              "A gas oven that does not light: the igniter or the gas supply to the oven has a fault.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What can you check yourself before calling for oven repair?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Check that the oven's isolator switch and the breaker are on.",
+              "Look at the display. Some ovens have a child lock, a demo mode or a timer setting that stops them heating.",
+              "Check the door closes fully and that the seal is not torn or hanging loose.",
+              "Make sure the correct function is selected, and try a different function to see whether only one element is affected.",
+              "Write down any error code and take a photo of the model label, usually inside the door frame or on the back edge.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Don't remove the back or side panels of an electric oven, and don't try to replace an element while the oven is connected. Leave the electrical parts to a technician.",
+          },
+        ],
+      },
+      {
+        heading: "What if a gas oven smells of gas?",
+        blocks: [
+          {
+            type: "p",
+            text: "Treat it as an emergency, not a repair job. A Gulf News guide to LPG safety in the UAE advises that if you smell gas you should not switch electrical appliances, lights or fans on or off, because sparks can ignite leaked gas. Turn off the cylinder valve if it is safe to do so, open doors and windows, leave the property immediately and contact your gas supplier's emergency helpline or call UAE Civil Defence on 997. Never use a match, lighter or flame to check for a leak.",
+          },
+          {
+            type: "p",
+            text: "The same guidance says to arrange an inspection if gas appliances produce unusual flames, smells or poor performance.",
+          },
+        ],
+      },
+      {
+        heading: "Which oven faults does oven repair in Dubai cover?",
+        blocks: [
+          {
+            type: "p",
+            text: "Most can be repaired by replacing the failed part. Technicians commonly replace heating elements, thermostats and temperature sensors, door seals and hinges, fans and control boards. The technician diagnoses the fault first, then tells you whether repair or replacement makes more sense once they know the oven's age, the cost of the part and the condition of the rest of the oven.",
+          },
+          {
+            type: "p",
+            text: "Our [[appliance repair service|/services/appliance-repair]] covers oven and cooker repair with fault diagnosis, replacement of worn parts and advice on repair versus replacement. Our page on [[oven and cooker repair|/services/appliance-repair/oven-cooker-repair]] explains what the visit involves.",
+          },
+        ],
+      },
+      {
+        heading: "What should you send when you ask for oven repair?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A photo of the whole oven and one of the model label.",
+              "What it does or doesn't do: no heat, uneven heat, tripping breaker, error code, noise or smell.",
+              "Whether it is electric or gas, built in or freestanding.",
+              "How old it is, if you know.",
+            ],
+          },
+          {
+            type: "p",
+            text: "This lets us bring the right parts and quote before we start. If the oven is working but baked-on grease and smoke are the problem, that is a cleaning job, covered in our [[kitchen deep cleaning guide|/blog/kitchen-deep-cleaning-dubai]]. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why is my oven not heating up?",
+        answer:
+          "The usual causes are no power at the isolator or breaker, a failed heating element, a faulty thermostat or sensor, or a control board fault. A technician can test each part and replace the one that has failed.",
+      },
+      {
+        question: "Why does my oven heat unevenly?",
+        answer:
+          "A worn door seal, a failed fan in a fan oven or a faulty thermostat or sensor can all cause uneven heat. A technician can tell which by testing.",
+      },
+      {
+        question: "Is it safe to repair an oven myself?",
+        answer:
+          "Checking the switch, the controls and the door seal is fine. Anything involving the oven's electrical parts or gas connections should be left to a technician.",
+      },
+      {
+        question: "What should I do if my gas oven smells of gas?",
+        answer:
+          "Don't switch anything on or off. Turn off the cylinder valve if it is safe, open doors and windows, leave the property and call your gas supplier's emergency helpline or Civil Defence on 997, according to Gulf News.",
+      },
+      {
+        question: "Is it better to repair or replace an oven?",
+        answer:
+          "If a single part has failed and the oven is otherwise in good condition, repair usually makes sense. If several parts are failing on an old oven, replacement may be better. We diagnose first and give you an honest view.",
+      },
+    ],
+    sources: [
+      {
+        label: "Gulf News: Gas cylinder safety in UAE, essential LPG tips every resident should know",
+        url: "https://gulfnews.com/living-in-uae/safety-security/uae-gas-cylinder-safety-tips-lpg-home-guide-1.500630243",
+      },
+      {
+        label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
+        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["appliance-repair", "electrical"],
+  },
+  {
+    slug: "cooker-repair-dubai",
+    title: "Cooker Repair Dubai: Gas and Electric Cooker Faults Explained",
+    metaTitle: "Cooker Repair Dubai: Gas & Electric Faults",
+    description:
+      "Cooker repair Dubai guide: burners that won't light, weak or yellow flames, gas smells and electric hob faults. What is safe to check and when to call.",
+    keyword: "cooker repair dubai",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/oven-element-multimeter-testing-dubai.jpg",
+      alt: "Technician testing a cooker oven element during a repair visit",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Cooker repair in Dubai starts with safety. If a gas cooker smells of gas, leave and call your gas supplier or Civil Defence on 997. For a burner that won't light, a weak or yellow flame or a stiff knob, stop using it and have it inspected. Electric hobs and ovens are diagnosed part by part.",
+    keyTakeaways: [
+      "A gas smell is an emergency: don't switch anything on or off, open doors and windows, leave and call your gas supplier or Civil Defence on 997, according to Gulf News.",
+      "Gulf News also advises arranging an inspection if gas appliances produce unusual flames, smells or poor performance.",
+      "In the US, NFPA found that ranges or cooktops were involved in 53 percent of reported home cooking fires in 2017 to 2021, and that unattended cooking is the leading factor.",
+      "The hose, regulator and connections on an LPG cooker should be checked regularly and replaced when old or damaged.",
+    ],
+    sections: [
+      {
+        heading: "Which faults does cooker repair in Dubai cover on gas cookers?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A burner that won't light, or the igniter clicks but there is no flame.",
+              "A weak, uneven or yellow flame instead of a steady blue one.",
+              "A burner that lights and then goes out.",
+              "A knob that is stiff, loose or won't turn.",
+              "A gas smell at the cooker, hose or cylinder.",
+              "An oven that won't light or won't hold its temperature.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Some of these, such as a clogged burner or a worn igniter, are routine repairs. A gas smell is not, and neither is a flame that has changed. A Gulf News guide to LPG safety in the UAE advises arranging an inspection if gas appliances produce unusual flames, smells or poor performance.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do if your cooker smells of gas?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Don't switch electrical appliances, lights or fans on or off, because sparks can ignite leaked gas.",
+              "Turn off the cylinder valve if it is safe to do so.",
+              "Open doors and windows to ventilate.",
+              "Leave the property immediately.",
+              "Contact your gas supplier's emergency helpline or call UAE Civil Defence on 997.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Never use a match, lighter or flame to check for a leak. Don't use the cooker again until it has been inspected and the cause has been fixed.",
+          },
+        ],
+      },
+      {
+        heading: "What can you check on an LPG cooker yourself?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Check the hose, regulator and connections regularly for cracks, damage or signs of leaks.",
+              "Use only approved regulators and hoses recommended for the cylinder, and replace old, damaged or expired ones.",
+              "Keep the kitchen ventilated while cooking.",
+              "Turn off the cooker knobs and the cylinder valve when not in use, especially before leaving home or going to sleep.",
+              "Clean spills and boiled-over food from around the burners so the flame ports don't clog.",
+            ],
+          },
+          {
+            type: "p",
+            text: "These points come from the same Gulf News safety guide. Hoses, regulators and the cylinder are supply items, so for a suspected leak at the cylinder or hose, contact your gas supplier. A cooker that is faulty in itself is a repair job, covered by our [[appliance repair service|/services/appliance-repair]].",
+          },
+        ],
+      },
+      {
+        heading: "What are the common electric cooker and hob faults?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A hob zone or ring that doesn't heat, or heats weakly.",
+              "A knob or touch control that doesn't respond, or an error code on the display.",
+              "The oven part not heating, heating unevenly or not holding temperature. See our guide on [[oven repair in Dubai|/blog/oven-repair-in-dubai]].",
+              "The breaker tripping when the cooker is switched on.",
+              "A cracked glass or ceramic hob surface.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Switch an electric cooker off at the isolator before you do anything else, and leave the wiring and elements to a technician. A breaker that keeps tripping needs attention, and if a socket or plug feels hot or smells burnt, stop using the cooker. Our [[electrical service|/services/electrical]] can check the circuit if the fault is in the supply.",
+          },
+        ],
+      },
+      {
+        heading: "Why does a cooker fault matter for safety?",
+        blocks: [
+          {
+            type: "p",
+            text: "Cooking equipment is a leading source of home fires. NFPA found that, in the US between 2017 and 2021, ranges or cooktops were involved in 53 percent of reported home cooking fires and 88 percent of cooking fire deaths, and that unattended cooking was by far the leading factor. A faulty cooker adds to the risk, and the same Gulf News guide says never to leave cooking unattended while a gas stove is switched on.",
+          },
+          {
+            type: "p",
+            text: "To book a cooker repair, send a photo of the cooker and its model label, say whether it runs on gas or electricity and describe the fault, then [[contact us|/contact]]. We diagnose first and confirm the price before work starts.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why won't my gas cooker light?",
+        answer:
+          "Common causes are a clogged burner, a worn or dirty igniter, an empty cylinder or a faulty valve. If the igniter clicks but nothing lights and you smell gas, turn off the cylinder valve, ventilate and call for help.",
+      },
+      {
+        question: "Why is my gas flame yellow instead of blue?",
+        answer:
+          "A changed or yellow flame can mean a dirty burner or a problem with the gas mix. Gulf News advises arranging an inspection when gas appliances produce unusual flames, so stop using the burner and have it checked.",
+      },
+      {
+        question: "Who do I call if I smell gas?",
+        answer:
+          "Leave the property and contact your gas supplier's emergency helpline or UAE Civil Defence on 997, according to Gulf News. Don't switch any electrical appliance, light or fan on or off.",
+      },
+      {
+        question: "How often should I check my LPG hose and regulator?",
+        answer:
+          "Gulf News advises checking the hose, regulator and connections regularly for cracks, damage or signs of leaks, and replacing old, damaged or expired ones.",
+      },
+      {
+        question: "Do you repair electric cookers and hobs?",
+        answer:
+          "Our appliance repair service covers oven and cooker repair. Send a photo of the cooker and its model label and describe the fault so we can tell you what is involved.",
+      },
+    ],
+    sources: [
+      {
+        label: "Gulf News: Gas cylinder safety in UAE, essential LPG tips every resident should know",
+        url: "https://gulfnews.com/living-in-uae/safety-security/uae-gas-cylinder-safety-tips-lpg-home-guide-1.500630243",
+      },
+      {
+        label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
+        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["appliance-repair", "electrical"],
+  },
+  {
+    slug: "stove-oven-repair-dubai",
+    title: "Stove Oven Repair Dubai: Should You Repair or Replace?",
+    metaTitle: "Stove Oven Repair Dubai: Repair or Replace?",
+    description:
+      "Stove oven repair Dubai guide: how to decide between repairing and replacing, what a diagnosis covers and what to prepare before the technician visits.",
+    keyword: "stove oven repair dubai",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/oven-element-multimeter-testing-dubai.jpg",
+      alt: "Technician diagnosing an oven fault with a multimeter before a repair",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "For stove oven repair in Dubai, repair when a single part has failed and the appliance is otherwise sound. Consider replacing it when several parts are failing, repairs keep recurring or a gas fault is unsafe. Ask for a diagnosis and written quote first, then compare it with the cost of a new appliance.",
+    keyTakeaways: [
+      "Stove, hob, cooktop, cooker and range are used for overlapping things. Describe what you have, gas or electric, and send a photo of the model label.",
+      "Repair makes sense for a single failed part on an otherwise good appliance. Replacement makes sense when faults pile up or safety is in doubt.",
+      "A gas smell or an unusual flame is a safety issue first. Follow Civil Defence and gas supplier advice, then arrange an inspection.",
+      "NFPA found that ranges or cooktops were involved in 53 percent of reported US home cooking fires, so don't ignore faults.",
+    ],
+    sections: [
+      {
+        heading: "What does stove oven repair in Dubai cover?",
+        blocks: [
+          {
+            type: "p",
+            text: "People use stove, hob, cooktop, cooker and range for overlapping things. In general, the stove or hob is the burners or rings on top, the oven is the heated cavity below or beside it, and a cooker or range combines the two. A repair visit looks at both: the burners, igniters, knobs, valves and elements on top, and the elements, thermostat, sensor, fan, door seal and controls in the oven.",
+          },
+          {
+            type: "p",
+            text: "For symptoms and causes, see our guides on [[oven repair in Dubai|/blog/oven-repair-in-dubai]] and [[cooker repair in Dubai|/blog/cooker-repair-dubai]]. This guide helps you decide what to do next.",
+          },
+        ],
+      },
+      {
+        heading: "When is it worth repairing a stove or oven?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "One part has failed, such as an element, igniter, knob, door seal or sensor, and the rest of the appliance works.",
+              "The appliance is fairly new, or a good one that has been looked after.",
+              "The part is available and the repair is clearly cheaper than a comparable new appliance.",
+              "The fault is clear to the technician, and they can tell you what will fix it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When should you replace instead?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Several parts are failing at once, or the same faults keep coming back.",
+              "The appliance is old and the repair estimate is close to the price of a new one.",
+              "Parts are hard to find for that model.",
+              "A gas appliance has an unsafe fault that cannot be fixed properly, or the hose, regulator or connections need to be replaced along with it.",
+              "The cooking performance no longer suits you, for example the oven is too small or the hob has too few burners.",
+            ],
+          },
+          {
+            type: "p",
+            text: "We tell you honestly which makes more sense. Our [[appliance repair service|/services/appliance-repair]] includes fault diagnosis, replacement of worn parts and advice on repair versus replacement, and our [[oven and cooker repair page|/services/appliance-repair/oven-cooker-repair]] explains the visit.",
+          },
+        ],
+      },
+      {
+        heading: "What does a diagnosis involve?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "The technician checks the symptoms and the model label.",
+              "The burners, igniters, valves, elements, sensor and controls are tested to find the failed part.",
+              "For gas appliances, the connections, hose and regulator are checked, and safety comes before everything else.",
+              "You are told what has failed, what the repair involves and what it costs, before work starts.",
+              "If you agree, the part is replaced and the appliance is tested.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Gulf News advises arranging an inspection when gas appliances produce unusual flames, smells or poor performance, and says that if you smell gas you should leave the property and call your gas supplier's emergency helpline or UAE Civil Defence on 997.",
+          },
+        ],
+      },
+      {
+        heading: "How can you make a stove or oven last longer?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Wipe up spills and boiled-over food promptly, so they don't block burner ports or bake onto elements.",
+              "Use the extractor while cooking and keep its filters clean, so grease doesn't build up on the controls.",
+              "On a gas stove, check the hose, regulator and connections regularly and replace old or damaged ones, as the Gulf News safety guide advises.",
+              "Don't leave cooking unattended. NFPA says unattended cooking is the leading factor in cooking fires.",
+              "Have a fault looked at early, before a small problem damages other parts.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A regular clean helps too. Our guide on [[kitchen deep cleaning in Dubai|/blog/kitchen-deep-cleaning-dubai]] covers the oven, hob and extractor.",
+          },
+        ],
+      },
+      {
+        heading: "What should you prepare before the visit?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A photo of the appliance and one of its model label.",
+              "A note of whether it runs on gas or electricity.",
+              "The symptoms, error codes and when the problem started.",
+              "Clear access to the appliance. Emptying and cooling the oven helps.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the problem is grease and burnt-on residue rather than a fault, a clean may be all it needs. To book a diagnosis, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is it worth repairing an old oven or stove?",
+        answer:
+          "It depends on the fault and the appliance. If one part has failed and the rest is sound, repair is often worth it. If several parts are failing or the repair is close to the price of a new appliance, replacing it may be better.",
+      },
+      {
+        question: "What is the difference between a stove, a hob and a cooker?",
+        answer:
+          "The stove or hob is the burners or rings on top. The oven is the heated cavity. A cooker or range combines them in one appliance. We repair both parts.",
+      },
+      {
+        question: "How do I know if a stove problem is a safety issue?",
+        answer:
+          "A gas smell, a changed or yellow flame, a hot or burnt-smelling plug or a breaker that keeps tripping are safety issues. Stop using the appliance, follow the gas safety steps if there is a smell and have it inspected.",
+      },
+      {
+        question: "What do you need to diagnose a stove or oven fault?",
+        answer:
+          "A photo of the appliance, a photo of the model label, whether it is gas or electric and a description of the fault, including any error code.",
+      },
+      {
+        question: "Do you confirm the price before repairing?",
+        answer:
+          "Yes. We diagnose the fault first and confirm the price before work starts.",
+      },
+    ],
+    sources: [
+      {
+        label: "Gulf News: Gas cylinder safety in UAE, essential LPG tips every resident should know",
+        url: "https://gulfnews.com/living-in-uae/safety-security/uae-gas-cylinder-safety-tips-lpg-home-guide-1.500630243",
+      },
+      {
+        label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
+        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+      },
+    ],
+    relatedServiceSlugs: ["appliance-repair", "electrical", "deep-cleaning"],
+  },
+  {
+    slug: "bathroom-deep-cleaning-dubai",
+    title: "Bathroom Deep Cleaning in Dubai: What It Covers and How to Do It Right",
+    metaTitle: "Bathroom Deep Cleaning in Dubai: What's Included",
+    description:
+      "Bathroom deep cleaning in Dubai: what is included, how to tackle limescale, grout and mould, what not to mix and when to call a cleaning team.",
+    keyword: "bathroom deep cleaning",
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/bathroom-tile-scrubbing-gloves-dubai.jpg",
+      alt: "Gloved hand scrubbing bathroom tiles during a deep clean",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Bathroom deep cleaning goes beyond a daily wipe: it removes limescale, soap scum, grime in the grout, mould around seals and buildup in drains and fans. Clean with soap and water first, then disinfect if needed, as the CDC advises, and never mix bleach with ammonia or other cleaners.",
+    keyTakeaways: [
+      "A deep clean covers the places a quick wipe misses: grout, shower screens, taps, drains, extractor fans, silicone seals and behind fixtures.",
+      "The CDC advises cleaning with soap and water first and disinfecting afterwards if needed. Cleaning alone removes most harmful viruses and bacteria from surfaces.",
+      "The CDC says never to mix bleach with ammonia or any other cleaner.",
+      "The U.S. EPA says the key to mould control is moisture control, so find out why a bathroom stays damp.",
+    ],
+    sections: [
+      {
+        heading: "What does bathroom deep cleaning include?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Walls, tiles and grout lines scrubbed, not just wiped.",
+              "Limescale removed from taps, showerheads, glass screens and the base of the shower.",
+              "Toilet, basin, bath and shower cleaned inside and out, including under rims and behind the bowl.",
+              "Drains and floor drains cleared of hair and buildup.",
+              "Extractor fan cover and grille cleaned.",
+              "Silicone seals checked for mould and discolouration.",
+              "Mirrors, glass and fittings cleaned and polished.",
+              "Floor scrubbed and rinsed.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[deep cleaning service|/services/deep-cleaning]] covers bathroom cleaning and limescale removal as part of a wider deep clean, and our page on [[bathroom deep cleaning|/services/deep-cleaning/bathroom-deep-cleaning]] explains what is done. See also our guide to [[what deep cleaning in Dubai includes|/blog/deep-cleaning-dubai-what-included]].",
+          },
+        ],
+      },
+      {
+        heading: "How do you deep clean a bathroom step by step?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Open a window or switch on the extractor fan, and remove toiletries, mats and towels.",
+              "Spray the surfaces with a bathroom cleaner suited to them and leave it for the time stated on the label.",
+              "Clean from top to bottom: fittings and glass, then tiles and grout, then the bath or shower, basin and toilet, then the floor.",
+              "Use a brush on grout lines and around taps, and a non-scratch pad on glass and fittings.",
+              "Rinse well and dry glass and chrome to prevent water marks.",
+              "Clear the drains and wipe the extractor fan cover.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The CDC says to clean surfaces with soap and water, or a cleaning product suited to the surface, before disinfecting, and that cleaning alone removes most harmful viruses and bacteria. Disinfect afterwards if you need to, following the product label.",
+          },
+        ],
+      },
+      {
+        heading: "How do you remove limescale in a Dubai bathroom?",
+        blocks: [
+          {
+            type: "p",
+            text: "White crust on taps, screens and tiles is usually limescale left when hard water dries. The U.S. Geological Survey explains that hardness comes from dissolved calcium and magnesium. Use a descaler made for bathrooms on the type of surface, check the label and test a small area first, because some products damage stone, chrome or coatings. Our guide on [[hard water and limescale in Dubai|/blog/hard-water-dubai-taps-heaters]] explains why scale returns.",
+          },
+          {
+            type: "p",
+            text: "Wiping the glass and taps dry after use slows scale from building up again.",
+          },
+        ],
+      },
+      {
+        heading: "How do you deal with mould and black grout?",
+        blocks: [
+          {
+            type: "p",
+            text: "The U.S. EPA says the key to mould control is moisture control. A bathroom that stays damp grows mould again after cleaning, so use the extractor fan, wipe wet surfaces and look for the cause, such as a leaking pipe, a failed seal or poor ventilation. If mould keeps returning on a ceiling or wall, or the surface is damp or stained, the source may be a leak, as our guides on [[bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] and [[hidden water leaks|/blog/water-leak-detection-hidden-leaks-dubai]] explain.",
+          },
+          {
+            type: "p",
+            text: "If you use bleach, the CDC says never to mix bleach with ammonia or any other cleaner, and to use it in a ventilated space. Grout that stays stained after scrubbing may need re-grouting. See our guide on [[regrouting or retiling|/blog/regrouting-vs-retiling-dubai]].",
+          },
+        ],
+      },
+      {
+        heading: "When should you call a bathroom deep cleaning team?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Heavy limescale, stained grout or mould you can't shift.",
+              "Before moving in or out, or before a handover. Our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]] covers the whole home.",
+              "After renovation, when dust and grout haze stay on tiles and fittings.",
+              "Several bathrooms to do in one visit.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Send us a photo of the bathroom and tell us how many you have, and we confirm the price before work starts. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the difference between bathroom cleaning and bathroom deep cleaning?",
+        answer:
+          "Regular cleaning wipes the visible surfaces. A deep clean scrubs the grout, removes limescale and mould, clears the drains and cleans the extractor fan, seals and the places behind and under fixtures.",
+      },
+      {
+        question: "Can I mix bleach with other cleaners to make them stronger?",
+        answer:
+          "No. The CDC says never to mix bleach with ammonia or any other cleaner. Use one product at a time, rinse between products and ventilate the room.",
+      },
+      {
+        question: "Do I need to disinfect the bathroom after cleaning?",
+        answer:
+          "The CDC says cleaning with soap and water first removes most harmful viruses and bacteria from surfaces. Disinfect afterwards if you need to, such as when someone is sick, and follow the label.",
+      },
+      {
+        question: "Why does limescale keep coming back?",
+        answer:
+          "Hard water leaves dissolved calcium and magnesium behind when it dries. Drying glass and taps after use slows it, and a descaler removes what has built up.",
+      },
+      {
+        question: "Why does mould come back after I clean it?",
+        answer:
+          "Because the moisture is still there. The EPA says the key to mould control is moisture control, so use the fan, wipe wet surfaces and check for leaks or failed seals.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. CDC: Cleaning and disinfecting your home",
+        url: "https://www.cdc.gov/hygiene/cleaning/cleaning-your-home.html",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "U.S. Geological Survey: Hardness of water",
+        url: "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+      },
+    ],
+    relatedServiceSlugs: ["deep-cleaning", "plumbing", "tiling"],
+  },
+  {
+    slug: "post-construction-floor-cleaning-dubai",
+    title: "Post-Construction Floor Cleaning in Dubai: Dust, Cement and Grout Haze",
+    metaTitle: "Post-Construction Floor Cleaning in Dubai",
+    description:
+      "Post-construction floor cleaning in Dubai: how to remove dust, cement, paint and grout haze safely, in the right order, and when to call a cleaning team.",
+    keyword: "post construction floor cleaning",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/post-renovation-dust-vacuum-cleaning-dubai.jpg",
+      alt: "Cleaner vacuuming fine construction dust from a floor after renovation",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Post-construction floor cleaning removes dust, cement, adhesive, paint and grout haze after the trades finish. Vacuum dry dust first with a HEPA vacuum, then clean with wet methods and match the cleaner to the floor. OSHA's construction rules warn against dry sweeping and compressed air where dust is a hazard.",
+    keyTakeaways: [
+      "Do the floors last, after painting, fixing and any dusty work are finished, and clean top to bottom.",
+      "Start with a HEPA-filtered vacuum, then wet methods. OSHA's silica standard for construction says not to allow dry sweeping or dry brushing where it could add to exposure, unless wet sweeping, HEPA vacuuming or other methods are not feasible.",
+      "OSHA also says compressed air must not be used to clean surfaces, except where a ventilation system captures the dust or no alternative is feasible.",
+      "Match the cleaner to the floor. Check the label and test a small area before using strong or acidic products.",
+    ],
+    sections: [
+      {
+        heading: "What is post-construction floor cleaning?",
+        blocks: [
+          {
+            type: "p",
+            text: "After building, fit-out or renovation, floors carry a mix of fine dust, cement and plaster residue, paint splashes, adhesive, silicone smears and a white film left by grout or tile adhesive, often called grout haze. Ordinary mopping spreads the dust around and can scratch the surface, so the job has a set order.",
+          },
+          {
+            type: "p",
+            text: "It is part of our wider [[post-renovation cleaning|/services/deep-cleaning/post-renovation-cleaning]] and sits within our [[deep cleaning service|/services/deep-cleaning]], which covers cleaning after renovation or painting.",
+          },
+        ],
+      },
+      {
+        heading: "In what order should construction cleaning be done?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Wait until painting, fixing, tiling and any other dusty work are finished.",
+              "Remove debris, offcuts, protective sheets and tape.",
+              "Dust high surfaces first, such as ceilings, lights, ledges and frames, so dust falls to the floor, not onto clean surfaces.",
+              "Vacuum the floor with a HEPA-filtered vacuum, including the edges, skirting and corners.",
+              "Remove the stubborn residue: scrape paint and adhesive carefully, and treat cement and grout haze with a suitable product.",
+              "Clean with wet methods, rinse and dry the floor.",
+              "Do a final inspection in good light and repeat any missed areas.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Why avoid dry sweeping and compressed air?",
+        blocks: [
+          {
+            type: "p",
+            text: "Construction dust can contain fine particles that are hazardous to breathe, and dry methods throw them into the air. OSHA's construction standard for respirable crystalline silica, 29 CFR 1926.1153, says employers shall not allow dry sweeping or dry brushing where it could contribute to exposure, unless wet sweeping, HEPA-filtered vacuuming or other methods that minimise exposure are not feasible. It also says compressed air shall not be used to clean clothing or surfaces, with narrow exceptions.",
+          },
+          {
+            type: "p",
+            text: "That standard governs workers on construction sites in the US, but the principle applies in a home or office too: capture the dust with a HEPA vacuum or damp methods instead of blowing or brushing it into the air. The standard defines a HEPA filter as one that is at least 99.97 percent efficient at removing particles of 0.3 micrometres. Open windows while you work, and wear a suitable mask.",
+          },
+        ],
+      },
+      {
+        heading: "How do you choose the right cleaner for the floor?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Porcelain and ceramic tiles: usually tolerate cleaners made for tiles, but check the label.",
+              "Marble and natural stone: avoid strong or acidic products, which can etch some stones. Test a small hidden area and use a stone-safe cleaner.",
+              "Wood and laminate: use as little water as possible and dry the floor straight away.",
+              "Vinyl and epoxy: use the cleaner the manufacturer recommends and avoid scraping that can scratch.",
+              "Grout haze: choose a product made for the grout or tile type, and rinse thoroughly afterwards.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a product's label does not mention your floor type, ask before you use it. Never mix cleaning products. If tiles are cracked or hollow-sounding after the work, our guide on [[regrouting or retiling|/blog/regrouting-vs-retiling-dubai]] explains your options.",
+          },
+        ],
+      },
+      {
+        heading: "When should you hire a post-construction cleaning team?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The renovation was large, or dust has settled through the whole property.",
+              "You need floors, windows, kitchens and bathrooms cleaned to a handover standard.",
+              "The floors are stone, wood or another surface that is easy to damage.",
+              "You are moving in or handing the property over soon. See our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]] and [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]].",
+            ],
+          },
+          {
+            type: "p",
+            text: "Tell us the size of the property, the floor types and what work was done, ideally with photos, and we confirm the price before work starts. To book, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When should post-construction cleaning be done?",
+        answer:
+          "After all the trades have finished, including painting, tiling and fixing. Cleaning earlier means dust settles again and the floors need redoing.",
+      },
+      {
+        question: "Why shouldn't I sweep construction dust with a broom?",
+        answer:
+          "Dry sweeping throws fine dust into the air. OSHA's construction standard says not to allow dry sweeping where it could contribute to exposure, unless wet sweeping, HEPA vacuuming or other methods are not feasible. Use a HEPA vacuum and damp cleaning instead.",
+      },
+      {
+        question: "How do I remove the white haze left on tiles after grouting?",
+        answer:
+          "Grout haze is a film left by grout or adhesive. Use a product made for the tile and grout type, follow the label, test a small area and rinse well.",
+      },
+      {
+        question: "Can I use acid on marble floors after construction?",
+        answer:
+          "Be careful. Acidic products can etch some natural stones. Test a hidden area first, use a stone-safe cleaner or ask a cleaning team to handle it.",
+      },
+      {
+        question: "What should I send to get a quote for post-construction cleaning?",
+        answer:
+          "The size of the property, the floor types, what work was done and a few photos. We confirm the price before work starts.",
+      },
+    ],
+    sources: [
+      {
+        label: "OSHA: 29 CFR 1926.1153, Respirable crystalline silica (construction)",
+        url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153",
+      },
+    ],
+    relatedServiceSlugs: ["deep-cleaning", "tiling", "renovation-fit-out"],
+  },
+  {
+    slug: "door-repair-dubai",
+    title: "Door Repair in Dubai: What Can Be Fixed and When to Replace",
+    metaTitle: "Door Repair in Dubai: What Can Be Fixed",
+    description:
+      "Door repair in Dubai: fixing doors that stick, sag, won't latch or have damaged edges and locks, what a carpenter can repair and when to replace the door.",
+    keyword: "door repair",
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/lock-repair-screwdriver-door-dubai.jpg",
+      alt: "Carpenter repairing a door lock and latch with a screwdriver",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Door repair in Dubai covers most problems: a door that sticks, drags, sags, won't latch or has a loose handle or damaged edge. A carpenter adjusts hinges, strike plates and fitting, repairs or replaces hardware and refinishes the wood. Replace the door when it is warped, rotted or too damaged to repair.",
+    keyTakeaways: [
+      "Sticking, dragging and sagging are usually fixed by adjusting the hinges, strike plate or door fit, not by replacing the door.",
+      "Wood takes up and gives off moisture, so a door can swell in damp air and shrink in dry air, according to the U.S. Forest Products Laboratory.",
+      "Replace a door when the damage is structural, such as a warped slab, rot or a split frame that won't hold hardware.",
+      "In a rented home, ask the landlord first. Dubai Law No. 26 of 2007 makes the landlord responsible for repairs affecting use, and tenants may not make changes without permission.",
+    ],
+    sections: [
+      {
+        heading: "What door problems can be repaired?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "A door that sticks, rubs or drags on the frame or floor.",
+              "A door that sags or has dropped on its hinges.",
+              "A door that won't latch, or the latch doesn't line up with the strike plate.",
+              "A loose or broken handle, hinge or latch.",
+              "A damaged edge, a split panel, a dented or peeling veneer.",
+              "A swollen bottom edge from water.",
+              "A lock that sticks or won't turn. See our guide on [[changing locks in Dubai|/blog/change-locks-moving-into-new-home-dubai]].",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[carpentry service|/services/carpentry]] covers door repairs, adjustment and replacement, plus hinge, lock and handle fitting, and wood repair and refinishing. Our [[door repair and adjustment page|/services/carpentry/door-repair-adjustment]] explains what the visit involves.",
+          },
+        ],
+      },
+      {
+        heading: "Why do doors stick or stop closing?",
+        blocks: [
+          {
+            type: "p",
+            text: "Wood is not a fixed size. The U.S. Forest Products Laboratory's Wood Handbook explains that the moisture in wood tends to come into balance with the humidity of the surrounding air, so doors swell in damp conditions and shrink when the air is dry. Hinge screws that loosen, a frame that has moved and a door that has dropped can also stop it closing squarely. Our guide on [[why doors stick and swell in Dubai|/blog/why-doors-stick-swell-dubai]] explains the causes in detail.",
+          },
+        ],
+      },
+      {
+        heading: "How are common door problems fixed?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Sagging door: tighten or replace the hinge screws, use longer screws into the frame or shim a hinge, then check the gaps.",
+              "Sticking door: find where it rubs, check the hinges first, then plane or sand the edge only if it is still tight, and seal the bare wood.",
+              "Door that won't latch: adjust the strike plate or move it so the latch lines up.",
+              "Loose handle or lock: tighten the fixings, or replace the hardware if it is worn.",
+              "Damaged edge or panel: fill, repair and refinish, or replace the damaged section.",
+              "Swollen bottom edge: dry and repair, then seal the edge so it doesn't take up water again.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Planing a door that is only temporarily swollen can leave a gap when it dries, so a carpenter checks the cause before cutting wood. Repaired and refinished doors can be repainted. Our [[painting service|/services/painting]] handles interior and entrance doors.",
+          },
+        ],
+      },
+      {
+        heading: "When should you replace the door instead?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "The door is warped or twisted so it will not sit flat in the frame.",
+              "The wood is rotted, split or crumbling where hinges and locks fix to it.",
+              "The frame is damaged and can no longer hold the door.",
+              "The repair would cost about as much as a new door, or the door no longer suits the room.",
+              "You want a different type of door, such as a solid or fire-rated door.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our carpenters tell you honestly whether repair or replacement makes more sense. If the door is glass or aluminium, such as a sliding door, send us a photo and we will say what is involved.",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for door repairs in a rented home?",
+        blocks: [
+          {
+            type: "p",
+            text: "Check your tenancy contract. Under Article 16 of Dubai Law No. 26 of 2007, the landlord is responsible, unless otherwise agreed, for maintenance and for repairing any defect that affects the tenant's intended use of the property. Article 19 says the tenant may not make changes or carry out restoration or maintenance works unless the landlord permits it. If a door is defective, tell your landlord or property manager first. This is general information, not legal advice.",
+          },
+          {
+            type: "p",
+            text: "Send us a photo of the door and describe the problem, and we confirm the price before work starts. To book a repair, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a door that drags on the floor be repaired?",
+        answer:
+          "Usually yes. A carpenter checks the hinges, the frame and the door fit first, tightens or shims the hinges and then, if needed, trims the bottom edge and seals it.",
+      },
+      {
+        question: "Why does my door stick in summer?",
+        answer:
+          "Wood takes up moisture from humid air and swells, according to the U.S. Forest Products Laboratory, so doors can stick when the air is damp. Check the hinges and frame before any wood is removed.",
+      },
+      {
+        question: "Can you repair a door lock and handle as well?",
+        answer:
+          "Yes. Our carpentry service fits and repairs hinges, locks and handles, and our locksmith service can repair, replace or change locks.",
+      },
+      {
+        question: "Is it cheaper to repair or replace a door?",
+        answer:
+          "Repair is usually cheaper when the door is basically sound. Replacement makes sense when the door is warped, rotted or too damaged to hold its hardware. We confirm the price before work starts.",
+      },
+      {
+        question: "Do I need my landlord's permission to repair a door in a rented flat?",
+        answer:
+          "Tell your landlord or property manager first. Dubai Law No. 26 of 2007 makes the landlord responsible for repairs that affect use, unless otherwise agreed, and says tenants may not make changes without permission.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. Forest Products Laboratory: Wood Handbook, wood as an engineering material",
+        url: "https://research.fs.usda.gov/treesearch/7143",
+      },
+      {
+        label: "Dubai Legislation Portal: Law No. 26 of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai (Articles 16 and 19)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["carpentry", "locksmith", "handyman"],
   },
 ];
 
