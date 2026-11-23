@@ -19,7 +19,11 @@ const nextConfig: NextConfig = {
     root: path.join(__dirname),
   },
   experimental: {
-    inlineCss: true,
+    // Off since Nov 2026: inlining put the whole stylesheet (55 KB) into every page twice,
+    // once as <style> and again in the RSC payload. As a separate file the HTML shrinks
+    // from about 61 KB to 41 KB compressed, the CSS is cached across pages, and the
+    // mobile Lighthouse score went from 0.87-0.88 to 0.91-0.96 (FCP unchanged).
+    inlineCss: false,
     agentUpgrade: "security",
   },
   // Production builds use webpack (`next build --webpack`). Swap Next's bundled
