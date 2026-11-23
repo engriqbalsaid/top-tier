@@ -824,7 +824,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "water-heater-leaking-from-bottom",
     title: "Water Heater Leaking From the Bottom? 5 Causes and Fixes in Dubai",
-    metaTitle: "Water Heater Leaking From the Bottom? 5 Causes & Fixes",
+    metaTitle: "Water Heater Leaking From Bottom? Causes & What to Do",
     callLabel: "Call a Plumber",
     description:
       "Water heater leaking from the bottom? The 5 most common causes, what to do first, repair vs replacement costs in Dubai and when to replace. Call or WhatsApp us.",
@@ -1094,6 +1094,11 @@ export const blogPosts: BlogPost[] = [
         question: "How long can a leaking water heater keep running before it fails?",
         answer:
           "There is no safe time to count on. A weeping fitting can run for weeks and still be repairable, but a leak from the tank body means the tank has failed and the heater needs replacing. Either way, switch off the power and close the cold water supply until a technician has found the source, because water near the electrics and a failing tank are both risks.",
+      },
+      {
+        question: "Why is my new water heater leaking from the bottom?",
+        answer:
+          "In a new heater the cause is rarely the tank. It is usually a fitting on the cold inlet or hot outlet that was not sealed or tightened at installation, or the pressure relief valve releasing water because the supply pressure is high. Switch it off, check whether the water comes from a joint above, and call the installer first if the heater is still under its installation or manufacturer warranty.",
       },
     ],
     sources: [
