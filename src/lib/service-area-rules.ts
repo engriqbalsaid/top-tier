@@ -226,3 +226,51 @@ export const movedAreaPages: Record<string, string> = {
 export function movedAreaPage(serviceSlug: string, areaSlug: string): string | undefined {
   return movedAreaPages[`${serviceSlug}:${areaSlug}`];
 }
+
+// Where an old, removed service + area URL should go: the page that best matches the
+// location it targeted, never a generic service page. In order:
+//   1. an explicit replacement (movedAreaPages);
+//   2. a sibling service that still has a page in that area (an AC cleaning page in
+//      Al Barsha goes to the AC maintenance & repair page for Al Barsha);
+//   3. the area page for that area (/areas/<area>), which covers every service there.
+// Retired sub-service pages (merged into their service page) still go to the service page.
+// Returns an internal path; next.config.ts and src/proxy.ts turn it into the public URL.
+const SIBLING_SERVICES: Record<string, string[]> = {
+  "ac-cleaning": ["ac-maintenance-repair", "ac-duct-cleaning"],
+  "ac-duct-cleaning": ["ac-maintenance-repair"],
+  "ac-installation": ["ac-maintenance-repair"],
+  "apartment-painting": ["painting"],
+  "villa-painting": ["painting"],
+  "wall-painting": ["painting"],
+  "studio-painting": ["painting"],
+  "office-painting": ["painting"],
+  "commercial-painting": ["painting"],
+  "move-out-painting": ["painting"],
+  "exterior-painting": ["painting"],
+  "door-painting": ["painting"],
+  "spray-painting": ["painting"],
+  "industrial-painting": ["painting"],
+  "furniture-painting": ["painting"],
+  "water-heater": ["plumbing"],
+  "drain-cleaning": ["plumbing"],
+  "leak-detection": ["plumbing"],
+  "commercial-maintenance": ["apartment-maintenance", "villa-maintenance"],
+  "property-maintenance": ["apartment-maintenance", "villa-maintenance"],
+  "move-in-move-out-maintenance": ["apartment-maintenance"],
+  "holiday-home-maintenance": ["apartment-maintenance", "villa-maintenance"],
+  "emergency-maintenance": ["apartment-maintenance", "villa-maintenance"],
+};
+
+export function removedPageTarget(serviceSlug: string, areaSlug: string): string {
+  if (isRetiredSubService(serviceSlug, areaSlug)) return `/services/${serviceSlug}`;
+  const moved = movedAreaPage(serviceSlug, areaSlug);
+  if (moved) return moved;
+  if (ALL_AREAS.includes(areaSlug)) {
+    for (const sibling of SIBLING_SERVICES[serviceSlug] ?? []) {
+      if (isServiceOfferedInArea(sibling, areaSlug)) return `/services/${sibling}/${areaSlug}`;
+    }
+    // Downtown Dubai has a single page, its area hub (see movedAreaPages above).
+    return areaSlug === "downtown-dubai" ? "/areas/downtown-dubai-maintenance-services" : `/areas/${areaSlug}`;
+  }
+  return `/services/${serviceSlug}`;
+}

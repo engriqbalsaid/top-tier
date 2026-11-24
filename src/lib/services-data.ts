@@ -5551,7 +5551,7 @@ export const services: Service[] = [
     title: "Furniture Painting Services",
     shortTitle: "Furniture Painting",
     seoTitle: "Furniture Painting Services",
-    pageSeoTitle: "Furniture Painting & Refinishing",
+    pageSeoTitle: "Furniture Painting",
     tagline: "Garden, outdoor and indoor furniture repainted and refinished",
     ctaHeading: "Got Furniture That Needs a New Finish?",
     description:

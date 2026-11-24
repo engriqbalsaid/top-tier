@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "@/i18n/slugs";
-import { isRetiredSubService, isServiceOfferedInArea, movedAreaPage } from "@/lib/service-area-rules";
+import { isRetiredSubService, isServiceOfferedInArea, removedPageTarget } from "@/lib/service-area-rules";
 
 // Agents that ask for Markdown (Accept: text/markdown) get the Markdown homepage
 // instead of HTML; browsers never send text/markdown, so they are unaffected.
@@ -63,12 +63,12 @@ export function proxy(request: NextRequest) {
     } catch {}
     const english = toEnglishPath(rest);
     // Removed service + area pages: next.config.ts redirects the English URLs,
-    // and the Arabic ones (any Arabic URL form) go straight to the Arabic service
-    // page, or to the area hub that replaced them, in one hop.
+    // and the Arabic ones (any Arabic URL form) go straight to the matching Arabic
+    // location page in one hop.
     const [, section, service, area] = english.split("/");
     if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
       const url = request.nextUrl.clone();
-      url.pathname = encodeURI(`/ar${toArabicPath(movedAreaPage(service, area) ?? `/services/${service}`)}`);
+      url.pathname = encodeURI(`/ar${toArabicPath(removedPageTarget(service, area))}`);
       return NextResponse.redirect(url, 308);
     }
     const arabic = toArabicPath(english);
@@ -91,13 +91,14 @@ export function proxy(request: NextRequest) {
   }
 
   // Removed service + area pages, in any URL form (/areas/x-services-deira,
-  // /services/x-deira-dubai, /services/x-dubai/deira): one 301 to the service page,
-  // or to the area hub that replaced them.
+  // /services/x-deira-dubai, /services/x-dubai/deira): one 301 to the page that matches the
+  // location (a sibling service page in that area, else the area page).
   const internalPath = toInternalServicePath(pathname);
   const [, section, service, area] = internalPath.split("/");
   if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
     const url = request.nextUrl.clone();
-    url.pathname = movedAreaPage(service, area) ?? toPublicServicePath(`/services/${service}`);
+    const target = removedPageTarget(service, area);
+    url.pathname = target.startsWith("/areas/") ? target : toPublicServicePath(target);
     return NextResponse.redirect(url, 301);
   }
 

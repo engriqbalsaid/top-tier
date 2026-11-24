@@ -267,7 +267,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
                 className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-primary hover:text-primary"
               >
                 <MapPin className="h-4 w-4 text-primary" aria-hidden="true" />
-                {a.name}
+                {t("{service} in {area}", { service: service.shortTitle, area: a.name })}
               </Link>
             ))}
           </div>

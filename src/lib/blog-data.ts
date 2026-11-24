@@ -1416,6 +1416,19 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Why is a fan-only split AC so common in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "In Dubai the AC runs for most of the year, so the outdoor unit works hard through the summer heat and its coil collects dust. ENERGY STAR says keeping indoor and outdoor units clear of dust and debris is vital for the best performance. A dirty or blocked outdoor unit, a worn capacitor or a refrigerant leak can each leave the indoor fan running while the air stays warm.",
+          },
+          {
+            type: "p",
+            text: "If the fan runs but the air isn't cold, switch the AC off and book a technician rather than running it all day. Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] diagnoses the fault, explains it and quotes before repairing, and the price guide on that page shows typical prices for common jobs. Send a photo of the outdoor unit when you [[contact us|/contact]].",
+          },
+        ],
+      },
+      {
         heading: "When should you call an AC technician in Dubai?",
         blocks: [
           {
@@ -1452,6 +1465,10 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     sources: [
+      {
+        label: "ENERGY STAR: Clean heating and cooling",
+        url: "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling",
+      },
       {
         label: "U.S. Department of Energy, Energy Saver 101: Home Cooling",
         url: "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf",
