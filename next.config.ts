@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 import path from "path";
-import { ADDED_AREAS, excludedServiceAreas, movedAreaPage, retiredSubServices } from "./src/lib/service-area-rules";
+import { ADDED_AREAS, excludedServiceAreas, removedPageTarget, retiredSubServices } from "./src/lib/service-area-rules";
 import { toArabicPath, toPublicServicePath } from "./src/i18n/slugs";
 
 // Removed service + area pages and retired sub-service pages, by service.
@@ -67,15 +67,16 @@ const nextConfig: NextConfig = {
         destination: "https://www.toptiertechservices.com/:path*",
         permanent: true,
       },
-      // Service + area pages (and retired sub-service pages) that were removed — send them to the service page
-      // (its -dubai URL, so there is a single hop). English services end in
-      // "-dubai"; both the old and the new source URL are covered.
+      // Service + area pages (and retired sub-service pages) that were removed go to the page that
+      // best matches the location they targeted (removedPageTarget in src/lib/service-area-rules.ts):
+      // a sibling service page in that area, else the area page, never a generic service page.
+      // English services end in "-dubai"; both the old and the new source URL are covered.
+      // Each redirect lands on the final URL in one hop.
       ...Object.entries(removedServicePages).flatMap(([service, areas]) =>
         areas.flatMap((area) => {
-          // Pages replaced by an area hub go there; the rest go to their service page.
-          const moved = movedAreaPage(service, area);
-          const destination = moved ?? toPublicServicePath(`/services/${service}`);
-          const arabicDestination = moved ? encodeURI(`/ar${toArabicPath(moved)}`) : `/ar/services/${service}`;
+          const target = removedPageTarget(service, area);
+          const destination = target.startsWith("/areas/") ? target : toPublicServicePath(target);
+          const arabicDestination = encodeURI(`/ar${toArabicPath(target)}`);
           return [
             { source: `/services/${service}/${area}`, destination, permanent: true },
             { source: `/services/${service}-dubai/${area}`, destination, permanent: true },

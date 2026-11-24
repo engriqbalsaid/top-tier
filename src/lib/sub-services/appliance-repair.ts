@@ -227,18 +227,19 @@ export const applianceRepairSubServices: SubServicePage[] = [
     parent: "appliance-repair",
     slug: "oven-cooker-repair",
     cardTitle: "Oven & Cooker Repair",
-    title: "Oven and Cooker Repair",
-    seoTitle: "Oven & Cooker Repair",
+    title: "Cooker and Oven Repair",
+    seoTitle: "Cooker & Oven Repair",
     metaDescription:
-      "Oven and cooker repair in Dubai: heating, temperature and control faults diagnosed and repaired, with electrical connections checked. Free quote.",
+      "Cooker and oven repair in Dubai, gas and electric: burners, heating, temperature and control faults diagnosed and repaired. Free quote.",
     tagline: "Heating and control faults repaired",
     quickAnswer:
-      "Oven and cooker repair diagnoses why an oven will not heat, heats unevenly, has the wrong temperature or has a failed control, and fixes the fault. We check the electrical or gas connection, and tell you honestly if repair is not worthwhile.",
+      "Cooker and oven repair diagnoses why a gas or electric cooker or oven will not heat, heats unevenly, has the wrong temperature or has a failed control, and fixes the fault. We check the electrical or gas connection, and tell you honestly if repair is not worthwhile.",
     intro: [
       "Ovens and cookers fail in a few typical ways: a heating element that no longer glows, a thermostat or sensor that reads the wrong temperature, a worn door seal or hinge that lets heat escape, or a control or timer fault. Hob rings and burners can also stop working separately from the oven.",
       "We ask what the appliance is doing and the model, then test the element, thermostat and controls and check the supply to the appliance. Where the problem is the power supply or the circuit, we say so; see [[electrical services|/services/electrical]]. We tell you the fault and the cost before repairing, and if repair is not worthwhile, we will say so. The full service is on our [[appliance repair|/services/appliance-repair]] page.",
     ],
     signs: [
+      "A gas burner will not light, or the flame is weak or yellow",
       "The oven does not heat up or takes much longer than before",
       "Food cooks unevenly or the temperature seems wrong",
       "A hob ring or burner does not work",
@@ -246,6 +247,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       "The oven trips the breaker or the door does not close properly",
     ],
     scope: [
+      { title: "Gas Cookers and Stoves", text: "We repair burners, igniters, knobs and valves on gas cookers and stoves. If you smell gas, switch off the cylinder valve, ventilate, leave and call your gas supplier or UAE Civil Defence on 997 before anything else." },
       { title: "Fault Diagnosis", text: "We test the appliance to find why it is not heating or controlling the temperature properly." },
       { title: "Heating Elements", text: "We test and replace the oven and grill elements where they have failed." },
       { title: "Thermostat and Sensor", text: "We check the thermostat and temperature sensor where the temperature is wrong or uneven." },
@@ -288,9 +290,19 @@ export const applianceRepairSubServices: SubServicePage[] = [
           "It depends on the fault, the cost of parts and the age of the appliance. If repair is not worthwhile, we will say so.",
       },
       {
-        question: "How much does oven and cooker repair cost?",
+        question: "How much does cooker and oven repair cost?",
         answer:
-          "It depends on the fault and any parts needed. We confirm the price before any work starts.",
+          "It depends on the fault and any parts needed. We confirm the price before any work starts. The price guide on our [[appliance repair page|/services/appliance-repair]] shows the typical oven repair price.",
+      },
+      {
+        question: "Do you repair gas cookers and stoves as well as ovens?",
+        answer:
+          "Yes. We repair gas and electric cookers, stoves and ovens, including burners, igniters, knobs, heating elements, thermostats and controls. A gas smell is an emergency: leave, and call your gas supplier or UAE Civil Defence on 997.",
+      },
+      {
+        question: "Can you repair the stove and the oven in one visit?",
+        answer:
+          "Yes, where we can diagnose both and have the parts. Tell us the make and model and what each part is doing when you contact us, and we confirm what is possible before booking.",
       },
     ],
     image: sp[3],
