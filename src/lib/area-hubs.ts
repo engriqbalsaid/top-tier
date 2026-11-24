@@ -106,6 +106,16 @@ export const areaHubs: AreaHub[] = [
         image: servicePhotos["ac-maintenance-repair"],
       },
       {
+        heading: "AC Duct Cleaning in Meydan",
+        icon: Fan,
+        summary: "Dust cleared from the ducts, grilles and diffusers of ducted and central AC.",
+        points: ["Ducts and grilles cleaned", "Filters and drains checked", "Airflow tested room by room"],
+        places: ["District One", "Meydan Heights", "Millennium Estates"],
+        href: "/services/ac-duct-cleaning",
+        linkText: "AC duct cleaning",
+        image: servicePhotos["ac-duct-cleaning"],
+      },
+      {
         heading: "Plumber in Meydan",
         icon: Wrench,
         summary: "Plumbing work done carefully to protect your finishes.",
@@ -154,6 +164,16 @@ export const areaHubs: AreaHub[] = [
         href: "/services/handyman",
         linkText: "Handyman services",
         image: servicePhotos["apartment-handyman"],
+      },
+      {
+        heading: "Apartment Maintenance in Meydan",
+        icon: Building2,
+        summary: "Apartment AC, plumbing, electrical and handyman work, grouped into one visit.",
+        points: ["Several jobs in one visit", "Move-in and handover snagging", "Work planned around building rules"],
+        places: ["Polo Residence", "Azizi Riviera", "Meydan One"],
+        href: "/services/apartment-maintenance",
+        linkText: "Apartment maintenance",
+        image: servicePhotos["apartment-maintenance"],
       },
       {
         heading: "Tiling Works in Meydan",
@@ -228,6 +248,21 @@ export const areaHubs: AreaHub[] = [
         question: "Do you maintain apartments in Polo Residence and Azizi Riviera?",
         answer:
           "Yes. As well as villas, we look after apartments in Meydan, including Polo Residence, Azizi Riviera and Meydan One: AC, plumbing, electrical, painting and handyman work.",
+      },
+      {
+        question: "Do you offer AC maintenance in Meydan?",
+        answer:
+          "Yes. We service split, ducted and central AC in Meydan villas and apartments: coils, filters, drains and gas checks. Regular AC maintenance can be part of an annual maintenance contract for your villa.",
+      },
+      {
+        question: "Do you do AC duct cleaning in District One and Meydan Heights?",
+        answer:
+          "Yes. We clean ducts, grilles and diffusers in ducted and central AC systems across Meydan, and check the filters and drains at the same visit.",
+      },
+      {
+        question: "Can you repaint my villa or apartment in Meydan before handover?",
+        answer:
+          "Yes. We do villa painting and apartment painting in Meydan, including move-out repaints before a handover inspection, with floors and furniture protected.",
       },
       {
         question: "How do I book property maintenance in Meydan?",
@@ -416,6 +451,26 @@ export const areaHubs: AreaHub[] = [
         question: "Do you maintain offices in Emaar Square?",
         answer:
           "Yes. We handle office AC, electrical, painting and fit-out work in Emaar Square and Standard Chartered Tower, planned around your working hours.",
+      },
+      {
+        question: "Do you repair AC in Downtown Dubai apartments?",
+        answer:
+          "Yes. We repair and service AC in Downtown Dubai apartments and offices: weak cooling, leaks, smells, thermostats and fan coil units, with coils and filters cleaned at the same visit.",
+      },
+      {
+        question: "Do you offer AC duct cleaning near me in Downtown Dubai?",
+        answer:
+          "Yes. We clean AC ducts, grilles and diffusers in Downtown Dubai apartments and offices, and check the filters and drains. Tell us your building and we arrange access with its management.",
+      },
+      {
+        question: "Do you do move-out painting in Downtown Dubai?",
+        answer:
+          "Yes. We repaint Downtown apartments before handover, with floors and furniture protected and the work planned within your tower's permitted hours.",
+      },
+      {
+        question: "Who is responsible for water tank cleaning in my Downtown tower?",
+        answer:
+          "In most towers the water tanks serve every apartment and are looked after by the building management, so report any smell, cloudy water or low flow to them. We can help with the plumbing inside your apartment.",
       },
       {
         question: "Is the AC in my Downtown apartment district cooled?",
