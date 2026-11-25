@@ -990,6 +990,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "For the cleaning side of a handover, see our [[deep cleaning service|/services/deep-cleaning]]. Landlords with several units can also arrange repaints and repairs through a [[maintenance contract|/maintenance-contracts]].",
           },
+          {
+            type: "p",
+            text: "We look after apartments in areas such as [[Downtown Dubai|/areas/downtown-dubai-maintenance-services]] and [[Meydan|/areas/meydan-maintenance-services]].",
+          },
         ],
       },
     ],
@@ -2263,6 +2267,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Check each water heater for drips at the bottom and around the fittings. Our guide explains what to do about a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
           },
+          {
+            type: "p",
+            text: "For the outside of the villa and the AC and electrical checks on this list, see our [[villa exterior upkeep|/services/villa-maintenance/villa-exterior-upkeep]] and [[villa AC and electrical checks|/services/villa-maintenance/villa-ac-electrical-checks]] pages. If you let the villa to holiday guests, see our [[holiday rental villa and apartment care|/services/holiday-home-maintenance/villa-apartment-care]] page.",
+          },
         ],
       },
     ],
@@ -2429,6 +2437,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Call a plumber if low flow affects the whole property rather than a single tap, if the heater trips, runs cold or leaks, if the float valve in the tank keeps sticking, or if descaling does not restore the flow. Our [[water heater service|/services/water-heater]] repairs and replaces heaters of all brands, and our [[plumbing team|/services/plumbing]] looks after taps, valves and pipework. [[Contact us|/contact]] to book a visit.",
+          },
+          {
+            type: "p",
+            text: "Scale can shorten the life of a heater's elements and clog taps, which our [[water heater thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]] and [[water pressure correction|/services/plumbing/water-pressure-correction]] pages cover.",
           },
         ],
       },
@@ -3431,6 +3443,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "The Pacific Northwest National Laboratory's sizing tool uses an average life of 13 years for a storage water heater, so an older heater that keeps failing may be better replaced than repaired. Our [[water heater service|/services/water-heater]] repairs and replaces heaters of all brands. To book a technician, [[contact us|/contact]].",
           },
+          {
+            type: "p",
+            text: "If the heater is past repair, see our [[water heater installation|/services/water-heater/water-heater-installation]] page.",
+          },
         ],
       },
     ],
@@ -3828,6 +3844,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Landlords who hand over several units a year can schedule regular inspections and repairs through a [[maintenance contract|/maintenance-contracts]].",
+          },
+          {
+            type: "p",
+            text: "We look after apartments in areas such as [[Downtown Dubai|/areas/downtown-dubai-maintenance-services]] and [[Meydan|/areas/meydan-maintenance-services]].",
           },
         ],
       },
@@ -4324,6 +4344,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Our [[painting services|/services/painting]] cover [[wall painting|/services/wall-painting]], [[apartment painting|/services/apartment-painting]] and [[villa painting|/services/villa-painting]], with surface preparation included. To arrange a free quote, [[contact us|/contact]].",
           },
+          {
+            type: "p",
+            text: "For villas, see our [[villa interior repaint|/services/villa-painting/villa-interior-repaint]] and [[double-height staircase painting|/services/villa-painting/double-height-staircase-painting]] pages.",
+          },
         ],
       },
     ],
@@ -4634,6 +4658,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Our [[deep cleaning service|/services/deep-cleaning]] works from a written checklist, and can be combined with [[sofa and carpet cleaning|/services/sofa-carpet-cleaning]]. For a villa, see our [[villa deep cleaning checklist|/blog/villa-deep-cleaning-checklist-dubai]]. To book, [[contact us|/contact]].",
           },
+          {
+            type: "p",
+            text: "Sofas and upholstery are often the part people forget. See our [[sofa cleaning service|/services/sofa-carpet-cleaning/sofa-cleaning]].",
+          },
         ],
       },
     ],
@@ -4808,6 +4836,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[deep cleaning service|/services/deep-cleaning]] covers villas, and our [[villa maintenance service|/services/villa-maintenance]] looks after the systems. For what a deep clean is and isn't, read [[deep cleaning in Dubai|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+          },
+          {
+            type: "p",
+            text: "If the sofas and upholstery need more than a vacuum, see our [[sofa cleaning service|/services/sofa-carpet-cleaning/sofa-cleaning]].",
           },
         ],
       },
@@ -5118,6 +5150,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[sofa and carpet cleaning service|/services/sofa-carpet-cleaning]] checks the fabric and care label first and explains the method before starting. For the rest of the home, see [[what deep cleaning includes|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+          },
+          {
+            type: "p",
+            text: "For a single sofa or a full set, see our [[sofa cleaning service|/services/sofa-carpet-cleaning/sofa-cleaning]].",
           },
         ],
       },
