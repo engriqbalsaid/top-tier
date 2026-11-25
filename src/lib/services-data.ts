@@ -1902,7 +1902,7 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
-    metaTitle: "Villa Maintenance in Dubai: Repairs & Annual Contracts",
+    metaTitle: "Villa Maintenance in Dubai: Repairs & Contracts",
     metaDescription:
       "Villa maintenance in Dubai from one team: AC, plumbing, electrical, painting, pool care and annual maintenance contracts. Inspection first, free written quote.",
     guide: {
@@ -4611,7 +4611,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "door-painting", "carpentry"],
     metaDescription:
-      "Spray painting in Dubai for walls, doors, cabinets and metalwork. Smooth finish, careful masking. Free quote.",
+      "Spray painting in Dubai for walls, doors, cabinets, railings and metalwork, with careful masking and preparation for an even finish. Free quote.",
     guide: {
       eyebrow: "Spray Guide",
       title: "Spray, Brush or Roller: Choosing the Method",
@@ -4944,7 +4944,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "spray-painting", "carpentry"],
     metaDescription:
-      "Door painting in Dubai for interior and entrance doors, frames and skirting. Clean finish and a free quote.",
+      "Door painting in Dubai for interior and entrance doors, frames, skirting and cabinet fronts, with sanding and priming first. Send photos for a free quote.",
     guide: {
       eyebrow: "Door Guide",
       title: "Getting a Lasting Finish on Doors",
@@ -5054,7 +5054,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "studio-painting", "apartment-maintenance"],
     metaDescription:
-      "Apartment painting in Dubai: full-flat and single-room repaints with furniture protection and a free quote.",
+      "Apartment painting in Dubai: full-flat and single-room repaints, with building access and permits checked, furniture protected and a free quote.",
     guide: {
       eyebrow: "Apartment Guide",
       title: "Planning an Apartment Repaint in a Dubai Tower",
@@ -5164,7 +5164,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "exterior-painting", "villa-maintenance"],
     metaDescription:
-      "Villa painting in Dubai: interior, exterior, double-height walls and boundary walls. Free quote.",
+      "Villa painting in Dubai: interior, exterior, double-height walls, staircases and boundary walls, planned room by room. Send photos for a free quote.",
     guide: {
       eyebrow: "Villa Guide",
       title: "What to Plan for When Painting a Villa",
@@ -5385,7 +5385,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "move-in-move-out-maintenance", "apartment-painting"],
     metaDescription:
-      "Move-out painting in Dubai for tenants and landlords. Walls repaired and repainted for handover. Free quote.",
+      "Move-out painting in Dubai for tenants and landlords: walls repaired and repainted to your handover date, ready for inspection. Free quote.",
     guide: {
       eyebrow: "Move-Out Guide",
       title: "Before You Repaint for Handover",
