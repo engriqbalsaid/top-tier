@@ -1,6 +1,7 @@
 import { Hero } from "@/components/home/Hero";
 import { TrustBar } from "@/components/home/TrustBar";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
+import { PopularLinks } from "@/components/home/PopularLinks";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { Projects } from "@/components/home/Projects";
@@ -39,6 +40,7 @@ export default async function Home() {
       <TrustBar />
       <QuickAnswers />
       <ServicesGrid />
+      <PopularLinks />
       <WhyChooseUs />
       <HowItWorks />
       <Projects />
