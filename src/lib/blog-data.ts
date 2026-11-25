@@ -641,6 +641,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] includes clearing the condensate drain and checking the drain tray. [[Contact us|/contact]] if your AC is leaking now.",
           },
+          {
+            type: "p",
+            text: "If your home has a ducted or central AC rather than a split unit, see our [[AC duct cleaning service|/services/ac-duct-cleaning]].",
+          },
         ],
       },
     ],
@@ -811,6 +815,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Because all these trades work in one team, we can fix the source and the damage together. Landlords and property managers can [[contact us|/contact]] for an inspection, or see our [[apartment maintenance service|/services/apartment-maintenance]].",
           },
+          {
+            type: "p",
+            text: "If a leak keeps coming back, our [[leak detection service|/services/leak-detection]] can trace the source. Landlords with several flats can build regular checks into a [[maintenance contract|/maintenance-contracts]], and we also look after apartments in areas such as [[Downtown Dubai|/areas/downtown-dubai-maintenance-services]].",
+          },
         ],
       },
     ],
@@ -977,6 +985,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Before the handover inspection, use our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] to look for other defects, and ask for [[handover inspection prep|/services/move-out-painting/handover-inspection-prep]] if you want a final check of marks and small defects. Our guide on [[how long interior paint lasts in Dubai|/blog/how-long-does-interior-paint-last-dubai]] helps landlords decide when a repaint is due.",
+          },
+          {
+            type: "p",
+            text: "For the cleaning side of a handover, see our [[deep cleaning service|/services/deep-cleaning]]. Landlords with several units can also arrange repaints and repairs through a [[maintenance contract|/maintenance-contracts]].",
           },
         ],
       },
@@ -1241,6 +1253,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "For a same-day replacement of a single geyser, our plumbing brand [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com/services/water-heater-installation]] installs all brands. [[Contact us|/contact]] if your heater is leaking now.",
           },
+          {
+            type: "p",
+            text: "If you look after a villa with several heaters, you can include them in a [[villa maintenance plan|/services/villa-maintenance]].",
+          },
         ],
       },
     ],
@@ -1439,6 +1455,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] diagnoses capacitor, motor, control and refrigerant faults before any repair. For other symptoms, see [[why an AC stops cooling|/blog/why-is-my-ac-not-cooling]], or [[contact us|/contact]] to book a technician.",
           },
+          {
+            type: "p",
+            text: "If your home has a ducted or central AC rather than a split unit, see our [[AC duct cleaning service|/services/ac-duct-cleaning]].",
+          },
         ],
       },
     ],
@@ -1589,6 +1609,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[waterproofing service|/services/waterproofing]] inspects and repairs roofs, terraces and balconies, and you can add it to a [[villa maintenance|/services/villa-maintenance]] plan so we check the roof every year. To book an inspection, [[contact us|/contact]].",
+          },
+          {
+            type: "p",
+            text: "Landlords and property managers can include waterproofing checks in a [[maintenance contract|/maintenance-contracts]].",
           },
         ],
       },
@@ -1781,6 +1805,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[swimming pool maintenance service|/services/swimming-pool-maintenance]] covers cleaning, water testing and balancing, and pump and filter checks, and it can sit alongside a [[villa maintenance|/services/villa-maintenance]] plan. [[Contact us|/contact]] to arrange regular visits.",
+          },
+          {
+            type: "p",
+            text: "We look after villa pools in areas such as [[Emirates Hills|/services/swimming-pool-maintenance/emirates-hills]] and [[The Springs and The Meadows|/services/swimming-pool-maintenance/the-springs-and-the-meadows]].",
           },
         ],
       },
@@ -2078,6 +2106,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Our [[water heater service|/services/water-heater]] installs, repairs and replaces water heaters of all brands. If you are replacing an old heater that keeps failing, see our guide on a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]], or [[contact us|/contact]] and we will help you choose a size.",
           },
+          {
+            type: "p",
+            text: "If you are replacing a heater, our [[water heater installation|/services/water-heater/water-heater-installation]] page explains what is included. For a villa with more than one heater, you can include them in a [[villa maintenance plan|/services/villa-maintenance]].",
+          },
         ],
       },
     ],
@@ -2226,6 +2258,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[villa maintenance service|/services/villa-maintenance]] covers the AC, plumbing, electrical, pool, tank and roof checks in this list, and our [[maintenance contracts|/maintenance-contracts]] put them on a schedule. [[Contact us|/contact]] to talk about what your villa needs.",
+          },
+          {
+            type: "p",
+            text: "Check each water heater for drips at the bottom and around the fittings. Our guide explains what to do about a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
           },
         ],
       },
@@ -2857,6 +2893,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "Our [[electrical service|/services/electrical]] repairs and upgrades [[distribution boards|/services/electrical/distribution-board-repair]], sockets and circuits, and tests the protection devices. For small like-for-like jobs, see our guide on [[choosing a handyman|/blog/how-to-choose-handyman-dubai]]. To book an electrician, [[contact us|/contact]].",
           },
+          {
+            type: "p",
+            text: "If the breaker trips only when the water heater is on, the heater may have a fault or a leak. See our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
+          },
         ],
       },
     ],
@@ -3175,6 +3215,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[leak detection service|/services/leak-detection]] starts with a meter and pressure test and uses the least invasive method to find the source, and our [[plumbing team|/services/plumbing]] makes the repair. See also [[hidden pipe leaks|/services/leak-detection/hidden-pipe-leaks]], or [[contact us|/contact]] to book a visit.",
+          },
+          {
+            type: "p",
+            text: "A water heater is one common source of a slow leak. See our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
           },
         ],
       },
@@ -3780,6 +3824,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Our [[apartment maintenance service|/services/apartment-maintenance]] fixes the defects a handover inspection finds, from AC and plumbing to electrical and small repairs, and our [[handyman service|/services/handyman]] covers fittings and touch-ups. To book a visit, [[contact us|/contact]].",
+          },
+          {
+            type: "p",
+            text: "Landlords who hand over several units a year can schedule regular inspections and repairs through a [[maintenance contract|/maintenance-contracts]].",
           },
         ],
       },

@@ -103,6 +103,9 @@ export default async function AboutPage() {
             <p className="text-base leading-relaxed text-ink-600 sm:text-lg">
               {renderRichText(t("Rather than juggling several different contractors for different trades, our customers rely on one team that can handle the full range of technical work a property needs — from a single repair to [[ongoing scheduled maintenance|/maintenance-contracts]]. Take a look at our [[full list of services|/services]] or browse [[recent projects|/projects]] across Dubai."))}
             </p>
+            <p className="text-base leading-relaxed text-ink-600 sm:text-lg">
+              {renderRichText(t("For owners, landlords and managers we also provide [[villa maintenance|/services/villa-maintenance]], [[apartment maintenance|/services/apartment-maintenance]], [[commercial property maintenance|/services/commercial-maintenance]] and wider [[property maintenance|/services/property-maintenance]] across Dubai."))}
+            </p>
           </div>
         </Container>
       </section>
