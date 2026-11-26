@@ -824,6 +824,10 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "If a leak keeps coming back, our [[leak detection service|/services/leak-detection]] can trace the source. Landlords with several flats can build regular checks into a [[maintenance contract|/maintenance-contracts]], and we also look after apartments in areas such as [[Downtown Dubai|/areas/downtown-dubai-maintenance-services]].",
           },
+          {
+            type: "p",
+            text: "Once the source of a ceiling leak is found and fixed, a [[ceiling access panel|/services/ceiling-access-panels]] gives a technician a clean way to reach the pipes or equipment above, so the ceiling does not have to be cut open again.",
+          },
         ],
       },
     ],
@@ -1180,6 +1184,10 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "Heaters in a ceiling void are tight to work on. Often the technician can reach the cold inlet, hot outlet and relief valve only through the access panel, and when the panel is too small, they have to open the gypsum around it, then close and repaint it after the repair. If your heater is up there, tell us when you book, so we bring the right ladder and materials on the first visit. Our [[false ceiling team|/services/gypsum-false-ceiling]] repairs damaged ceiling boards.",
+          },
+          {
+            type: "p",
+            text: "If your heater is above the ceiling with no proper way in, we can cut and fit a [[ceiling access panel|/services/ceiling-access-panels]] sized for it, so the next repair does not mean breaking the ceiling.",
           },
           {
             type: "image",

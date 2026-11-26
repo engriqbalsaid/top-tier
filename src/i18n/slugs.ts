@@ -70,6 +70,7 @@ export const arabicSegments: Record<string, string> = {
   "epoxy-flooring": "ارضيات-الايبوكسي",
   "furniture-painting": "دهان-الاثاث",
   "thermostat-installation": "تركيب-ثرموستات-المكيف",
+  "ceiling-access-panels": "فتحات-صيانة-الاسقف",
 
   // Sub-service pages
   "home-cctv-installation": "كاميرات-مراقبة-للمنازل",

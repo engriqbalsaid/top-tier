@@ -108,6 +108,7 @@ export const excludedServiceAreas: Record<string, string[]> = {
   "epoxy-flooring": ALL_AREAS,
   "furniture-painting": ALL_AREAS,
   "thermostat-installation": ALL_AREAS,
+  "ceiling-access-panels": ALL_AREAS,
   // Trades people search for city-wide ("plumber in dubai"), not by community.
   // Their area pages only competed with the main service page for "[service] dubai",
   // so they redirect to it; the few with a hand-written local guide stay.
