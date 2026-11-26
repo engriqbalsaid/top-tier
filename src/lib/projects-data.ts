@@ -1,5 +1,5 @@
 import type { Project } from "@/types";
-import { images, workPhotos } from "./images";
+import { workPhotos } from "./images";
 
 export const projects: Project[] = [
   {
@@ -43,24 +43,22 @@ export const projects: Project[] = [
     image: workPhotos.seaViewLounge,
   },
   {
-    slug: "villa-exterior-painting-jvc",
-    title: "Villa Interior & Exterior Painting",
-    location: "Jumeirah Village Circle",
+    slug: "villa-facade-painting",
+    title: "Villa Facade Painting",
+    location: "Dubai",
     category: "Painting",
     serviceSlug: "painting",
-    description:
-      "Full interior repaint and exterior touch-ups, with surfaces prepared and protected throughout the job.",
-    image: images.projects.painting,
+    description: "Exterior painting of a villa facade, with the walls, arches and columns finished in a beige and white scheme.",
+    image: workPhotos.villaFacade,
   },
   {
-    slug: "ac-system-service-downtown",
-    title: "Multi-Unit AC Servicing",
-    location: "Downtown Dubai",
+    slug: "outdoor-ac-condenser-servicing",
+    title: "Outdoor AC Condenser Servicing",
+    location: "Dubai",
     category: "AC Works",
     serviceSlug: "ac-maintenance-repair",
-    description:
-      "Scheduled AC deep cleaning and gas checks across several ducted units in a single residential building.",
-    image: images.projects.acDucted,
+    description: "A technician servicing the outdoor condenser unit of an air-conditioning system on site.",
+    image: workPhotos.acCondenserTech,
   },
 ];
 
