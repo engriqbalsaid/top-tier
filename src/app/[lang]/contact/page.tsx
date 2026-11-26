@@ -109,6 +109,14 @@ export default async function ContactPage() {
                   {t("Office")}
                 </span>
                 <span className="block text-base font-bold text-ink-900">{t(siteConfig.address.full)}</span>
+                <a
+                  href={siteConfig.googleDirectionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-block py-1 text-sm font-semibold text-primary hover:underline"
+                >
+                  {t("Get directions")}
+                </a>
               </span>
             </div>
 

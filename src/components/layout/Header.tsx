@@ -1,5 +1,6 @@
 import Link from "@/i18n/link";
 import Image from "next/image";
+import { Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { MobileMenu } from "./MobileMenu";
@@ -93,6 +94,13 @@ export async function Header() {
         </div>
 
         <div className="flex items-center gap-1 lg:hidden">
+          <a
+            href={siteConfig.phoneHref}
+            aria-label={t("Call {name}", { name: t(siteConfig.name) })}
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md text-primary hover:bg-primary/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+          >
+            <Phone className="h-5 w-5" aria-hidden="true" />
+          </a>
           <LanguageSwitcher ariaLabel={switchLabel} />
           <MobileMenu primaryLinks={primaryLinks} groups={menuGroups} text={menuText} />
         </div>

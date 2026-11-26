@@ -25,7 +25,25 @@ function guide(
   rows: string[][],
   paragraphs: string[] = [PRICE_NOTE]
 ): Section {
-  return { title, paragraphs, table: { caption, headers, rows } };
+  return { title, paragraphs: [...priceRange(rows), ...paragraphs], table: { caption, headers, rows } };
+}
+
+// A direct answer above each table ("how much does it cost?"), worked out from the table's own
+// prices so it can never disagree with them. Cells that are not plain numbers are ignored.
+function priceRange(rows: string[][]): string[] {
+  const amounts = rows
+    .flatMap((row) => row.slice(1))
+    .map((cell) => Number(cell.replace(/,/g, "")))
+    .filter((amount) => Number.isFinite(amount) && amount > 0);
+  if (amounts.length === 0) return [];
+  const fmt = (amount: number) => amount.toLocaleString("en-US");
+  const min = Math.min(...amounts);
+  const max = Math.max(...amounts);
+  return [
+    min === max
+    ? `The typical price is AED ${fmt(min)}, depending on the job, the size of the property and access.`
+    : `Typical prices run from AED ${fmt(min)} to AED ${fmt(max)}, depending on the job, the size of the property and access.`,
+  ];
 }
 
 const hourlyRows = (trade: string, halfDay: string, fullDay: string): string[][] => [

@@ -30,9 +30,16 @@ type Entry = MetadataRoute.Sitemap[number];
 // two sitemap entries that point at each other with hreflang alternates.
 function bothLocales(path: string, entry: Omit<Entry, "url" | "alternates">): MetadataRoute.Sitemap {
   const neutral = path === "" ? "/" : path;
-  const alternates = { languages: languageAlternates(neutral, siteConfig.url) };
+  // The page's canonical and hreflang URLs for the home page have no trailing slash,
+  // so the sitemap uses the same form.
+  const rootWithoutSlash = (url: string) => (url === `${siteConfig.url}/` ? siteConfig.url : url);
+  const alternates = {
+    languages: Object.fromEntries(
+      Object.entries(languageAlternates(neutral, siteConfig.url)).map(([lang, url]) => [lang, rootWithoutSlash(url as string)])
+    ),
+  };
   return (["en", "ar"] as const).map((locale) => ({
-    url: `${siteConfig.url}${localizePath(neutral, locale)}`,
+    url: rootWithoutSlash(`${siteConfig.url}${localizePath(neutral, locale)}`),
     alternates,
     ...entry,
   }));

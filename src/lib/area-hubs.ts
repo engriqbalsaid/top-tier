@@ -491,7 +491,7 @@ export const areaHubs: AreaHub[] = [
     serviceType: "Painting services",
     metaTitle: "Painting Services in Palm Jumeirah",
     metaDescription:
-      "Painting services in Palm Jumeirah for frond villas and Shoreline, Golden Mile and tower apartments: interiors, exteriors, railings and holiday home repaints.",
+      "Painting in Palm Jumeirah for frond villas and Shoreline, Golden Mile and tower apartments: interiors, exteriors, railings and holiday home repaints.",
     h1: "Painting Services in Palm Jumeirah",
     intro:
       "Interior and exterior painting on Palm Jumeirah for frond villas, trunk apartments and holiday homes. Surfaces prepared for sea air, furniture protected, and the work finished on the date we agree.",

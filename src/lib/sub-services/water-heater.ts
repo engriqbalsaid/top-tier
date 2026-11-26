@@ -104,7 +104,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
     title: "Water Heater Thermostat and Element Replacement",
     seoTitle: "Water Heater Thermostat & Element Replacement",
     metaDescription:
-      "Thermostat and element replacement in Dubai for electric water heaters: failed parts tested, replaced with matched parts, then the unit refilled and heat-tested.",
+      "Thermostat and element replacement in Dubai for electric water heaters: failed parts tested and replaced with matched parts, then heat-tested.",
     tagline: "Failed thermostats and heating elements replaced to the unit's rating",
     quickAnswer:
       "Thermostat and element replacement in Dubai is swapping the parts that control and produce heat in an electric water heater. The thermostat sets the water temperature and the element heats the water. When either fails, the water may stay cold, overheat or trip the breaker, and the part is replaced with one matched to the unit.",
@@ -182,7 +182,7 @@ export const waterHeaterSubServices: SubServicePage[] = [
     title: "Water Heater Descaling and Maintenance",
     seoTitle: "Water Heater Descaling & Maintenance",
     metaDescription:
-      "Water heater descaling and maintenance in Dubai: hard-water scale flushed from the tank, element, thermostat and safety valve checked to keep hot water reliable.",
+      "Water heater descaling and maintenance in Dubai: hard-water scale flushed from the tank, with the element, thermostat and safety valve checked.",
     tagline: "Scale cleared and safety parts checked to keep the heater working",
     quickAnswer:
       "Water heater descaling and maintenance in Dubai is flushing scale out of the tank, checking the heating element and thermostat, and testing the pressure relief valve and safety cut-out. Scale makes a heater slower and noisier and can shorten its life, and a routine check can catch problems before they become a failure.",

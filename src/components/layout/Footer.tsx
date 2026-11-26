@@ -86,7 +86,7 @@ export async function Footer() {
             <ul className="flex flex-col gap-2.5">
               {companyLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-ink-300 hover:text-white">
+                  <Link href={link.href} className="inline-block py-1 text-sm text-ink-300 hover:text-white">
                     {t(link.label)}
                   </Link>
                 </li>
@@ -96,7 +96,7 @@ export async function Footer() {
             <ul className="flex flex-col gap-2.5">
               {sisterBrands.map((brand) => (
                 <li key={brand.href}>
-                  <a href={brand.href} target="_blank" rel="noopener" className="text-sm text-ink-300 hover:text-white">
+                  <a href={brand.href} target="_blank" rel="noopener" className="inline-block py-1 text-sm text-ink-300 hover:text-white">
                     {t(brand.label)}
                     <span className="block text-xs text-ink-400">{t(brand.description)}</span>
                   </a>
@@ -112,7 +112,7 @@ export async function Footer() {
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="text-sm text-ink-300 hover:text-white"
+                    className="inline-block py-1 text-sm text-ink-300 hover:text-white"
                   >
                     {t(service.shortTitle)}
                   </Link>
@@ -166,15 +166,15 @@ export async function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-ink-800 pt-6 text-xs text-ink-400 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-ink-800 pt-6 pb-28 text-xs text-ink-400 sm:flex-row sm:pb-0">
           <p>
             {t("© {year} {name} · Trade licence no. {licence}. All rights reserved.", { year: new Date().getFullYear(), name: t(siteConfig.legalName), licence: siteConfig.tradeLicenceNumber })}
           </p>
           <div className="flex items-center gap-5">
-            <Link href="/privacy-policy" className="hover:text-white">
+            <Link href="/privacy-policy" className="inline-block py-2 hover:text-white">
               {t("Privacy Policy")}
             </Link>
-            <Link href="/terms" className="hover:text-white">
+            <Link href="/terms" className="inline-block py-2 hover:text-white">
               {t("Terms & Conditions")}
             </Link>
           </div>

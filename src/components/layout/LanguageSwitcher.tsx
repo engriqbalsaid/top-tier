@@ -27,7 +27,7 @@ export function LanguageSwitcher({ className = "", ariaLabel }: LanguageSwitcher
       lang={target}
       prefetch={false}
       aria-label={ariaLabel}
-      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-2 text-sm font-semibold text-ink-700 hover:text-primary whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary ${className}`}
+      className={`inline-flex min-h-11 items-center gap-1.5 rounded-md px-2.5 py-2 text-sm font-semibold text-ink-700 hover:text-primary whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary ${className}`}
     >
       <Languages className="h-4 w-4" aria-hidden="true" />
       {target === "ar" ? "العربية" : "English"}

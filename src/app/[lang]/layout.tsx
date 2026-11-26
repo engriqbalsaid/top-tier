@@ -147,13 +147,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     },
     url: `${siteConfig.url}${localizePath("/", lang)}`,
     hasMap: siteConfig.googleBusinessProfileUrl,
-    // The English and Arabic organization nodes describe one business: each points at the other homepage.
-    sameAs: [
-      siteConfig.social.facebook,
-      siteConfig.social.instagram,
-      siteConfig.googleBusinessProfileUrl,
-      `${siteConfig.url}${localizePath("/", lang === "ar" ? "en" : "ar")}`,
-    ],
+    // sameAs lists outside profiles only. The Arabic and English pages are tied together by hreflang.
+    sameAs: [siteConfig.social.facebook, siteConfig.social.instagram, siteConfig.googleBusinessProfileUrl],
     identifier: {
       "@type": "PropertyValue",
       name: "Trade licence number",

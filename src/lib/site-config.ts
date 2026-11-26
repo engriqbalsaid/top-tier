@@ -49,6 +49,9 @@ export const siteConfig = {
   // Google Business Profile (knowledge panel), used for "read our reviews" links and schema sameAs.
   googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJe8HrXtewVgARXQ4LZMawVoA",
   googleBusinessProfileUrl: "https://maps.google.com/maps?cid=9247773250980351581",
+  // Turn-by-turn directions to the same listing (same place ID as the review link).
+  googleDirectionsUrl:
+    "https://www.google.com/maps/dir/?api=1&destination=Top%20Tier%20Technical%20Services%20Dubai&destination_place_id=ChIJe8HrXtewVgARXQ4LZMawVoA",
 
   social: {
     instagram: "https://www.instagram.com/toptiertechservices",
