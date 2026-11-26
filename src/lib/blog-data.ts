@@ -655,6 +655,11 @@ export const blogPosts: BlogPost[] = [
           "Because the condensate the unit removes from the air can't drain away. The usual cause is a drain line blocked by dust and slime. Others are a cracked or overflowing pan, a unit that isn't level, a dirty filter or frozen coil, and pipes sweating through damaged insulation.",
       },
       {
+        question: "Why is my air conditioner leaking water inside my apartment?",
+        answer:
+          "In an apartment with a split AC, the usual cause is a blocked or badly sloped condensate drain line, and the other causes above apply too. If your flat has ceiling or fan coil units instead, the drain tray and its pipe in the ceiling void are the first places to check. Switch the unit off and protect the floor and any electrics while you wait. If the water comes through the ceiling, it may also come from the flat above, so see our guide on what to do about a ceiling leak.",
+      },
+      {
         question: "What is the reason for water dripping from an AC indoor unit?",
         answer:
           "The water the coil collects from the air can't drain away, so it leaks out of the indoor unit. The usual reason is a blocked drain line, and other reasons are a cracked or overflowing pan, an unlevel unit, a dirty filter or frozen coil, or damaged pipe insulation.",
@@ -1053,7 +1058,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Water Heater Leaking From Bottom? Causes & What to Do",
     callLabel: "Call a Plumber",
     description:
-      "Water heater leaking from the bottom? The 5 most common causes, what to do first, repair vs replacement costs in Dubai and when to replace. Call or WhatsApp us.",
+      "Water heater or geyser leaking from the bottom? The 5 common causes, what to do first, how serious it is and repair vs replacement costs in Dubai.",
     keyword: "water heater leak",
     published: "2026-10-30",
     updated: "2026-11-19",
@@ -1075,7 +1080,7 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: "What should you do first when your water heater is leaking?",
+        heading: "What to do if your water heater is leaking from the bottom",
         blocks: [
           {
             type: "ol",
@@ -1098,7 +1103,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "Water collects at the bottom of the heater, but that isn't always where it starts. Dry the outside of the heater and the pipes with a cloth, then watch where fresh water appears.",
+            text: "Whether you call it a water heater, a hot water heater, a geyser or a hot water tank, water collects at the bottom of it, but that isn't always where it starts. Dry the outside of the heater and the pipes with a cloth, then watch where fresh water appears.",
           },
           { type: "h3", text: "1. Pipe connections and valves above the heater" },
           {
@@ -1124,6 +1129,27 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "If water seeps from the tank's casing or seams, with no leaking fitting or valve above, the inner tank has corroded. Nobody can repair a leaking tank reliably, so the heater needs replacing; see [[water heater installation|/services/water-heater/water-heater-installation]] for what that involves.",
+          },
+        ],
+      },
+      {
+        heading: "When a water heater leaks from the bottom, how serious is it?",
+        blocks: [
+          {
+            type: "p",
+            text: "It depends on where the water comes from and how fast it arrives. Use what you see to judge how soon it needs attention:",
+          },
+          {
+            type: "ul",
+            items: [
+              "A few drops that stop, or dampness that shows only while the heater is heating, often point to the relief valve releasing expanded water or to a fitting that weeps slightly. These are repairable, but have them checked.",
+              "A steady drip, or a puddle that comes back after you dry it, means a fitting, valve or the tank is leaking now. Switch the heater off and close the cold water valve until a technician has found the source.",
+              "Water seeping from the casing or seams, rust on the casing or rusty hot water, with no leaking fitting above, means the tank body has failed and the heater needs replacing.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A leak does not fix itself, and water near the heater's electrics is a safety risk, so don't leave it running to see what happens.",
           },
         ],
       },
@@ -1321,9 +1347,14 @@ export const blogPosts: BlogPost[] = [
           "Water from the drip tube means the pressure relief valve is discharging, often because pressure or temperature is too high or the valve is worn. A drain valve that is not fully closed or has a worn seat drips at the bottom, and a loose cold water inlet connection drips where the pipe meets the heater. All three are fittings, so they can usually be repaired without replacing the heater.",
       },
       {
-        question: "How long can a leaking water heater keep running before it fails?",
+        question: "Hot water heater leaking from the bottom: how long will it last?",
         answer:
           "There is no safe time to count on. A weeping fitting can run for weeks and still be repairable, but a leak from the tank body means the tank has failed and the heater needs replacing. Either way, switch off the power and close the cold water supply until a technician has found the source, because water near the electrics and a failing tank are both risks.",
+      },
+      {
+        question: "Is a slow leak from the bottom of an electric water heater serious?",
+        answer:
+          "A slow leak is still a leak. Many come from a weeping fitting, the drain valve or the relief valve, and those can usually be repaired. A slow seep from the tank body means the tank is failing and the heater will need replacing. Because an electric heater has wiring and a heating element, switch it off at the isolator and close the cold water valve until the source has been found.",
       },
       {
         question: "Why is my new water heater leaking from the bottom?",
@@ -2599,6 +2630,11 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: "How do I know a home maintenance technician is certified and insured?",
+        answer:
+          "Ask the company for its trade licence number and check it with the authority that issued it, such as the Department of Economy and Tourism in mainland Dubai, including that the licensed activities cover your job. Certification depends on the trade: electrical changes must follow DEWA's regulations, so ask what approval or qualification the technician holds for electrical, gas or AC refrigerant work. Insurance is not something to assume, so ask whether the company's insurance covers damage to your property and get the answer in writing before work starts.",
+      },
       {
         question: "How much does a handyman cost in Dubai?",
         answer:
