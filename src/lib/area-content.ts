@@ -911,7 +911,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Jumeirah is one of Dubai's older residential areas, and many villas still have their original plumbing, sometimes with later extensions and repairs on top. Old joints and pipes buried in walls or under floors can start to weep without any visible drip. The first sign is often a damp patch, a lifted tile or a water bill that climbs month after month.",
       "Large villa gardens add their own leaks. A cracked underground supply pipe or an irrigation line can leak for weeks before the ground turns soft or a patch of lawn stays unusually green. We isolate the house, the garden and the irrigation in turn to narrow down where the water is going, before anything is dug up.",
-      "Once we find the source, we repair the pipe, fitting or valve, and tell you whether a wall, floor or ceiling needs making good afterwards. For a villa that is often empty, our owner inspections can check for new leaks on a schedule you choose.",
+      "Once we find the source, we repair the pipe, fitting or valve, and tell you whether a wall, floor or ceiling needs making good afterwards. For a villa that is often empty, our owner inspections can check for new leaks on a schedule you choose. If your home is on the island rather than on the Jumeirah coast, see our page on [[leak detection on Palm Jumeirah|/services/leak-detection/palm-jumeirah]].",
     ],
     faqs: [
       {
@@ -929,7 +929,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "leak-detection:palm-jumeirah": {
     title: "Leak Detection for Palm Jumeirah Homes",
     metaDescription:
-      "Leak detection on Palm Jumeirah: leaks traced in frond villas and shoreline apartments, including homes left empty. Quote before any repair.",
+      "Leak detection on Palm Jumeirah: leaks traced in frond villas and apartments, with scheduled checks while you are away. Quote before any repair.",
     quickAnswer:
       "Leak detection on Palm Jumeirah traces hidden leaks in frond villas and apartment buildings: concealed pipes, bathroom and kitchen fittings, AC condensate lines and drains. Many Palm homes are holiday homes or empty for long periods, so leaks often go unnoticed until they have spread, which makes finding the exact source the first job.",
     paragraphs: [
@@ -944,9 +944,9 @@ export const areaGuides: Record<string, AreaGuide> = {
           "Not necessarily. It may come from the flat above, a shared riser or a balcony. We check your own pipes and fittings and, if the leak is not yours, give you the findings to take to the building or your neighbour.",
       },
       {
-        question: "Can you check my Palm Jumeirah home for leaks while I am away?",
+        question: "Is there a service that checks a Palm Jumeirah villa for leaks while I am away?",
         answer:
-          "Yes. Our owner inspections check the home on a schedule you choose, looking for leaks, AC and electrical problems and damp, and send you photos and a short report.",
+          "Yes. Our owner inspections check a villa or apartment on a schedule you choose, looking for leaks, AC and electrical problems and damp, and send you photos and a short report. If an inspection finds a leak, we trace the source and quote before any repair.",
       },
     ],
   },

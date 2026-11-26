@@ -122,6 +122,11 @@ export const sofaCarpetCleaningSubServices: SubServicePage[] = [
     ],
     faqs: [
       {
+        question: "Where can I get my rug cleaned in Dubai?",
+        answer:
+          "We clean rugs for homes across Dubai. Depending on the material, the size and how soiled it is, we clean the rug in place at your home or take it away. Send a photo and the dimensions on WhatsApp and we tell you which suits it, and confirm the price before any work starts.",
+      },
+      {
         question: "Can you clean a fitted carpet without lifting it?",
         answer:
           "Usually, yes. Fitted carpets are normally cleaned in place, with extraction used to limit the moisture left behind.",

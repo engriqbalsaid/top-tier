@@ -2257,6 +2257,11 @@ export const services: Service[] = [
           "We provide commercial maintenance for offices, retail units and larger multi-floor properties: AC, electrical and plumbing maintenance, painting and general repairs on scheduled visits, out-of-hours work where needed, and coordination across several units and floors. Tell us the size of the property and the systems involved, and we will propose a visit schedule.",
       },
       {
+        question: "What should I look for in a company that manages large-scale commercial property maintenance?",
+        answer:
+          "Look for a provider that can cover AC, electrical and plumbing under one team, schedule visits outside business hours, coordinate across several units or floors, agree response priorities in advance, keep a maintenance history so recurring faults show up, and issue one invoice for several properties. These are the points we build our commercial maintenance around, so ask any provider you compare, including us, to confirm each of them in writing.",
+      },
+      {
         question: "Can maintenance be scheduled outside business hours?",
         answer:
           "Yes, we can arrange evening or weekend visits for commercial properties to minimise disruption to your operations.",
@@ -2897,6 +2902,11 @@ export const services: Service[] = [
     process: serviceProcess["leak-detection"],
     faqs: [
       {
+        question: "Who provides water leak detection and monitoring for apartments in Dubai?",
+        answer:
+          "We find and repair water leaks in Dubai apartments, tracing the source in pipes, bathrooms, AC drains and ceilings and giving you a clear report you can share with your landlord or building management. For ongoing checks, landlords and property managers can add scheduled inspections to a [[maintenance contract|/maintenance-contracts]], and owners of empty or rented-out units can book regular inspections through our [[holiday home maintenance|/services/holiday-home-maintenance]] service, with photos after each visit.",
+      },
+      {
         question: "How do you find a hidden leak in a wall or floor?",
         answer:
           "We inspect the pipework, fittings, drains and likely sources around the affected area, and trace the leak back to where the water is actually coming from before opening up any wall or floor.",
@@ -3395,6 +3405,11 @@ export const services: Service[] = [
     process: serviceProcess["emergency-maintenance"],
     faqs: [
       {
+        question: "Do you offer emergency home repair services in Dubai?",
+        answer:
+          "Yes. We handle emergency home repairs across Dubai: burst pipes and major leaks, electrical faults, an AC that has stopped cooling, a leaking water heater and overflowing drains. Call or WhatsApp us rather than using the form, tell us what is happening, and we advise what to switch off while we make our way, then make it safe and fix the cause. We are closed on Sundays. For other urgent faults, such as a door that will not lock, see [[urgent repairs|/services/emergency-maintenance/urgent-repairs]].",
+      },
+      {
         question: "What counts as a maintenance emergency?",
         answer:
           "Typical emergencies are a burst pipe or major leak, an electrical fault with a burning smell or repeated tripping, an AC that has stopped in extreme heat, a leaking water heater and an overflowing drain.",
@@ -3427,7 +3442,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["plumbing", "electrical", "ac-maintenance-repair"],
     metaDescription:
-      "Emergency maintenance in Dubai: burst pipes, leaks, electrical faults, AC breakdowns and water heater problems. Call or WhatsApp for fast help.",
+      "Emergency home repair in Dubai: burst pipes, leaks, electrical faults, AC breakdowns and water heater problems. Call or WhatsApp for fast help.",
     seoSection: {
       title: "Emergency Maintenance for Dubai Homes and Businesses",
       paragraphs: [
