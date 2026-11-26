@@ -1904,7 +1904,7 @@ export const services: Service[] = [
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
     metaTitle: "Villa Maintenance in Dubai: Repairs & Contracts",
     metaDescription:
-      "Villa maintenance in Dubai from one team: AC, plumbing, electrical, painting, pool care and annual maintenance contracts. Inspection first, free written quote.",
+      "Villa maintenance in Dubai from one team: AC, plumbing, electrical, painting, pool care and yearly contracts. Inspection first, free written quote.",
     guide: {
       eyebrow: "Contracts",
       title: "Villa Maintenance Contracts: How They Work",
@@ -3366,7 +3366,7 @@ export const services: Service[] = [
     description:
       "Emergency maintenance for leaks, burst pipes, electrical faults, AC failures and no hot water, with call-outs by phone or WhatsApp.",
     overview:
-      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a leaking water heater. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai. We are closed on Sundays and answer enquiries on the next working day.",
+      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a leaking water heater. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai, Monday to Saturday, 8:00 AM to 8:00 PM. We are closed on Sundays and answer enquiries on the next working day.",
     icon: ShieldAlert,
     image: images.services["emergency-maintenance"],
     heroImage: images.services["emergency-maintenance"],
@@ -3407,7 +3407,7 @@ export const services: Service[] = [
       {
         question: "Do you offer emergency home repair services in Dubai?",
         answer:
-          "Yes. We handle emergency home repairs across Dubai: burst pipes and major leaks, electrical faults, an AC that has stopped cooling, a leaking water heater and overflowing drains. Call or WhatsApp us rather than using the form, tell us what is happening, and we advise what to switch off while we make our way, then make it safe and fix the cause. We are closed on Sundays. For other urgent faults, such as a door that will not lock, see [[urgent repairs|/services/emergency-maintenance/urgent-repairs]].",
+          "Yes. We handle emergency home repairs across Dubai: burst pipes and major leaks, electrical faults, an AC that has stopped cooling, a leaking water heater and overflowing drains. Call or WhatsApp us rather than using the form, tell us what is happening, and we advise what to switch off while we make our way, then make it safe and fix the cause. Emergency call-outs run Monday to Saturday, 8:00 AM to 8:00 PM, and we are closed on Sundays. For other urgent faults, such as a door that will not lock, see [[urgent repairs|/services/emergency-maintenance/urgent-repairs]].",
       },
       {
         question: "What counts as a maintenance emergency?",
@@ -3420,9 +3420,9 @@ export const services: Service[] = [
           "Call or WhatsApp us rather than using the form, and we will respond as quickly as possible. Tell us what is happening and send a photo if you can.",
       },
       {
-        question: "Do you work on Sundays?",
+        question: "What are your emergency hours, and do you work on Sundays?",
         answer:
-          "We are closed on Sundays. Enquiries are answered on the next working day.",
+          "Emergency call-outs run Monday to Saturday, 8:00 AM to 8:00 PM. We are closed on Sundays, and enquiries are answered on the next working day.",
       },
       {
         question: "What should I do while I wait for a technician?",

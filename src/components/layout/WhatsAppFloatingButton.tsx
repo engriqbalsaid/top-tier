@@ -7,10 +7,10 @@ export async function WhatsAppFloatingButton() {
   return (
     // Sticky call + WhatsApp buttons on every page. Taps on the tel: and WhatsApp links are
     // reported to GTM by PhoneClickTracker (phone_click / whatsapp_click).
-    <div className="fixed bottom-5 end-5 z-40 flex flex-col gap-3 sm:bottom-6 sm:end-6">
+    <div className="fixed bottom-4 end-4 z-40 flex flex-col gap-2.5 sm:bottom-6 sm:end-6">
       <a
         href={siteConfig.phoneHref}
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-card-hover transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        className="flex h-12 w-12 items-center justify-center rounded-full sm:h-14 sm:w-14 bg-primary text-white shadow-card-hover transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         aria-label={t("Call {name}", { name: t(siteConfig.name) })}
       >
         <Phone className="h-6 w-6" aria-hidden="true" />
@@ -19,7 +19,7 @@ export async function WhatsAppFloatingButton() {
         href={siteConfig.whatsappHref()}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-card-hover transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
+        className="flex h-12 w-12 items-center justify-center rounded-full sm:h-14 sm:w-14 bg-[#25D366] text-white shadow-card-hover transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
         aria-label={t("Chat with {name} on WhatsApp", { name: t(siteConfig.name) })}
       >
         <svg viewBox="0 0 24 24" className="h-7 w-7" fill="currentColor" aria-hidden="true">

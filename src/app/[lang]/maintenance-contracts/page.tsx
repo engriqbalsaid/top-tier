@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { ServiceExtraSections } from "@/components/services/ServiceExtraSections";
+import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { images, imageAlts } from "@/lib/images";
 import { getLocalized } from "@/i18n/server";
 import { isLocale } from "@/i18n/config";
@@ -185,6 +186,7 @@ export default async function MaintenanceContractsPage() {
           <h1 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">
             {t("Annual Maintenance Contracts in Dubai")}
           </h1>
+          <HeroContactButtons light />
         </Container>
       </div>
 
@@ -223,7 +225,7 @@ export default async function MaintenanceContractsPage() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-card-hover">
             <Image
               src={images.maintenanceContracts}
-              alt={t("Apartment interior maintained under a Top Tier maintenance contract in Dubai")}
+              alt={t("Modern apartment interior in Dubai")}
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"

@@ -86,7 +86,7 @@ export const paintingSubServices: SubServicePage[] = [
     title: "Decorative and Texture Paint Finishes",
     seoTitle: "Decorative & Texture Painting",
     metaDescription:
-      "Decorative and texture painting in Dubai: Venetian-style plaster, textured wall finishes and accent walls applied by our painters, with samples first. Free quote.",
+      "Decorative and texture painting in Dubai: Venetian-style plaster, textured finishes and accent walls by our painters, with samples first. Free quote.",
     tagline: "Plaster-effect, textured and accent finishes that give a wall depth",
     quickAnswer:
       "Decorative and texture painting covers finishes that do more than add colour: Venetian-style and plaster-effect walls, textured finishes and accent walls. Our painters prepare the wall, apply the finish by hand in layers and show you a sample area first. You see the colour and texture in your own light before they do the whole wall.",

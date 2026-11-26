@@ -667,7 +667,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "villa-maintenance:mirdif": {
     title: "Villa Maintenance in Mirdif",
     metaDescription:
-      "Villa maintenance in Mirdif for large, established villas: AC servicing, plumbing, electrical, painting and pool care, one-off or on a yearly plan. Free quote.",
+      "Villa maintenance in Mirdif for large, established villas: AC servicing, plumbing, electrical, painting and pool care, one-off or yearly. Free quote.",
     quickAnswer:
       "Villa maintenance in Mirdif looks after the area's spacious independent villas, many of them well established: AC servicing and repairs, plumbing and electrical faults, painting and general repairs, with gardens and pools on larger plots. Book a one-off visit or a planned yearly schedule, quoted in writing after an inspection.",
     paragraphs: [
@@ -692,7 +692,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "villa-maintenance:arabian-ranches": {
     title: "Villa Maintenance in Arabian Ranches",
     metaDescription:
-      "Villa maintenance in Arabian Ranches: AC, plumbing, electrical, painting and pool care for family villas on the desert edge. Yearly contracts or one-off visits.",
+      "Villa maintenance in Arabian Ranches: AC, plumbing, electrical, painting and pool care for family villas on the desert edge. Yearly or one-off visits.",
     quickAnswer:
       "Villa maintenance in Arabian Ranches covers the community's detached family villas: AC servicing before summer, plumbing and electrical repairs, painting, and the dust and sand that come with living on the edge of the desert. You can book single visits or a yearly plan, priced in writing after we inspect the villa.",
     paragraphs: [
@@ -747,7 +747,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "villa-maintenance:emirates-hills": {
     title: "Villa Maintenance in Emirates Hills",
     metaDescription:
-      "Villa maintenance in Emirates Hills for large luxury villas: planned AC, plumbing, electrical and finishing care, coordinated with household staff. Quote first.",
+      "Villa maintenance in Emirates Hills for large luxury villas: planned AC, plumbing, electrical and finishing care, coordinated with staff. Quote first.",
     quickAnswer:
       "Villa maintenance in Emirates Hills is planned care for large luxury villas: AC systems with several zones, plumbing and electrical work, high-end finishes and pools, scheduled around the household and its staff. We inspect first and set out the scope, visit plan and price in writing before any contract starts.",
     paragraphs: [
@@ -881,7 +881,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "swimming-pool-maintenance:jumeirah": {
     title: "Swimming Pool Repair and Maintenance in Jumeirah",
     metaDescription:
-      "Swimming pool repair and maintenance for Jumeirah villas: cleaning, water balancing, pump and filter repairs and help with older pool equipment. Quote first.",
+      "Pool repair and maintenance for Jumeirah villas: cleaning, water balancing, pump and filter repairs and help with older pool equipment. Quote first.",
     quickAnswer:
       "Swimming pool repair and maintenance in Jumeirah covers the private pools of the area's villas, many of them older than those in newer communities. We handle regular cleaning and water balancing, and diagnose and repair pumps, filters and circulation problems, with a quote before any work starts.",
     paragraphs: [
@@ -1032,7 +1032,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     title: "Private Pool Maintenance in The Springs and The Meadows",
     metaTitle: "Pool Maintenance & Repair in Springs & Meadows",
     metaDescription:
-      "Pool repair and maintenance for private pools in The Springs and The Meadows: pump and filter repairs, cleaning and water balancing. Free quote on WhatsApp.",
+      "Pool repair and maintenance for private pools in The Springs and The Meadows: pump and filter repairs, cleaning and water balancing. Free WhatsApp quote.",
     quickAnswer:
       "Pool maintenance in The Springs and The Meadows covers private pools in the communities' villas and the townhouses that have one: cleaning, water testing and balancing, and pump and filter care. The master community runs the community pools, so we work on the pool in your own garden.",
     paragraphs: [
@@ -1552,7 +1552,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "pest-control:jumeirah-village-circle": {
     title: "Pest Control in JVC Apartments and Townhouses",
     metaDescription:
-      "Pest control in JVC for apartments, townhouses and villas: cockroaches, ants, bed bugs and garden pests treated after an inspection. Move-in treatments too.",
+      "Pest control in JVC for apartments, townhouses and villas: cockroaches, ants, bed bugs and garden pests treated after inspection. Move-in treatments too.",
     quickAnswer:
       "Pest control in Jumeirah Village Circle covers the mid-rise apartment buildings and the townhouses and villas between them. Apartments mostly need cockroach, ant and bed bug treatment, while homes with gardens also see ants, mosquitoes and rodents, so we inspect first and treat what the property actually has.",
     paragraphs: [
@@ -1792,7 +1792,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "plumbing:dubai-marina": {
     title: "Plumber in Dubai Marina Apartments",
     metaDescription:
-      "Plumber in Dubai Marina for apartments and penthouses: leaks to the flat below, blocked drains, water heaters and bathroom fittings, with tower access arranged.",
+      "Plumber in Dubai Marina for apartments and penthouses: leaks to the flat below, blocked drains, water heaters and fittings, with tower access arranged.",
     quickAnswer:
       "Plumbing services in Dubai Marina are almost all inside high-rise apartments and penthouses: leaks that reach the flat below, blocked drains, water heater faults and worn bathroom fittings. We arrange access with your tower's management and work within its permitted hours.",
     paragraphs: [
@@ -1817,7 +1817,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "electrical:dubai-marina": {
     title: "Electrician for Dubai Marina Apartments",
     metaDescription:
-      "Electrician in Dubai Marina for apartments and penthouses: tripping breakers, dead sockets, lighting, DB faults and appliance points, with tower access arranged.",
+      "Electrician in Dubai Marina for apartments and penthouses: tripping breakers, dead sockets, lighting and DB faults, with tower access arranged.",
     quickAnswer:
       "Electrical services in Dubai Marina are mostly inside high-rise apartments and penthouses: breakers that keep tripping, sockets or lights that stop working, distribution board faults and new lighting or appliance points. We arrange access with your tower's management, find the cause before replacing anything and quote first.",
     paragraphs: [
@@ -1865,7 +1865,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "villa-maintenance:al-barsha": {
     title: "Villa Maintenance in Al Barsha",
     metaDescription:
-      "Villa maintenance in Al Barsha for independent family villas: AC, plumbing, electrical, roof tanks, painting and repairs, as one-off visits or a yearly plan.",
+      "Villa maintenance in Al Barsha for independent family villas: AC, plumbing, electrical, roof tanks, painting and repairs, one-off or yearly.",
     quickAnswer:
       "Villa maintenance in Al Barsha looks after independent family villas in Al Barsha 1, 2, 3 and Al Barsha South. No master community handles shared systems here, so the owner is responsible for everything from the roof tank to the boundary wall. We cover AC, plumbing, electrical, painting and repairs in one visit or on a yearly plan.",
     paragraphs: [

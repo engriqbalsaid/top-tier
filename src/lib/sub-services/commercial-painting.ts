@@ -11,7 +11,7 @@ export const commercialPaintingSubServices: SubServicePage[] = [
     title: "Retail Shop and Showroom Painting Services",
     seoTitle: "Retail Shop Painting Services",
     metaDescription:
-      "Retail shop painting services in Dubai for mall units, high-street shops and showrooms: out-of-hours work, stock protected, brand colours matched. Free quote.",
+      "Retail shop painting in Dubai for mall units, high-street shops and showrooms: out-of-hours work, stock protected, brand colours matched. Free quote.",
     tagline: "Retail interiors repainted to a clean, consistent finish",
     quickAnswer:
       "Retail shop painting repaints shop and showroom interiors to a clean, consistent finish, with the work planned around trading hours so the space is closed for as short a time as possible. We protect stock, fittings and flooring and inspect the finish with you before reopening.",

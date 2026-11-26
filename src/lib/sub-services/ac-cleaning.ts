@@ -11,7 +11,7 @@ export const acCleaningSubServices: SubServicePage[] = [
     title: "Split AC Cleaning",
     seoTitle: "Split AC Cleaning",
     metaDescription:
-      "Split AC cleaning and servicing in Dubai: filters, coil, blower and drain tray cleaned inside the indoor unit, with floors and furniture protected. Free quote.",
+      "Split AC cleaning in Dubai: filters, coil, blower and drain tray cleaned inside the indoor unit, with floors and furniture protected. Free quote.",
     tagline: "A deep clean of the wall-mounted indoor unit, not just a filter rinse",
     quickAnswer:
       "Split AC cleaning, also called split AC servicing, is a deep clean of the wall-mounted indoor unit: the filters, the cooling coil, the blower and the drain tray. We cover the unit, spray and rinse it in place so we catch the dirt and water and carry them away, then check cooling and airflow.",

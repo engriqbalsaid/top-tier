@@ -10,16 +10,16 @@ export async function ServiceGallery({ images, shortTitle }: { images: string[];
     <ServiceGalleryClient
       images={images}
       text={{
-        eyebrow: t("Our Work"),
-        title: t("Our Work Speaks for Itself"),
-        description: t("A glimpse of completed {service} projects that reflect quality, precision and craftsmanship.", {
+        eyebrow: t("Gallery"),
+        title: t("{service} Photo Gallery", { service: shortTitle }),
+        description: t("Photos showing the kind of {service} work we do in Dubai homes and properties.", {
           service: lowerKeepAcronyms(shortTitle),
         }),
         loadMore: t("Load More"),
         close: t("Close"),
         previous: t("Previous image"),
         next: t("Next image"),
-        fallbackAlt: t("{service} project in Dubai", { service: shortTitle }),
+        fallbackAlt: t("{service} in Dubai", { service: shortTitle }),
         alts: Object.fromEntries(images.filter((src) => imageAlts[src]).map((src) => [src, t(imageAlts[src])])),
       }}
     />
