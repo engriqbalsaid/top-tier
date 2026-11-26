@@ -294,4 +294,10 @@ export const serviceProcess: Record<string, ServiceProcessStep[]> = {
     ["Isolate and Replace", "We isolate the power, remove the old thermostat, then wire and mount the new one."],
     ["Set Up and Test", "We set the mode, temperature and schedule, test that the AC responds and show you the controls."]
   ),
+  "ceiling-access-panels": steps(
+    ["Send Photos and Sizes", "Share a photo of the ceiling, what is above it and roughly what has to pass through the opening."],
+    ["Check Above the Ceiling", "We check the pipes, wiring and equipment above, then confirm the position, size and price."],
+    ["Cut and Frame the Opening", "We protect the room, cut the opening and frame it so the panel is supported."],
+    ["Fit, Finish and Paint", "We fit the panel, fill and sand the edges and paint the ceiling to match."]
+  ),
 };

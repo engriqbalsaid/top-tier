@@ -116,6 +116,14 @@ export const workPhotos = {
   plasterPinkArches: "/images/work/painting/pink-plaster-finish-living-space-arches-dubai.jpg",
   villaScaffold: "/images/work/exterior-painting/scaffold-villa-facade-painting-dubai.jpg",
   villaFacade: "/images/work/exterior-painting/villa-facade-painted-beige-white-dubai.jpg",
+  capConcealed: "/images/work/ceiling-access-panels/concealed-ceiling-access-panel-bathroom-ceiling-dubai.jpg",
+  capFinishing: "/images/work/ceiling-access-panels/technician-finishing-gypsum-ceiling-around-access-panel-dubai.jpg",
+  capLadderCut: "/images/work/ceiling-access-panels/technician-on-ladder-cutting-ceiling-access-opening-dubai.jpg",
+  capFramedFit: "/images/work/ceiling-access-panels/technician-fitting-framed-ceiling-access-panel-dubai.jpg",
+  capOpening: "/images/work/ceiling-access-panels/square-ceiling-access-opening-cut-in-gypsum-board-dubai.jpg",
+  capWaterHeater: "/images/work/ceiling-access-panels/ceiling-access-opening-above-water-heater-dubai.jpg",
+  capBesideHeater: "/images/work/ceiling-access-panels/technician-working-on-access-panel-beside-water-heater-opening-dubai.jpg",
+  capGreenBoard: "/images/work/ceiling-access-panels/green-board-ceiling-access-panel-technicians-dubai.jpg",
   acGrilleWall: "/images/work/ac-cleaning/ac-supply-grille-wall-cleaned-dubai.jpg",
   acGrilleCeiling: "/images/work/ac-cleaning/ceiling-ac-vent-grilles-cleaned-dubai.jpg",
   acDiffuserSquare: "/images/work/ac-cleaning/square-ceiling-diffuser-cleaned-dubai.jpg",
@@ -1030,11 +1038,13 @@ Object.assign(images.services, {
   "epoxy-flooring": wp.epoxyStudio,
   "furniture-painting": wp.patioSet,
   "thermostat-installation": wp.thermostatGreen,
+  "ceiling-access-panels": wp.capConcealed,
 });
 Object.assign(images.subServices, {
   "epoxy-flooring": [wp.epoxyStudio, wp.epoxyDoorway, wp.epoxyEdge, wp.epoxyRoller],
   "furniture-painting": [wp.patioSet, wp.chairBlack, wp.diningTable, wp.dresser],
   "thermostat-installation": [wp.thermostatBoxed, wp.thermostatSwitch, wp.thermostat20, wp.thermostatGreen],
+  "ceiling-access-panels": [wp.capWaterHeater, wp.capConcealed, wp.capLadderCut, wp.capFramedFit],
   "door-painting": [wp.doorWhitePanel, wp.doorLacquered, wp.doorBlackOak, wp.doorTeal],
 });
 // Adds work photos after a gallery's existing images, which stay first.
@@ -1051,6 +1061,7 @@ Object.assign(images.galleryOverrides, {
   "epoxy-flooring": [wp.epoxyStudio, wp.epoxyRoller, wp.epoxyDoorway, wp.epoxyEdge, wp.epoxyLed],
   "furniture-painting": [wp.patioSet, wp.chairBlack, wp.diningTable, wp.chairSeat, wp.dresser, wp.shelving],
   "thermostat-installation": [wp.thermostatGreen, wp.thermostatBoxed, wp.thermostat20, wp.thermostatSwitch, wp.thermostat15, wp.thermostat28],
+  "ceiling-access-panels": [wp.capConcealed, wp.capLadderCut, wp.capFramedFit, wp.capOpening, wp.capWaterHeater, wp.capBesideHeater, wp.capGreenBoard, wp.capFinishing],
   "door-painting": workFirst("door-painting", wp.doorTeal, wp.doorNavy, wp.doorBlackOak, wp.doorWhitePanel, wp.doorBlackHardwood, wp.doorWhiteFlush, wp.doorLacquered, wp.doorMasked),
   "wall-painting": workFirst("wall-painting", wp.wallSageFeature, wp.wallDarkGrey, wp.wallPaleBlue, wp.wallGreyPanelled, wp.wallPanels, wp.wallSageBedroom, wp.wallGreyPendant, wp.wallBlueRecess, wp.wallPaleGreen, wp.wallStairwell, wp.wallLightGreen, wp.wallCornice),
   "exterior-painting": workFirst("exterior-painting", wp.villaFacade, wp.villaScaffold),
@@ -1086,7 +1097,7 @@ Object.assign(images.galleryOverrides, {
   tiling: [wp.goldMarbleBath, wp.marbleBathBlack, wp.stoneBath, wp.seaViewLounge, wp.onyxBedroom, wp.marbleBathMirror, wp.stoneDoubleBasin, wp.bookmatchedWall, wp.tileFloorGrout, wp.tileWallGrout],
   "renovation-fit-out": [wp.diningFeatureWall, wp.hallCeiling, wp.seaViewLounge, wp.diningOrange, wp.bookmatchedWall, wp.onyxBedroom],
   // Top Tier's own photos lead, then licensed stock; the Unsplash stock this gallery used before is dropped.
-  "gypsum-false-ceiling": [wp.ceilingCove, wp.hallCeiling, wp.ceilingCurvedCove, wp.ceilingCoffered, wp.ceilingTrayLiving, wp.ceilingFrameBoarding, wp.ceilingJointsFilled],
+  "gypsum-false-ceiling": [wp.ceilingCove, wp.hallCeiling, wp.ceilingCurvedCove, wp.ceilingCoffered, wp.ceilingTrayLiving, wp.ceilingFrameBoarding, wp.ceilingJointsFilled, wp.capConcealed, wp.capOpening],
   "aluminium-glass": withWork("aluminium-glass", wp.mirrorLed, wp.glassEnclosureGold, wp.glassCornerScreen, wp.marbleBathShowerScreen),
 });
 Object.assign(imageAlts, {
@@ -1158,6 +1169,14 @@ Object.assign(imageAlts, {
   [wp.plasterPinkArches]: tx("Pink plastered living space with arched alcoves and a stepped platform"),
   [wp.villaScaffold]: tx("Aluminium scaffold tower against a villa facade during exterior painting"),
   [wp.villaFacade]: tx("Villa facade with arched windows and a beige and white painted finish"),
+  [wp.capConcealed]: tx("Bathroom ceiling with a flush concealed access panel outlined by a thin line beside a recessed downlight"),
+  [wp.capFinishing]: tx("Technician in a Top Tier shirt finishing the gypsum ceiling around an access panel"),
+  [wp.capLadderCut]: tx("Technician on a ladder cutting a ceiling access opening with plastic sheeting protecting the walls"),
+  [wp.capFramedFit]: tx("Technician fitting a framed access panel into a ceiling opening"),
+  [wp.capOpening]: tx("Square access opening cut in a gypsum ceiling with plastic sheeting below"),
+  [wp.capWaterHeater]: tx("Technician at a ceiling access opening with a water heater and pipework visible above"),
+  [wp.capBesideHeater]: tx("Technician working on an access panel below a ceiling opening that shows a water heater"),
+  [wp.capGreenBoard]: tx("Two technicians below a gypsum ceiling with a green board panel set into an access opening"),
   [wp.acGrilleWall]: tx("White wall air-conditioning grille with a clean slatted face"),
   [wp.acGrilleCeiling]: tx("Two ceiling air-conditioning vent grilles in a white ceiling"),
   [wp.acDiffuserSquare]: tx("Square four-way ceiling air diffuser in a white ceiling"),

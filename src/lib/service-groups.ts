@@ -59,6 +59,7 @@ export const serviceGroups = [
       "carpentry",
       "tiling",
       "gypsum-false-ceiling",
+      "ceiling-access-panels",
       "renovation-fit-out",
       "aluminium-glass",
       "curtains-blinds",

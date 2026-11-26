@@ -1717,4 +1717,65 @@ export const serviceExtras: Record<string, Extras> = {
       },
     ],
   },
+  "ceiling-access-panels": {
+    quickAnswer:
+      "Ceiling access panel installation in Dubai means cutting a neat opening in a gypsum, plasterboard or plaster ceiling, framing it and fitting a panel that closes flush, so a water heater, pipes or AC unit above can be reached without breaking the ceiling again. Top Tier Technical Services fills, sands and paints the edges to match. Send a photo on WhatsApp for a quote.",
+    extraSections: [
+      {
+        title: "How We Fit a Ceiling Access Panel",
+        paragraphs: [
+          "A tidy access panel is mostly preparation: knowing what is above, cutting cleanly and framing the opening so the panel sits flat. This is how the job goes.",
+        ],
+        points: [
+          { title: "Check Above the Ceiling", text: "We find out what is above, so the opening clears pipes, wiring and lights.", icon: Search },
+          { title: "Cut a Clean Opening", text: "We protect the room, then cut the opening to the size the equipment needs.", icon: Hammer },
+          { title: "Frame and Fit the Panel", text: "The opening is framed so the panel is supported and closes flush with the ceiling.", icon: Wrench },
+          { title: "Fill, Sand and Paint", text: "We finish the edges and paint the ceiling so the panel blends in.", icon: PaintRoller },
+        ],
+        images: [
+          { src: workPhotos.capLadderCut, alt: "How We Fit a Ceiling Access Panel" },
+          { src: workPhotos.capFramedFit, alt: "How We Fit a Ceiling Access Panel" },
+        ],
+      },
+      {
+        title: "Access Panels for Bathroom Water Heaters",
+        paragraphs: [
+          "In many Dubai apartments the water heater sits above the bathroom ceiling, with the pipework and valves beside it. A properly sized bathroom ceiling access panel lets a technician reach those connections, and bring a new heater through the opening if the old one has to be replaced. See our [[water heater service|/services/water-heater]] for repairs and replacements.",
+        ],
+        images: [
+          { src: workPhotos.capWaterHeater, alt: "Access Panels for Bathroom Water Heaters" },
+          { src: workPhotos.capBesideHeater, alt: "Access Panels for Bathroom Water Heaters" },
+        ],
+        table: {
+          caption: "What a ceiling access panel gives you access to",
+          headers: ["Equipment above the ceiling", "What the panel is for", "Usual location"],
+          rows: [
+            ["Water heater", "Repairs, valve checks and replacement", "Bathroom ceiling"],
+            ["Isolation valve or pipe joint", "Shutting off water and fixing leaks", "Bathroom or kitchen ceiling"],
+            ["AC fan coil unit or damper", "Filter cleaning and checks", "Room or corridor ceiling"],
+            ["Junction box or isolator", "Safe inspection and repair", "Any false ceiling"],
+          ],
+        },
+      },
+      {
+        title: "Which Ceilings We Cut Access Panels Into",
+        paragraphs: [
+          "The ceiling type decides how the opening is cut and framed. Whether you call it drywall, sheetrock, plasterboard or gypsum board, it is the same kind of board, and we fit an access panel in a drywall ceiling just as we do in gypsum, plasterboard and plaster ceilings. A plasterboard ceiling access panel is cut and framed differently from a plaster ceiling access panel, so we check the ceiling first.",
+        ],
+        images: [
+          { src: workPhotos.capGreenBoard, alt: "Which Ceilings We Cut Access Panels Into" },
+          { src: workPhotos.capFinishing, alt: "Which Ceilings We Cut Access Panels Into" },
+        ],
+        table: {
+          caption: "Ceiling types we fit access panels into",
+          headers: ["Ceiling type", "How we handle it", "Where you usually see it"],
+          rows: [
+            ["Gypsum, plasterboard or drywall", "Cut, framed and finished flush", "Apartments, villas and offices"],
+            ["Moisture-resistant (green-faced) board", "Opening framed so the panel suits the board", "Bathrooms and kitchens"],
+            ["Plaster", "Cut carefully and made good to limit cracking", "Older homes"],
+          ],
+        },
+      },
+    ],
+  },
 };

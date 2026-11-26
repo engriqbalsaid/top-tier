@@ -35,6 +35,7 @@ import {
   AlertTriangle,
   Layers,
   Armchair,
+  DoorOpen,
 } from "lucide-react";
 import type { Service } from "@/types";
 import { images, workPhotos } from "./images";
@@ -552,6 +553,7 @@ export const services: Service[] = [
         "Our [[water heater repair and installation|/services/water-heater]] service covers leaking tanks, valves and connections, and it fits replacements too.",
         "Apartment owners and tenants can combine plumbing repairs with AC and electrical work in one visit through our [[apartment maintenance|/services/apartment-maintenance]] service.",
         "Our [[commercial maintenance|/services/commercial-maintenance]] service covers washroom and leak repairs for offices and shops, scheduled around trading hours.",
+        "Pipes and valves hidden above a false ceiling are far easier to service with a [[ceiling access panel|/services/ceiling-access-panels]].",
       ],
     },
   },
@@ -1038,7 +1040,7 @@ export const services: Service[] = [
           "Yes. A failed element, a faulty thermostat or a tripped safety cut-out usually causes no hot water. Our water heater technician diagnoses the fault on the first visit and repairs it, often with a [[thermostat and element replacement|/services/water-heater/thermostat-and-element-replacement]], or replaces the heater if the tank itself has failed.",
       },
     ],
-    relatedSlugs: ["plumbing", "electrical", "apartment-maintenance"],
+    relatedSlugs: ["plumbing", "electrical", "apartment-maintenance", "ceiling-access-panels"],
     metaDescription:
       "Water heater repair in Dubai for no hot water, leaks, tripping breakers and noisy geysers. Electric and gas units diagnosed and fixed. Free written quote.",
     guide: {
@@ -1141,6 +1143,7 @@ export const services: Service[] = [
         "Choosing a new heater? See our guide to [[50 or 80 litre water heaters|/blog/50-or-80-litre-water-heater]], and read how [[hard water affects water heaters|/blog/hard-water-dubai-taps-heaters]].",
         "No hot water or a tripping heater? See our guide to the [[six most common water heater faults|/blog/water-heater-repair-dubai-common-faults]] for what to check before you call.",
         "Water dripping from the heater, or a damp patch on the bathroom ceiling below it? Our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] shows how to find the source, what a repair costs and when the tank needs replacing.",
+        "If your heater sits above the bathroom false ceiling, a correctly sized [[ceiling access panel|/services/ceiling-access-panels]] lets us repair or replace it without breaking the ceiling again.",
       ],
     },
   },
@@ -1445,7 +1448,7 @@ export const services: Service[] = [
           "Ask for an itemised written quote, check that the price covers framing, boarding, finishing and painting, and ask who does the electrical work for the lights. Check the company's trade licence too; ours is shown in the footer of every page.",
       },
     ],
-    relatedSlugs: ["electrical", "renovation-fit-out", "painting"],
+    relatedSlugs: ["electrical", "renovation-fit-out", "painting", "ceiling-access-panels"],
     metaDescription:
       "False ceiling in Dubai: gypsum design, installation and repair with cove lighting for homes and offices. Rates from AED 100 per sq ft. Free quote.",
     seoSection: {
@@ -1456,6 +1459,7 @@ export const services: Service[] = [
         "Cracks in a false ceiling are not always harmless. Our guide to [[gypsum false ceiling cracks|/blog/gypsum-false-ceiling-cracks-dubai]] explains which cracks are cosmetic and which point to water or sagging.",
         "Our [[carpentry team|/services/carpentry]] handles the doors, frames and shelving around a new ceiling or partition.",
         "For the detail behind each part of the work, see [[false ceiling design and installation|/services/gypsum-false-ceiling/false-ceiling-design-and-installation]], [[gypsum partitions|/services/gypsum-false-ceiling/gypsum-partitions]], [[cove and recessed lighting|/services/gypsum-false-ceiling/cove-and-recessed-lighting]] and [[ceiling repair after leaks|/services/gypsum-false-ceiling/ceiling-repair-after-leaks]]. Our [[electrical team|/services/electrical]] fits the lights and wiring for a new ceiling, and our [[painting team|/services/painting]] paints the finished surface.",
+        "Equipment above the ceiling needs a way in, so we plan [[ceiling access panels|/services/ceiling-access-panels]] into new ceilings and can cut and frame them into existing gypsum, plasterboard and plaster ceilings.",
       ],
     },
   },
@@ -2493,7 +2497,7 @@ export const services: Service[] = [
           "Yes. A handyman visit can mount TVs, shelves and mirrors and fit curtain rails, as long as the wall can take the load. For full curtain and blind installation across a home, see our [[curtains and blinds|/services/curtains-blinds]] service.",
       },
     ],
-    relatedSlugs: ["carpentry", "plumbing", "electrical"],
+    relatedSlugs: ["carpentry", "plumbing", "electrical", "ceiling-access-panels"],
     metaDescription:
       "Handyman services in Dubai for homes and offices: door repairs, furniture assembly, wall mounting, small plumbing and electrical fixes. Free quotes.",
     guide: {
@@ -2536,6 +2540,7 @@ export const services: Service[] = [
         "Not sure who to hire? Our guide to [[choosing a reliable handyman in Dubai|/blog/how-to-choose-handyman-dubai]] explains how to check a licence, what to ask and which jobs need a specialist.",
         "Our handyman team handles small fittings, while heaters that need repair or replacement go to our [[water heater service|/services/water-heater]].",
         "Offices and shops that want regular small repairs handled can add them to a [[commercial maintenance|/services/commercial-maintenance]] plan.",
+        "Small ceiling jobs, such as a hatch for a valve or a damaged panel, are covered by our [[ceiling access panels|/services/ceiling-access-panels]] service.",
       ],
     },
   },
@@ -2937,7 +2942,7 @@ export const services: Service[] = [
           "Shut off the water supply at the nearest valve if possible, switch off electricity to the affected area if water is near sockets or lights, then contact us. We prioritise active leaks.",
       },
     ],
-    relatedSlugs: ["plumbing", "waterproofing", "drain-cleaning"],
+    relatedSlugs: ["plumbing", "waterproofing", "drain-cleaning", "ceiling-access-panels"],
     metaDescription:
       "Water leak detection and repair in Dubai: we trace hidden leaks in walls, floors, ceilings and pipework to the source, then repair them.",
     guide: {
@@ -2971,6 +2976,7 @@ export const services: Service[] = [
         "Landlords and property managers can add regular checks to a [[maintenance contract|/maintenance-contracts]].",
         "Want to test for a leak first? Our guide to [[finding hidden water leaks|/blog/water-leak-detection-hidden-leaks-dubai]] explains the meter test and how plumbers locate a leak without breaking walls.",
         "Leaks in flats often affect the unit below, so our [[apartment maintenance|/services/apartment-maintenance]] team coordinates access with building management.",
+        "After a ceiling leak is found and fixed, we can fit a [[ceiling access panel|/services/ceiling-access-panels]] so the pipework above stays reachable.",
       ],
     },
   },
@@ -5804,6 +5810,145 @@ export const services: Service[] = [
         "The thermostat is the part of the AC you touch every day and one of the simpler parts to fix, yet people often mistake a faulty one for a failing AC. Checking it first can save a more expensive call-out.",
         "We handle thermostat work alongside our wider [[AC maintenance and repair|/services/ac-maintenance-repair]] service, and fit thermostats for units installed through our [[AC installation|/services/ac-installation]] service. Our [[electrical team|/services/electrical]] covers supply-side electrical faults.",
         "Send a photo of the thermostat and the AC label on WhatsApp and we will tell you what is likely wrong and what the job involves before we visit.",
+      ],
+    },
+  },
+  {
+    slug: "ceiling-access-panels",
+    category: "trade",
+    title: "Ceiling Access Panel Installation",
+    shortTitle: "Ceiling Access Panels",
+    seoTitle: "Ceiling Access Panels",
+    pageSeoTitle: "Ceiling Access Panel Installation & Repair",
+    metaTitle: "Ceiling Access Panels in Dubai: Install & Repair",
+    tagline: "Neat access to what is hidden above your ceiling",
+    ctaHeading: "Need a Ceiling Access Panel Fitted?",
+    description:
+      "Ceiling access panel installation and repair in Dubai: access doors cut into gypsum, plasterboard and plaster ceilings, framed and finished flush.",
+    overview:
+      "A ceiling access panel is a hinged or lift-out door set into the ceiling so someone can reach what is hidden above it: a water heater, valves and pipework, an AC fan coil unit, a duct damper or a junction box. In Dubai, bathrooms, corridors and kitchens often sit under a gypsum false ceiling, and the equipment above needs servicing sooner or later. Without a panel, the only way in is to break the ceiling. We cut and frame access panels in gypsum, plasterboard, drywall and plaster ceilings, fit a panel that closes flush, fill and sand the edges and paint it to match, in apartments, villas and offices across Dubai. You may also hear it called a ceiling access panel door, a ceiling access door, a ceiling service hatch or a gypsum ceiling trap door.",
+    icon: DoorOpen,
+    image: images.services["ceiling-access-panels"],
+    heroImage: images.services["ceiling-access-panels"],
+    problems: [
+      "A water heater, valve or AC unit above the ceiling with no way to reach it",
+      "A ceiling that was broken open for a repair and never closed neatly",
+      "A bathroom ceiling panel that is too small to work through",
+      "A panel that sags, sticks or shows cracks around its edge",
+      "A new false ceiling that needs hatches for valves and equipment",
+    ],
+    included: [
+      "New ceiling access panels in gypsum, plasterboard, drywall and plaster ceilings",
+      "Concealed access doors that sit flush with the ceiling",
+      "Bathroom ceiling access panels for water heaters, valves and pipes",
+      "Enlarging or replacing a panel that is too small or damaged",
+      "Filling, sanding and painting the ceiling around the panel",
+      "Floors, furniture and fittings protected while we work",
+    ],
+    benefits: [
+      { title: "A Neat, Flush Finish", description: "The panel closes flat and the edges are filled and painted, so only a thin line shows.", icon: Sparkles },
+      { title: "Sized to the Equipment", description: "We check what is above the ceiling and size the opening so a technician can actually work through it.", icon: Ruler },
+      { title: "No Repeat Damage", description: "A proper panel means the ceiling is not cut open and patched again at the next service.", icon: ShieldCheck },
+    ],
+    approach: [
+      "We find out what is above the ceiling and how someone needs to reach it.",
+      "We mark and cut the opening so it clears pipes, wiring and lights above.",
+      "We frame the opening so the panel is supported and closes flush.",
+      "We fill, sand and paint around the panel, and protect the room while we work.",
+    ],
+    subServices: [
+      { title: "Bathroom Ceiling Access Panels", description: "Access to water heaters, valves and pipes above a bathroom ceiling.", image: images.subServices["ceiling-access-panels"][0] },
+      { title: "Concealed Ceiling Access Panels", description: "Flush gypsum ceiling access doors that blend into a painted ceiling.", image: images.subServices["ceiling-access-panels"][1] },
+      { title: "Cutting and Framing Access Openings", description: "Clean openings cut in gypsum, plasterboard and plaster ceilings.", image: images.subServices["ceiling-access-panels"][2] },
+      { title: "Panel Repair and Replacement", description: "Damaged, sagging or undersized panels repaired or replaced.", image: images.subServices["ceiling-access-panels"][3] },
+    ],
+    process: serviceProcess["ceiling-access-panels"],
+    faqs: [
+      {
+        question: "What is a ceiling access panel?",
+        answer:
+          "A ceiling access panel, also called a ceiling access panel door, ceiling access door or ceiling service hatch, is a framed opening with a removable or hinged panel in the ceiling. It lets you reach a water heater, valves, pipework, an AC unit or electrical connections above the ceiling without breaking it open.",
+      },
+      {
+        question: "Can you fit an access panel in a drywall or gypsum ceiling?",
+        answer:
+          "Yes. We fit access panels in gypsum, plasterboard and drywall ceilings, which are what most Dubai apartments and villas have, and in plaster ceilings. Sheetrock is a brand name for the same kind of board, so a sheetrock ceiling access panel is the same job. The method differs by ceiling type, so send a photo and we confirm what the job needs.",
+      },
+      {
+        question: "Do I need a bathroom ceiling access panel?",
+        answer:
+          "If a water heater, shut-off valve or pipework sits above your bathroom false ceiling, yes. Without a panel, every repair means cutting the ceiling. We size the panel to the equipment, so a technician can reach the connections and, if it ever needs replacing, bring the equipment through the opening.",
+      },
+      {
+        question: "Can a ceiling access panel be hidden?",
+        answer:
+          "Yes. A concealed ceiling access panel sits flush with the ceiling and is painted to match, so only a thin line shows. We frame the opening so the panel closes flat, then fill, sand and paint around it.",
+      },
+      {
+        question: "How big should a ceiling access panel be?",
+        answer:
+          "It depends on what is above it and what has to pass through. A valve or junction box needs a small panel, while a water heater or AC unit needs a larger one. We check the equipment before we cut and agree the size with you.",
+      },
+      {
+        question: "Can you cut a new access panel into an existing ceiling?",
+        answer:
+          "Yes. We mark the position, check what is above, cut the opening, frame it and fit the panel, then fill, sand and paint the edges. We protect floors, furniture and fittings while we work.",
+      },
+      {
+        question: "Can you repair or replace a damaged access panel?",
+        answer:
+          "Yes. We repair panels that sag, stick or crack at the edges, replace broken ones, and enlarge a panel that is too small to work through.",
+      },
+      {
+        question: "Can you fit a ceiling access panel near me in Dubai?",
+        answer:
+          "We fit ceiling access panels in apartments, villas and offices across Dubai. Send your area and a photo of the ceiling on WhatsApp and we confirm the visit and the price before work starts.",
+      },
+      {
+        question: "Do I need permission before cutting into the ceiling?",
+        answer:
+          "If you rent, ask your landlord first and check your tenancy contract. Many towers also ask contractors to register with building management and work within set hours, and we send our documents ahead.",
+      },
+      {
+        question: "How much does a ceiling access panel cost?",
+        answer:
+          "It depends on the size, the ceiling type, the number of panels and the finishing needed. Send photos on WhatsApp and we confirm the price in writing before work starts.",
+      },
+    ],
+    relatedSlugs: ["gypsum-false-ceiling", "water-heater", "leak-detection", "handyman"],
+    metaDescription:
+      "Ceiling access panel installation and repair in Dubai: access doors cut into gypsum, plasterboard and plaster ceilings and painted flush. Free quote.",
+    guide: {
+      eyebrow: "Access Panel Guide",
+      title: "Where a Ceiling Access Panel Is Needed",
+      description: "Common equipment hidden above Dubai ceilings.",
+      items: [
+        {
+          title: "Water Heaters",
+          text: "Many apartment heaters sit above the bathroom false ceiling. A panel sized for the heater lets a technician repair or replace it without opening the ceiling again.",
+        },
+        {
+          title: "Valves and Pipework",
+          text: "Isolation valves, joints and pipe runs above the ceiling need to be reachable if they leak or need servicing.",
+        },
+        {
+          title: "AC Units and Ducts",
+          text: "Fan coil units, dampers and duct access points above false ceilings need a way in for cleaning and checks.",
+        },
+        {
+          title: "Electrical Connections",
+          text: "Junction boxes and isolators above the ceiling should stay reachable for safe inspection and repair.",
+        },
+      ],
+    },
+    seoSection: {
+      title: "Ceiling Access Panel Installation in Dubai",
+      paragraphs: [
+        "False ceilings hide the equipment that keeps a home running, but that equipment still needs servicing. A ceiling access panel gives a technician a clean way in, so the ceiling is not cut open and patched each time. We supply and fit ceiling access doors and panels in gypsum, plasterboard, drywall and plaster ceilings, and finish them so they close flush and take paint.",
+        "Access panels often go in when a ceiling is built or repaired. Our [[gypsum and false ceiling team|/services/gypsum-false-ceiling]] plans panels into new ceilings, and we add them to existing ones. If your heater sits above the ceiling, see our [[water heater repair and replacement|/services/water-heater]] service and our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]].",
+        "If water is coming through the ceiling, our [[leak detection|/services/leak-detection]] team finds the source, and a panel keeps the pipework reachable afterwards. Our guide to [[water leaking from the ceiling in a Dubai apartment|/blog/ceiling-water-leak-dubai-apartment]] covers the usual causes.",
+        "The ceiling around a new panel is filled, sanded and painted to match; larger repaints are covered by our [[painting service|/services/painting]]. For small jobs around the home, our [[handyman team|/services/handyman]] can help.",
+        "Send a photo of the ceiling and what is above it on WhatsApp and we will tell you what size of panel the job needs before we visit.",
       ],
     },
   },
