@@ -79,7 +79,7 @@ export const areaHubs: AreaHub[] = [
   {
     slug: "meydan-maintenance-services",
     name: "Meydan, Dubai",
-    metaTitle: "Villa Maintenance in Meydan | AC, Plumbing & Repairs",
+    metaTitle: "Villa Maintenance in Meydan | AC & Plumbing",
     metaDescription:
       "Villa maintenance in Meydan, District One and Meydan Heights: AC, plumbing, electrical, painting, waterproofing and maintenance contracts. Free quote.",
     h1: "Villa Maintenance in Meydan",
