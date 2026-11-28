@@ -1835,6 +1835,16 @@ export const services: Service[] = [
     process: serviceProcess["villa-maintenance"],
     faqs: [
       {
+        question: "How do I choose a villa maintenance company in Dubai?",
+        answer:
+          "Ask for the trade licence number and check it with the authority that issued it, such as the Department of Economy and Tourism for companies in mainland Dubai, including that the licensed activities cover the work you need. Then compare what each company puts in writing: which trades are covered, how many visits and when, how quickly they respond, what is charged extra and whether you get a record of the work. One team that covers AC, plumbing and electrical saves you coordinating several contractors.",
+      },
+      {
+        question: "Is an annual villa maintenance contract worth it?",
+        answer:
+          "It tends to suit villas with several AC units, water heaters, a pool or a garden, because the checks are scheduled and small faults are caught before they become repairs. A one-off visit is the simpler choice when you only need one problem fixed. Compare the yearly price in your quotation with what you would otherwise spend on call-outs, and check which trades and visits it covers. Our guide to [[annual maintenance contracts in Dubai|/blog/annual-maintenance-contract-dubai]] explains what a contract should say.",
+      },
+      {
         question: "Do you offer annual maintenance contracts (AMC) for villas?",
         answer:
           "Yes. A villa maintenance contract covers the trades you choose — AC, plumbing, electrical, painting, carpentry and general repairs — with scheduled visits and a single point of contact. See our Maintenance Contracts page for how it works, or request a free quote for your villa.",
@@ -1990,6 +2000,34 @@ export const services: Service[] = [
         paragraphs: [
           "We maintain villas in communities across Dubai, including [[Arabian Ranches|/services/villa-maintenance/arabian-ranches]], [[Emirates Hills|/services/villa-maintenance/emirates-hills]], [[The Springs and The Meadows|/services/villa-maintenance/the-springs-and-the-meadows]], [[Damac Hills|/services/villa-maintenance/damac-hills]], [[Al Barari|/services/villa-maintenance/al-barari]], [[Mirdif|/services/villa-maintenance/mirdif]] and [[Dubai Hills Estate|/services/villa-maintenance/dubai-hills-estate]]. Tell us your community when you get in touch so we can confirm access rules before the visit.",
         ],
+      },
+      {
+        title: "How to Choose a Villa Maintenance Company in Dubai",
+        paragraphs: [
+          "Villa maintenance companies in Dubai range from single-trade contractors to firms that cover everything. These are the points that separate them, so you can compare quotations fairly.",
+        ],
+        points: [
+          { title: "A Valid Trade Licence", text: "Ask for the licence number and check that its activities cover the work you need.", icon: ShieldCheck },
+          { title: "One Team for Several Trades", text: "AC, plumbing and electrical under one provider means one booking and one record of the work.", icon: Users },
+          { title: "Scope in Writing", text: "The trades covered, the number of visits, the response time and anything charged extra should all be written down.", icon: FileText },
+          { title: "Response When Something Fails", text: "Ask how quickly they respond when something breaks, and who you call.", icon: Clock3 },
+        ],
+      },
+      {
+        title: "A Year of Villa Maintenance in Dubai",
+        paragraphs: [
+          "Dubai's heat and its cooler months set the rhythm of villa upkeep. This is a typical order of work through the year. Adjust it for your villa, and see our [[annual maintenance contract guide|/blog/annual-maintenance-contract-dubai]] if you want it planned as a contract.",
+        ],
+        table: {
+          caption: "Typical villa maintenance through the year in Dubai",
+          headers: ["Time of year", "Focus", "Typical jobs"],
+          rows: [
+            ["Before summer", "AC and cooling", "Full AC clean, outdoor condenser check, drain lines cleared and thermostat check"],
+            ["Summer", "Keeping the AC running", "Filter cleaning, drain checks and AC faults fixed early before they become breakdowns"],
+            ["After summer", "Hot water and exterior", "Water heater check before the cooler months, exterior paint and sealant inspection, roof and terrace drainage check"],
+            ["Winter", "Inside the villa", "Electrical board and socket check, plumbing and pump pressure, painting touch-ups and carpentry repairs"],
+          ],
+        },
       },
     ],
     seoSection: {
@@ -3069,6 +3107,7 @@ export const services: Service[] = [
         "Most blocked drains build up slowly: grease in kitchens, hair and soap in bathrooms, and dust and debris in floor drains. Clearing them properly and fixing any fault that caused the blockage stops it coming back.",
         "If a blocked drain has caused a leak, our [[leak detection|/services/leak-detection]] service traces the damage, and our wider [[plumbing team|/services/plumbing]] handles pipe and fitting repairs.",
         "Landlords can add drain checks to a [[maintenance contract|/maintenance-contracts]] or to our [[villa maintenance|/services/villa-maintenance]] and [[apartment maintenance|/services/apartment-maintenance]] cover.",
+        "A floor drain that smells is often just dry. Our guide to [[floor drain smell in Dubai|/blog/floor-drain-smell-dubai]] explains why it happens and what to try first.",
       ],
     },
   },
@@ -3262,6 +3301,7 @@ export const services: Service[] = [
         "Check that the water heater works before you hand over or move in. Our [[water heater service|/services/water-heater]] can inspect, repair or replace it.",
         "Check taps, drains, toilets and hoses before handover. Our [[plumbing team|/services/plumbing]] can repair what you find.",
         "Our [[carpentry team|/services/carpentry]] can repair doors, cabinets and fittings before handover.",
+        "Our guide to [[move-out repairs in Dubai|/blog/move-out-repairs-dubai]] lists what to fix, room by room, before you hand back the keys.",
       ],
     },
   },
@@ -3812,6 +3852,21 @@ export const services: Service[] = [
     process: serviceProcess["locksmith"],
     faqs: [
       {
+        question: "Can a door lock be repaired, or does it need replacing?",
+        answer:
+          "Often it can be repaired. A lock that is stiff, loose or misaligned can usually be cleaned, adjusted or re-secured. A lock that is worn out, damaged or no longer matches the door is better replaced. Send a photo or short video of the lock on WhatsApp and we tell you which, and quote before we visit.",
+      },
+      {
+        question: "My key won't turn in the door lock. What should I do?",
+        answer:
+          "Don't force the key, because forcing it can bend the key or damage the lock. First check whether the door is the problem: if the door has shifted, lifting or pulling it slightly while you turn the key can help. If the key is still stiff, send us a photo or short video on WhatsApp and we will tell you whether the lock needs adjusting or replacing.",
+      },
+      {
+        question: "How do I know what type of door lock I have?",
+        answer:
+          "Look at the edge of the door. A lock body set into the edge with a handle and a key cylinder is usually a mortise lock, and a separate bolt above the handle is a deadbolt. A photo of the lock and the edge of the door is all we need to identify it and quote the repair.",
+      },
+      {
         question: "Do you repair and replace door locks in Dubai?",
         answer:
           "Yes. We repair, adjust and replace door locks and handles in villas, apartments and offices, and fit new locks on doors, gates and cupboards.",
@@ -3838,9 +3893,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["handyman", "carpentry", "emergency-maintenance"],
-    metaTitle: "Locksmith in Dubai: Lock Repair & Lock Change",
+    metaTitle: "Door Lock Repair & Locksmith in Dubai",
     metaDescription:
-      "Locksmith in Dubai for door lock repair, lock change and replacement at homes and offices. Written quote before work starts.",
+      "Door lock repair, lock change and replacement in Dubai for homes and offices. Send a photo of the lock for a written quote before work starts.",
     guide: {
       eyebrow: "Lock Guide",
       title: "Common Lock and Door Problems and What Causes Them",
@@ -4938,6 +4993,26 @@ export const services: Service[] = [
     process: serviceProcess["door-painting"],
     faqs: [
       {
+        question: "How much does door painting cost in Dubai?",
+        answer:
+          "It depends on the number of doors, their size, whether both sides, frames and skirting are included and the condition of the surface. Send photos and the number of doors on WhatsApp and we confirm the scope and price before work starts.",
+      },
+      {
+        question: "Which paint finish is best for doors?",
+        answer:
+          "Many people choose satin or semi-gloss for doors and frames, because they wipe clean more easily than matt, while a flatter finish hides small surface flaws better. We agree the finish with you when we quote.",
+      },
+      {
+        question: "How long does door painting take?",
+        answer:
+          "It depends on the number of doors, their condition and the coats needed, because each coat has to dry before the next. Tell us how many doors you have and send photos on WhatsApp, and we give you the time the job needs along with the quote.",
+      },
+      {
+        question: "Can you paint a laminate or veneer door?",
+        answer:
+          "Yes, when the surface is sound. Smooth, glossy laminate and veneer need a light sanding and a primer made to bond to them first, otherwise the paint can peel. Send a photo and we will tell you whether repainting or replacing the door makes more sense.",
+      },
+      {
         question: "Can you repaint doors without replacing them?",
         answer:
           "Yes. Repainting is often enough when doors are structurally sound. We sand, fill and prime before painting.",
@@ -4964,6 +5039,7 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["painting", "spray-painting", "carpentry"],
+    metaTitle: "Door Painting in Dubai: Doors, Frames & Trims",
     metaDescription:
       "Door painting in Dubai for interior and entrance doors, frames, skirting and cabinet fronts, with sanding and priming first. Send photos for a free quote.",
     guide: {
@@ -5490,6 +5566,16 @@ export const services: Service[] = [
     process: serviceProcess["epoxy-flooring"],
     faqs: [
       {
+        question: "What should I look for in an epoxy garage floor service in Dubai?",
+        answer:
+          "Look for a company that checks the floor first for cracks, damp and old coatings, grinds and repairs the surface before coating, uses a system made for vehicles and applies it in stages with the right curing time. The quotation should say what preparation is included and which coating system is used, so you can compare offers fairly.",
+      },
+      {
+        question: "Is epoxy suitable for a garage floor?",
+        answer:
+          "Yes, when the slab is sound and dry. A garage needs a coating made for vehicles, and the floor must be cleaned, repaired and prepared before the first coat, because most failures trace back to dust, oil, old coatings or damp. Send photos and the floor size on WhatsApp and we will tell you what we recommend.",
+      },
+      {
         question: "What is epoxy flooring?",
         answer:
           "Epoxy flooring is a two-part resin coating applied over a concrete or screeded floor. It sets into a hard, seamless surface that is easier to clean than bare concrete or ordinary floor paint. Studios, showrooms, offices, workshops, stores and garages all use it.",
@@ -5531,8 +5617,9 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["commercial-painting", "industrial-painting", "office-painting", "tiling"],
+    metaTitle: "Epoxy Flooring in Dubai: Garage & Shop Floors",
     metaDescription:
-      "Epoxy flooring in Dubai for studios, showrooms, offices, workshops and garages. Careful preparation, seamless easy-clean finish. Free quote.",
+      "Epoxy flooring in Dubai for garages, shops, studios, workshops and offices. The floor is checked and prepared first, then coated. Free quote.",
     guide: {
       eyebrow: "Epoxy Guide",
       title: "Epoxy Floor Coating or Floor Paint?",

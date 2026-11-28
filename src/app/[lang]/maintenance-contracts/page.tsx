@@ -134,6 +134,14 @@ const faqs = [
     answer: tx("Our villa maintenance page shows typical market ranges for a yearly contract by villa size and scope. We give you an exact written price after assessing your villa."),
   },
   {
+    question: tx("What is the difference between a comprehensive and a non-comprehensive AMC?"),
+    answer: tx("A comprehensive AMC usually covers visits, labour and parts in one yearly price, while a non-comprehensive AMC usually covers visits and labour with parts charged separately. The terms vary between providers, so ask for the definition in writing. Our quotation states what is covered and what is charged extra."),
+  },
+  {
+    question: tx("Is an annual maintenance contract worth it for a single apartment?"),
+    answer: tx("It can be, particularly if you rent the apartment out or are often away, because regular AC, plumbing and electrical checks catch small faults early. If you only need one fault fixed, a one-off visit is the simpler choice. Tell us about the apartment and we will quote a contract or a visit, so you can compare the two."),
+  },
+  {
     question: tx("How do I get started?"),
     answer: tx("Send us a request through the form below or on WhatsApp with your property type and the services you want covered. We will assess the property and send a free written quote."),
   },
@@ -151,6 +159,38 @@ export default async function MaintenanceContractsPage() {
         { title: t("How Fast Is the Response?"), text: t("Ask what response contract holders get when something fails, and who you call."), icon: PhoneCall },
         { title: t("Is There a Record of the Work?"), text: t("A record of each visit helps you and any landlord or manager track what has been done."), icon: FileText },
       ],
+    },
+    {
+      title: t("What an Annual Maintenance Contract Usually Includes"),
+      paragraphs: [
+        t("An AMC is built from the trades and checks you choose. This table shows the checks that usually belong to each trade in a villa or apartment contract. Your quotation lists exactly what is included."),
+      ],
+      table: {
+        caption: t("Typical checks in an annual maintenance contract"),
+        headers: [t("Trade"), t("Typical checks on a visit"), t("Usual timing")],
+        rows: [
+          [t("AC"), t("Filters and coils cleaned, drain line checked, cooling tested"), t("Every 3 to 4 months, with a full clean before summer")],
+          [t("Plumbing"), t("Taps, pipes, drains and visible leaks checked"), t("Twice a year")],
+          [t("Water heater"), t("Thermostat, safety valve and leaks checked"), t("Once a year")],
+          [t("Electrical"), t("Breakers, sockets, switches and lights checked"), t("Once a year")],
+          [t("Painting and carpentry"), t("Touch-ups, doors, hinges, locks and fittings adjusted"), t("As agreed, or as needed")],
+        ],
+      },
+    },
+    {
+      title: t("Comprehensive or Non-Comprehensive AMC?"),
+      paragraphs: [
+        t("Providers in Dubai often describe a contract as comprehensive or non-comprehensive. The terms are not fixed, so ask each provider what its version covers and get the answer in writing."),
+        t("Our guide to [[annual maintenance contracts in Dubai|/blog/annual-maintenance-contract-dubai]] explains what a contract should say and the red flags to avoid."),
+      ],
+      table: {
+        caption: t("Comprehensive and non-comprehensive AMC compared"),
+        headers: [t("Type"), t("What it usually means"), t("What to ask")],
+        rows: [
+          [t("Comprehensive"), t("Visits, labour and parts are covered by the yearly price"), t("Which parts and which exclusions apply")],
+          [t("Non-comprehensive"), t("Visits and labour are covered, and parts are charged separately"), t("How parts are priced and approved")],
+        ],
+      },
     },
     {
       title: t("Contract or One-Off Visits?"),
