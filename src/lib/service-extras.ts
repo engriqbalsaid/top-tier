@@ -1311,6 +1311,22 @@ export const serviceExtras: Record<string, Extras> = {
           ],
         },
       },
+      {
+        title: "How We Prepare Each Type of Door",
+        paragraphs: [
+          "The material decides the preparation, and the preparation decides how long the paint lasts. Send a photo and we tell you what your door needs.",
+        ],
+        table: {
+          caption: "Door painting preparation by door type",
+          headers: ["Door type", "Preparation", "Good to know"],
+          rows: [
+            ["Wooden door", "Sand, fill dents and prime", "Paint all faces and the edges for an even finish"],
+            ["Veneer or laminate door", "Light sanding and a bonding primer", "Smooth, glossy surfaces need a primer made to grip them"],
+            ["Metal entrance door", "Remove rust and use a metal primer", "Sun exposure means a durable finish matters"],
+            ["Previously painted door", "Clean, sand glossy areas and spot-prime", "New coats over sound old paint look best"],
+          ],
+        },
+      },
     ],
   },
   "furniture-painting": {
@@ -1643,6 +1659,22 @@ export const serviceExtras: Record<string, Extras> = {
             ["A lock that is worn or broken", "Replace", "Repair will not last"],
             ["Moving into a new home", "Change the locks", "You control who has keys"],
             ["A door that will not latch", "Align the door", "The fault is in the door or frame"],
+          ],
+        },
+      },
+      {
+        title: "Common Door Lock Types and Their Usual Problems",
+        paragraphs: [
+          "Knowing what you have helps us quote faster. Send a photo of the lock and the edge of the door on WhatsApp and we will identify it.",
+        ],
+        table: {
+          caption: "Common door lock types and their usual problems",
+          headers: ["Lock type", "Where you find it", "Usual problem and fix"],
+          rows: [
+            ["Mortise lock", "Set into the edge of the door, with a handle and a key cylinder", "A worn latch or loose handle: adjust or replace the lock body"],
+            ["Key cylinder", "The part your key goes into", "A stiff or worn key action: clean it or replace the cylinder"],
+            ["Deadbolt", "A separate bolt above the handle", "A bolt that does not line up with the strike plate: align the door or the plate"],
+            ["Cupboard or gate lock", "Cupboards, gates and garden doors", "Rust, wear or misalignment: repair or replace"],
           ],
         },
       },

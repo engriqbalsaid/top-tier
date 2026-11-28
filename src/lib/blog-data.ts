@@ -997,6 +997,10 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
+            text: "Painting is only part of a handover. For the plumbing, doors, fittings and AC, see our guide to [[move-out repairs in Dubai|/blog/move-out-repairs-dubai]].",
+          },
+          {
+            type: "p",
             text: "For the cleaning side of a handover, see our [[deep cleaning service|/services/deep-cleaning]]. Landlords with several units can also arrange repaints and repairs through a [[maintenance contract|/maintenance-contracts]].",
           },
           {
@@ -1391,7 +1395,7 @@ export const blogPosts: BlogPost[] = [
     title: "Split AC Not Cooling but the Fan Is Running: What It Means",
     metaTitle: "Split AC Not Cooling but Fan Is Running: Fix",
     description:
-      "Split AC not cooling but fan is running? It usually means the outdoor unit isn't working. The common causes and what you can safely check.",
+      "Split AC not cooling but the fan is running? The outdoor unit or compressor usually isn't working. The common causes and what you can safely check first.",
     keyword: "split ac not cooling but fan is running",
     published: "2026-10-31",
     updated: "2026-11-23",
@@ -1506,6 +1510,11 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: "Split AC compressor not working but the fan is running: what does it mean?",
+        answer:
+          "If the indoor fan runs but the outdoor unit's compressor isn't starting, the air won't cool. Common causes are a tripped breaker or isolator, a failed capacitor, a faulty compressor or control board, or very low refrigerant. Check that the AC is in Cool mode and that the outdoor unit has power. If it isn't running, switch the AC off and call a technician rather than restarting it repeatedly.",
+      },
       {
         question: "Is it safe to keep running the AC if only the fan works?",
         answer:
@@ -7237,6 +7246,334 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedServiceSlugs: ["carpentry", "locksmith", "handyman"],
+  },
+  {
+    slug: "floor-drain-smell-dubai",
+    title: "Floor Drain Smell in Dubai: Why Floor Traps Stink and How to Fix It",
+    metaTitle: "Floor Drain Smell in Dubai: Causes and Fixes",
+    callLabel: "Call a Plumber",
+    description:
+      "Smell coming from a floor drain or floor trap in your Dubai home? Why it happens, what to try first and when to call a plumber.",
+    keyword: "floor drain smell dubai",
+    published: "2026-11-28",
+    updated: "2026-11-28",
+    readingMinutes: 5,
+    image: {
+      src: "/images/services/dubai/floor-drain-clogged-hair-cleaning-dubai.jpg",
+      alt: "Stainless steel floor drain cover in a tiled bathroom with a clump of hair on it",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "A smell from a floor drain, often called a floor trap in Dubai, usually comes from a trap that has dried out, most often in a bathroom, balcony or utility room that is rarely used. Pouring clean water into the drain refills the trap and often stops the smell. If it comes back, a blocked drain, a leak or a vent problem needs a plumber to check it.",
+    keyTakeaways: [
+      "A floor drain has a trap, a bend in the pipe that holds a plug of water. The water seals the pipe and keeps drain gas out of the room.",
+      "Drains that rarely get water, such as in a spare bathroom, on a balcony or in a home left empty, are the ones most likely to dry out.",
+      "Pouring in clean water is the first thing to try. The Wisconsin Department of Health Services advises flushing floor and sink drains with water so the traps do not dry out.",
+      "If the smell returns, or water drains slowly, the cause may be a blockage, a leak or a vent problem, and a plumber should look at it.",
+      "Never mix bleach with ammonia or other cleaners to deal with a smell. The CDC warns that mixing bleach and ammonia is dangerous.",
+    ],
+    sections: [
+      {
+        heading: "Why does a floor drain smell?",
+        blocks: [
+          {
+            type: "p",
+            text: "A floor drain, which many people in Dubai call a floor trap, has a bend in the pipe under the grate that holds a small plug of water. That water is a seal: it stops gas from the drainage pipes coming up into the room. If the seal dries out, drain gas can rise through the drain and you smell it.",
+          },
+          {
+            type: "p",
+            text: "The Wisconsin Department of Health Services lists a floor drain, and a leaking or blocked roof plumbing vent, as ways sewer gas can enter a home. A dry trap is only one possible cause, so the sections below also cover blockages, leaks and vents.",
+          },
+        ],
+      },
+      {
+        heading: "Which floor drains dry out most often?",
+        blocks: [
+          {
+            type: "p",
+            text: "The water seal evaporates, so the drains that get no water of their own lose it first. In a home, that usually means:",
+          },
+          {
+            type: "ul",
+            items: [
+              "The floor drain in a spare, guest or maid's room bathroom that is rarely used.",
+              "Balcony, terrace and utility-room drains, which only see water when someone washes the floor.",
+              "Drains in a villa or apartment that stays empty while the owner is away, for example over the summer.",
+              "A shower drain in a bathroom nobody has used for a while.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Evaporation is faster in warm, dry air, so a drain that is never used will lose its seal sooner or later.",
+          },
+        ],
+      },
+      {
+        heading: "How do you fix a smelly floor drain?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Lift the grate and remove hair, soap scum and debris, using gloves or a small tool.",
+              "Pour clean water into the drain steadily, a jug at a time, so the trap fills and the water runs away. Repeat a few times.",
+              "Leave the room ventilated, wipe the grate and put it back.",
+              "Check the drain again after a few hours and the next day to see whether the smell has gone.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Use plain water first. A cleaner does not refill the trap, and the CDC warns never to mix bleach with ammonia, because that can release toxic gases. If you do use a cleaner, use one product at a time and rinse well.",
+          },
+          {
+            type: "p",
+            text: "If the grate and trap are clogged, or you cannot get at them, our [[floor drain cleaning|/services/drain-cleaning/floor-drain-cleaning]] service clears and cleans the trap and pipe and checks that the trap holds water.",
+          },
+        ],
+      },
+      {
+        heading: "How can you stop the smell coming back?",
+        blocks: [
+          {
+            type: "p",
+            text: "The Wisconsin Department of Health Services advises flushing floor and sink drains with water to keep the traps from drying out. It gives no fixed interval, so the practical rule is to run water into any drain you rarely use:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Whenever you notice a smell.",
+              "Before you go away for a long trip, and again when you return.",
+              "After a spare bathroom or utility room has been unused for a while.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For a home that stays empty for long periods, ask someone to run water in the drains while you are away, or look at our [[holiday home maintenance|/services/holiday-home-maintenance]] service for regular inspections.",
+          },
+        ],
+      },
+      {
+        heading: "When is the smell not a dry trap?",
+        blocks: [
+          {
+            type: "p",
+            text: "Refilling a dry trap should help within minutes. If it does not, or the smell returns, look for these signs:",
+          },
+          {
+            type: "ul",
+            items: [
+              "The smell comes back soon after you refill the trap, which can mean the trap or the pipe is leaking.",
+              "Water drains away slowly or backs up, which points to a blockage in the drain line.",
+              "The smell is in several rooms, or comes from drains you use every day, which can point to a blocked or leaking vent or a problem further along the drainage.",
+              "There is damp, staining or a musty smell around the drain, the tiles or the ceiling below, which can point to a leak.",
+            ],
+          },
+          {
+            type: "p",
+            text: "These need a plumber. Our [[plumbing team|/services/plumbing]] traces the cause, and if a leak is involved our [[leak detection service|/services/leak-detection]] finds where the water is going. In an apartment, tell building management as well, because the drainage pipes may be shared with other units.",
+          },
+        ],
+      },
+      {
+        heading: "Is a floor drain smell dangerous?",
+        blocks: [
+          {
+            type: "p",
+            text: "At low levels, sewer gas is mainly an unpleasant smell. The Wisconsin Department of Health Services says low levels of hydrogen sulfide, one of the gases involved, can irritate the eyes and airways, and that symptoms such as headaches, dizziness, drowsiness and nausea are a reason to see a doctor. For high concentrations it advises leaving the building and calling the fire department, which in Dubai means Civil Defence.",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for a smelly drain in a rented home?",
+        blocks: [
+          {
+            type: "p",
+            text: "Dubai Law No. 26 of 2007 makes the landlord responsible for maintaining the property unless the contract says otherwise, so check your tenancy contract. Refilling a dry trap in a bathroom you use is a quick job anyone can do, while a leak, a blocked pipe or a shared drainage problem is something to report to the landlord or building management.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why does my floor drain smell even after I pour water in?",
+        answer:
+          "If the smell returns soon after you refill the trap, the cause may be elsewhere: a trap or pipe that is leaking, a blocked drain line or a blocked vent. A plumber can find out which.",
+      },
+      {
+        question: "What is a floor trap?",
+        answer:
+          "In Dubai the term is often used for a floor drain, the grated drain in a bathroom, balcony, kitchen or utility room. Under the grate there is a trap, a bend in the pipe that holds water to block drain gas.",
+      },
+      {
+        question: "Can I pour bleach down a smelly floor drain?",
+        answer:
+          "Plain water is the first thing to try, because the smell often comes from a trap that has dried out and a cleaner does not refill it. If you use a cleaner, use one product at a time, rinse well and never mix bleach with ammonia, as the CDC warns.",
+      },
+      {
+        question: "How do I stop a floor drain smelling in a home I leave empty?",
+        answer:
+          "Refill the traps before you leave and again when you return. For a long absence, ask someone to run water in the drains while you are away, or arrange regular inspections.",
+      },
+      {
+        question: "Is the smell from a floor drain harmful?",
+        answer:
+          "At low levels it is mainly a nuisance, but sewer gas can irritate the eyes and airways, and symptoms such as headaches, dizziness or nausea are a reason to ventilate the room and see a doctor. If the smell is overwhelming, leave the building and call Civil Defence.",
+      },
+      {
+        question: "How much does it cost to fix a smelly floor drain in Dubai?",
+        answer:
+          "It depends on the cause. Refilling a dry trap costs nothing, while clearing a blockage or repairing a leaking pipe is a plumber's job. We confirm the price before any work starts.",
+      },
+    ],
+    sources: [
+      {
+        label: "Wisconsin Department of Health Services: Air: Sewer Gas",
+        url: "https://dhs.wisconsin.gov/air/sewergas.htm",
+      },
+      {
+        label: "U.S. CDC: How to safely clean and sanitize with bleach",
+        url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+      },
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["drain-cleaning", "plumbing", "leak-detection", "holiday-home-maintenance"],
+  },
+  {
+    slug: "move-out-repairs-dubai",
+    title: "Move-Out Repairs in Dubai: What to Fix Before You Hand Back the Keys",
+    metaTitle: "Move-Out Repairs in Dubai: Handover Checklist",
+    description:
+      "Move-out repairs in Dubai: what to fix, clean and photograph before handing back a rental, and what the tenancy law says about wear and tear.",
+    keyword: "move out repair services dubai",
+    published: "2026-11-28",
+    updated: "2026-11-28",
+    readingMinutes: 6,
+    image: {
+      src: "/images/painting/putty-knife-repairing-damaged-wall-dubai.jpg",
+      alt: "Hand smoothing filler onto a wall with a trowel before repainting",
+      width: 1600,
+      height: 968,
+    },
+    quickAnswer:
+      "Move-out repairs in Dubai are the fixes a tenant makes before handing back a rental so it matches the condition received. Dubai Law No. 26 of 2007 requires tenants to return the property as they received it, apart from ordinary wear and tear, so fill holes, fix leaks and broken fittings, and photograph everything. Your tenancy contract may add terms, so read it first.",
+    keyTakeaways: [
+      "Article 21 of Dubai Law No. 26 of 2007 requires a tenant to return the property in the condition received, except for ordinary wear and tear.",
+      "Your move-in photos and condition report are the best record of what was already there.",
+      "Fix damage, not wear: holes, stains, leaks and broken fittings are repairs, while faded paint and light scuffs are usually ordinary wear.",
+      "Tenancy contracts can add terms, such as AC servicing or repainting, so read yours before you plan the work.",
+      "Book early. Handovers cluster at the end of the month, and a move-out often needs several trades.",
+    ],
+    sections: [
+      {
+        heading: "What do you have to repair before moving out of a rental in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Article 21 of Dubai Law No. 26 of 2007 says the tenant must hand the property back in the same condition in which they received it, except for ordinary wear and tear. The law also makes the landlord responsible for maintenance unless the contract says otherwise. So the starting point is your tenancy contract and your move-in condition report: they show what you must put right and what was already there.",
+          },
+          {
+            type: "p",
+            text: "The law does not list examples of repairs or wear, so the lists below are a practical guide, not a legal test. If you disagree with your landlord about a repair, Dubai's Rental Disputes Settlement Centre handles tenancy disputes.",
+          },
+        ],
+      },
+      {
+        heading: "What counts as wear and tear, and what counts as damage?",
+        blocks: [
+          {
+            type: "p",
+            text: "Ordinary wear and tear is the gradual ageing that comes from normal living. Damage is something beyond that. As a guide:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Usually wear and tear: faded paint, light scuffs, slightly worn flooring in walkways and minor marks from everyday use.",
+              "Usually damage: holes and gouges in walls, stains, burn marks, cracked tiles and broken handles, hinges or cabinet doors.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which repairs should you check, room by room?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Walls and ceilings: fill nail and screw holes, touch up or repaint marks, and note any damp stains so you can report them.",
+              "Doors, handles and locks: tighten loose handles, fix doors that stick or will not latch, and make sure every key works and is handed back.",
+              "Kitchen: check cabinet doors, hinges and drawers, the taps and sink for leaks, and that any supplied appliances work.",
+              "Bathrooms: check taps, showers and the toilet flush for leaks, drains for slow flow or smells, and the sealant and grout for damage.",
+              "AC: make sure every unit cools and the filters are clean, and check whether your contract asks for servicing before handover.",
+              "Electrical and water heater: replace dead bulbs, check sockets and switches, and make sure the water heater works.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For marks on the walls, see our guide to [[move out painting in Dubai|/blog/move-out-painting-dubai]]. For smells from a bathroom or balcony drain, see [[floor drain smell in Dubai|/blog/floor-drain-smell-dubai]].",
+          },
+        ],
+      },
+      {
+        heading: "How do you record the condition before handover?",
+        blocks: [
+          {
+            type: "p",
+            text: "Photograph or film every room once the repairs and cleaning are done, and compare the photos with your move-in record. If you did not make one, our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] shows what to look at, and the same list works in reverse. Walk through the property with the landlord or agent where you can, and agree any remaining items in writing.",
+          },
+        ],
+      },
+      {
+        heading: "When should you book move-out repairs, and who should do them?",
+        blocks: [
+          {
+            type: "p",
+            text: "As soon as you know your move-out date. A move-out often needs several trades: painting, plumbing, carpentry, AC and cleaning. Using one team for the lot means one booking and one visit schedule. Our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] service covers these together, and our [[handyman service|/services/handyman]] covers small fixes such as handles, hinges and fittings. For the cleaning side, see our [[move-in and move-out cleaning guide|/blog/move-in-move-out-cleaning-dubai]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to repair everything before I move out of my Dubai rental?",
+        answer:
+          "No. The law requires you to return the property in the condition you received it, apart from ordinary wear and tear, so you must put right damage but not normal ageing. Your tenancy contract may add terms, so check it.",
+      },
+      {
+        question: "Can my landlord deduct repair costs from my security deposit?",
+        answer:
+          "That depends on your tenancy contract and on whether the property is in worse condition than ordinary wear and tear. If you disagree with a deduction, discuss it with your landlord first. Dubai's Rental Disputes Settlement Centre handles disputes you cannot resolve.",
+      },
+      {
+        question: "Should I fix small holes and marks myself?",
+        answer:
+          "Small nail holes and light marks can often be filled and touched up before handover. A touch-up can show as a patch if the paint has faded or the colour is not an exact match, so repainting the whole wall may look better.",
+      },
+      {
+        question: "Does my AC need servicing before I move out?",
+        answer:
+          "Some tenancy contracts require AC servicing at handover, so check yours. Either way, make sure every unit cools and has clean filters, and photograph that it works.",
+      },
+      {
+        question: "How early should I book move-out repairs?",
+        answer:
+          "As soon as you know your move-out date, especially if it falls near the end of the month, when handovers are busiest.",
+      },
+      {
+        question: "Can one company handle painting, plumbing and AC repairs for a move-out?",
+        answer:
+          "Yes. Our move-in and move-out maintenance covers painting, plumbing, electrical, AC, carpentry and general repairs with one team, so you book once and get a written quote first.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["move-in-move-out-maintenance", "painting", "handyman", "apartment-maintenance"],
   },
 ];
 

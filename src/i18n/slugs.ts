@@ -284,6 +284,8 @@ export const arabicSegments: Record<string, string> = {
   "split-ac-leaking-water-indoor-unit": "تسرب-الماء-من-المكيف-السبليت",
   "ceiling-water-leak-dubai-apartment": "تسرب-المياه-من-السقف-في-شقة-بدبي",
   "move-out-painting-dubai": "دهان-ما-قبل-الانتقال-في-دبي",
+  "floor-drain-smell-dubai": "رائحة-مصرف-الارضية-في-دبي",
+  "move-out-repairs-dubai": "اصلاحات-ما-قبل-الانتقال-في-دبي",
   "water-heater-leaking-from-bottom": "سخان-المياه-يتسرب-من-الاسفل",
   "split-ac-not-cooling-fan-running": "المكيف-السبليت-لا-يبرد-والمروحة-تعمل",
   "roof-waterproofing-dubai": "العزل-المائي-للاسطح-في-دبي",
