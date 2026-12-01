@@ -77,7 +77,8 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
     metadataBase: new URL(siteConfig.url),
     applicationName: brand,
     title: {
-      default: `${t("Property Maintenance & Repairs in Dubai")} | ${shortBrand}`,
+      // The full brand name first: people search for it ("top technical services") and the home page must win that.
+      default: `${brand} | ${t("Property Maintenance in Dubai")}`,
       template: `%s | ${shortBrand}`,
     },
     description,

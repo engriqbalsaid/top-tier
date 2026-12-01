@@ -1960,6 +1960,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "deep-cleaning:mirdif": {
     title: "Deep Cleaning for Mirdif Villas and Apartments",
+    metaTitle: "Deep & Floor Cleaning in Mirdif",
     metaDescription:
       "Deep cleaning in Mirdif for family villas and apartments: kitchens, bathrooms, floors and majlis areas, move-in and move-out cleans. Scope agreed first.",
     quickAnswer:
