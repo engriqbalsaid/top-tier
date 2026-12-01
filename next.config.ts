@@ -24,6 +24,9 @@ const nextConfig: NextConfig = {
     // from about 61 KB to 41 KB compressed, the CSS is cached across pages, and the
     // mobile Lighthouse score went from 0.87-0.88 to 0.91-0.96 (FCP unchanged).
     inlineCss: false,
+    // Branded 404 for URLs that match no route (src/app/global-not-found.tsx). The root
+    // layout sits under [lang], so a plain not-found.tsx cannot catch those.
+    globalNotFound: true,
     agentUpgrade: "security",
   },
   // Production builds use webpack (`next build --webpack`). Swap Next's bundled
