@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 import { languageAlternates, localeMeta, localizePath, type Locale } from "./config";
+import { seoOverride } from "./seo-overrides";
 
 interface PageMetadataInput {
   locale: Locale;
@@ -17,6 +18,7 @@ interface PageMetadataInput {
 }
 
 // Canonical + hreflang alternates + Open Graph for a page in the given locale.
+// An approved override from the SEO dashboard (seo-overrides.json) replaces the title/description.
 export function buildMetadata({
   locale,
   path,
@@ -28,6 +30,9 @@ export function buildMetadata({
   modifiedTime,
 }: PageMetadataInput): Metadata {
   const url = `${siteConfig.url}${localizePath(path, locale)}`;
+  const override = seoOverride(localizePath(path, locale));
+  title = override?.title ?? title;
+  description = override?.description ?? description;
   return {
     title,
     description,

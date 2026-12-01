@@ -17,6 +17,7 @@ import { collectStrings } from "../src/i18n/translate";
 import { arabicSegments, toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "../src/i18n/slugs";
 import { isServiceOfferedInArea } from "../src/lib/service-area-rules";
 import { previousPublicSlugs, publicServiceSlugs } from "../src/i18n/public-paths";
+import { overrideProblems } from "../src/i18n/seo-overrides";
 
 const root = path.resolve(import.meta.dirname, "..");
 const srcDir = path.join(root, "src");
@@ -188,6 +189,13 @@ async function extract() {
   const badSuffix = Object.values(publicServiceSlugs).filter((slug) => !slug.endsWith("-dubai"));
   if (badSuffix.length) {
     console.log(`Standalone URLs must end in -dubai: ${badSuffix.join(", ")}`);
+    process.exitCode = 1;
+  }
+
+  // Approved SEO title/description overrides (src/i18n/seo-overrides.json): valid lengths,
+  // and every English override has its Arabic page too (and the other way round).
+  for (const problem of overrideProblems()) {
+    console.log(`SEO override ${problem}`);
     process.exitCode = 1;
   }
 

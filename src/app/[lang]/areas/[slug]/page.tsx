@@ -45,7 +45,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/areas/[slug]">)
   if (areaPage) {
     const page = localize(lang, areaPage);
     const base = buildMetadata({ locale: lang, path: `/areas/${slug}`, title: page.metaTitle, description: page.metaDescription, image: areaHeroImage(slug) });
-    return { ...base, openGraph: { ...base.openGraph, title: `${page.metaTitle} | ${translate(lang, siteConfig.name)}` } };
+    return { ...base, openGraph: { ...base.openGraph, title: `${String(base.title)} | ${translate(lang, siteConfig.name)}` } };
   }
   const found = getAreaHub(slug);
   if (!found) return {};
@@ -57,7 +57,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/areas/[slug]">)
     description: hub.metaDescription,
     image: heroImages[found.slug],
   });
-  return { ...base, openGraph: { ...base.openGraph, title: `${hub.metaTitle} | ${translate(lang, siteConfig.name)}` } };
+  return { ...base, openGraph: { ...base.openGraph, title: `${String(base.title)} | ${translate(lang, siteConfig.name)}` } };
 }
 
 const buttonBase =
