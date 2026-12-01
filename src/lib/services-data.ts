@@ -1041,6 +1041,7 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["plumbing", "electrical", "apartment-maintenance", "ceiling-access-panels"],
+    metaTitle: "Water Heater & Geyser Repair in Dubai",
     metaDescription:
       "Water heater repair in Dubai for no hot water, leaks, tripping breakers and noisy geysers. Electric and gas units diagnosed and fixed. Free written quote.",
     guide: {

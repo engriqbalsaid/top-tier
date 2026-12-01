@@ -869,12 +869,12 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "move-out-painting-dubai",
     title: "Move Out Painting in Dubai: End of Tenancy Painting for Tenants and Landlords",
-    metaTitle: "Move Out Painting in Dubai: End of Tenancy Guide",
+    metaTitle: "End of Tenancy Painting in Dubai: Must You Repaint?",
     description:
-      "Move out painting in Dubai: what end of tenancy painting involves, what the tenancy law says about wear and tear and how to plan it before handover.",
+      "Do you have to repaint when moving out in Dubai? What Law No. 26 of 2007 says about wear and tear, what counts as damage and how to plan it before handover.",
     keyword: "move out painting dubai",
     published: "2026-10-29",
-    updated: "2026-11-23",
+    updated: "2026-12-01",
     readingMinutes: 6,
     image: {
       src: "/images/painting/move-out-painting-empty-apartment-dubai.jpg",
