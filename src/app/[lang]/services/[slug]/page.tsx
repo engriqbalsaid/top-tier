@@ -59,7 +59,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/services/[slug]
   });
   return {
     ...base,
-    openGraph: { ...base.openGraph, title: `${pageTitle} | ${translate(lang, siteConfig.name)}` },
+    openGraph: { ...base.openGraph, title: `${String(base.title)} | ${translate(lang, siteConfig.name)}` },
   };
 }
 

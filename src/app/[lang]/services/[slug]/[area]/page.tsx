@@ -66,7 +66,7 @@ export async function generateMetadata(
       description: stripRichText(localized.metaDescription),
       image: subPage.image,
     });
-    return { ...subBase, openGraph: { ...subBase.openGraph, title: `${pageTitle} | ${translate(lang, siteConfig.name)}` } };
+    return { ...subBase, openGraph: { ...subBase.openGraph, title: `${String(subBase.title)} | ${translate(lang, siteConfig.name)}` } };
   }
   const foundService = getServiceBySlug(slug);
   const foundArea = getAreaBySlug(areaSlug);
@@ -107,7 +107,7 @@ export async function generateMetadata(
     description,
     image: areaHeroImage,
   });
-  return { ...base, openGraph: { ...base.openGraph, title: `${title} | ${t(siteConfig.name)}` } };
+  return { ...base, openGraph: { ...base.openGraph, title: `${String(base.title)} | ${t(siteConfig.name)}` } };
 }
 
 export default async function ServiceAreaPage(props: PageProps<"/[lang]/services/[slug]/[area]">) {
