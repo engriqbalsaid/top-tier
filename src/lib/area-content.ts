@@ -108,6 +108,8 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "ac-maintenance-repair:emirates-hills": {
     title: "AC Maintenance for Emirates Hills Villas",
+    metaDescription:
+      "AC maintenance and repair for Emirates Hills villas: each ducted system serviced in turn, coils, drains and gas checked, and contracts with priority response.",
     paragraphs: [
       "Emirates Hills mansions are large, multi-storey homes that often run several ducted AC systems, each with its own outdoor unit. With that much equipment, a planned maintenance schedule matters more than one-off repairs.",
       "We service each system in turn: filters, coils, drain lines, refrigerant levels and condensers, and flag ageing components before they fail in the middle of summer. Duct and coil cleaning also helps with dust and air quality in large homes.",
@@ -1985,6 +1987,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "renovation-fit-out:al-barari": {
     title: "Villa Renovation in Al Barari",
+    metaTitle: "Villa Renovation & Fit-Out in Al Barari",
     metaDescription:
       "Villa renovation in Al Barari: bathrooms, kitchens, flooring, joinery and interior upgrades, coordinated as one project with the scope agreed upfront.",
     quickAnswer:

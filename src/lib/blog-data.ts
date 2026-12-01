@@ -716,7 +716,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ceiling-water-leak-dubai-apartment",
     title: "Water Leaking From the Ceiling in a Dubai Apartment: What to Do First",
-    metaTitle: "Ceiling Leak in Dubai: What to Do & Who Pays",
+    metaTitle: "Ceiling Water Leak in Dubai: What to Do & Who Pays",
     description:
       "Water dripping from your ceiling? 5 steps to take now, the usual sources in Dubai apartments, who pays under Dubai tenancy law and how it's fixed.",
     keyword: "ceiling water leakage",
@@ -3005,7 +3005,7 @@ export const blogPosts: BlogPost[] = [
     title: "Bathroom Waterproofing: Signs It Has Failed and What Repair Involves",
     metaTitle: "Bathroom Waterproofing Dubai: Signs and Repair",
     description:
-      "Stains below, loose tiles, damp walls or mould? The signs bathroom waterproofing has failed in Dubai, how to rule out pipes and what a repair involves.",
+      "Bathroom waterproofing failed? The signs in Dubai (stains below, loose tiles, damp walls, mould), how to rule out pipes and the right waterproofing solution.",
     keyword: "bathroom waterproofing dubai",
     published: "2026-11-12",
     updated: "2026-11-12",

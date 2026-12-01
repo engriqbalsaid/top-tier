@@ -84,7 +84,7 @@ export const paintingSubServices: SubServicePage[] = [
     slug: "decorative-feature-walls",
     cardTitle: "Decorative & Texture Finishes",
     title: "Decorative and Texture Paint Finishes",
-    seoTitle: "Decorative & Texture Painting",
+    seoTitle: "Decorative Wall Finishes & Textures",
     metaDescription:
       "Decorative and texture painting in Dubai: Venetian-style plaster, textured finishes and accent walls by our painters, with samples first. Free quote.",
     tagline: "Plaster-effect, textured and accent finishes that give a wall depth",
