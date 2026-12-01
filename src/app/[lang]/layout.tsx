@@ -5,6 +5,7 @@ import Script from "next/script";
 import "../globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { CookieBanner } from "@/components/layout/CookieBanner";
 import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
 import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
 import { WebMcpTools } from "@/components/layout/WebMcpTools";
@@ -214,14 +215,19 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <LocaleProvider locale={lang}>
           {/* Only load GTM on the live site so local dev visits don't pollute GA4.
             The dataLayer exists from the start, so phone_click, form and WhatsApp events
-            pushed before GTM arrives wait in the queue and are sent when it loads. gtm.js
+            pushed before GTM arrives wait in the queue and are sent when it loads. Consent Mode
+            starts as granted (notice-style banner) and switches to denied for visitors who
+            declined in the cookie banner (stored in localStorage as tt_cookie_consent). gtm.js
             itself (about 360 KB with the tags it pulls in) loads on the first tap, scroll or
             key press, or 3.5 s after the page has loaded, whichever comes first, so it no
             longer competes with the page for the main thread on mobile. */}
           {process.env.NODE_ENV === "production" && (
             <>
               <Script id="google-tag-manager" strategy="afterInteractive">
-                {`(function(w,d,l,i){w[l]=w[l]||[];var done=false,ev=['pointerdown','keydown','scroll','touchstart'];
+                {`(function(w,d,l,i){w[l]=w[l]||[];function gtag(){w[l].push(arguments);}w.gtag=gtag;
+var c='granted';try{if(localStorage.getItem('tt_cookie_consent')==='declined')c='denied';}catch(e){}
+gtag('consent','default',{ad_storage:c,analytics_storage:c,ad_user_data:c,ad_personalization:c});
+var done=false,ev=['pointerdown','keydown','scroll','touchstart'];
 function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load,{passive:true});});
 w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;
 j.src='https://www.googletagmanager.com/gtm.js?id='+i+(l!='dataLayer'?'&l='+l:'');d.head.appendChild(j);}
@@ -259,6 +265,7 @@ function later(){setTimeout(load,3500);}if(d.readyState==='complete')later();els
           </main>
           <Footer />
           <WhatsAppFloatingButton />
+          <CookieBanner />
           <PhoneClickTracker />
           <WebMcpTools />
         </LocaleProvider>

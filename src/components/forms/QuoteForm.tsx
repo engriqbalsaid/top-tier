@@ -45,6 +45,8 @@ export interface QuoteFormText {
   sentTitle: string;
   sentBody: string;
   another: string;
+  errorRequired: string;
+  errorPhone: string;
   // Display names for each service title and the "not sure" option, keyed by the English value.
   serviceLabels: Record<string, string>;
 }
@@ -53,6 +55,7 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
   const locale = useLocale();
   const formId = useId();
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState<{ field: "required" | "phone"; message: string } | null>(null);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -64,17 +67,26 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
     const service = String(data.get("service") ?? "");
     const description = String(data.get("description") ?? "");
 
-    // The form is noValidate, so check the required fields here. Without this
-    // an empty submit would still fire the lead event and open WhatsApp.
+    // The form is noValidate, so check the fields here. Without this an empty
+    // submit would still fire the lead event and open WhatsApp.
     if (!name.trim() || !phone.trim() || !service || !description.trim()) {
+      setError({ field: "required", message: text.errorRequired });
       form.reportValidity();
       return;
     }
+    // Same rule as the server: 7 to 15 digits, optional leading +, spaces, dashes and brackets.
+    const digits = phone.replace(/\D/g, "");
+    if (!/^\+?[\d\s()-]+$/.test(phone.trim()) || digits.length < 7 || digits.length > 15) {
+      setError({ field: "phone", message: text.errorPhone });
+      form.querySelector<HTMLInputElement>('input[name="phone"]')?.focus();
+      return;
+    }
+    setError(null);
 
     fetch("/api/quote", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, phone, service, description }),
+      body: JSON.stringify({ name, phone, service, description, website: String(data.get("website") ?? "") }),
     }).catch((error) => {
       console.error("Failed to submit quote request:", error);
     });
@@ -162,6 +174,8 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
             type="tel"
             required
             autoComplete="tel"
+            aria-invalid={error?.field === "phone" ? true : undefined}
+            aria-describedby={error ? `${formId}-error` : undefined}
             placeholder={text.phonePlaceholder}
             dir="ltr"
             className={`${inputClasses} ${locale === "ar" ? "text-end" : ""}`}
@@ -202,6 +216,20 @@ export function QuoteForm({ text }: { text: QuoteFormText }) {
         />
         </div>
       </div>
+
+      {/* Honeypot: hidden from people and screen readers; bots tend to fill it in. */}
+      <div aria-hidden="true" className="absolute -start-[9999px] h-0 w-0 overflow-hidden">
+        <label>
+          Website
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
+
+      {error && (
+        <p id={`${formId}-error`} role="alert" className="text-sm font-semibold text-red-700">
+          {error.message}
+        </p>
+      )}
 
       <button
         type="submit"

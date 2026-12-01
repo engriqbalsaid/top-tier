@@ -34,7 +34,7 @@ export default async function PrivacyPolicyPage() {
           <h1 className="text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">
             {t("Privacy Policy")}
           </h1>
-          <p className="mt-4 text-sm text-ink-500">{t("Last updated")}: {new Date().getFullYear()}</p>
+          <p className="mt-4 text-sm text-ink-500">{t("Last updated")}: 2026</p>
 
           <div className="mt-8 flex flex-col gap-6 text-base leading-relaxed text-ink-700">
             <p>
@@ -52,6 +52,13 @@ export default async function PrivacyPolicyPage() {
               <h2 className="text-xl font-bold text-ink-900">{t("How We Use Your Information")}</h2>
               <p className="mt-2">
                 {t("We use the information you provide to respond to your enquiry, prepare quotations, schedule and carry out requested work, and communicate with you about your service request.")}
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-xl font-bold text-ink-900">{t("Cookies and Analytics")}</h2>
+              <p className="mt-2">
+                {t("We use Google Tag Manager, Google Analytics and Google Ads tags to count visits and measure our advertising. They set cookies and collect information such as the pages you view, your device and browser, and your approximate location. When you first visit, a banner lets you accept or decline these cookies. Your choice is stored on your device, and if you decline, the tags stop using cookies for advertising and analytics. You can also clear cookies in your browser settings at any time.")}
               </p>
             </div>
 

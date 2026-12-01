@@ -20,6 +20,8 @@ export async function getQuoteFormText(): Promise<QuoteFormText> {
     sentTitle: t("Request sent"),
     sentBody: t("Thanks — we've opened WhatsApp with your details so you can send your request straight to our team."),
     another: t("Submit another request"),
+    errorRequired: t("Please fill in your name, phone number, the service and a short description."),
+    errorPhone: t("Please enter a valid phone number, for example +971 50 123 4567."),
     serviceLabels: Object.fromEntries([
       ...services.map((service) => [service.title, t(service.title)]),
       ["Not sure / Multiple services", t("Not sure / Multiple services")],

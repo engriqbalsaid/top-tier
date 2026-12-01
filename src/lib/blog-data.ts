@@ -2352,7 +2352,7 @@ export const blogPosts: BlogPost[] = [
     sources: [
       {
         label: "NFPA: Smoke alarms at home safety tip sheet",
-        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/smokealarmssafetytips.pdf",
+        url: "https://www.nfpa.org/downloadable-resources/safety-tip-sheets/smoke-alarms-at-home-tip-sheet",
       },
       {
         label: "Dubai Municipality: Safe Water for a Healthy Community initiative (via Zawya)",
@@ -2995,7 +2995,7 @@ export const blogPosts: BlogPost[] = [
     sources: [
       {
         label: "NFPA: Electrical safety tip sheet",
-        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/electricalsafetytips.pdf",
+        url: "https://www.nfpa.org/downloadable-resources/safety-tip-sheets/electrical-safety-tip-sheet",
       },
     ],
     relatedServiceSlugs: ["electrical", "ac-maintenance-repair", "handyman"],
@@ -3724,7 +3724,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         label: "NFPA: Smoke alarms at home safety tip sheet",
-        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/smokealarmssafetytips.pdf",
+        url: "https://www.nfpa.org/downloadable-resources/safety-tip-sheets/smoke-alarms-at-home-tip-sheet",
       },
       {
         label: "Dubai Department of Economy and Tourism: Business licensing",
@@ -3943,7 +3943,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         label: "NFPA: Smoke alarms at home safety tip sheet",
-        url: "https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/smokealarmssafetytips.pdf",
+        url: "https://www.nfpa.org/downloadable-resources/safety-tip-sheets/smoke-alarms-at-home-tip-sheet",
       },
     ],
     relatedServiceSlugs: ["apartment-maintenance", "move-in-move-out-maintenance", "handyman"],
@@ -5413,7 +5413,7 @@ export const blogPosts: BlogPost[] = [
     sources: [
       {
         label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
-        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+        url: "https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/home-cooking-fires",
       },
       {
         label: "U.S. EPA: Asthma triggers, gain control",
@@ -6473,7 +6473,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
-        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+        url: "https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/home-cooking-fires",
       },
     ],
     relatedServiceSlugs: ["appliance-repair", "electrical"],
@@ -6628,7 +6628,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
-        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+        url: "https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/home-cooking-fires",
       },
     ],
     relatedServiceSlugs: ["appliance-repair", "electrical"],
@@ -6795,7 +6795,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         label: "NFPA: Home cooking fires (Hall and McGree, September 2023)",
-        url: "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/Fire-causes/oscooking.pdf",
+        url: "https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/home-cooking-fires",
       },
     ],
     relatedServiceSlugs: ["appliance-repair", "electrical", "deep-cleaning"],
