@@ -5415,7 +5415,7 @@ export const services: Service[] = [
     tagline: "Return the property in handover-ready condition",
     ctaHeading: "Moving Out Soon?",
     description:
-      "Move-out painting in Dubai for tenants and landlords: walls repainted and marks repaired so the property is ready for handover.",
+      "Move-out and end of tenancy painting in Dubai for tenants and landlords: walls repainted and marks repaired so the property is ready for handover.",
     overview:
       "Move-out painting repaints a rented apartment or villa so you can hand it back, or re-let it, in clean condition. It matters because wall marks, scuffs and damage are a common reason for deposit disputes. We repaint the walls and ceilings that need it, repair small marks and work to your handover date. Your tenancy agreement decides whether repainting is required, so check it first. Send photos and the handover date on WhatsApp for a free quote.",
     icon: Home,
@@ -5483,7 +5483,7 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["painting", "move-in-move-out-maintenance", "apartment-painting"],
     metaDescription:
-      "Move-out painting in Dubai for tenants and landlords: walls repaired and repainted to your handover date, ready for inspection. Free quote.",
+      "Move-out and end of tenancy painting in Dubai: walls repaired and repainted to your handover date, ready for the landlord's inspection. Free quote.",
     guide: {
       eyebrow: "Move-Out Guide",
       title: "Before You Repaint for Handover",

@@ -157,7 +157,7 @@ export const pestControlSubServices: SubServicePage[] = [
     title: "Rodent Control",
     seoTitle: "Rodent Control",
     metaDescription:
-      "Rodent control in Dubai: signs of rats and mice traced, entry points identified and the property treated and advised. Free quote.",
+      "Rodent control in Dubai: rats and mice exterminated in homes, shops and warehouses, with signs traced and entry points found. Free quote.",
     tagline: "Signs of rodents traced and entry points identified",
     quickAnswer:
       "Rodent control traces the signs of rats or mice back to where they are living and getting in, treats the problem, and identifies the gaps that need sealing so they do not return. Finding and closing the entry points is as important as the treatment.",
@@ -194,6 +194,11 @@ export const pestControlSubServices: SubServicePage[] = [
       "Whether you need a follow-up visit",
     ],
     faqs: [
+      {
+        question: "Do you exterminate rats and mice?",
+        answer:
+          "Yes. We treat rats and mice in homes, shops and warehouses, and find the entry points that need sealing so they do not come back. We inspect first and agree the treatment with you before starting.",
+      },
       {
         question: "How do I know if I have rats or mice?",
         answer:

@@ -1133,6 +1133,7 @@ export const serviceExtras: Record<string, Extras> = {
         title: "Premises We Paint",
         paragraphs: [
           "Each type of business has different hours and finishes. We plan the job around yours.",
+          "Each has its own page: [[retail shop painting services|/services/commercial-painting/shop-showroom-painting]] for shops, showrooms and mall units, [[commercial exterior painting|/services/commercial-painting/frontage-exterior-walls-painting]] for shopfronts and outside walls, and [[warehouse painting|/services/industrial-painting/warehouse-wall-ceiling-painting]] for warehouses and storage units.",
         ],
         points: [
           { title: "Shops and Showrooms", text: "Walls and ceilings repainted without leaving the space looking worn.", icon: Building },
@@ -1141,8 +1142,8 @@ export const serviceExtras: Record<string, Extras> = {
           { title: "Frontage and Exterior", text: "Exterior walls and shutters refreshed.", icon: Home },
         ],
         images: [
-          { src: workPhotos.painterUniform, alt: "Premises We Paint" },
-          { src: workPhotos.epoxyLed, alt: "Premises We Paint" },
+          { src: workPhotos.painterUniform, alt: "Top Tier painter in uniform rolling paint onto a wall in Dubai" },
+          { src: workPhotos.epoxyLed, alt: "White epoxy floor with LED strip lighting in a Dubai studio" },
         ],
       },
       {

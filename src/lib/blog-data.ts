@@ -909,7 +909,7 @@ export const blogPosts: BlogPost[] = [
         blocks: [
           {
             type: "p",
-            text: "End of tenancy painting is the work done on the walls of a rented apartment or villa before it is handed back or re-let. It is usually a mix of repair and repainting:",
+            text: "End of tenancy painting is the work done on the walls of a rented apartment or villa before it is handed back or re-let. Our [[end of tenancy painting service in Dubai|/services/move-out-painting]] does this to your handover date. It is usually a mix of repair and repainting:",
           },
           {
             type: "ul",
