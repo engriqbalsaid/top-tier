@@ -8,7 +8,7 @@ export const siteConfig = {
   shortName: "Top Tier",
   legalName: "Top Tier Technical Services LLC",
   description:
-    "Professional technical maintenance, repair and renovation services for villas, apartments, offices and commercial properties across Dubai.",
+    "Professional property maintenance, repair and renovation services for villas, apartments, offices and commercial properties across Dubai.",
   url: "https://www.toptiertechservices.com",
   locale: "en_AE",
 
