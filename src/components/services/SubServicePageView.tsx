@@ -148,7 +148,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
               <article key={item.title} className="flex flex-col gap-3 rounded-2xl border border-ink-100 bg-white p-6 shadow-card">
                 <CheckCircle2 className="h-6 w-6 text-primary" aria-hidden="true" />
                 <h3 className="text-lg font-bold text-ink-900">{item.title}</h3>
-                <p className="text-sm leading-relaxed text-ink-600">{item.text}</p>
+                <p className="text-sm leading-relaxed text-ink-600">{renderRichText(item.text)}</p>
               </article>
             ))}
           </div>
