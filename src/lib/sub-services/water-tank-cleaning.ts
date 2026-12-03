@@ -17,7 +17,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Rooftop water tank cleaning drains the tank, pumps out the sludge, scrubs the walls, floor and lid, disinfects the inside, rinses it and refills it. We also check the lid, overflow and inlet so dust and insects cannot get back in, and report any cracks or corroded fittings.",
     intro: [
       "A rooftop tank sits in the sun and the dust. Sand blows in through gaps, sediment settles on the floor, and warm water encourages biofilm to grow on the walls. Because the tank feeds the taps in the property, what builds up in it matters, and it is easy to forget because nobody sees inside.",
-      "We agree the timing with you first, so the supply is off when it suits you. We drain the tank and pump out the sludge rather than flushing it down the drains, then scrub every surface, disinfect and rinse before refilling. We check the lid, overflow and inlet and tell you about any damage. For waterproofing problems on the roof, see [[waterproofing|/services/waterproofing]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
+      "We agree the timing with you first, so the supply is off when it suits you. We drain the tank and pump out the sludge rather than flushing it down the drains, then scrub every surface, disinfect and rinse before refilling. We check the lid, overflow and inlet and tell you about any damage. For waterproofing problems on the roof, see [[waterproofing|/services/waterproofing]]. The full service is on our [[water tank cleaning in Dubai|/services/water-tank-cleaning]] page.",
     ],
     signs: [
       "Sand or particles in the water from the taps",
@@ -90,7 +90,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Ground and underground tank cleaning drains and cleans the large storage tanks at ground level or below it, pumping out sludge, scrubbing the surfaces, disinfecting and rinsing. Access is agreed in advance, and we check the hatch, vents and fittings.",
     intro: [
       "Villas and buildings in Dubai often store water in a ground or underground tank before pumping it up to a rooftop tank or distributing it. These tanks are bigger than rooftop ones, harder to reach and easy to overlook, so sediment can build up for years.",
-      "Underground tanks are also harder to work in, so we agree the access, timing and arrangements first, drain the tank, remove the sludge, clean every surface, disinfect and rinse before refilling. For buildings the work is usually arranged with the owner or management, since the tank serves every unit. We also check hatches, vents and fittings for faults that let dirt in. For roof tanks see [[rooftop tank cleaning|/services/water-tank-cleaning/rooftop-tank-cleaning]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
+      "Underground tanks are also harder to work in, so we agree the access, timing and arrangements first, drain the tank, remove the sludge, clean every surface, disinfect and rinse before refilling. For buildings the work is usually arranged with the owner or management, since the tank serves every unit. We also check hatches, vents and fittings for faults that let dirt in. For roof tanks see [[rooftop tank cleaning|/services/water-tank-cleaning/rooftop-tank-cleaning]]. The full service is on our [[water tank cleaning in Dubai|/services/water-tank-cleaning]] page.",
     ],
     signs: [
       "Sediment, sand or discoloured water in the supply",
@@ -163,7 +163,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Villa water tank cleaning covers cleaning and disinfecting the tank or tanks that supply a villa, and checks the lid, overflow, inlet and float valve. Owners often combine it with a plumbing check, because the same visit can spot pipe and fitting faults.",
     intro: [
       "A villa usually has at least one tank, and often a roof tank and a ground tank, feeding every tap in the house. Sand, heat and time mean sediment builds up even where the water looks clear, and it is easy to go years without cleaning it.",
-      "We clean the tank or tanks, check the fittings and tell you about any faults. Because we are already looking at the water system, villa owners often add a plumbing check and fix small faults such as a worn float valve in the same visit. Regular cleaning can also be part of a villa maintenance plan; see [[villa maintenance|/services/villa-maintenance]] and [[plumbing|/services/plumbing]]. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
+      "We clean the tank or tanks, check the fittings and tell you about any faults. Because we are already looking at the water system, villa owners often add a plumbing check and fix small faults such as a worn float valve in the same visit. Regular cleaning can also be part of a villa maintenance plan; see [[villa maintenance|/services/villa-maintenance]] and [[plumbing|/services/plumbing]]. The full service is on our [[water tank cleaning in Dubai|/services/water-tank-cleaning]] page.",
     ],
     signs: [
       "Sediment or sand in taps, aerators or the washing machine filter",
@@ -236,7 +236,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       "Tank lid and fitting repairs fix or replace the parts that keep a water tank working and clean: the lid, float valve, overflow and inlet. We check each one, repair or replace what is faulty and make sure dust and insects can no longer get in.",
     intro: [
       "We can clean a water tank perfectly, but if the lid is cracked or missing, the overflow is open to insects or the float valve is stuck, it will not stay clean or work properly. A stuck float valve can make a tank overflow and waste water, or stop it filling so the supply runs short.",
-      "We check the lid, float valve, overflow and inlet and repair or replace what is faulty, with your approval. This can be done on its own or on the same visit as a tank cleaning. If the tank itself has a crack or leak, we report it, and see [[waterproofing|/services/waterproofing]] and [[leak detection|/services/leak-detection]] for related problems. The full service is on our [[water tank cleaning|/services/water-tank-cleaning]] page.",
+      "We check the lid, float valve, overflow and inlet and repair or replace what is faulty, with your approval. This can be done on its own or on the same visit as a tank cleaning. If the tank itself has a crack or leak, we report it, and see [[waterproofing|/services/waterproofing]] and [[leak detection|/services/leak-detection]] for related problems. The full service is on our [[water tank cleaning in Dubai|/services/water-tank-cleaning]] page.",
     ],
     signs: [
       "A cracked, warped, missing or ill-fitting tank lid",

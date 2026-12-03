@@ -2309,7 +2309,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[villa maintenance service|/services/villa-maintenance]] covers the AC, plumbing, electrical, pool, tank and roof checks in this list, and our [[maintenance contracts|/maintenance-contracts]] put them on a schedule. [[Contact us|/contact]] to talk about what your villa needs.",
+            text: "Our [[villa maintenance service in Dubai|/services/villa-maintenance]] covers the AC, plumbing, electrical, pool, tank and roof checks in this list, and our [[maintenance contracts|/maintenance-contracts]] put them on a schedule. [[Contact us|/contact]] to talk about what your villa needs.",
           },
           {
             type: "p",
@@ -4553,7 +4553,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] services split, ducted and cassette units, and our [[AC cleaning|/services/ac-cleaning]] covers filters, coils and drains. If you want regular visits, they can be part of a [[villa maintenance|/services/villa-maintenance]] or [[maintenance contract|/maintenance-contracts]]. To book, [[contact us|/contact]].",
+            text: "Our [[AC maintenance and repair service|/services/ac-maintenance-repair]] services split, ducted and cassette units, and our [[AC cleaning|/services/ac-cleaning]] covers filters, coils and drains. If you want regular visits, they can be part of [[villa maintenance in Dubai|/services/villa-maintenance]] or a [[maintenance contract|/maintenance-contracts]]. To book, [[contact us|/contact]].",
           },
         ],
       },
@@ -4888,7 +4888,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[deep cleaning service|/services/deep-cleaning]] covers villas, and our [[villa maintenance service|/services/villa-maintenance]] looks after the systems. For what a deep clean is and isn't, read [[deep cleaning in Dubai|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
+            text: "Our [[deep cleaning service|/services/deep-cleaning]] covers villas, and our [[villa maintenance service in Dubai|/services/villa-maintenance]] looks after the systems. For what a deep clean is and isn't, read [[deep cleaning in Dubai|/blog/deep-cleaning-dubai-what-included]]. To book, [[contact us|/contact]].",
           },
           {
             type: "p",

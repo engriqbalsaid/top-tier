@@ -8,10 +8,11 @@ import { tx } from "@/i18n/translate";
 // Plain text links from the homepage, our strongest page, to service and area
 // pages that rank below page one, so visitors and crawlers reach them in one click.
 const popularServices = [
-  { label: tx("Villa maintenance"), href: "/services/villa-maintenance" },
+  { label: tx("Villa maintenance in Dubai"), href: "/services/villa-maintenance" },
   { label: tx("Apartment maintenance"), href: "/services/apartment-maintenance" },
   { label: tx("Commercial property maintenance"), href: "/services/commercial-maintenance" },
   { label: tx("Water heater repair and replacement"), href: "/services/water-heater" },
+  { label: tx("Water tank cleaning in Dubai"), href: "/services/water-tank-cleaning" },
   { label: tx("AC duct and vent cleaning"), href: "/services/ac-duct-cleaning" },
   { label: tx("Sofa cleaning"), href: "/services/sofa-carpet-cleaning/sofa-cleaning" },
   { label: tx("Annual maintenance contracts"), href: "/maintenance-contracts" },

@@ -476,7 +476,7 @@ export const services: Service[] = [
       {
         question: "Do you repair villa water pumps?",
         answer:
-          "Yes. We repair and replace the booster and transfer pumps that feed villa taps from the storage tank, and check the pressure switch and connections. Low pressure across the whole villa, a pump that cycles on and off, or a noisy pump are the usual signs.",
+          "Yes. We repair and replace the booster and transfer pumps that feed villa taps from the storage tank, and check the pressure switch and connections. Low pressure across the whole villa, a pump that cycles on and off, or a noisy pump are the usual signs. If the water itself looks cloudy or smells, the tank needs cleaning; see [[water tank cleaning in Dubai|/services/water-tank-cleaning]].",
       },
       {
         question: "Why is my DEWA water bill suddenly high?",
@@ -1661,10 +1661,10 @@ export const services: Service[] = [
     ],
     relatedSlugs: ["plumbing", "water-heater", "villa-maintenance"],
     metaDescription:
-      "Water tank cleaning in Dubai for villas and buildings, including rooftop and underground tanks: draining, sludge removal, disinfection and refilling.",
+      "Water tank cleaning company in Dubai for villas and buildings: rooftop and underground tanks drained, desludged, disinfected and refilled. Free quote.",
     infographic: {
       eyebrow: "Warning Signs",
-      title: "Is Your Water Tank Hinting for Help?",
+      title: "Signs Your Water Tank Needs Cleaning",
       description:
         "A foul smell or taste, cloudy or discoloured water, visible dirt or sludge, and low water flow are all signs your tank needs attention. Inspect it regularly, have it drained, scrubbed and rinsed, and book a cleaning every six months.",
       src: "/images/water-tank/water-tank-cleaning-signs-infographic.webp",
@@ -1919,7 +1919,7 @@ export const services: Service[] = [
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "swimming-pool-maintenance", "move-in-move-out-maintenance"],
     metaTitle: "Villa Maintenance in Dubai: Repairs & Contracts",
     metaDescription:
-      "Villa maintenance in Dubai from one team: AC, plumbing, electrical, painting, pool care and yearly contracts. Inspection first, free written quote.",
+      "Villa maintenance company in Dubai: one team for AC, plumbing, electrical, painting, pool care and yearly contracts. Inspection first, free written quote.",
     guide: {
       eyebrow: "Contracts",
       title: "Villa Maintenance Contracts: How They Work",
