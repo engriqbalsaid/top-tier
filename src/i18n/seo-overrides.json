@@ -9,6 +9,11 @@
     "description": "شركة خدمات فنية في دبي لصيانة الفلل والشقق والمكاتب: تكييف وسباكة وكهرباء ودهانات. احصل على عرض سعر مجاني ومكتوب قبل بدء العمل عبر واتساب.",
     "ref": "06b0124a-b510-4e0e-adb7-94a74922b62b"
   },
+  "/ar/اصلاح-سخانات-المياه/خدمات": {
+    "title": "تصليح سخانات في دبي: كهربائية وغاز",
+    "description": "تصليح سخانات في دبي: انقطاع الماء الساخن، السخان يهرب ماء، فصل القاطع والأصوات المزعجة. إصلاح السخانات الكهربائية والغازية مع عرض سعر مكتوب مجاني.",
+    "ref": "e10eb037-435d-4f3e-9a03-a650f39b7961"
+  },
   "/ar/اعمال-السباكة/خدمات": {
     "title": "سباك في دبي | إصلاح التسربات وتسليك المجاري",
     "description": "سباكون مرخصون في دبي لإصلاح التسربات وتسليك المجاري واستبدال الأنابيب في الفلل والشقق. فحص أولاً وعرض سعر واضح.",
@@ -48,5 +53,10 @@
     "title": "Villa Maintenance Dubai: Company & Annual Contracts",
     "description": "Villa maintenance Dubai from one team: AC, plumbing, electrical, painting and annual contracts. Inspection first, free written quote. WhatsApp us today.",
     "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
+  },
+  "/services/water-heater-repair-dubai": {
+    "title": "Water Heater Repair Dubai – Electric & Gas Units",
+    "description": "Water heater repair in Dubai: no hot water, leaks, tripping breakers and noisy tanks. Electric and gas units diagnosed and fixed. Free written quote.",
+    "ref": "e10eb037-435d-4f3e-9a03-a650f39b7961"
   }
 }
