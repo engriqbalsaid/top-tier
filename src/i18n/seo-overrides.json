@@ -3,6 +3,7 @@
     "title": "أرضيات الإيبوكسي ودهان أرضيات الكراج في دبي | Top Tier",
     "description": "أرضيات إيبوكسي ودهان إيبوكسي لأرضيات الكراجات والمحلات في دبي: نفحص الأرضية ونصلحها ونطبق الطلاء على مراحل. أرسل الصور عبر واتساب لعرض سعر مجاني.",
     "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
+  },
   "/": {
     "title": "Technical Services in Dubai | Top Tier Technical Services",
     "description": "Technical services in Dubai for villas, apartments and offices: AC, plumbing, electrical, painting and more. Get a free, written quote on WhatsApp today.",
@@ -24,9 +25,10 @@
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
   },
   "/ar/المدونة/اصلاح-الوحدة-الخارجية-للمكيف-في-دبي": {
-    "title": "إصلاح الوحدات الخارجية لأجهزة التكييف في دبي: الأعطال والحلول | مستوى",
-    "description": "هل تواجه مشكلة في تشغيل وحدة التكييف الخارجية، أو أنها تصدر ضوضاء، أو تتسبب في انقطاع التيار الكهربائي؟ تعرّف على العلامات، وطرق الفحص الآمن، والإصلاحات في دبي، ثم تواصل",
+    "title": "إصلاح الوحدة الخارجية للمكيف في دبي: الأعطال والحلول",
+    "description": "الوحدة الخارجية للمكيف لا تعمل أو تصدر ضوضاء أو تفصل القاطع؟ تعرّف على العلامات والفحوص الآمنة والإصلاحات في دبي، ثم راسلنا عبر واتساب للتشخيص.",
     "ref": "997c5713-58f6-4731-aedd-ebb19fa45a91"
+  },
   "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل": {
     "title": "السخان يهرب ماء من تحت؟ أسباب التنقيط وحلولها",
     "description": "السخان ينقط مياه من تحت أو من الأعلى؟ 5 أسباب شائعة لتسرب السخان الكهربائي والغاز، وماذا تفعل أولًا، وتكلفة الإصلاح مقابل الاستبدال في دبي.",
@@ -46,6 +48,7 @@
     "title": "تركيب الأثاث في دبي للمنازل والمكاتب | Top Tier",
     "description": "خدمات تركيب وتجميع الأثاث في دبي للمنازل والمكاتب والمدارس: غرف نوم، خزائن، مكاتب وتثبيت على الجدار. اطلب عرض سعر مجاني عبر واتساب الآن.",
     "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
+  },
   "/ar/صيانة-الفلل/خدمات": {
     "title": "صيانة فلل دبي: شركة صيانة وعقود سنوية | Top Tier",
     "description": "صيانة فلل في دبي من فريق واحد: تكييف وسباكة وكهرباء ودهانات وعقود صيانة سنوية. معاينة أولاً وعرض سعر مكتوب مجاني. تواصل معنا عبر واتساب الآن.",
@@ -60,10 +63,12 @@
     "title": "Furniture Assembly & Setup Services in Dubai | Top Tier",
     "description": "Furniture assembly and setup services in Dubai for homes, offices and schools: beds, wardrobes, desks, wall fixing. Get a free quote on WhatsApp today.",
     "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
+  },
   "/services/epoxy-flooring-dubai": {
     "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
     "description": "Epoxy garage floor service & epoxy flooring in Dubai: floors checked, repaired and coated for a seamless finish. Send photos on WhatsApp for a free quote.",
     "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
+  },
   "/areas/deep-cleaning-services-mirdif": {
     "title": "Deep & Floor Cleaning Company in Mirdif, Dubai | Top Tier",
     "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
@@ -73,6 +78,7 @@
     "title": "AC Outdoor Unit Repair in Dubai: Faults & Fixes | Top Tier",
     "description": "Outdoor AC unit not starting, noisy or tripping the breaker? Learn the signs, safe checks and repairs in Dubai, then WhatsApp us for a diagnosis and quote.",
     "ref": "997c5713-58f6-4731-aedd-ebb19fa45a91"
+  },
   "/blog/water-heater-leaking-from-bottom": {
     "title": "Water Heater Leaking From Bottom? Causes & Fixes",
     "description": "Water heater leaking from the bottom? 5 common causes, what to do first, whether it's dangerous, and repair vs replacement costs in Dubai.",

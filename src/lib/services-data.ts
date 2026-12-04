@@ -160,6 +160,7 @@ export const services: Service[] = [
         "Looking after the AC in a whole house? Our [[villa maintenance|/services/villa-maintenance]] service covers every AC unit in a villa alongside plumbing, electrical and painting, as one-off visits or an annual contract.",
         "Tenants and owners of flats can book AC servicing together with plumbing and electrical checks through our [[apartment maintenance|/services/apartment-maintenance]] service.",
         "Offices, shops and showrooms can have AC servicing planned outside trading hours through our [[commercial maintenance|/services/commercial-maintenance]] service.",
+        "Two faults we are asked about most have their own guides: what to do when the [[outdoor AC unit stops working or trips the breaker|/blog/ac-outdoor-unit-repair-dubai]], and why there is no [[AC gas filling station near you|/blog/ac-gas-filling-station-near-me-dubai]], so a refill means a technician who finds the leak first.",
       ],
     },
   },
@@ -274,6 +275,7 @@ export const services: Service[] = [
         "Duct cleaning works best alongside a regular AC service. Our [[AC Maintenance & Repair|/services/ac-maintenance-repair]] team cleans the unit's filters, coils and drain, and duct cleaning deals with the air path to each room. Together they give the biggest improvement in air quality and airflow.",
         "We clean AC ducts and vents for apartments, villas and offices across Dubai. For properties that want it done on a schedule, duct cleaning can be added to a [[villa maintenance|/services/villa-maintenance]] or [[apartment maintenance|/services/apartment-maintenance]] plan.",
         "Not sure whether your ducts need cleaning? Our guide on [[how often AC ducts should be cleaned in Dubai|/blog/how-often-clean-ac-ducts-dubai]] explains what the U.S. EPA advises and the signs to look for.",
+        "Searching for [[air conditioner duct cleaning near you|/blog/air-conditioner-duct-cleaning-near-me-dubai]]? That guide explains how to judge a company by its method, what a proper duct clean includes and what to ask before you book, and our guide to [[AC vents vs AC ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]] shows what you can clean yourself.",
       ],
     },
   },
@@ -2157,6 +2159,11 @@ export const services: Service[] = [
           "AC faults are the most common, followed by water leaks and burst pipes, blocked drains, electrical faults and water heater issues. Our apartment maintenance service covers all of them from one team.",
       },
       {
+        question: "Do you maintain apartments on district cooling?",
+        answer:
+          "Yes. In district-cooled towers the AC in your apartment is a fan coil unit fed with chilled water from the building. We clean and repair the fan coil unit, its thermostat and its drain inside the apartment, and if the fault is the building's chilled water supply we tell you, so you can raise it with building management.",
+      },
+      {
         question: "Can you handle apartment building maintenance as well as individual units?",
         answer:
           "We focus on individual apartments for tenants, owners and landlords. For building-wide work and common areas, see our commercial property maintenance service or talk to us about a maintenance contract.",
@@ -2208,6 +2215,14 @@ export const services: Service[] = [
           { title: "Working Hours", text: "Buildings often set the hours when contractors may carry out repairs and noisy work.", icon: Clock3 },
           { title: "Permits for Larger Jobs", text: "Bigger jobs, such as repainting or fit-out work, may need approval from the building before they start.", icon: FileText },
           { title: "Lift and Parking", text: "Tell us if you need to book a service lift or visitor parking, so we arrive with the right access.", icon: PhoneCall },
+        ],
+      },
+      {
+        title: "Apartment Maintenance Across Dubai's Communities",
+        paragraphs: [
+          "Apartment maintenance changes from one Dubai community to the next, because the buildings, their age and their AC systems differ. These are the patterns we see most, with a local page for each.",
+          "In the district-cooled towers of [[Dubai Marina|/services/apartment-maintenance/dubai-marina]], [[JLT|/services/apartment-maintenance/jumeirah-lake-towers]] and [[Business Bay|/services/apartment-maintenance/business-bay]], the AC in each flat is a fan coil unit served by the building's chilled water, so most cooling faults sit in the unit, its thermostat or its drain. Contractors register with building management first, and visits run within the tower's working hours.",
+          "Older low-rise buildings in [[Al Barsha|/services/apartment-maintenance/al-barsha]] usually have split AC units and fittings that have seen several tenancies, so dripping mixers, slow drains and worn door hardware are the common calls. In newer buildings in [[JVC|/services/apartment-maintenance/jumeirah-village-circle]] and [[DAMAC Hills|/services/apartment-maintenance/damac-hills]], handover snagging comes first: sealant gaps, doors that rub and AC units that were never commissioned properly, and some defects may still be under the developer's warranty.",
         ],
       },
       {
@@ -2799,6 +2814,7 @@ export const services: Service[] = [
         "If cleaning does not fix poor cooling, our [[AC maintenance & repair|/services/ac-maintenance-repair]] team can diagnose the fault, and we can also [[clean the ducts|/services/ac-duct-cleaning]] of ducted systems. Our [[AC installation|/services/ac-installation]] service covers new and replacement units.",
         "Landlords and property managers can add AC cleaning to a [[maintenance contract|/maintenance-contracts]], so every unit is cleaned on a schedule before the summer peak.",
         "Wondering whether to clean the vents or the ducts? Our guide to [[AC vents vs AC ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]] explains what you can wipe yourself and what needs a technician.",
+        "Living in Jumeirah Village Circle? Our guide to [[AC cleaning in JVC|/blog/ac-cleaning-in-jvc-dubai]] covers what we clean in JVC apartments and townhouses, how often, and what to send us for a quote.",
       ],
     },
   },
@@ -3926,6 +3942,7 @@ export const services: Service[] = [
         "A lock is only as good as the door it is fitted to. If the door has dropped or swollen, the lock will struggle however new it is, so we look at both together.",
         "Our [[carpentry team|/services/carpentry]] handles door repairs and rehanging, and our [[handyman service|/services/handyman]] handles small fixes and fittings. For urgent problems, see our [[emergency maintenance|/services/emergency-maintenance]] page.",
         "Landlords can include lock checks between tenancies in a [[maintenance contract|/maintenance-contracts]].",
+        "Just moved in? Our guide to [[changing the locks when you move into a new home in Dubai|/blog/change-locks-moving-into-new-home-dubai]] covers when to change or re-key them, what Dubai's tenancy law says about getting permission, and what to check first.",
       ],
     },
   },

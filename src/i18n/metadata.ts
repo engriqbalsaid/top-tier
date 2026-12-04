@@ -17,6 +17,11 @@ interface PageMetadataInput {
   modifiedTime?: string;
 }
 
+// "Top Tier" in English or Arabic, as the dashboard writes it into override titles.
+export function hasBrand(title: string): boolean {
+  return /top tier|توب تير/i.test(title);
+}
+
 // Canonical + hreflang alternates + Open Graph for a page in the given locale.
 // An approved override from the SEO dashboard (seo-overrides.json) replaces the title/description.
 export function buildMetadata({
@@ -34,7 +39,9 @@ export function buildMetadata({
   title = override?.title ?? title;
   description = override?.description ?? description;
   return {
-    title,
+    // The layout's template appends " | Top Tier". An override that already names the
+    // brand is used as written, so the brand is not repeated.
+    title: override?.title && hasBrand(override.title) ? { absolute: title } : title,
     description,
     alternates: {
       canonical: localizePath(path, locale),

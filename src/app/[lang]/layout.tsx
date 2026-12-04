@@ -13,6 +13,7 @@ import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
 import { translate } from "@/i18n/translate";
+import { seoOverride } from "@/i18n/seo-overrides";
 import { LocaleProvider } from "@/i18n/context";
 import { dubaiAreaList, formatAreaWithCity } from "@/lib/dubai-areas";
 import { dubaiCity, organizationId, schemaTelephone, websiteId } from "@/lib/schema";
@@ -70,7 +71,9 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
   const t = (text: string) => translate(lang, text);
   const brand = t(siteConfig.name);
   const shortBrand = t(siteConfig.shortName);
-  const description = t(siteConfig.description);
+  // An approved homepage override from the SEO dashboard (seo-overrides.json, key "/" or "/ar").
+  const homeOverride = seoOverride(localizePath("/", lang));
+  const description = homeOverride?.description ?? t(siteConfig.description);
   const ogTitle = `${brand} | ${t("Property Maintenance & Technical Services in Dubai")}`;
 
   return {
@@ -78,7 +81,7 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
     applicationName: brand,
     title: {
       // The full brand name first: people search for it ("top technical services") and the home page must win that.
-      default: `${brand} | ${t("Property Maintenance in Dubai")}`,
+      default: homeOverride?.title ?? `${brand} | ${t("Property Maintenance in Dubai")}`,
       template: `%s | ${shortBrand}`,
     },
     description,
