@@ -1,9 +1,4 @@
 {
-  "/ar/ارضيات-الايبوكسي/خدمات": {
-    "title": "أرضيات الإيبوكسي ودهان أرضيات الكراج في دبي | Top Tier",
-    "description": "أرضيات إيبوكسي ودهان إيبوكسي لأرضيات الكراجات والمحلات في دبي: نفحص الأرضية ونصلحها ونطبق الطلاء على مراحل. أرسل الصور عبر واتساب لعرض سعر مجاني.",
-    "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
-  },
   "/": {
     "title": "Technical Services in Dubai | Top Tier Technical Services",
     "description": "Technical services in Dubai for villas, apartments and offices: AC, plumbing, electrical, painting and more. Get a free, written quote on WhatsApp today.",
@@ -13,6 +8,11 @@
     "title": "خدمات فنية وصيانة في دبي | Top Tier Technical Services",
     "description": "شركة خدمات فنية في دبي لصيانة الفلل والشقق والمكاتب: تكييف وسباكة وكهرباء ودهانات. احصل على عرض سعر مجاني ومكتوب قبل بدء العمل عبر واتساب.",
     "ref": "06b0124a-b510-4e0e-adb7-94a74922b62b"
+  },
+  "/ar/ارضيات-الايبوكسي/خدمات": {
+    "title": "أرضيات الإيبوكسي ودهان أرضيات الكراج في دبي | Top Tier",
+    "description": "أرضيات إيبوكسي ودهان إيبوكسي لأرضيات الكراجات والمحلات في دبي: نفحص الأرضية ونصلحها ونطبق الطلاء على مراحل. أرسل الصور عبر واتساب لعرض سعر مجاني.",
+    "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
   },
   "/ar/اصلاح-سخانات-المياه/خدمات": {
     "title": "تصليح سخانات في دبي: كهربائية وغاز",
@@ -28,6 +28,11 @@
     "title": "إصلاح الوحدة الخارجية للمكيف في دبي: الأعطال والحلول",
     "description": "الوحدة الخارجية للمكيف لا تعمل أو تصدر ضوضاء أو تفصل القاطع؟ تعرّف على العلامات والفحوص الآمنة والإصلاحات في دبي، ثم راسلنا عبر واتساب للتشخيص.",
     "ref": "997c5713-58f6-4731-aedd-ebb19fa45a91"
+  },
+  "/ar/المدونة/تنظيف-المكيفات-في-قرية-جميرا-الدائرية-دبي": {
+    "title": "تنظيف المكيفات في قرية جميرا الدائرية (JVC) دبي",
+    "description": "تنظيف مكيفات في قرية جميرا الدائرية بدبي: الفلاتر والملف وخط التصريف والوحدة الخارجية، وعدة وحدات في زيارة واحدة. أرسل صورة عبر واتساب لعرض سعر.",
+    "ref": "4e41c59b-a89f-43fa-80e9-7f514597c08b"
   },
   "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل": {
     "title": "السخان يهرب ماء من تحت؟ أسباب التنقيط وحلولها",
@@ -59,20 +64,15 @@
     "description": "Villa AC duct cleaning in Al Barari: large ducted systems cleaned, grilles washed, drains checked and airflow tested room by room. Free quote first.",
     "ref": "b66408dd-c461-4f54-8139-7927f684f07e"
   },
-  "/services/furniture-assembly-dubai": {
-    "title": "Furniture Assembly & Setup Services in Dubai | Top Tier",
-    "description": "Furniture assembly and setup services in Dubai for homes, offices and schools: beds, wardrobes, desks, wall fixing. Get a free quote on WhatsApp today.",
-    "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
-  },
-  "/services/epoxy-flooring-dubai": {
-    "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
-    "description": "Epoxy garage floor service & epoxy flooring in Dubai: floors checked, repaired and coated for a seamless finish. Send photos on WhatsApp for a free quote.",
-    "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
-  },
   "/areas/deep-cleaning-services-mirdif": {
     "title": "Deep & Floor Cleaning Company in Mirdif, Dubai | Top Tier",
     "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
     "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
+  },
+  "/blog/ac-cleaning-in-jvc-dubai": {
+    "title": "AC Cleaning in JVC, Dubai: Apartments & Townhouses",
+    "description": "AC cleaning in JVC, Dubai: filters, coils, drain and outdoor unit cleaned, several units in one visit. Send a photo on WhatsApp for a quote.",
+    "ref": "4e41c59b-a89f-43fa-80e9-7f514597c08b"
   },
   "/blog/ac-outdoor-unit-repair-dubai": {
     "title": "AC Outdoor Unit Repair in Dubai: Faults & Fixes | Top Tier",
@@ -83,6 +83,16 @@
     "title": "Water Heater Leaking From Bottom? Causes & Fixes",
     "description": "Water heater leaking from the bottom? 5 common causes, what to do first, whether it's dangerous, and repair vs replacement costs in Dubai.",
     "ref": "b97695cd-169c-4676-a5bb-2ff935319fb7"
+  },
+  "/services/epoxy-flooring-dubai": {
+    "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
+    "description": "Epoxy garage floor service & epoxy flooring in Dubai: floors checked, repaired and coated for a seamless finish. Send photos on WhatsApp for a free quote.",
+    "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
+  },
+  "/services/furniture-assembly-dubai": {
+    "title": "Furniture Assembly & Setup Services in Dubai | Top Tier",
+    "description": "Furniture assembly and setup services in Dubai for homes, offices and schools: beds, wardrobes, desks, wall fixing. Get a free quote on WhatsApp today.",
+    "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
   },
   "/services/plumbing-dubai": {
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
