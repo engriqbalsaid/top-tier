@@ -1,8 +1,33 @@
 {
+  "/": {
+    "title": "Technical Services in Dubai | Top Tier Technical Services",
+    "description": "Technical services in Dubai for villas, apartments and offices: AC, plumbing, electrical, painting and more. Get a free, written quote on WhatsApp today.",
+    "ref": "06b0124a-b510-4e0e-adb7-94a74922b62b"
+  },
+  "/ar": {
+    "title": "خدمات فنية وصيانة في دبي | Top Tier Technical Services",
+    "description": "شركة خدمات فنية في دبي لصيانة الفلل والشقق والمكاتب: تكييف وسباكة وكهرباء ودهانات. احصل على عرض سعر مجاني ومكتوب قبل بدء العمل عبر واتساب.",
+    "ref": "06b0124a-b510-4e0e-adb7-94a74922b62b"
+  },
+  "/ar/اصلاح-سخانات-المياه/خدمات": {
+    "title": "تصليح سخانات في دبي: كهربائية وغاز",
+    "description": "تصليح سخانات في دبي: انقطاع الماء الساخن، السخان يهرب ماء، فصل القاطع والأصوات المزعجة. إصلاح السخانات الكهربائية والغازية مع عرض سعر مكتوب مجاني.",
+    "ref": "e10eb037-435d-4f3e-9a03-a650f39b7961"
+  },
   "/ar/اعمال-السباكة/خدمات": {
     "title": "سباك في دبي | إصلاح التسربات وتسليك المجاري",
     "description": "سباكون مرخصون في دبي لإصلاح التسربات وتسليك المجاري واستبدال الأنابيب في الفلل والشقق. فحص أولاً وعرض سعر واضح.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
+  },
+  "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل": {
+    "title": "السخان يهرب ماء من تحت؟ أسباب التنقيط وحلولها",
+    "description": "السخان ينقط مياه من تحت أو من الأعلى؟ 5 أسباب شائعة لتسرب السخان الكهربائي والغاز، وماذا تفعل أولًا، وتكلفة الإصلاح مقابل الاستبدال في دبي.",
+    "ref": "b97695cd-169c-4676-a5bb-2ff935319fb7"
+  },
+  "/ar/المناطق/التنظيف-العميق-في-مردف": {
+    "title": "شركة تنظيف عميق وأرضيات في مردف دبي | Top Tier",
+    "description": "تنظيف عميق وتنظيف أرضيات للفلل والشقق في مردف: رخام وبلاط وجراوت ومجالس وتنظيف قبل السكن وبعده. نحدد النطاق أولاً. اطلب عرض سعر مجاني عبر واتساب.",
+    "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
   },
   "/ar/المناطق/تنظيف-مجاري-المكيفات-في-البراري": {
     "title": "تنظيف مجاري مكيفات الفلل في البراري",
@@ -13,6 +38,10 @@
     "title": "تركيب الأثاث في دبي للمنازل والمكاتب | Top Tier",
     "description": "خدمات تركيب وتجميع الأثاث في دبي للمنازل والمكاتب والمدارس: غرف نوم، خزائن، مكاتب وتثبيت على الجدار. اطلب عرض سعر مجاني عبر واتساب الآن.",
     "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
+  "/ar/صيانة-الفلل/خدمات": {
+    "title": "صيانة فلل دبي: شركة صيانة وعقود سنوية | Top Tier",
+    "description": "صيانة فلل في دبي من فريق واحد: تكييف وسباكة وكهرباء ودهانات وعقود صيانة سنوية. معاينة أولاً وعرض سعر مكتوب مجاني. تواصل معنا عبر واتساب الآن.",
+    "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
   },
   "/areas/ac-duct-cleaning-services-al-barari": {
     "title": "Villa AC Duct Cleaning in Al Barari",
@@ -23,10 +52,29 @@
     "title": "Furniture Assembly & Setup Services in Dubai | Top Tier",
     "description": "Furniture assembly and setup services in Dubai for homes, offices and schools: beds, wardrobes, desks, wall fixing. Get a free quote on WhatsApp today.",
     "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
+  "/areas/deep-cleaning-services-mirdif": {
+    "title": "Deep & Floor Cleaning Company in Mirdif, Dubai | Top Tier",
+    "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
+    "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
+  },
+  "/blog/water-heater-leaking-from-bottom": {
+    "title": "Water Heater Leaking From Bottom? Causes & Fixes",
+    "description": "Water heater leaking from the bottom? 5 common causes, what to do first, whether it's dangerous, and repair vs replacement costs in Dubai.",
+    "ref": "b97695cd-169c-4676-a5bb-2ff935319fb7"
   },
   "/services/plumbing-dubai": {
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
     "description": "Licensed plumbers in Dubai for leak repairs, blocked drains, pipe replacement and fittings in villas and apartments. Inspection first, clear quote.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
+  },
+  "/services/villa-maintenance-dubai": {
+    "title": "Villa Maintenance Dubai: Company & Annual Contracts",
+    "description": "Villa maintenance Dubai from one team: AC, plumbing, electrical, painting and annual contracts. Inspection first, free written quote. WhatsApp us today.",
+    "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
+  },
+  "/services/water-heater-repair-dubai": {
+    "title": "Water Heater Repair Dubai – Electric & Gas Units",
+    "description": "Water heater repair in Dubai: no hot water, leaks, tripping breakers and noisy tanks. Electric and gas units diagnosed and fixed. Free written quote.",
+    "ref": "e10eb037-435d-4f3e-9a03-a650f39b7961"
   }
 }
