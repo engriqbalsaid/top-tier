@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { seoH1 } from "@/i18n/seo-overrides";
 import Link from "@/i18n/link";
 import { ArrowRight, CheckCircle2, CircleAlert, Clock3 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -37,7 +38,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
   // service's photo, never the same file as the hero.
   const figure = page.contentImage ?? (parent.heroImage !== page.image ? parent.heroImage : undefined);
   const heroScene = imageAlts[page.image] ? t(imageAlts[page.image]) : undefined;
-  const heading = t("{service} in Dubai", { service: p.title });
+  const heading = seoH1(locale, path, t("{service} in Dubai", { service: p.title }));
 
   const schemas = [
     {

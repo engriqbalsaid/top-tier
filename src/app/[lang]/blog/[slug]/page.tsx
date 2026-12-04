@@ -1,4 +1,5 @@
 import Link from "@/i18n/link";
+import { seoH1 } from "@/i18n/seo-overrides";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -126,7 +127,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
           <Container>
             <div className="mx-auto flex max-w-6xl flex-col gap-4">
               <Breadcrumbs items={[{ label: t("Blog"), href: "/blog" }, { label: post.title }]} />
-              <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{post.title}</h1>
+              <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{seoH1(locale, `/blog/${post.slug}`, post.title)}</h1>
               <p className="text-sm text-ink-500">
                 {t("By the {name} team", { name: t(siteConfig.name) })} · {t("Published")}{" "}
                 <time dateTime={post.published}>{dateFormat.format(new Date(post.published))}</time>
