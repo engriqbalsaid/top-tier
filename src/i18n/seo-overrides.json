@@ -9,6 +9,11 @@
     "description": "تنظيف مجاري مكيفات الفلل في البراري: تنظيف الأنظمة المخفية الكبيرة، وغسل الشبكات، وفحص التصريف، واختبار تدفق الهواء غرفة بغرفة. عرض سعر مجاني أولًا.",
     "ref": "b66408dd-c461-4f54-8139-7927f684f07e"
   },
+  "/ar/صيانة-الفلل/خدمات": {
+    "title": "صيانة فلل دبي: شركة صيانة وعقود سنوية | Top Tier",
+    "description": "صيانة فلل في دبي من فريق واحد: تكييف وسباكة وكهرباء ودهانات وعقود صيانة سنوية. معاينة أولاً وعرض سعر مكتوب مجاني. تواصل معنا عبر واتساب الآن.",
+    "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
+  },
   "/areas/ac-duct-cleaning-services-al-barari": {
     "title": "Villa AC Duct Cleaning in Al Barari",
     "description": "Villa AC duct cleaning in Al Barari: large ducted systems cleaned, grilles washed, drains checked and airflow tested room by room. Free quote first.",
@@ -18,5 +23,10 @@
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
     "description": "Licensed plumbers in Dubai for leak repairs, blocked drains, pipe replacement and fittings in villas and apartments. Inspection first, clear quote.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
+  },
+  "/services/villa-maintenance-dubai": {
+    "title": "Villa Maintenance Dubai: Company & Annual Contracts",
+    "description": "Villa maintenance Dubai from one team: AC, plumbing, electrical, painting and annual contracts. Inspection first, free written quote. WhatsApp us today.",
+    "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
   }
 }
