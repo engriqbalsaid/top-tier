@@ -3,16 +3,35 @@
     "title": "أرضيات الإيبوكسي ودهان أرضيات الكراج في دبي | Top Tier",
     "description": "أرضيات إيبوكسي ودهان إيبوكسي لأرضيات الكراجات والمحلات في دبي: نفحص الأرضية ونصلحها ونطبق الطلاء على مراحل. أرسل الصور عبر واتساب لعرض سعر مجاني.",
     "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
+  "/": {
+    "title": "Technical Services in Dubai | Top Tier Technical Services",
+    "description": "Technical services in Dubai for villas, apartments and offices: AC, plumbing, electrical, painting and more. Get a free, written quote on WhatsApp today.",
+    "ref": "06b0124a-b510-4e0e-adb7-94a74922b62b"
+  },
+  "/ar": {
+    "title": "خدمات فنية وصيانة في دبي | Top Tier Technical Services",
+    "description": "شركة خدمات فنية في دبي لصيانة الفلل والشقق والمكاتب: تكييف وسباكة وكهرباء ودهانات. احصل على عرض سعر مجاني ومكتوب قبل بدء العمل عبر واتساب.",
+    "ref": "06b0124a-b510-4e0e-adb7-94a74922b62b"
   },
   "/ar/اعمال-السباكة/خدمات": {
     "title": "سباك في دبي | إصلاح التسربات وتسليك المجاري",
     "description": "سباكون مرخصون في دبي لإصلاح التسربات وتسليك المجاري واستبدال الأنابيب في الفلل والشقق. فحص أولاً وعرض سعر واضح.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
   },
+  "/ar/المناطق/التنظيف-العميق-في-مردف": {
+    "title": "شركة تنظيف عميق وأرضيات في مردف دبي | Top Tier",
+    "description": "تنظيف عميق وتنظيف أرضيات للفلل والشقق في مردف: رخام وبلاط وجراوت ومجالس وتنظيف قبل السكن وبعده. نحدد النطاق أولاً. اطلب عرض سعر مجاني عبر واتساب.",
+    "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
+  },
   "/ar/المناطق/تنظيف-مجاري-المكيفات-في-البراري": {
     "title": "تنظيف مجاري مكيفات الفلل في البراري",
     "description": "تنظيف مجاري مكيفات الفلل في البراري: تنظيف الأنظمة المخفية الكبيرة، وغسل الشبكات، وفحص التصريف، واختبار تدفق الهواء غرفة بغرفة. عرض سعر مجاني أولًا.",
     "ref": "b66408dd-c461-4f54-8139-7927f684f07e"
+  },
+  "/ar/صيانة-الفلل/خدمات": {
+    "title": "صيانة فلل دبي: شركة صيانة وعقود سنوية | Top Tier",
+    "description": "صيانة فلل في دبي من فريق واحد: تكييف وسباكة وكهرباء ودهانات وعقود صيانة سنوية. معاينة أولاً وعرض سعر مكتوب مجاني. تواصل معنا عبر واتساب الآن.",
+    "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
   },
   "/areas/ac-duct-cleaning-services-al-barari": {
     "title": "Villa AC Duct Cleaning in Al Barari",
@@ -23,10 +42,19 @@
     "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
     "description": "Epoxy garage floor service & epoxy flooring in Dubai: floors checked, repaired and coated for a seamless finish. Send photos on WhatsApp for a free quote.",
     "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
+  "/areas/deep-cleaning-services-mirdif": {
+    "title": "Deep & Floor Cleaning Company in Mirdif, Dubai | Top Tier",
+    "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
+    "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
   },
   "/services/plumbing-dubai": {
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
     "description": "Licensed plumbers in Dubai for leak repairs, blocked drains, pipe replacement and fittings in villas and apartments. Inspection first, clear quote.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
+  },
+  "/services/villa-maintenance-dubai": {
+    "title": "Villa Maintenance Dubai: Company & Annual Contracts",
+    "description": "Villa maintenance Dubai from one team: AC, plumbing, electrical, painting and annual contracts. Inspection first, free written quote. WhatsApp us today.",
+    "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
   }
 }
