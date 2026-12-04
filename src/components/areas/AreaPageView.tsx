@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { seoH1 } from "@/i18n/seo-overrides";
 import { ChevronRight, MapPin, MessageCircle } from "lucide-react";
 import Link from "@/i18n/link";
 import { Container } from "@/components/ui/Container";
@@ -22,7 +23,8 @@ import { localizePath } from "@/i18n/config";
 export async function AreaPageView({ page }: { page: AreaPage }) {
   const { locale, t, localize: loc } = await getLocalized();
   const area = getAreaBySlug(page.slug)!;
-  const content = loc(page);
+  const localized = loc(page);
+  const content = { ...localized, h1: seoH1(locale, `/areas/${page.slug}`, localized.h1) };
   const areaName = t(area.name);
   const pageUrl = `${siteConfig.url}${localizePath(`/areas/${page.slug}`, locale)}`;
   const hero = areaHeroImage(page.slug);

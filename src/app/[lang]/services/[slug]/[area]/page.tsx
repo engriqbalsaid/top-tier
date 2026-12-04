@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seoH1 } from "@/i18n/seo-overrides";
 import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -192,7 +193,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
               {/* Same service name as the page title ("Swimming Pool Repair & Maintenance"), so the H1 carries its keyword. */}
-              {t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name })}
+              {seoH1(locale, `/services/${service.slug}/${area.slug}`, t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name }))}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
               {t("{tagline} in {area}.", { tagline: service.tagline, area: area.name })}

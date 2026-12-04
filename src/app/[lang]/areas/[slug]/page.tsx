@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { seoH1 } from "@/i18n/seo-overrides";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Building2, CheckCircle2, ChevronRight, MapPin, MessageCircle } from "lucide-react";
@@ -70,7 +71,8 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
   const { locale, t, localize: loc } = await getLocalized();
   const found = getAreaHub(slug);
   if (!found) notFound();
-  const hub = loc(found);
+  const localizedHub = loc(found);
+  const hub = { ...localizedHub, h1: seoH1(locale, `/areas/${found.slug}`, localizedHub.h1) };
   const heroImage = heroImages[found.slug];
   const stepsImage = found.stepsImage ?? defaultStepsImage;
   const contractLink = hub.contractLink ?? { href: "/maintenance-contracts", label: t("See our maintenance contracts") };
