@@ -64,6 +64,11 @@
     "description": "صيانة شقق في دبي للمستأجرين والملاك: تكييف وسباكة وكهرباء وإصلاحات صغيرة، مع تنسيق الدخول مع إدارة المبنى وعرض سعر مكتوب. اطلب عرض سعر مجاني الآن.",
     "h1": "صيانة شقق في دبي: إصلاحات وصيانة عامة للشقق والمباني",
     "ref": "60cee262-4e3c-49f6-88c5-798883d64fe4"
+  "/ar/صيانة-العقارات/خدمات": {
+    "title": "صيانة العقارات في دبي للشقق والفلل | Top Tier",
+    "description": "صيانة العقارات في دبي للشقق والفلل والوحدات التجارية: تكييف وسباكة وكهرباء وإصلاحات عامة من فريق مرخّص واحد. اطلب عرض سعر مجاني الآن.",
+    "h1": "صيانة العقارات في دبي: شقق وفلل ووحدات تجارية",
+    "ref": "2951a740-e3e0-40c9-9c01-559c86c54e82"
   },
   "/ar/صيانة-الفلل/خدمات": {
     "title": "صيانة فلل دبي: شركة صيانة وعقود سنوية | Top Tier",
@@ -120,6 +125,12 @@
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
     "description": "Licensed plumbers in Dubai for leak repairs, blocked drains, pipe replacement and fittings in villas and apartments. Inspection first, clear quote.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
+  },
+  "/services/property-maintenance-dubai": {
+    "title": "Property Maintenance Dubai: Villas & Apartments | Top Tier",
+    "description": "Property maintenance in Dubai for apartments, villas and commercial units: AC, plumbing, electrical and repairs from one licensed team. Get a free quote.",
+    "h1": "Property Maintenance Dubai: Apartments, Villas & Commercial Units",
+    "ref": "2951a740-e3e0-40c9-9c01-559c86c54e82"
   },
   "/services/villa-maintenance-dubai": {
     "title": "Villa Maintenance Dubai: Company & Annual Contracts",
