@@ -24,6 +24,12 @@
     "description": "سباكون مرخصون في دبي لإصلاح التسربات وتسليك المجاري واستبدال الأنابيب في الفلل والشقق. فحص أولاً وعرض سعر واضح.",
     "ref": "9f401463-97da-457d-9298-d94ac7565779"
   },
+  "/ar/التنظيف-العميق/خدمات": {
+    "title": "خدمات تنظيف عميق في دبي للفلل والشقق | Top Tier",
+    "description": "خدمات تنظيف عميق في دبي للفلل والشقق والمكاتب: قبل السكن وبعد الإخلاء، المطابخ والحمامات وما بعد الترميم، من 319 درهم. اطلب عرض سعر مجاني.",
+    "h1": "خدمات التنظيف العميق في دبي للفلل والشقق والمكاتب",
+    "ref": "3b4e17ac-1541-4550-bbf5-6a6e59cf1eb8"
+  },
   "/ar/المدونة/اصلاح-الوحدة-الخارجية-للمكيف-في-دبي": {
     "title": "إصلاح الوحدة الخارجية للمكيف في دبي: الأعطال والحلول",
     "description": "الوحدة الخارجية للمكيف لا تعمل أو تصدر ضوضاء أو تفصل القاطع؟ تعرّف على العلامات والفحوص الآمنة والإصلاحات في دبي، ثم راسلنا عبر واتساب للتشخيص.",
@@ -111,6 +117,12 @@
     "description": "Apartment maintenance in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handyman repairs, building access sorted. Get a free quote.",
     "h1": "Apartment Maintenance Dubai: Repair Services for Units and Buildings",
     "ref": "60cee262-4e3c-49f6-88c5-798883d64fe4"
+  },
+  "/services/deep-cleaning-dubai": {
+    "title": "Deep Cleaning Services Dubai | Move-In & Villas | Top Tier",
+    "description": "Deep cleaning services Dubai for villas, apartments and offices: move-in, kitchen, bathroom and post-renovation cleans from AED 319. Get a free quote today.",
+    "h1": "Professional Deep Cleaning Services Dubai for Villas, Apartments and Offices",
+    "ref": "3b4e17ac-1541-4550-bbf5-6a6e59cf1eb8"
   },
   "/services/epoxy-flooring-dubai": {
     "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
