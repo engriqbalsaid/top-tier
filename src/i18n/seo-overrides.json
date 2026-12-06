@@ -59,6 +59,12 @@
     "description": "خدمات تركيب وتجميع الأثاث في دبي للمنازل والمكاتب والمدارس: غرف نوم، خزائن، مكاتب وتثبيت على الجدار. اطلب عرض سعر مجاني عبر واتساب الآن.",
     "ref": "2589fd6b-ed55-41d0-b95c-647615cf26c7"
   },
+  "/ar/تسليك-المجاري/خدمات": {
+    "title": "تسليك مجاري في دبي | تنظيف البلاعات والمواسير",
+    "description": "انسداد في المجاري؟ نسلّك مغاسل المطبخ والحمامات والدش والبلاعات الأرضية في دبي ونشرح سبب الانسداد. السعر المعتاد 169 درهم. اطلب عرض سعر مجاني.",
+    "h1": "تسليك المجاري وتنظيف البلاعات في دبي",
+    "ref": "9ecc10f8-8524-45a2-9141-9010e36ab2cb"
+  },
   "/ar/صيانة-الشقق/خدمات": {
     "title": "صيانة شقق دبي | إصلاحات وصيانة عامة | Top Tier",
     "description": "صيانة شقق في دبي للمستأجرين والملاك: تكييف وسباكة وكهرباء وإصلاحات صغيرة، مع تنسيق الدخول مع إدارة المبنى وعرض سعر مكتوب. اطلب عرض سعر مجاني الآن.",
@@ -111,6 +117,12 @@
     "description": "Apartment maintenance in Dubai for tenants, owners and landlords: AC, plumbing, electrical and handyman repairs, building access sorted. Get a free quote.",
     "h1": "Apartment Maintenance Dubai: Repair Services for Units and Buildings",
     "ref": "60cee262-4e3c-49f6-88c5-798883d64fe4"
+  },
+  "/services/drain-cleaning-dubai": {
+    "title": "Blocked Drain Dubai | Drain Cleaning & Unblocking",
+    "description": "Blocked drain in Dubai? We clear sinks, showers, toilets and floor traps properly and explain the cause. Typical price AED 169. Get a free quote.",
+    "h1": "Blocked Drain Cleaning & Unblocking in Dubai",
+    "ref": "9ecc10f8-8524-45a2-9141-9010e36ab2cb"
   },
   "/services/epoxy-flooring-dubai": {
     "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
