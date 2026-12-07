@@ -25,6 +25,12 @@
     "h1": "إعادة تمديد كهرباء المنازل في دبي: خدمات التمديدات الكهربائية",
     "ref": "69993bfb-f83f-45a0-944e-05115264a30c"
   },
+  "/ar/اعمال-البلاط/خدمات": {
+    "title": "أعمال البلاط في دبي | تركيب بلاط وسيراميك | Top Tier",
+    "description": "أعمال البلاط في دبي: تركيب بلاط الأرضيات والجدران، ترويب الفواصل، واستبدال البلاط المكسور للحمامات والمطابخ والفلل. تواصل معنا عبر الهاتف أو واتساب لعرض سعر مجاني.",
+    "h1": "أعمال البلاط في دبي: تركيب بلاط الأرضيات والجدران",
+    "ref": "f86f511b-92bb-4f6e-9084-00fe37742225"
+  },
   "/ar/اعمال-السباكة/خدمات": {
     "title": "سباك في دبي | إصلاح التسربات وتسليك المجاري",
     "description": "سباكون مرخصون في دبي لإصلاح التسربات وتسليك المجاري واستبدال الأنابيب في الفلل والشقق. فحص أولاً وعرض سعر واضح.",
@@ -84,6 +90,35 @@
     "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
     "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
   },
+  "/ar/المناطق/صيانة-المسابح-في-جميرا": {
+    "title": "إصلاح وصيانة المسابح في جميرا وجزيرة جميرا باي",
+    "description": "تصليح وصيانة المسابح في جميرا وجزيرة جميرا باي: إصلاح المضخات والفلاتر ومعالجة المياه الخضراء والعكرة، مع عرض سعر قبل البدء. راسلنا الآن عبر واتساب.",
+    "h1": "تصليح المسابح في جزيرة جميرا باي وجميع مناطق جميرا",
+    "ref": "ef0622d0-79a8-4049-824f-7047893a7472"
+  "/ar/المناطق/صيانة-واصلاح-المكيفات-في-ايمرتس-هيلز": {
+    "title": "تصليح مكيفات إمارات هيلز | صيانة مكيفات الفلل دبي",
+    "description": "تصليح وصيانة مكيفات في إمارات هيلز: فحص كل نظام دكت، تنظيف الكويلات وخطوط التصريف وفحص الغاز، وعقود صيانة بأولوية استجابة. اطلب عرض سعر مجاني عبر واتساب.",
+    "h1": "تصليح وصيانة مكيفات في إمارات هيلز (تلال الإمارات)",
+    "ref": "ed12eb97-57a0-4cf7-a1d5-55c67b9b2353"
+  },
+  "/ar/المناطق/صيانة-الفلل-في-مردف": {
+    "title": "صيانة فلل مردف دبي | Top Tier Technical Services",
+    "description": "صيانة فلل في مردف: تكييف وسباكة وكهرباء ودهانات وصيانة مسابح بزيارة واحدة أو ضمن عقد سنوي، مع عرض سعر مكتوب بعد المعاينة. اطلب عرض سعر مجاني الآن.",
+    "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
+    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
+  },
+  "/ar/المناطق/صيانة-الفلل-في-مردف": {
+    "title": "صيانة فلل مردف دبي | Top Tier Technical Services",
+    "description": "صيانة فلل في مردف: تكييف وسباكة وكهرباء ودهانات وصيانة مسابح بزيارة واحدة أو ضمن عقد سنوي، مع عرض سعر مكتوب بعد المعاينة. اطلب عرض سعر مجاني الآن.",
+    "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
+    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
+  },
+  "/ar/المناطق/صيانة-الفلل-في-مردف": {
+    "title": "صيانة فلل مردف دبي | Top Tier Technical Services",
+    "description": "صيانة فلل في مردف: تكييف وسباكة وكهرباء ودهانات وصيانة مسابح بزيارة واحدة أو ضمن عقد سنوي، مع عرض سعر مكتوب بعد المعاينة. اطلب عرض سعر مجاني الآن.",
+    "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
+    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
+  },
   "/ar/تركيب-الاثاث/خدمات": {
     "title": "تركيب الأثاث في دبي للمنازل والمكاتب | Top Tier",
     "description": "خدمات تركيب وتجميع الأثاث في دبي للمنازل والمكاتب والمدارس: غرف نوم، خزائن، مكاتب وتثبيت على الجدار. اطلب عرض سعر مجاني عبر واتساب الآن.",
@@ -100,6 +135,17 @@
     "description": "أعمال الأسقف المعلقة والجبس بورد في دبي: تصميم وتركيب حول الإضاءة والتكييف وفتحات الصيانة، مع تشطيب ناعم جاهز للدهان. اطلب عرض سعر مجاني الآن.",
     "h1": "أعمال الأسقف المعلقة في دبي: تصميم وتركيب الجبس بورد",
     "ref": "ba1902c1-96b7-41f9-9b71-3507b202c887"
+  },
+  "/ar/دهان-المنشآت-الصناعية/خدمات": {
+    "title": "خدمات الدهان الصناعي في دبي | مستودعات وهياكل حديدية",
+    "description": "خدمات الدهان الصناعي في دبي للمستودعات والورش والهياكل الحديدية، مع معالجة الصدأ وجدولة العمل حول التشغيل. أرسل الصور عبر واتساب واحصل على عرض سعر مجاني.",
+    "h1": "خدمات الدهان الصناعي في دبي للمستودعات والورش والهياكل الحديدية",
+    "ref": "333b51ef-49d4-4985-ada5-cda35abef927"
+  "/ar/دهان-الواجهات-الخارجية/خدمات": {
+    "title": "دهان واجهات خارجية في دبي للفلل والمنازل | Top Tier",
+    "description": "دهان واجهات خارجية في دبي للفلل والمنازل والأسوار. ننظف الجدران ونعالج التشققات ونضع البرايمر قبل الدهان ليدوم طويلاً. أرسل الصور عبر واتساب لعرض سعر مجاني.",
+    "h1": "دهان الواجهات الخارجية في دبي للفلل والمنازل والأسوار",
+    "ref": "bcb622c9-3783-457f-ad38-ed5ebb12712e"
   },
   "/ar/صيانة-الشقق/خدمات": {
     "title": "صيانة شقق دبي | إصلاحات وصيانة عامة | Top Tier",
@@ -123,10 +169,22 @@
     "description": "Villa AC duct cleaning in Al Barari: large ducted systems cleaned, grilles washed, drains checked and airflow tested room by room. Free quote first.",
     "ref": "b66408dd-c461-4f54-8139-7927f684f07e"
   },
+  "/areas/ac-maintenance-services-emirates-hills": {
+    "title": "AC Repair Emirates Hills | Villa AC Maintenance Dubai",
+    "description": "Expert AC repair Emirates Hills: ducted systems serviced, coils, drains and gas checked, plus priority-response contracts. WhatsApp us for a free quote.",
+    "h1": "AC Repair Emirates Hills – Villa AC Servicing & Maintenance",
+    "ref": "ed12eb97-57a0-4cf7-a1d5-55c67b9b2353"
+  },
   "/areas/deep-cleaning-services-mirdif": {
     "title": "Deep & Floor Cleaning Company in Mirdif, Dubai | Top Tier",
     "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
     "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
+  },
+  "/areas/swimming-pool-maintenance-services-jumeirah": {
+    "title": "Swimming Pool Repair in Jumeirah Bay Island & Jumeirah",
+    "description": "Swimming pool repair in Jumeirah Bay Island and Jumeirah villas: pump, filter and circulation faults, green or cloudy water. Quote before work. WhatsApp us.",
+    "h1": "Swimming Pool Repair in Jumeirah Bay Island and Across Jumeirah",
+    "ref": "ef0622d0-79a8-4049-824f-7047893a7472"
   },
   "/areas/villa-maintenance-services-dubai-hills-estate": {
     "title": "Villa Maintenance Dubai Hills Estate | Top Tier",
@@ -189,6 +247,12 @@
     "description": "Epoxy garage floor service & epoxy flooring in Dubai: floors checked, repaired and coated for a seamless finish. Send photos on WhatsApp for a free quote.",
     "ref": "a33019cb-0a8f-4637-89f8-0449135b3a2b"
   },
+  "/services/exterior-painting-dubai": {
+    "title": "Exterior Painting Dubai: Hire House & Villa Painters",
+    "description": "Exterior painting Dubai for houses, villas and boundary walls. We clean, repair cracks and prime first so paint lasts. Get a free quote on WhatsApp.",
+    "h1": "Exterior Painting Dubai – House, Villa & External Wall Painting",
+    "ref": "bcb622c9-3783-457f-ad38-ed5ebb12712e"
+  },
   "/services/false-ceiling-design-installation-dubai": {
     "title": "False Ceiling Work in Dubai | Design & Installation",
     "description": "False ceiling work in Dubai by gypsum ceiling contractors: designed around lights, AC and access panels, finished ready to paint. Get a free quote today.",
@@ -206,6 +270,12 @@
     "h1": "Home Rewiring Dubai: Electrical Wiring & Rewiring Services",
     "ref": "69993bfb-f83f-45a0-944e-05115264a30c"
   },
+  "/services/industrial-painting-dubai": {
+    "title": "Industrial Painting Services in Dubai | Warehouses & Steel",
+    "description": "Industrial painting services in Dubai for warehouses, workshops and steel structures, planned around operations. Send photos on WhatsApp for a free quote.",
+    "h1": "Industrial Painting Services in Dubai: Warehouses, Workshops & Steel",
+    "ref": "333b51ef-49d4-4985-ada5-cda35abef927"
+  },
   "/services/plumbing-dubai": {
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
     "description": "Licensed plumbers in Dubai for leak repairs, blocked drains, pipe replacement and fittings in villas and apartments. Inspection first, clear quote.",
@@ -216,6 +286,12 @@
     "description": "Property maintenance in Dubai for apartments, villas and commercial units: AC, plumbing, electrical and repairs from one licensed team. Get a free quote.",
     "h1": "Property Maintenance Dubai: Apartments, Villas & Commercial Units",
     "ref": "2951a740-e3e0-40c9-9c01-559c86c54e82"
+  },
+  "/services/tiling-dubai": {
+    "title": "Tiling Works Dubai | Floor & Wall Tile Fixing | Top Tier",
+    "description": "Tiling works in Dubai: floor and wall tile fixing, re-grouting and tile replacement for bathrooms, kitchens and villas. Call or WhatsApp for a free quote.",
+    "h1": "Tiling Works in Dubai: Floor & Wall Tile Fixing",
+    "ref": "f86f511b-92bb-4f6e-9084-00fe37742225"
   },
   "/services/villa-maintenance-dubai": {
     "title": "Villa Maintenance Dubai: Company & Annual Contracts",
