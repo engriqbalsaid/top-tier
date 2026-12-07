@@ -25,6 +25,12 @@
     "h1": "إعادة تمديد كهرباء المنازل في دبي: خدمات التمديدات الكهربائية",
     "ref": "69993bfb-f83f-45a0-944e-05115264a30c"
   },
+  "/ar/اعمال-البلاط/خدمات": {
+    "title": "أعمال البلاط في دبي | تركيب بلاط وسيراميك | Top Tier",
+    "description": "أعمال البلاط في دبي: تركيب بلاط الأرضيات والجدران، ترويب الفواصل، واستبدال البلاط المكسور للحمامات والمطابخ والفلل. تواصل معنا عبر الهاتف أو واتساب لعرض سعر مجاني.",
+    "h1": "أعمال البلاط في دبي: تركيب بلاط الأرضيات والجدران",
+    "ref": "f86f511b-92bb-4f6e-9084-00fe37742225"
+  },
   "/ar/اعمال-السباكة/خدمات": {
     "title": "سباك في دبي | إصلاح التسربات وتسليك المجاري",
     "description": "سباكون مرخصون في دبي لإصلاح التسربات وتسليك المجاري واستبدال الأنابيب في الفلل والشقق. فحص أولاً وعرض سعر واضح.",
@@ -245,6 +251,12 @@
     "description": "Property maintenance in Dubai for apartments, villas and commercial units: AC, plumbing, electrical and repairs from one licensed team. Get a free quote.",
     "h1": "Property Maintenance Dubai: Apartments, Villas & Commercial Units",
     "ref": "2951a740-e3e0-40c9-9c01-559c86c54e82"
+  },
+  "/services/tiling-dubai": {
+    "title": "Tiling Works Dubai | Floor & Wall Tile Fixing | Top Tier",
+    "description": "Tiling works in Dubai: floor and wall tile fixing, re-grouting and tile replacement for bathrooms, kitchens and villas. Call or WhatsApp for a free quote.",
+    "h1": "Tiling Works in Dubai: Floor & Wall Tile Fixing",
+    "ref": "f86f511b-92bb-4f6e-9084-00fe37742225"
   },
   "/services/villa-maintenance-dubai": {
     "title": "Villa Maintenance Dubai: Company & Annual Contracts",
