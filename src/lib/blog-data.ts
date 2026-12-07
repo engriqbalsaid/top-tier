@@ -818,7 +818,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Because all these trades work in one team, we can fix the source and the damage together. Landlords and property managers can [[contact us|/contact]] for an inspection, or see our [[apartment maintenance service|/services/apartment-maintenance]].",
+            text: "Because all these trades work in one team, we can fix the source and the damage together. Landlords and property managers can [[contact us|/contact]] for an inspection, or see our [[apartment maintenance service in Dubai|/services/apartment-maintenance]].",
           },
           {
             type: "p",
@@ -989,7 +989,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[move-out painting service|/services/move-out-painting]] and our [[between-tenancy repaint|/services/move-out-painting/between-tenancy-repaint]] page, or our [[apartment maintenance|/services/apartment-maintenance]] service if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
+            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[move-out painting service|/services/move-out-painting]] and our [[between-tenancy repaint|/services/move-out-painting/between-tenancy-repaint]] page, or our [[apartment maintenance service in Dubai|/services/apartment-maintenance]] if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
           },
           {
             type: "p",
@@ -1660,7 +1660,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[waterproofing service|/services/waterproofing]] inspects and repairs roofs, terraces and balconies, and you can add it to a [[villa maintenance|/services/villa-maintenance]] plan so we check the roof every year. To book an inspection, [[contact us|/contact]].",
+            text: "Our [[waterproofing service|/services/waterproofing]] inspects and repairs roofs, terraces and balconies, and you can add it to a [[villa maintenance plan in Dubai|/services/villa-maintenance]] so we check the roof every year. To book an inspection, [[contact us|/contact]].",
           },
           {
             type: "p",
@@ -1856,7 +1856,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[swimming pool maintenance service|/services/swimming-pool-maintenance]] covers cleaning, water testing and balancing, and pump and filter checks, and it can sit alongside a [[villa maintenance|/services/villa-maintenance]] plan. [[Contact us|/contact]] to arrange regular visits.",
+            text: "Our [[swimming pool maintenance service|/services/swimming-pool-maintenance]] covers cleaning, water testing and balancing, and pump and filter checks, and it can sit alongside a [[villa maintenance plan in Dubai|/services/villa-maintenance]]. [[Contact us|/contact]] to arrange regular visits.",
           },
           {
             type: "p",
@@ -3892,7 +3892,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[apartment maintenance service|/services/apartment-maintenance]] fixes the defects a handover inspection finds, from AC and plumbing to electrical and small repairs, and our [[handyman service|/services/handyman]] covers fittings and touch-ups. To book a visit, [[contact us|/contact]].",
+            text: "Our [[apartment maintenance service in Dubai|/services/apartment-maintenance]] fixes the defects a handover inspection finds, from AC and plumbing to electrical and small repairs, and our [[handyman service|/services/handyman]] covers fittings and touch-ups. To book a visit, [[contact us|/contact]].",
           },
           {
             type: "p",

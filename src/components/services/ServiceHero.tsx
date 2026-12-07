@@ -4,10 +4,12 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
-import { getT } from "@/i18n/server";
+import { getLocale, getT } from "@/i18n/server";
+import { seoH1 } from "@/i18n/seo-overrides";
 
 export async function ServiceHero({ service }: { service: Service }) {
   const t = await getT();
+  const locale = await getLocale();
   return (
     <section className="relative overflow-hidden bg-ink-950">
       <Image
@@ -32,7 +34,7 @@ export async function ServiceHero({ service }: { service: Service }) {
         />
         <div className="flex flex-col gap-4">
           <h1 className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
-            {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
+            {seoH1(locale, `/services/${service.slug}`, t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title }))}
           </h1>
           <p className="max-w-xl text-lg text-ink-200">{service.tagline}</p>
           <p className="max-w-xl text-base leading-relaxed text-ink-300">{service.description}</p>

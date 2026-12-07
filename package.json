@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/repair-seo-overrides.mjs",
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
@@ -38,6 +39,6 @@
   },
   "overrides": {
     "zod": "^4.6.7",
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.10"
   }
 }

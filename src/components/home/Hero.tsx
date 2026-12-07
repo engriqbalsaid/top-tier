@@ -1,15 +1,17 @@
 import { preload } from "react-dom";
+import { seoH1 } from "@/i18n/seo-overrides";
 import { ShieldCheck, Clock3, Star, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { HeroLocationBadge } from "@/components/home/HeroLocationBadge";
 import { heroImageVariants } from "@/lib/hero-image-variants";
-import { getT } from "@/i18n/server";
+import { getLocale, getT } from "@/i18n/server";
 import { dubaiAreaShortNames } from "@/lib/dubai-areas";
 import { siteConfig } from "@/lib/site-config";
 
 export async function Hero() {
   const t = await getT();
+  const locale = await getLocale();
   const hero = heroImageVariants.home;
   // The hero is the LCP image. It is served as pre-generated static files
   // (scripts/hero-images.ts) rather than through /_next/image, which encodes
@@ -47,7 +49,7 @@ export async function Hero() {
           <HeroLocationBadge prefix={t("Now Serving")} areas={dubaiAreaShortNames.map((name) => t(name))} />
 
           <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
-            {t("Property Maintenance & Technical Services in Dubai")}
+            {seoH1(locale, "/", t("Property Maintenance & Technical Services in Dubai"))}
           </h1>
 
           <p className="max-w-xl text-lg leading-relaxed text-ink-200 text-pretty">

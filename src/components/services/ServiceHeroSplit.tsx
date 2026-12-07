@@ -5,10 +5,12 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { imageAlts } from "@/lib/images";
 import type { Service } from "@/types";
-import { getT } from "@/i18n/server";
+import { getLocale, getT } from "@/i18n/server";
+import { seoH1 } from "@/i18n/seo-overrides";
 
 export async function ServiceHeroSplit({ service }: { service: Service }) {
   const t = await getT();
+  const locale = await getLocale();
   const shortLabel = service.shortTitle.replace(/ (Works|Services)$/, "");
 
   return (
@@ -22,7 +24,7 @@ export async function ServiceHeroSplit({ service }: { service: Service }) {
               {service.ctaHeading}
             </span>
             <h1 className="max-w-md text-3xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-4xl">
-              {t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title })}
+              {seoH1(locale, `/services/${service.slug}`, t("{service} in Dubai", { service: service.pageSeoTitle ?? service.seoTitle ?? service.title }))}
             </h1>
             <p className="max-w-md text-sm leading-relaxed text-ink-600">
               {t("Trusted home painting, house and villa painting and apartment painting across Dubai — interior and exterior walls, plus move out painting before handover, from local painters you can rely on.")}

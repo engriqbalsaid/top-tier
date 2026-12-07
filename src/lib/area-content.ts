@@ -462,6 +462,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "JVC is mostly mid-rise apartment buildings and townhouse clusters. Many apartments here have split AC units with an outdoor condenser on the balcony or roof, and townhouses may have ducted systems, so the first step on any visit is identifying which type of system you have and where the fault sits.",
       "The most common AC calls in JVC are units that run but do not cool properly, water dripping from the indoor unit, units that trip the breaker and refrigerant leaks. Many of these come back to dirty filters and coils or a blocked drain, which is why a clean and inspection often fixes the problem without major parts.",
       "Many JVC apartments are rented, and landlords and property managers often look after several units at once. We can service multiple units in the same visit and give an itemised quote for each.",
+      "For what a cleaning visit covers and how to prepare an apartment or townhouse, read our guide to [[AC cleaning in JVC|/blog/ac-cleaning-in-jvc-dubai]].",
     ],
     faqs: [
       {

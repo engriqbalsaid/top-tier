@@ -228,9 +228,9 @@ export const electricalSubServices: SubServicePage[] = [
     slug: "home-rewiring",
     cardTitle: "Home Rewiring",
     title: "Home Rewiring",
-    seoTitle: "Home Rewiring",
+    seoTitle: "Home Rewiring Service",
     metaDescription:
-      "Home rewiring in Dubai: old or unsafe wiring replaced, new circuits planned and installed, with testing and making good. Free quote.",
+      "Home rewiring service in Dubai for villas and apartments: unsafe wiring replaced, circuits planned, tested and made good. WhatsApp photos for a free quote.",
     tagline: "Old or overloaded wiring replaced with a planned, tested installation",
     quickAnswer:
       "Home rewiring replaces the cables, circuits and fittings in all or part of a home with a new, planned installation. People rewire when the wiring is old, damaged or overloaded, or as part of a renovation. We finish by testing the circuits and making good the walls.",
