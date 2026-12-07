@@ -41,6 +41,12 @@
     "description": "الوحدة الخارجية للمكيف لا تعمل أو تصدر ضوضاء أو تفصل القاطع؟ تعرّف على العلامات والفحوص الآمنة والإصلاحات في دبي، ثم راسلنا عبر واتساب للتشخيص.",
     "ref": "997c5713-58f6-4731-aedd-ebb19fa45a91"
   },
+  "/ar/المدونة/العزل-المائي-للحمامات-في-دبي": {
+    "title": "عزل الحمامات في دبي: حلول العزل المائي | Top Tier",
+    "description": "تسريب مياه من الحمام أو رطوبة في الجدران في دبي؟ تعرّف على علامات فشل العزل وكيف تستبعد تسريب المواسير والحل المناسب. اتصل بنا أو راسلنا واتساب للمعاينة.",
+    "h1": "عزل الحمامات في دبي: علامات فشل العزل المائي وطرق علاج التسريب",
+    "ref": "243cba9a-52af-4948-8381-cfa16c47fa49"
+  },
   "/ar/المدونة/تنظيف-المكيفات-في-قرية-جميرا-الدائرية-دبي": {
     "title": "تنظيف المكيفات في قرية جميرا الدائرية (JVC) دبي",
     "description": "تنظيف مكيفات في قرية جميرا الدائرية بدبي: الفلاتر والملف وخط التصريف والوحدة الخارجية، وعدة وحدات في زيارة واحدة. أرسل صورة عبر واتساب لعرض سعر.",
@@ -66,17 +72,17 @@
     "description": "تنظيف مجاري مكيفات الفلل في البراري: تنظيف الأنظمة المخفية الكبيرة، وغسل الشبكات، وفحص التصريف، واختبار تدفق الهواء غرفة بغرفة. عرض سعر مجاني أولًا.",
     "ref": "b66408dd-c461-4f54-8139-7927f684f07e"
   },
-  "/ar/المناطق/صيانة-الفلل-في-مردف": {
-    "title": "صيانة فلل مردف دبي | Top Tier Technical Services",
-    "description": "صيانة فلل في مردف: تكييف وسباكة وكهرباء ودهانات وصيانة مسابح بزيارة واحدة أو ضمن عقد سنوي، مع عرض سعر مكتوب بعد المعاينة. اطلب عرض سعر مجاني الآن.",
-    "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
-    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
-  },
   "/ar/المناطق/صيانة-الفلل-في-دبي-هيلز-استيت": {
     "title": "صيانة فلل دبي هيلز استيت | Top Tier",
     "description": "صيانة فلل في دبي هيلز: تكييف وسباكة وكهرباء وإصلاح ملاحظات التسليم ودهانات للفلل والتاون هاوس. زيارة واحدة أو عقد سنوي. اطلب عرض سعر مجاني الآن.",
     "h1": "صيانة فلل دبي هيلز استيت: خدمات للفلل والتاون هاوس",
     "ref": "972295a5-edae-4fbe-860f-9f923a0e23d9"
+  },
+  "/ar/المناطق/صيانة-الفلل-في-مردف": {
+    "title": "صيانة فلل مردف دبي | Top Tier Technical Services",
+    "description": "صيانة فلل في مردف: تكييف وسباكة وكهرباء ودهانات وصيانة مسابح بزيارة واحدة أو ضمن عقد سنوي، مع عرض سعر مكتوب بعد المعاينة. اطلب عرض سعر مجاني الآن.",
+    "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
+    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
   },
   "/ar/تركيب-الاثاث/خدمات": {
     "title": "تركيب الأثاث في دبي للمنازل والمكاتب | Top Tier",
@@ -122,17 +128,17 @@
     "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
     "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
   },
-  "/areas/villa-maintenance-services-mirdif": {
-    "title": "Villa Maintenance Mirdif | Dubai Home Repairs | Top Tier",
-    "description": "Villa maintenance Mirdif: AC, plumbing, electrical, painting and pool care in one-off visits or yearly packages. Written quote after inspection. Free quote.",
-    "h1": "Villa Maintenance Mirdif: Home & Property Care Services",
-    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
-  },
   "/areas/villa-maintenance-services-dubai-hills-estate": {
     "title": "Villa Maintenance Dubai Hills Estate | Top Tier",
     "description": "Villa maintenance Dubai Hills: AC, plumbing, electrical, snagging & painting for villas and townhouses. One-off or yearly plans. Get a free quote today.",
     "h1": "Villa Maintenance Dubai Hills: Services for Villas & Townhouses",
     "ref": "972295a5-edae-4fbe-860f-9f923a0e23d9"
+  },
+  "/areas/villa-maintenance-services-mirdif": {
+    "title": "Villa Maintenance Mirdif | Dubai Home Repairs | Top Tier",
+    "description": "Villa maintenance Mirdif: AC, plumbing, electrical, painting and pool care in one-off visits or yearly packages. Written quote after inspection. Free quote.",
+    "h1": "Villa Maintenance Mirdif: Home & Property Care Services",
+    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
   },
   "/blog/ac-cleaning-in-jvc-dubai": {
     "title": "AC Cleaning in JVC, Dubai: Apartments & Townhouses",
@@ -149,6 +155,12 @@
     "description": "How to choose air conditioner duct cleaning near you in Dubai: what a proper clean includes, questions to ask and red flags. Call or WhatsApp us today.",
     "ref": "b002691e-276c-471b-a6ca-1948124505c8"
   },
+  "/blog/bathroom-waterproofing-dubai": {
+    "title": "Waterproofing Solutions for Bathrooms in Dubai | Top Tier",
+    "description": "Bathroom water leakage or seepage in Dubai? Learn the signs, rule out pipes and see which waterproofing solution fits. Call or WhatsApp for an inspection.",
+    "h1": "Bathroom Waterproofing Solutions in Dubai: Signs of Failure, Leaks and Repair",
+    "ref": "243cba9a-52af-4948-8381-cfa16c47fa49"
+  },
   "/blog/water-heater-leaking-from-bottom": {
     "title": "Water Heater Leaking From Bottom? Causes & Fixes",
     "description": "Water heater leaking from the bottom? 5 common causes, what to do first, whether it's dangerous, and repair vs replacement costs in Dubai.",
@@ -160,17 +172,17 @@
     "h1": "Apartment Maintenance Dubai: Repair Services for Units and Buildings",
     "ref": "60cee262-4e3c-49f6-88c5-798883d64fe4"
   },
-  "/services/drain-cleaning-dubai": {
-    "title": "Blocked Drain Dubai | Drain Cleaning & Unblocking",
-    "description": "Blocked drain in Dubai? We clear sinks, showers, toilets and floor traps properly and explain the cause. Typical price AED 169. Get a free quote.",
-    "h1": "Blocked Drain Cleaning & Unblocking in Dubai",
-    "ref": "9ecc10f8-8524-45a2-9141-9010e36ab2cb"
-  },
   "/services/deep-cleaning-dubai": {
     "title": "Deep Cleaning Services Dubai | Move-In & Villas | Top Tier",
     "description": "Deep cleaning services Dubai for villas, apartments and offices: move-in, kitchen, bathroom and post-renovation cleans from AED 319. Get a free quote today.",
     "h1": "Professional Deep Cleaning Services Dubai for Villas, Apartments and Offices",
     "ref": "3b4e17ac-1541-4550-bbf5-6a6e59cf1eb8"
+  },
+  "/services/drain-cleaning-dubai": {
+    "title": "Blocked Drain Dubai | Drain Cleaning & Unblocking",
+    "description": "Blocked drain in Dubai? We clear sinks, showers, toilets and floor traps properly and explain the cause. Typical price AED 169. Get a free quote.",
+    "h1": "Blocked Drain Cleaning & Unblocking in Dubai",
+    "ref": "9ecc10f8-8524-45a2-9141-9010e36ab2cb"
   },
   "/services/epoxy-flooring-dubai": {
     "title": "Epoxy Garage Floor Service & Flooring in Dubai | Top Tier",
