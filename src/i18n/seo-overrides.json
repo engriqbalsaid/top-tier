@@ -101,6 +101,12 @@
     "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
     "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
   },
+  "/ar/المناطق/صيانة-الفلل-في-مردف": {
+    "title": "صيانة فلل مردف دبي | Top Tier Technical Services",
+    "description": "صيانة فلل في مردف: تكييف وسباكة وكهرباء ودهانات وصيانة مسابح بزيارة واحدة أو ضمن عقد سنوي، مع عرض سعر مكتوب بعد المعاينة. اطلب عرض سعر مجاني الآن.",
+    "h1": "صيانة فلل في مردف: خدمات صيانة شاملة للمنازل والعقارات",
+    "ref": "f1c1d958-ffee-41a9-8167-a32a9f4337d1"
+  },
   "/ar/تركيب-الاثاث/خدمات": {
     "title": "تركيب الأثاث في دبي للمنازل والمكاتب | Top Tier",
     "description": "خدمات تركيب وتجميع الأثاث في دبي للمنازل والمكاتب والمدارس: غرف نوم، خزائن، مكاتب وتثبيت على الجدار. اطلب عرض سعر مجاني عبر واتساب الآن.",
@@ -118,6 +124,11 @@
     "h1": "أعمال الأسقف المعلقة في دبي: تصميم وتركيب الجبس بورد",
     "ref": "ba1902c1-96b7-41f9-9b71-3507b202c887"
   },
+  "/ar/دهان-المنشآت-الصناعية/خدمات": {
+    "title": "خدمات الدهان الصناعي في دبي | مستودعات وهياكل حديدية",
+    "description": "خدمات الدهان الصناعي في دبي للمستودعات والورش والهياكل الحديدية، مع معالجة الصدأ وجدولة العمل حول التشغيل. أرسل الصور عبر واتساب واحصل على عرض سعر مجاني.",
+    "h1": "خدمات الدهان الصناعي في دبي للمستودعات والورش والهياكل الحديدية",
+    "ref": "333b51ef-49d4-4985-ada5-cda35abef927"
   "/ar/دهان-الواجهات-الخارجية/خدمات": {
     "title": "دهان واجهات خارجية في دبي للفلل والمنازل | Top Tier",
     "description": "دهان واجهات خارجية في دبي للفلل والمنازل والأسوار. ننظف الجدران ونعالج التشققات ونضع البرايمر قبل الدهان ليدوم طويلاً. أرسل الصور عبر واتساب لعرض سعر مجاني.",
@@ -240,6 +251,12 @@
     "description": "Home rewiring Dubai for villas and apartments: planned circuits, tested wiring, walls made good. Send photos on WhatsApp for a free online quote.",
     "h1": "Home Rewiring Dubai: Electrical Wiring & Rewiring Services",
     "ref": "69993bfb-f83f-45a0-944e-05115264a30c"
+  },
+  "/services/industrial-painting-dubai": {
+    "title": "Industrial Painting Services in Dubai | Warehouses & Steel",
+    "description": "Industrial painting services in Dubai for warehouses, workshops and steel structures, planned around operations. Send photos on WhatsApp for a free quote.",
+    "h1": "Industrial Painting Services in Dubai: Warehouses, Workshops & Steel",
+    "ref": "333b51ef-49d4-4985-ada5-cda35abef927"
   },
   "/services/plumbing-dubai": {
     "title": "Plumber in Dubai | Leak Repairs & Drain Unblocking",
