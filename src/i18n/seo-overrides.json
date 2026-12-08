@@ -84,6 +84,12 @@
     "description": "تنظيف مجاري مكيفات الفلل في البراري: تنظيف الأنظمة المخفية الكبيرة، وغسل الشبكات، وفحص التصريف، واختبار تدفق الهواء غرفة بغرفة. عرض سعر مجاني أولًا.",
     "ref": "b66408dd-c461-4f54-8139-7927f684f07e"
   },
+  "/ar/المناطق/جميرا": {
+    "title": "صيانة فلل في جميرا وخدمات منزلية | Top Tier",
+    "description": "صيانة فلل في جميرا 1 و2 و3 وأم سقيم: تكييف وسباكة وكهرباء ودهانات وعزل أسطح. أرسل صورة العمل عبر واتساب واحصل على عرض سعر مجاني.",
+    "h1": "صيانة الفلل والخدمات المنزلية في جميرا",
+    "ref": "7cdf69e6-a207-4c3b-9f9e-ec7f0b4b0404"
+  },
   "/ar/المناطق/صيانة-الفلل-في-دبي-هيلز-استيت": {
     "title": "صيانة فلل دبي هيلز استيت | Top Tier",
     "description": "صيانة فلل في دبي هيلز: تكييف وسباكة وكهرباء وإصلاح ملاحظات التسليم ودهانات للفلل والتاون هاوس. زيارة واحدة أو عقد سنوي. اطلب عرض سعر مجاني الآن.",
@@ -180,6 +186,12 @@
     "title": "Deep & Floor Cleaning Company in Mirdif, Dubai | Top Tier",
     "description": "Deep and floor cleaning in Mirdif villas and apartments: marble, tiles, grout, majlis, move-in/out. Scope agreed first. Get a free quote on WhatsApp.",
     "ref": "f11dd2d5-cff5-484f-9b2a-79a1d7b4ec8c"
+  },
+  "/areas/jumeirah": {
+    "title": "Jumeirah Villa Maintenance & Home Services | Top Tier",
+    "description": "Jumeirah villa maintenance in Jumeirah 1–3 and Umm Suqeim: AC, plumbing, electrical, painting and waterproofing. WhatsApp a photo for a free quote.",
+    "h1": "Villa Maintenance & Home Services in Jumeirah",
+    "ref": "7cdf69e6-a207-4c3b-9f9e-ec7f0b4b0404"
   },
   "/areas/swimming-pool-maintenance-services-jumeirah": {
     "title": "Swimming Pool Repair in Jumeirah Bay Island & Jumeirah",
