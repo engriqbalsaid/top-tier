@@ -14,7 +14,8 @@
     "i18n:todo": "tsx scripts/i18n.ts todo",
     "i18n:merge": "tsx scripts/i18n.ts merge",
     "i18n:translate": "tsx scripts/i18n-translate.ts",
-    "images:hero": "tsx scripts/hero-images.ts"
+    "images:hero": "tsx scripts/hero-images.ts",
+    "seo:url-inventory": "tsx scripts/url-inventory.ts"
   },
   "dependencies": {
     "@img/sharp-wasm32": "0.35.5",
