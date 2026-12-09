@@ -168,7 +168,7 @@ export async function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-ink-800 pt-6 pb-28 text-xs text-ink-400 sm:flex-row sm:pb-0">
           <p>
-            {t("© {year} {name} · Trade licence no. {licence}. All rights reserved.", { year: new Date().getFullYear(), name: t(siteConfig.legalName), licence: siteConfig.tradeLicenceNumber })}
+            {t("© {year} {name} · Trade licence no. {licence} · Established {established}. All rights reserved.", { year: new Date().getFullYear(), name: t(siteConfig.legalName), licence: siteConfig.tradeLicenceNumber, established: t(siteConfig.establishedLabel) })}
           </p>
           <div className="flex items-center gap-5">
             <Link href="/privacy-policy" className="inline-block py-2 hover:text-white">

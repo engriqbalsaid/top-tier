@@ -9,6 +9,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { IconBox } from "@/components/ui/IconBox";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { EmergencyCTA } from "@/components/home/EmergencyCTA";
+import { Testimonials } from "@/components/home/Testimonials";
+import { BrandGroupList } from "@/components/services/ServiceBrands";
+import { brandTrades } from "@/lib/service-brands";
 import { images } from "@/lib/images";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
@@ -158,6 +161,12 @@ export default async function AboutPage() {
             <dl className="grid grid-cols-1 gap-3 text-sm text-ink-700 sm:grid-cols-[10rem_1fr]">
               <dt className="font-semibold text-ink-900">{t("Registered name")}</dt>
               <dd>{t(siteConfig.legalName)}</dd>
+              <dt className="font-semibold text-ink-900">{t("Established")}</dt>
+              <dd>{t(siteConfig.establishedLabel)}</dd>
+              <dt className="font-semibold text-ink-900">{t("Owner")}</dt>
+              <dd>{siteConfig.owner}</dd>
+              <dt className="font-semibold text-ink-900">{t("Company type")}</dt>
+              <dd>{t(siteConfig.licenceType)}</dd>
               <dt className="font-semibold text-ink-900">{t("Trade licence no.")}</dt>
               <dd>{siteConfig.tradeLicenceNumber}</dd>
               <dt className="font-semibold text-ink-900">{t("Office")}</dt>
@@ -174,7 +183,7 @@ export default async function AboutPage() {
               <dd>{siteConfig.hours.map((h) => `${t(h.days)}: ${t(h.time)}`).join("; ")}</dd>
               <dt className="font-semibold text-ink-900">{t("Google Business Profile")}</dt>
               <dd>
-                <a href={siteConfig.googleBusinessProfileUrl} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">
+                <a href={siteConfig.googleProfileShareUrl} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">
                   {t("See our profile and reviews on Google")}
                 </a>
               </dd>
@@ -199,6 +208,30 @@ export default async function AboutPage() {
         </Container>
       </section>
 
+      <section className="bg-surface py-16 sm:py-20">
+        <Container className="flex flex-col gap-10">
+          <SectionHeading
+            eyebrow={t("Trusted Brands")}
+            title={t("Brands We Install and Use")}
+            description={t("The product brands we use across our main trades. The right one for your job depends on the work and your property.")}
+            compact
+          />
+          <div className="mx-auto flex w-full max-w-4xl flex-col gap-10">
+            {brandTrades.map((trade) => (
+              <div key={trade.trade} className="flex flex-col gap-4">
+                <div className="flex flex-col gap-1">
+                  <h3 className="text-xl font-extrabold tracking-tight text-ink-900">{t(trade.trade)}</h3>
+                  <p className="text-sm text-ink-600">{t(trade.intro)}</p>
+                </div>
+                <BrandGroupList groups={trade.groups} />
+              </div>
+            ))}
+          </div>
+          <p className="text-center text-xs text-ink-500">{t("All brand names belong to their respective owners.")}</p>
+        </Container>
+      </section>
+
+      <Testimonials />
       <WhyChooseUs />
       <EmergencyCTA />
     </>

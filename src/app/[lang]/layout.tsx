@@ -128,6 +128,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     "@id": organizationId(lang),
     name: t(siteConfig.legalName),
     legalName: siteConfig.legalName,
+    foundingDate: siteConfig.establishedDate,
     description: t(siteConfig.description),
     // A real variant of the name (the legal name is in name/legalName).
     alternateName: lang === "ar" ? [siteConfig.legalName, t(siteConfig.name)] : [siteConfig.name],

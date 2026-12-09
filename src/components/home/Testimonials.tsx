@@ -5,10 +5,13 @@ import { testimonials as allTestimonials } from "@/lib/testimonials-data";
 import { getLocalized } from "@/i18n/server";
 import { siteConfig } from "@/lib/site-config";
 
-export async function Testimonials() {
+// `limit` caps how many reviews are shown (the home page shows six, the About page shows all).
+export async function Testimonials({ limit }: { limit?: number } = {}) {
   const { t, localize } = await getLocalized();
   // Reviewer names stay as written; only the review text and labels are translated.
-  const testimonials = localize(allTestimonials).map((item, i) => ({ ...item, name: allTestimonials[i].name }));
+  const testimonials = localize(allTestimonials)
+    .map((item, i) => ({ ...item, name: allTestimonials[i].name }))
+    .slice(0, limit);
   return (
     <section className="bg-surface py-20 sm:py-24">
       <Container className="flex flex-col gap-12">
@@ -36,7 +39,8 @@ export async function Testimonials() {
               <figcaption className="mt-auto text-sm">
                 <span className="block font-bold text-ink-900">{testimonial.name}</span>
                 <span className="text-ink-500">
-                  {t("Google review")} · {testimonial.propertyType}
+                  {t("Google review")}
+                  {testimonial.propertyType ? ` · ${testimonial.propertyType}` : ""}
                   {testimonial.location ? ` · ${testimonial.location}` : ""}
                 </span>
               </figcaption>
@@ -44,7 +48,7 @@ export async function Testimonials() {
           ))}
         </div>
         <p className="text-center text-sm">
-          <a href={siteConfig.googleBusinessProfileUrl} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">
+          <a href={siteConfig.googleProfileShareUrl} target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">
             {t("Read all our reviews on Google")}
           </a>
         </p>
