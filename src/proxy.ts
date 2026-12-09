@@ -40,6 +40,70 @@ function homepage(request: NextRequest, locale: "en" | "ar"): NextResponse {
   return response;
 }
 
+// The one host the site is served on. Requests to the bare domain are redirected in the same
+// hop as any path change, so an old URL on the bare domain still needs only one redirect.
+const CANONICAL_HOST = "www.toptiertechservices.com";
+const BARE_HOST = "toptiertechservices.com";
+
+// Old URLs that match no rule below but still appear in Search Console (misspelt or
+// renamed slugs). Decoded paths; each points at the live page that replaced it.
+const legacyPaths: Record<string, string> = {
+  "/blog/split-ac-leaking-indoor-unit": "/blog/split-ac-leaking-water-indoor-unit",
+  "/ar/المدونة/سخان-المياه-يتسرب-من-الأسفل": "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل",
+  "/ar/اعمال-البلاط/تستبدال-واصلاط-البلاط/خدمات": "/ar/استبدال-واصلاح-البلاط/خدمات",
+};
+
+const decodePath = (path: string) => {
+  try {
+    return decodeURIComponent(path);
+  } catch {
+    return path;
+  }
+};
+
+// Where an old or non-canonical path lives now (encoded), or null when the path is already
+// the page's own URL. Every old URL maps straight to its final URL, so each needs one 301.
+export function redirectTarget(pathname: string): string | null {
+  const legacy = legacyPaths[decodePath(pathname)];
+  if (legacy) return encodeURI(legacy);
+
+  if (pathname === "/" || pathname === "/ar" || pathname === "/ar/") return null;
+
+  if (pathname.startsWith("/ar/")) {
+    const rest = toInternalServicePath(pathname.slice(3) || "/");
+    const decoded = decodePath(rest);
+    const english = toEnglishPath(rest);
+    // Removed service + area pages and retired sub-services, in any Arabic URL form,
+    // go to the matching Arabic location page.
+    const [, section, service, area] = english.split("/");
+    if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
+      return encodeURI(`/ar${toArabicPath(removedPageTarget(service, area))}`);
+    }
+    // English (or mixed) slugs under /ar: the Arabic URL.
+    const arabic = toArabicPath(english);
+    if (decoded !== arabic) return encodeURI(`/ar${arabic === "/" ? "" : arabic}`) || "/ar";
+    return null;
+  }
+
+  if (pathname === "/en" || pathname.startsWith("/en/")) return toPublicServicePath(pathname.slice(3) || "/");
+
+  // Removed service + area pages and retired sub-services, in any URL form
+  // (/areas/x-services-deira, /services/x-deira-dubai, /services/x-dubai/deira): the page
+  // that matches the location (a sibling service page in that area, else the area page).
+  const internalPath = toInternalServicePath(pathname);
+  const [, section, service, area] = internalPath.split("/");
+  if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
+    const target = removedPageTarget(service, area);
+    return target.startsWith("/areas/") ? target : toPublicServicePath(target);
+  }
+
+  // Old service URLs (/services/villa-maintenance/...) move to the -dubai URLs, and
+  // service + area pages to /areas/<service>-services-<area>. Pages with a standalone URL
+  // (see publicPathAliases in src/i18n/slugs.ts) also move from their earlier -dubai URL.
+  const publicPath = toPublicServicePath(internalPath);
+  return publicPath !== pathname ? publicPath : null;
+}
+
 // English lives at the root URLs (unchanged, so existing rankings stay put);
 // Arabic lives under /ar with Arabic slugs. Both are served by the app/[lang]
 // route tree, which routes by the English slugs:
@@ -47,75 +111,42 @@ function homepage(request: NextRequest, locale: "en" | "ar"): NextResponse {
 //   /services/x-dubai -> rewritten to /en/services/x (English service URLs end in -dubai)
 //   /services/x       -> 301 to /services/x-dubai (the old URL)
 //   /ar/من-نحن        -> rewritten to /ar/about
-//   /en/...           -> 308 to the clean English URL
-//   /ar/about         -> 308 to the Arabic URL (one canonical URL per page)
+//   /en/...           -> 301 to the clean English URL
+//   /ar/about         -> 301 to the Arabic URL (one canonical URL per page)
+// All redirects are 301 and land on the final URL in one hop, including from the bare domain.
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  const target = redirectTarget(pathname);
+  const host = (request.headers.get("host") ?? "").toLowerCase();
+
+  if (host === BARE_HOST || host === `${BARE_HOST}:443`) {
+    const url = request.nextUrl.clone();
+    url.protocol = "https:";
+    url.host = CANONICAL_HOST;
+    url.port = "";
+    url.pathname = target ?? pathname;
+    return NextResponse.redirect(url, 301);
+  }
+  if (target) {
+    const url = request.nextUrl.clone();
+    url.pathname = target;
+    return NextResponse.redirect(url, 301);
+  }
 
   if (pathname === "/") return homepage(request, "en");
   if (pathname === "/ar" || pathname === "/ar/") return homepage(request, "ar");
 
-  if (pathname === "/ar" || pathname.startsWith("/ar/")) {
+  if (pathname.startsWith("/ar/")) {
     const rest = toInternalServicePath(pathname.slice(3) || "/");
-    let decoded = rest;
-    try {
-      decoded = decodeURIComponent(rest);
-    } catch {}
     const english = toEnglishPath(rest);
-    // Removed service + area pages: next.config.ts redirects the English URLs,
-    // and the Arabic ones (any Arabic URL form) go straight to the matching Arabic
-    // location page in one hop.
-    const [, section, service, area] = english.split("/");
-    if (section === "services" && service && area && (!isServiceOfferedInArea(service, area) || isRetiredSubService(service, area))) {
-      const url = request.nextUrl.clone();
-      url.pathname = encodeURI(`/ar${toArabicPath(removedPageTarget(service, area))}`);
-      return NextResponse.redirect(url, 308);
-    }
-    const arabic = toArabicPath(english);
-    if (decoded !== arabic) {
-      // English (or mixed) slugs under /ar: send to the Arabic URL.
-      const url = request.nextUrl.clone();
-      url.pathname = encodeURI(`/ar${arabic === "/" ? "" : arabic}`) || "/ar";
-      return NextResponse.redirect(url, 308);
-    }
-    if (english === decoded) return NextResponse.next();
+    if (english === decodePath(rest)) return NextResponse.next();
     const url = request.nextUrl.clone();
     url.pathname = `/ar${english}`;
     return NextResponse.rewrite(url);
   }
 
-  if (pathname === "/en" || pathname.startsWith("/en/")) {
-    const url = request.nextUrl.clone();
-    url.pathname = toPublicServicePath(pathname.slice(3) || "/");
-    return NextResponse.redirect(url, 308);
-  }
-
-  // Removed service + area pages, in any URL form (/areas/x-services-deira,
-  // /services/x-deira-dubai, /services/x-dubai/deira): one 301 to the page that matches the
-  // location (a sibling service page in that area, else the area page).
-  const internalPath = toInternalServicePath(pathname);
-  const [, section, service, area] = internalPath.split("/");
-  if (section === "services" && service && area && !isServiceOfferedInArea(service, area)) {
-    const url = request.nextUrl.clone();
-    const target = removedPageTarget(service, area);
-    url.pathname = target.startsWith("/areas/") ? target : toPublicServicePath(target);
-    return NextResponse.redirect(url, 301);
-  }
-
-  // Old service URLs (/services/villa-maintenance/...) move permanently to the
-  // -dubai URLs, and service + area pages to /areas/<service>-services-<area>.
-  // Every old URL has exactly one new URL, so rankings carry over. Pages with a
-  // standalone URL (see publicPathAliases in src/i18n/slugs.ts) also 301 from
-  // their earlier -dubai URL.
-  const publicPath = toPublicServicePath(internalPath);
-  if (publicPath !== pathname) {
-    const url = request.nextUrl.clone();
-    url.pathname = publicPath;
-    return NextResponse.redirect(url, 301);
-  }
-
   const url = request.nextUrl.clone();
-  url.pathname = `/en${internalPath}`;
+  url.pathname = `/en${toInternalServicePath(pathname)}`;
   return NextResponse.rewrite(url);
 }
 
