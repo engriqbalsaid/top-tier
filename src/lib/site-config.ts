@@ -41,8 +41,7 @@ export const siteConfig = {
   contentUpdated: "2026-10-21",
 
   hours: [
-    { days: "Monday – Saturday", time: "8:00 AM – 8:00 PM" },
-    { days: "Sunday", time: "Closed" },
+    { days: "Monday – Sunday", time: "8:00 AM – 8:00 PM" },
   ],
 
   tradeLicenceNumber: "1381823",

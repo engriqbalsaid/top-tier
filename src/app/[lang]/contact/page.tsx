@@ -192,7 +192,7 @@ export default async function ContactPage() {
           <div className="flex flex-col gap-3">
             <h2 className="text-xl font-extrabold tracking-tight text-ink-900">{t("Urgent Problems")}</h2>
             <p className="text-base leading-relaxed text-ink-600">
-              {t("For a burst pipe, a major leak or an electrical fault, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We are closed on Sundays; enquiries are answered on the next working day.")}
+              {t("For a burst pipe, a major leak or an electrical fault, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We are open from 8:00 AM to 8:00 PM, seven days a week.")}
             </p>
             <p className="text-base leading-relaxed text-ink-600">
               {renderRichText(t("See our [[urgent repairs|/services/emergency-maintenance/urgent-repairs]] and [[emergency maintenance|/services/emergency-maintenance]] pages for what we handle when something cannot wait."))}
