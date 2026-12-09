@@ -49,6 +49,8 @@ export function contactInfo(locale: Locale) {
     address: `${t(siteConfig.address.street)}, ${t(siteConfig.address.area)}, ${t(siteConfig.address.locality)}`,
     hours: siteConfig.hours.map((h) => `${t(h.days)}: ${t(h.time)}`),
     tradeLicenceNumber: siteConfig.tradeLicenceNumber,
+    established: siteConfig.establishedDate,
+    owner: siteConfig.owner,
     contactPage: url("/contact"),
   };
 }

@@ -46,9 +46,18 @@ export const siteConfig = {
   ],
 
   tradeLicenceNumber: "1381823",
+  // Company facts given by the owner (2026-12-09). The licence type is the owner's wording;
+  // the issuing authority was not stated, so do not name one.
+  establishedLabel: "July 2024",
+  establishedDate: "2024-07",
+  licenceType: "Mainland LLC",
+  owner: "Muhammad Tayyib",
   // Google Business Profile (knowledge panel), used for "read our reviews" links and schema sameAs.
   googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJe8HrXtewVgARXQ4LZMawVoA",
   googleBusinessProfileUrl: "https://maps.google.com/maps?cid=9247773250980351581",
+  // Owner's share link for the same profile (resolves to the same knowledge panel). Used for the
+  // visible "read our reviews" links; schema keeps the stable maps cid link above.
+  googleProfileShareUrl: "https://share.google/iZk2ple3Sj4YWNXDT",
   // Turn-by-turn directions to the same listing (same place ID as the review link).
   googleDirectionsUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Top%20Tier%20Technical%20Services%20Dubai&destination_place_id=ChIJe8HrXtewVgARXQ4LZMawVoA",

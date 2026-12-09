@@ -25,6 +25,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
+import { ServiceProcess } from "@/components/services/ServiceProcess";
+import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
@@ -247,6 +249,8 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
         </Container>
       </section>
       <AreaPhotos areaSlug={area.slug} areaName={area.name} />
+      <ServiceProcess service={service} />
+      <ServiceBrands slug={service.slug} />
       <ServiceFAQ
         service={{ ...service, faqs: [] }}
         areaName={area.name}

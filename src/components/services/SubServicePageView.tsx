@@ -8,6 +8,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { ContentFigure } from "@/components/services/ContentFigure";
+import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { Button } from "@/components/ui/Button";
 import { imageAlts } from "@/lib/images";
@@ -172,6 +173,8 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
           </ol>
         </Container>
       </section>
+
+      <ServiceBrands slug={page.parent} />
 
       <section className="py-16 sm:py-20">
         <Container className="mx-auto flex max-w-3xl flex-col gap-6">

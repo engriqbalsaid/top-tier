@@ -94,7 +94,7 @@ async function extract() {
     projectCategories,
     testimonials,
     blogPosts,
-    [siteConfig.description, siteConfig.name, siteConfig.legalName, siteConfig.whatsappDefaultMessage, siteConfig.address.street, siteConfig.address.area, siteConfig.address.full],
+    [siteConfig.description, siteConfig.name, siteConfig.legalName, siteConfig.whatsappDefaultMessage, siteConfig.address.street, siteConfig.address.area, siteConfig.address.full, siteConfig.establishedLabel, siteConfig.licenceType],
     siteConfig.hours,
     Object.values(imageAlts),
     images.dubaiLandmarks.map((landmark: { alt: string }) => landmark.alt),
