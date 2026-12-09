@@ -6843,7 +6843,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Our [[deep cleaning service|/services/deep-cleaning]] covers bathroom cleaning and limescale removal as part of a wider deep clean, and our page on [[bathroom deep cleaning|/services/deep-cleaning/bathroom-deep-cleaning]] explains what is done. See also our guide to [[what deep cleaning in Dubai includes|/blog/deep-cleaning-dubai-what-included]].",
+            text: "Our [[deep cleaning service|/services/deep-cleaning]] covers [[bathroom cleaning|/services/bathroom-deep-cleaning-dubai]] and limescale removal as part of a wider deep clean, and our page on [[bathroom deep cleaning|/services/deep-cleaning/bathroom-deep-cleaning]] explains what is done. See also our guide to [[what deep cleaning in Dubai includes|/blog/deep-cleaning-dubai-what-included]].",
           },
         ],
       },

@@ -2166,7 +2166,7 @@ export const services: Service[] = [
       {
         question: "Can you handle apartment building maintenance as well as individual units?",
         answer:
-          "We focus on individual apartments for tenants, owners and landlords. For building-wide work and common areas, see our commercial property maintenance service or talk to us about a maintenance contract.",
+          "We focus on individual apartments for tenants, owners and landlords. For building-wide work and common areas, see our [[commercial property maintenance|/services/commercial-maintenance]] service or talk to us about a maintenance contract.",
       },
     ],
     relatedSlugs: ["ac-maintenance-repair", "plumbing", "water-heater", "electrical", "holiday-home-maintenance"],
