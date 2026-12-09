@@ -191,6 +191,12 @@
     "description": "صيانة فلل في دبي من فريق واحد: تكييف وسباكة وكهرباء ودهانات وعقود صيانة سنوية. معاينة أولاً وعرض سعر مكتوب مجاني. تواصل معنا عبر واتساب الآن.",
     "ref": "8bad495f-574c-4942-b8b1-6c3e6e8db640"
   },
+  "/ar/صيانة-المسابح/خدمات": {
+    "title": "خدمة تصليح وصيانة المسابح في دبي | Top Tier",
+    "description": "تصليح المسابح في دبي: إصلاح المضخات والفلاتر والتسريبات ومؤقتات التشغيل لمسابح الفلل والمسابح الخاصة. فحص المسبح بـ149 درهماً. اطلب عرض سعر مجاني عبر واتساب.",
+    "h1": "تصليح وصيانة المسابح في دبي: مضخات وفلاتر وتسريبات",
+    "ref": "97a6f8f7-5aca-41da-9955-8807532e696b"
+  },
   "/areas/ac-duct-cleaning-services-al-barari": {
     "title": "Villa AC Duct Cleaning in Al Barari",
     "description": "Villa AC duct cleaning in Al Barari: large ducted systems cleaned, grilles washed, drains checked and airflow tested room by room. Free quote first.",
@@ -345,6 +351,12 @@
     "title": "Railing Repair & Spray Painting in Dubai | Top Tier",
     "description": "Railing repair and spray painting in Dubai: rust treated, flaking paint removed, gates and railings resprayed evenly. WhatsApp photos for a free quote.",
     "ref": "6de786c2-e460-451f-aaae-00f3dede3e98"
+  },
+  "/services/swimming-pool-maintenance-dubai": {
+    "title": "Swimming Pool Repair Service in Dubai | Top Tier",
+    "description": "Swimming pool repair service in Dubai: pump, filter, leak and timer repairs for villa and private pools. Inspection AED 149. Get a free quote on WhatsApp.",
+    "h1": "Swimming Pool Repair Service & Maintenance in Dubai",
+    "ref": "97a6f8f7-5aca-41da-9955-8807532e696b"
   },
   "/services/thermostat-installation-dubai": {
     "title": "AC Thermostat Replacement in Dubai | Fitted & Tested",
