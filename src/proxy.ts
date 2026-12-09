@@ -51,6 +51,7 @@ const legacyPaths: Record<string, string> = {
   "/blog/split-ac-leaking-indoor-unit": "/blog/split-ac-leaking-water-indoor-unit",
   "/ar/المدونة/سخان-المياه-يتسرب-من-الأسفل": "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل",
   "/ar/اعمال-البلاط/تستبدال-واصلاط-البلاط/خدمات": "/ar/استبدال-واصلاح-البلاط/خدمات",
+  "/services/electrical-dubai/home-rewiring": "/services/home-rewiring-dubai",
 };
 
 const decodePath = (path: string) => {
