@@ -17,7 +17,9 @@
  *   - @id references point at a node on the same page or a known site-wide node
  * Exits 1 when any error is found. Warnings do not fail.
  */
-type Node = Record<string, unknown>;
+export {};   // a module, not a global script (its names must not clash with DOM globals)
+
+type JsonNode = Record<string, unknown>;
 type Issue = { page: string; level: "error" | "warning"; message: string };
 
 function args() {
@@ -70,16 +72,16 @@ function pageType(path: string): string {
   return `${type}${ar ? " (ar)" : ""}`;
 }
 
-const typesOf = (n: Node): string[] => {
+const typesOf = (n: JsonNode): string[] => {
   const t = n["@type"];
   return Array.isArray(t) ? t.map(String) : t ? [String(t)] : [];
 };
 
 /** Every node in the blocks, including nested objects (offers, address, mainEntity...). */
-function walk(value: unknown, out: Node[] = []): Node[] {
+function walk(value: unknown, out: JsonNode[] = []): JsonNode[] {
   if (Array.isArray(value)) value.forEach((v) => walk(v, out));
   else if (value && typeof value === "object") {
-    const n = value as Node;
+    const n = value as JsonNode;
     if (n["@type"] || n["@id"]) out.push(n);
     for (const [k, v] of Object.entries(n)) if (k !== "@context") walk(v, out);
   }
@@ -89,7 +91,7 @@ function walk(value: unknown, out: Node[] = []): Node[] {
 /** Every string value under a key that holds a URL. */
 function urlsIn(value: unknown, out: string[] = [], field = ""): string[] {
   if (Array.isArray(value)) value.forEach((v) => urlsIn(v, out, field));
-  else if (value && typeof value === "object") for (const [k, v] of Object.entries(value as Node)) urlsIn(v, out, k);
+  else if (value && typeof value === "object") for (const [k, v] of Object.entries(value as JsonNode)) urlsIn(v, out, k);
   else if (typeof value === "string" && ["url", "item", "@id", "mainEntityOfPage", "sameAs", "image", "logo"].includes(field) && /^https?:\/\//.test(value)) out.push(value);
   return out;
 }
@@ -163,7 +165,7 @@ async function main() {
         const faqs = byType("Question");
         for (const q of faqs) {
           const name = norm(String(q.name ?? ""));
-          const answer = (q.acceptedAnswer as Node | undefined)?.text;
+          const answer = (q.acceptedAnswer as JsonNode | undefined)?.text;
           if (!name) add("error", "FAQ question without a name");
           else if (!visible.includes(bare(name).slice(0, 50))) add("error", `FAQ question not visible on the page: "${String(q.name).slice(0, 80)}"`);
           if (!answer) add("error", `FAQ question without acceptedAnswer.text: "${String(q.name).slice(0, 80)}"`);
@@ -175,23 +177,23 @@ async function main() {
 
         // Breadcrumbs.
         for (const bl of byType("BreadcrumbList")) {
-          const items = (bl.itemListElement as Node[] | undefined) ?? [];
+          const items = (bl.itemListElement as JsonNode[] | undefined) ?? [];
           if (!items.length) add("error", "BreadcrumbList without items");
           items.forEach((it, i) => {
             if (Number(it.position) !== i + 1) add("error", `breadcrumb item ${i + 1} has position ${String(it.position)}`);
             if (!it.name) add("error", `breadcrumb item ${i + 1} has no name`);
-            const item = typeof it.item === "string" ? it.item : ((it.item as Node | undefined)?.["@id"] as string | undefined);
+            const item = typeof it.item === "string" ? it.item : ((it.item as JsonNode | undefined)?.["@id"] as string | undefined);
             if (!item && i < items.length - 1) add("error", `breadcrumb item ${i + 1} has no item URL`);
           });
           const last = items[items.length - 1];
-          const lastUrl = last && (typeof last.item === "string" ? last.item : ((last.item as Node | undefined)?.["@id"] as string | undefined));
+          const lastUrl = last && (typeof last.item === "string" ? last.item : ((last.item as JsonNode | undefined)?.["@id"] as string | undefined));
           if (lastUrl && key(lastUrl) !== path) add("error", `last breadcrumb is ${key(lastUrl)}, not this page`);
         }
 
         // Business, service and article fields.
         for (const lb of [...byType("LocalBusiness"), ...byType("HomeAndConstructionBusiness")].filter((n) => Object.keys(n).length > 2)) {
           for (const f of ["name", "address", "telephone", "url"]) if (!lb[f]) add("error", `LocalBusiness without ${f}`);
-          const addr = lb.address as Node | undefined;
+          const addr = lb.address as JsonNode | undefined;
           if (addr && typeof addr === "object" && !Array.isArray(addr) && (!addr.addressLocality || !addr.addressCountry)) add("warning", "LocalBusiness address without addressLocality or addressCountry");
         }
         // The page's own Service (it has an @id); services listed in an OfferCatalog (itemOffered) need only a name.
