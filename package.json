@@ -17,7 +17,8 @@
     "images:hero": "tsx scripts/hero-images.ts",
     "seo:url-inventory": "tsx scripts/url-inventory.ts",
     "seo:redirect-test": "tsx scripts/redirect-test.ts",
-    "seo:content-similarity": "tsx scripts/content-similarity.ts"
+    "seo:content-similarity": "tsx scripts/content-similarity.ts",
+    "seo:schema-check": "tsx scripts/schema-check.ts"
   },
   "dependencies": {
     "@img/sharp-wasm32": "0.35.5",
