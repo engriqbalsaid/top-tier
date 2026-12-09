@@ -37,8 +37,10 @@ export function BlogTocLinks({ items }: { items: TocItem[] }) {
           <a
             href={`#${item.id}`}
             aria-current={active === item.id ? "location" : undefined}
-            className={`block rounded-lg px-3 py-1.5 leading-snug transition-colors hover:bg-red-50 hover:text-primary ${
-              active === item.id ? "bg-red-50 font-semibold text-primary" : "text-ink-700"
+            // The active item keeps the same font weight (bold text would rewrap and shift the
+            // sidebar while reading); it is marked by colour and a border on the start side.
+            className={`block rounded-lg border-s-2 px-3 py-1.5 leading-snug transition-colors hover:bg-red-50 hover:text-primary ${
+              active === item.id ? "border-primary bg-red-50 text-primary" : "border-transparent text-ink-700"
             }`}
           >
             {item.label}

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import Script from "next/script";
+import { preload } from "react-dom";
 import "../globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -36,26 +37,11 @@ const headingFont = localFont({
   display: "swap",
 });
 
-// Arabic typeface (Cairo, variable weight), in two files like Google Fonts
-// serves it: Arabic letters, then Latin letters and digits. globals.css lists
-// both. Not preloaded, so English pages pay nothing for it.
-const arabicFont = localFont({
-  variable: "--font-arabic",
-  src: "../fonts/cairo-arabic-variable.woff2",
-  weight: "200 1000",
-  display: "swap",
-  preload: false,
-  adjustFontFallback: false,
-});
-
-const arabicLatinFont = localFont({
-  variable: "--font-arabic-latin",
-  src: "../fonts/cairo-latin-variable.woff2",
-  weight: "200 1000",
-  display: "swap",
-  preload: false,
-  adjustFontFallback: false,
-});
+// The Arabic typeface (Cairo, variable weight) is declared in globals.css and served from
+// public/fonts, so Arabic pages can preload it (preload() in RootLayout) and English pages never
+// download it. Without the preload it arrived after first paint on slow phones and the text
+// reflowed (CLS 0.17-0.23 on Arabic blog posts on a throttled phone).
+const ARABIC_FONTS = ["/fonts/cairo-arabic-v1.woff2", "/fonts/cairo-latin-v1.woff2"];
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -206,11 +192,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     inLanguage: lang === "ar" ? "ar-AE" : "en-AE",
   };
 
+  if (lang === "ar") {
+    for (const href of ARABIC_FONTS) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  }
+
   return (
     <html
       lang={htmlLang}
       dir={dir}
-      className={`${bodyFont.variable} ${headingFont.variable} ${arabicFont.variable} ${arabicLatinFont.variable} h-full antialiased`}
+      className={`${bodyFont.variable} ${headingFont.variable} h-full antialiased`}
     >
       <head>
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
