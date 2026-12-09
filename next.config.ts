@@ -45,6 +45,11 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Self-hosted fonts (public/fonts): versioned file names, so they can be cached for a year.
+        source: "/fonts/:file*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
         // Pre-generated hero images: file names carry a hash of the source.
         source: "/images/hero/opt/:file*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],

@@ -143,6 +143,23 @@ h6 {
 }
 
 /* ---- Arabic / RTL ---- */
+/* Cairo (variable weight) in two files like Google Fonts serves it: Arabic letters, then Latin
+   letters and digits. Served from public/fonts and preloaded on Arabic pages only
+   (src/app/[lang]/layout.tsx). Changing a file needs a new file name: they are cached for a year. */
+@font-face {
+  font-family: "Cairo Arabic";
+  src: url("/fonts/cairo-arabic-v1.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cairo Latin";
+  src: url("/fonts/cairo-latin-v1.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
 html[lang="ar"] body,
 html[lang="ar"] h1,
 html[lang="ar"] h2,
@@ -150,7 +167,7 @@ html[lang="ar"] h3,
 html[lang="ar"] h4,
 html[lang="ar"] h5,
 html[lang="ar"] h6 {
-  font-family: var(--font-arabic), var(--font-arabic-latin), "Segoe UI", Tahoma, Arial, sans-serif;
+  font-family: "Cairo Arabic", "Cairo Latin", "Segoe UI", Tahoma, Arial, sans-serif;
 }
 
 /* Arabic needs more line height and no letter-spacing. */
