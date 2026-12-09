@@ -1522,7 +1522,7 @@ export const serviceExtras: Record<string, Extras> = {
   },
   "emergency-maintenance": {
     quickAnswer:
-      "Emergency maintenance in Dubai covers urgent problems such as burst pipes, major leaks, electrical faults, AC failures, leaking water heaters and overflowing drains. Top Tier Technical Services takes call-outs by phone or WhatsApp, gives properties on a maintenance contract priority, and is closed on Sundays.",
+      "Emergency maintenance in Dubai covers urgent problems such as burst pipes, major leaks, electrical faults, AC failures, leaking water heaters and overflowing drains. Top Tier Technical Services takes call-outs by phone or WhatsApp, gives properties on a maintenance contract priority, and is open from 8:00 AM to 8:00 PM, seven days a week.",
     extraSections: [
       {
         title: "What to Do While You Wait for a Technician",

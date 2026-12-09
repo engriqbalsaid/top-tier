@@ -141,7 +141,7 @@ export const services: Service[] = [
       {
         question: "My AC stopped in the summer heat. What should I do?",
         answer:
-          "Switch the unit off at the remote and the breaker, check the filter and the breaker, and call or WhatsApp us with a photo. Our [[emergency maintenance|/services/emergency-maintenance]] page explains how we handle urgent breakdowns. We are closed on Sundays.",
+          "Switch the unit off at the remote and the breaker, check the filter and the breaker, and call or WhatsApp us with a photo. Our [[emergency maintenance|/services/emergency-maintenance]] page explains how we handle urgent breakdowns. We are open from 8:00 AM to 8:00 PM, seven days a week.",
       },
     ],
     relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning", "water-heater"],
@@ -362,7 +362,7 @@ export const services: Service[] = [
       {
         question: "Do you handle electrical emergencies?",
         answer:
-          "Yes. For a burning smell, sparking, a breaker that will not reset or water near the electrics, switch off at the main breaker if it is safe and call or WhatsApp us. See [[emergency maintenance|/services/emergency-maintenance]]. We are closed on Sundays.",
+          "Yes. For a burning smell, sparking, a breaker that will not reset or water near the electrics, switch off at the main breaker if it is safe and call or WhatsApp us. See [[emergency maintenance|/services/emergency-maintenance]]. We are open from 8:00 AM to 8:00 PM, seven days a week.",
       },
       {
         question: "Do new circuits need DEWA approval?",
@@ -488,7 +488,7 @@ export const services: Service[] = [
       {
         question: "Do you offer an emergency plumber in Dubai?",
         answer:
-          "Yes, for burst pipes, major leaks and overflowing drains. Close the main water valve if you can reach it, then call or WhatsApp us. See [[emergency maintenance|/services/emergency-maintenance]] for how we handle urgent jobs. We are closed on Sundays.",
+          "Yes, for burst pipes, major leaks and overflowing drains. Close the main water valve if you can reach it, then call or WhatsApp us. See [[emergency maintenance|/services/emergency-maintenance]] for how we handle urgent jobs. We are open from 8:00 AM to 8:00 PM, seven days a week.",
       },
     ],
     relatedSlugs: ["water-heater", "water-tank-cleaning", "waterproofing", "leak-detection", "villa-maintenance"],
@@ -1019,7 +1019,7 @@ export const services: Service[] = [
       {
         question: "Do you offer emergency water heater repair?",
         answer:
-          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out as quickly as we can, although we are closed on Sundays. While you wait, switch the heater off at the isolator and close its isolation valve.",
+          "Yes. If your water heater has failed or is leaking badly, call us and we will arrange an emergency call-out as quickly as we can, from 8:00 AM to 8:00 PM, seven days a week. While you wait, switch the heater off at the isolator and close its isolation valve.",
       },
       {
         question: "Do you repair and replace geysers, including Ariston?",
@@ -1090,7 +1090,7 @@ export const services: Service[] = [
           { title: "Switch It Off", text: "Turn the heater off at its isolator. Do not keep resetting a breaker that trips each time the heater switches on.", icon: Zap },
           { title: "Close the Isolation Valve", text: "If water is leaking, shut the heater's isolation valve to stop more water entering the tank.", icon: Droplets },
           { title: "Note Where the Water Comes From", text: "A leak from the tank body usually means a replacement. A leak from a valve or fitting is normally a simple repair.", icon: AlertTriangle },
-          { title: "Call Us With a Photo", text: "Send the heater's label and a photo on WhatsApp. We arrange an emergency call-out, although we are closed on Sundays.", icon: PhoneCall },
+          { title: "Call Us With a Photo", text: "Send the heater's label and a photo on WhatsApp. We arrange an emergency call-out, from 8:00 AM to 8:00 PM, seven days a week.", icon: PhoneCall },
         ],
         images: [
           { src: workPhotos.heaterAccess, alt: "Water heater seen through a ceiling access opening with its mounting straps" },
@@ -3429,7 +3429,7 @@ export const services: Service[] = [
     description:
       "Emergency maintenance for leaks, burst pipes, electrical faults, AC failures and no hot water, with call-outs by phone or WhatsApp.",
     overview:
-      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a leaking water heater. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai, Monday to Saturday, 8:00 AM to 8:00 PM. We are closed on Sundays and answer enquiries on the next working day.",
+      "Emergency maintenance is the fastest response to a problem that cannot wait: a burst pipe, a major leak, an electrical fault, a tripping breaker, an AC that has stopped cooling or a leaking water heater. For these, call us rather than using the form, and switch off the water or power at the main valve or breaker if it is safe to do so. We respond as quickly as possible by phone or WhatsApp across Dubai, Monday to Sunday, 8:00 AM to 8:00 PM.",
     icon: ShieldAlert,
     image: images.services["emergency-maintenance"],
     heroImage: images.services["emergency-maintenance"],
@@ -3470,7 +3470,7 @@ export const services: Service[] = [
       {
         question: "Do you offer emergency home repair services in Dubai?",
         answer:
-          "Yes. We handle emergency home repairs across Dubai: burst pipes and major leaks, electrical faults, an AC that has stopped cooling, a leaking water heater and overflowing drains. Call or WhatsApp us rather than using the form, tell us what is happening, and we advise what to switch off while we make our way, then make it safe and fix the cause. Emergency call-outs run Monday to Saturday, 8:00 AM to 8:00 PM, and we are closed on Sundays. For other urgent faults, such as a door that will not lock, see [[urgent repairs|/services/emergency-maintenance/urgent-repairs]].",
+          "Yes. We handle emergency home repairs across Dubai: burst pipes and major leaks, electrical faults, an AC that has stopped cooling, a leaking water heater and overflowing drains. Call or WhatsApp us rather than using the form, tell us what is happening, and we advise what to switch off while we make our way, then make it safe and fix the cause. Emergency call-outs run Monday to Sunday, 8:00 AM to 8:00 PM. For other urgent faults, such as a door that will not lock, see [[urgent repairs|/services/emergency-maintenance/urgent-repairs]].",
       },
       {
         question: "What counts as a maintenance emergency?",
@@ -3485,7 +3485,7 @@ export const services: Service[] = [
       {
         question: "What are your emergency hours, and do you work on Sundays?",
         answer:
-          "Emergency call-outs run Monday to Saturday, 8:00 AM to 8:00 PM. We are closed on Sundays, and enquiries are answered on the next working day.",
+          "Emergency call-outs run Monday to Sunday, 8:00 AM to 8:00 PM. Yes, we work on Sundays too.",
       },
       {
         question: "What should I do while I wait for a technician?",

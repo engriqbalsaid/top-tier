@@ -17,14 +17,14 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
       "Urgent repairs cover problems that cannot wait but are not a burst pipe, an electrical fault or an AC breakdown, such as a door that will not lock, a broken window, a blocked drain that is overflowing or a failed water heater. For urgent problems call us rather than using the form; we make the situation safe first and then fix the cause.",
     intro: [
       "Not every emergency fits a neat category. A front door that will not lock, a broken window, an overflowing drain, a water heater leaking or a fitting that has come loose and is a hazard can all be urgent, even though they are not the classic burst pipe or electrical fault.",
-      "Call or WhatsApp us and tell us what is happening, with a photo if you can. We tell you what to switch off or isolate while we make our way, make the immediate danger safe first and then fix the cause. We respond as quickly as possible across Dubai, Monday to Saturday, 8:00 AM to 8:00 PM. We are closed on Sundays. For the common emergencies see [[leak detection|/services/leak-detection]], [[electrical services|/services/electrical]] and [[AC maintenance and repair|/services/ac-maintenance-repair]]. The full service is on our [[emergency maintenance|/services/emergency-maintenance]] page.",
+      "Call or WhatsApp us and tell us what is happening, with a photo if you can. We tell you what to switch off or isolate while we make our way, make the immediate danger safe first and then fix the cause. We respond as quickly as possible across Dubai, Monday to Sunday, 8:00 AM to 8:00 PM. For the common emergencies see [[leak detection|/services/leak-detection]], [[electrical services|/services/electrical]] and [[AC maintenance and repair|/services/ac-maintenance-repair]]. The full service is on our [[emergency maintenance|/services/emergency-maintenance]] page.",
     ],
     signs: [
       "A door or window that cannot be secured",
       "An overflowing or blocked drain",
       "A water heater that is leaking or failing",
       "A fitting, fixture or structure that has come loose and is a hazard",
-      "Any fault that cannot wait until the next working day",
+      "Any fault that cannot wait until tomorrow",
     ],
     scope: [
       { title: "Fast Assessment", text: "We ask what is happening, ideally with a photo, and tell you how urgent it is and what to do." },
@@ -43,7 +43,7 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
     factors: [
       "The nature of the fault and how safe it is to leave",
       "Whether parts are needed",
-      "The time of the call, with Sunday being a closed day",
+      "The time of the call, as we work from 8:00 AM to 8:00 PM every day",
       "The location and access",
       "Whether you are a contract customer",
     ],
@@ -61,7 +61,7 @@ export const emergencyMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Do you work on Sundays?",
         answer:
-          "We are closed on Sundays. Enquiries are answered on the next working day.",
+          "Yes. We work every day of the week, Sunday included, from 8:00 AM to 8:00 PM.",
       },
       {
         question: "Do contract customers get priority?",

@@ -127,7 +127,7 @@ const faqs = [
   },
   {
     question: tx("Are emergencies covered by a maintenance contract?"),
-    answer: tx("Contract holders get faster response times. Whether urgent call-outs are included, or charged per visit, is set out in your quotation, so you know before you sign. For an urgent problem, call or WhatsApp us; we are closed on Sundays."),
+    answer: tx("Contract holders get faster response times. Whether urgent call-outs are included, or charged per visit, is set out in your quotation, so you know before you sign. For an urgent problem, call or WhatsApp us; we are open from 8:00 AM to 8:00 PM, seven days a week."),
   },
   {
     question: tx("What does a villa maintenance contract cost in Dubai?"),
