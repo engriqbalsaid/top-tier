@@ -9,7 +9,8 @@
  * served straight from disk instead. File names carry a hash of the source, so
  * they can be cached for a year; re-run this script after changing a source.
  *
- * Writes public/images/hero/opt/* and src/lib/hero-image-variants.ts.
+ * Writes public/images/hero/opt/* and src/lib/hero-image-variants.ts. Service heroes listed here are picked up
+ * by ServiceHero automatically (looked up by their source path).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -24,10 +25,12 @@ const manifestPath = path.join(root, "src/lib/hero-image-variants.ts");
 // heroes (sizes="100vw"), so the widths follow next.config.ts deviceSizes.
 const sources: Record<string, string> = {
   home: "/images/hero/home.jpg",
+  "exterior-painting": "/images/painting/villa-exterior-painting-dubai.jpg",
+  "move-out-painting": "/images/painting/move-out-painting-empty-room-dubai.jpg",
 };
 const widths = [640, 750, 828, 1080, 1280, 1920];
 
-type Variant = { avif: string; webp: string; fallback: string };
+type Variant = { src: string; avif: string; webp: string; fallback: string; width: number; height: number };
 
 async function main() {
   fs.mkdirSync(outDir, { recursive: true });
@@ -37,8 +40,10 @@ async function main() {
   for (const [name, src] of Object.entries(sources)) {
     const input = path.join(root, "public", src);
     const hash = crypto.createHash("sha1").update(fs.readFileSync(input)).digest("hex").slice(0, 8);
-    const { width: sourceWidth = 0 } = await sharp(input).metadata();
+    const { width: sourceWidth = 0, height: sourceHeight = 0 } = await sharp(input).metadata();
+    // Never upscale; a source narrower than the largest width also gets a file at its own width.
     const sizes = widths.filter((w) => w <= sourceWidth);
+    if (sourceWidth < widths[widths.length - 1] && !sizes.includes(sourceWidth)) sizes.push(sourceWidth);
     const entries: Record<"avif" | "webp", string[]> = { avif: [], webp: [] };
 
     for (const w of sizes) {
@@ -54,10 +59,14 @@ async function main() {
         entries[format].push(`/images/hero/opt/${file} ${w}w`);
       }
     }
+    const fallbackWidth = sizes.includes(1080) ? 1080 : sizes[sizes.length - 1];
     manifest[name] = {
+      src,
       avif: entries.avif.join(", "),
       webp: entries.webp.join(", "),
-      fallback: `/images/hero/opt/${name}-${hash}-1080.webp`,
+      fallback: `/images/hero/opt/${name}-${hash}-${fallbackWidth}.webp`,
+      width: sourceWidth,
+      height: sourceHeight,
     };
   }
 
