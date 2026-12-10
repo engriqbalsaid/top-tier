@@ -17,7 +17,8 @@ import { collectStrings } from "../src/i18n/translate";
 import { arabicSegments, toArabicPath, toEnglishPath, toInternalServicePath, toPublicServicePath } from "../src/i18n/slugs";
 import { isServiceOfferedInArea } from "../src/lib/service-area-rules";
 import { previousPublicSlugs, publicServiceSlugs } from "../src/i18n/public-paths";
-import { overrideProblems } from "../src/i18n/seo-overrides";
+import { overrideKey, overrideProblems } from "../src/i18n/seo-overrides";
+import { localizePath } from "../src/i18n/config";
 
 const root = path.resolve(import.meta.dirname, "..");
 const srcDir = path.join(root, "src");
@@ -193,8 +194,15 @@ async function extract() {
   }
 
   // Approved SEO title/description overrides (src/i18n/seo-overrides.json): valid lengths,
-  // and every English override has its Arabic page too (and the other way round).
-  for (const problem of overrideProblems()) {
+  // and every English override has its Arabic page too (and the other way round). Body copy
+  // (intro, sections, FAQs) is allowed only on service and sub-service pages.
+  const contentKeys = new Set(
+    (["en", "ar"] as const).flatMap((locale) => [
+      ...services.map((s: { slug: string }) => overrideKey(localizePath(`/services/${s.slug}`, locale))),
+      ...subServicePages.map((p: { parent: string; slug: string }) => overrideKey(localizePath(`/services/${p.parent}/${p.slug}`, locale))),
+    ]),
+  );
+  for (const problem of overrideProblems(undefined, contentKeys)) {
     console.log(`SEO override ${problem}`);
     process.exitCode = 1;
   }

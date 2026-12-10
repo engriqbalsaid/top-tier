@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { seoH1 } from "@/i18n/seo-overrides";
+import { seoH1, withContentOverride } from "@/i18n/seo-overrides";
+import { ServiceExtraSections } from "@/components/services/ServiceExtraSections";
 import Link from "@/i18n/link";
 import { ArrowRight, CheckCircle2, CircleAlert, Clock3 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -25,9 +26,10 @@ import { dubaiCity } from "@/lib/schema";
 
 export async function SubServicePageView({ page, parent }: { page: SubServicePage; parent: Service }) {
   const { locale, t, localize: loc } = await getLocalized();
-  const p = loc(page);
-  const parentService = loc(parent);
   const path = `/services/${page.parent}/${page.slug}`;
+  // An approved body-copy change from the SEO dashboard (intro, extra sections, FAQs), if any.
+  const p = withContentOverride(locale, path, loc(page));
+  const parentService = loc(parent);
   const siblings = getSubServicePagesFor(page.parent)
     .filter((other) => other.slug !== page.slug)
     .map((other) => loc(other));
@@ -112,7 +114,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">{t("In Brief")}</p>
               <p data-speakable className="mt-2 text-base leading-relaxed text-ink-800">{p.quickAnswer}</p>
             </div>
-            {p.intro.map((paragraph, index) => (
+            {(p.introOverride ?? p.intro).map((paragraph, index) => (
               <p key={index} className="text-base leading-relaxed text-ink-600">
                 {renderRichText(paragraph)}
               </p>
@@ -192,6 +194,10 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
           </ul>
         </Container>
       </section>
+
+      {p.sectionsOverride && (
+        <ServiceExtraSections sections={p.sectionsOverride.map((section) => ({ title: section.heading, paragraphs: section.paragraphs }))} />
+      )}
 
       <section className="bg-surface py-16 sm:py-20">
         <Container className="flex flex-col gap-10">
