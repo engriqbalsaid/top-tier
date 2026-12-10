@@ -31,6 +31,7 @@ import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 import { dubaiCity } from "@/lib/schema";
+import { withContentOverride } from "@/i18n/seo-overrides";
 
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
@@ -69,7 +70,8 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
   const { locale, t, localize: loc } = await getLocalized();
   const found = getServiceBySlug(slug);
   if (!found) notFound();
-  const service = loc(found);
+  // An approved body-copy change from the SEO dashboard (intro, extra sections, FAQs), if any.
+  const service = withContentOverride(locale, `/services/${found.slug}`, loc(found));
 
   const related = getRelatedServices(found).map((item) => loc(item));
   const guides = loc(getGuidesForService(found.slug));
@@ -101,7 +103,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
         dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, speakableWebPage(pageUrl, service.title, locale, `${pageUrl}#service`)]) }}
       />
       {useSplitStyle ? <ServiceHeroSplit service={service} /> : <ServiceHero service={service} />}
-      <ServiceOverview service={service} />
+      <ServiceOverview service={service} intro={service.introOverride} />
       {useSplitStyle ? (
         <ServiceSubServicesShowcase shortTitle={service.shortTitle} subServices={service.subServices} hrefs={subServiceHrefs} />
       ) : (
@@ -121,6 +123,9 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       <ServiceBrands slug={service.slug} />
       <ServiceSeoContent service={service} />
       {service.extraSections && <ServiceExtraSections sections={service.extraSections} />}
+      {service.sectionsOverride && (
+        <ServiceExtraSections sections={service.sectionsOverride.map((section) => ({ title: section.heading, paragraphs: section.paragraphs }))} />
+      )}
       {service.guide && <ServiceGuide guide={service.guide} />}
       {service.infographic && <ServiceInfographic infographic={service.infographic} />}
       <ServiceVideos slug={service.slug} />

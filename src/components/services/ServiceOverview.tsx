@@ -6,7 +6,8 @@ import { getServiceContentImages } from "@/lib/services-data";
 import type { Service } from "@/types";
 import { getT } from "@/i18n/server";
 
-export async function ServiceOverview({ service }: { service: Service }) {
+// `intro`: approved replacement paragraphs for the overview (seo-overrides.json), else the service's own overview.
+export async function ServiceOverview({ service, intro }: { service: Service; intro?: string[] }) {
   const t = await getT();
   return (
     <section className="py-16 sm:py-20">
@@ -20,7 +21,15 @@ export async function ServiceOverview({ service }: { service: Service }) {
           </p>
         )}
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14">
-          <p className="text-base leading-relaxed text-ink-600 sm:text-lg">{service.overview}</p>
+          {intro ? (
+            <div className="flex flex-col gap-4">
+              {intro.map((paragraph, index) => (
+                <p key={index} className="text-base leading-relaxed text-ink-600 sm:text-lg">{paragraph}</p>
+              ))}
+            </div>
+          ) : (
+            <p className="text-base leading-relaxed text-ink-600 sm:text-lg">{service.overview}</p>
+          )}
           <ContentFigure
             src={getServiceContentImages(service)[0]}
             fallbackAlt={t("{service} in Dubai", { service: service.title })}
