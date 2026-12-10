@@ -206,6 +206,18 @@ async function extract() {
     console.log(`SEO override ${problem}`);
     process.exitCode = 1;
   }
+  // A page listed twice (a merge conflict resolved by keeping both sides) silently uses the last copy, which can be
+  // the older one: one line per page, so the keys are the quoted strings that start a line.
+  const overrideText = fs.readFileSync(path.join(root, "src/i18n/seo-overrides.json"), "utf8");
+  const seenKeys = new Set<string>();
+  for (const [, key] of overrideText.matchAll(/^(?: {2}|, )("(?:[^"\\]|\\.)*"):/gm)) {
+    const k = JSON.parse(key) as string;
+    if (seenKeys.has(k)) {
+      console.log(`SEO override ${k} is listed more than once in src/i18n/seo-overrides.json; keep only the newest entry`);
+      process.exitCode = 1;
+    }
+    seenKeys.add(k);
+  }
 
   const source: Record<string, string> = {};
   for (const text of [...strings].sort()) source[hashText(text)] = text;
