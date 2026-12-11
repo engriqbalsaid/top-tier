@@ -37,7 +37,7 @@ export async function ServiceHero({ service }: { service: Service }) {
             width={fixed.width}
             height={fixed.height}
             fetchPriority="high"
-            decoding="async"
+            decoding="sync"
             className="absolute inset-0 h-full w-full object-cover opacity-80"
           />
         </picture>
