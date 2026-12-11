@@ -2,9 +2,10 @@
 // merging SEO dashboard pull requests has dropped the "}," that closes an entry, which
 // makes the file invalid JSON and fails the production build at the import.
 //
-// Only that one known defect is repaired: a line that opens the next entry (`  "/...": {`)
-// directly after an entry's last property line. Anything else that is wrong is reported
-// and the build stops, so a real problem is never hidden.
+// Two known merge defects are repaired: a missing "}," between multi-line entries, and, in
+// the one-entry-per-line format, entry lines left without their leading ", " with pages
+// listed twice. Anything else that is wrong is reported and the build stops, so a real
+// problem is never hidden.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -35,7 +36,40 @@ for (const line of lines) {
   }
   out.push(line);
 }
-const fixed = out.join("\n");
+let fixed = out.join("\n");
+
+// Second known defect, in the one-entry-per-line format (`, "/path": {...}`): a merge keeps
+// both sides, leaving entry lines without the leading ", " and the same page listed twice.
+// Each line is a complete entry, so the file is rebuilt from them. Where a page is listed
+// more than once, the line further down the file (the newer side of the merge) is kept.
+let deduplicated = 0;
+if (!valid(fixed)) {
+  const entryLines = lines.slice(1).filter((line) => line.trim() !== "" && line.trim() !== "}");
+  const entries = new Map();
+  let parsedAll = entryLines.length > 0;
+  for (const line of entryLines) {
+    const body = line.replace(/^\s*,?\s*/, "");
+    let entry;
+    try {
+      entry = JSON.parse(`{${body}}`);
+    } catch {
+      parsedAll = false;
+      break;
+    }
+    for (const [key, value] of Object.entries(entry)) {
+      if (entries.has(key)) {
+        entries.delete(key);
+        deduplicated += 1;
+      }
+      entries.set(key, value);
+    }
+  }
+  if (parsedAll && lines[0].trim() === "{") {
+    const rebuilt = [...entries].map(([key, value], i) => `${i === 0 ? "  " : ", "}${JSON.stringify(key)}: ${JSON.stringify(value)}`);
+    fixed = `{\n${rebuilt.join("\n")}\n}\n`;
+    repaired = entryLines.length;
+  }
+}
 
 if (!valid(fixed)) {
   try {
@@ -47,4 +81,8 @@ if (!valid(fixed)) {
 }
 
 writeFileSync(file, fixed);
-console.log(`Repaired src/i18n/seo-overrides.json: restored ${repaired} missing "}," after a merge.`);
+console.log(
+  deduplicated
+    ? `Repaired src/i18n/seo-overrides.json: rebuilt ${repaired} entry lines after a merge, keeping the newer of ${deduplicated} duplicate page(s).`
+    : `Repaired src/i18n/seo-overrides.json: restored ${repaired} missing "}," after a merge.`,
+);

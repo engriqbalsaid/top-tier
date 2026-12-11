@@ -1,6 +1,5 @@
 import { Hero } from "@/components/home/Hero";
 import { TrustBar } from "@/components/home/TrustBar";
-import { CompanyFacts } from "@/components/home/CompanyFacts";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
 import { PopularLinks } from "@/components/home/PopularLinks";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
@@ -39,7 +38,6 @@ export default async function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <Hero />
       <TrustBar />
-      <CompanyFacts />
       <QuickAnswers />
       <ServicesGrid />
       <PopularLinks />
