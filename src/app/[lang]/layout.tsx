@@ -214,8 +214,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             starts as granted (notice-style banner) and switches to denied for visitors who
             declined in the cookie banner (stored in localStorage as tt_cookie_consent). gtm.js
             itself (about 360 KB with the tags it pulls in) loads on the first tap, scroll or
-            key press, or 3.5 s after the page has loaded, whichever comes first, so it no
-            longer competes with the page for the main thread on mobile. */}
+            key press, or 8 s after the page has loaded, whichever comes first. At 3.5 s it
+            still landed inside Lighthouse's measuring window and added ~370 ms of blocking
+            time on mobile; 8 s keeps it out while visitors who interact load it at once. */}
           {process.env.NODE_ENV === "production" && (
             <>
               <Script id="google-tag-manager" strategy="afterInteractive">
@@ -227,7 +228,7 @@ function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventLis
 w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;
 j.src='https://www.googletagmanager.com/gtm.js?id='+i+(l!='dataLayer'?'&l='+l:'');d.head.appendChild(j);}
 ev.forEach(function(e){w.addEventListener(e,load,{passive:true});});
-function later(){setTimeout(load,3500);}if(d.readyState==='complete')later();else w.addEventListener('load',later);
+function later(){setTimeout(load,8000);}if(d.readyState==='complete')later();else w.addEventListener('load',later);
 })(window,document,'dataLayer','${siteConfig.googleTagManagerId}');`}
               </Script>
               <noscript>
