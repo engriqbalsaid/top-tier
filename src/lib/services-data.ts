@@ -221,7 +221,7 @@ export const services: Service[] = [
       {
         question: "Where do you offer air duct and vent cleaning in Dubai?",
         answer:
-          "We clean air ducts and vents in villas, apartments and offices across Dubai, including areas such as Downtown Dubai, Dubai Marina, Al Barari and Arabian Ranches. Tell us your location and we can usually schedule a visit within the same week.",
+          "We clean air ducts and vents in villas, apartments and offices across Dubai, including areas such as Downtown Dubai, [[Dubai Marina|/areas/apartment-maintenance-services-dubai-marina]], Al Barari and Arabian Ranches. Tell us your location and we can usually schedule a visit within the same week.",
       },
       {
         question: "Can you clean central air conditioning ducts?",
