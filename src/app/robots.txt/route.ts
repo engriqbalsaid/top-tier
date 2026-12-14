@@ -28,6 +28,8 @@ export function GET() {
     "Allow: /",
     "",
     `Sitemap: ${siteConfig.url}/sitemap.xml`,
+    // Temporary: old URLs that redirect, so Google recrawls them (src/lib/old-urls-sitemap.ts).
+    `Sitemap: ${siteConfig.url}/sitemap-old-urls.xml`,
     "",
   ].join("\n");
 
