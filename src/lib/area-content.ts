@@ -1196,7 +1196,9 @@ export const areaGuides: Record<string, AreaGuide> = {
     paragraphs: [
       "Most Marina towers ask owners and tenants to notify building management before painting or maintenance work starts, and set permitted working hours and lift-booking rules. Requirements differ from tower to tower, so it is worth checking yours before you book — we plan the job around whatever your building requires.",
       "Sea air, humidity and strong sun are hard on paint in waterfront towers. Good preparation matters more than the paint itself: filling cracks, sanding and priming before the first coat is what stops paint bubbling or peeling, and moisture-resistant finishes suit bathrooms and humid rooms.",
+      "Ceiling stains in Marina apartments often have a specific cause: the chilled-water fan coil units that cool most flats here sit above the false ceiling, and a blocked drain tray can drip through the board below. Painting over the mark before the drain is cleared only hides it until the next drip, so we ask for the leak to be fixed first, wait for the board to dry, seal the stain so it cannot bleed through and then repaint the whole ceiling.",
       "Many Marina painting jobs fit around a tenancy change, either a repaint before handover or before new tenants arrive. Tell us your dates and we will schedule around them, cover floors and furniture, and leave the apartment clean.",
+      "At a Marina handover, the landlord or agent looks hardest at TV-bracket and picture-hook holes, scuffs along the corridor and marks behind doors. We fill and sand the holes, prime the repairs and repaint the affected walls in the existing colour, or in a colour your landlord confirms, so the repairs do not show as patches.",
       "The tower's management looks after façades and common areas, so apartment painting focuses on interior walls, ceilings, doors and skirting.",
       "For the whole flat, our [[apartment painting|/services/apartment-painting]] page shows what each apartment size includes, and [[move-out painting|/services/move-out-painting]] covers the repaint at the end of a lease. Our other services in the area are on the [[Dubai Marina|/areas/dubai-marina]] page.",
     ],
@@ -1220,6 +1222,16 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can you paint my Marina apartment while I am still living in it?",
         answer:
           "Yes. We work room by room, move and cover furniture, and use low-odour paint, so you can keep using the rest of the apartment during the job.",
+      },
+      {
+        question: "Can you repaint a ceiling stained by an AC leak in my Marina apartment?",
+        answer:
+          "Yes, once the leak has been fixed. In most Marina towers the stain comes from the drain of the fan coil unit above the false ceiling. When the drain is cleared and the ceiling is dry, we seal the stain and repaint the ceiling so the mark does not come back through the new paint.",
+      },
+      {
+        question: "Will you fill the TV-bracket holes before my Marina handover?",
+        answer:
+          "Yes. We fill and sand the holes, prime the repairs and repaint the wall in the existing colour, or in a colour your landlord confirms, and we schedule the work to finish before your handover date.",
       },
     ],
   },
