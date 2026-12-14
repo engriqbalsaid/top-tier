@@ -3568,7 +3568,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "annual-maintenance-contract-dubai",
     title: "Annual Maintenance Contracts in Dubai: What Should Be Included?",
-    metaTitle: "Maintenance Contract in Dubai: What to Include",
+    metaTitle: "Annual Maintenance Contract Dubai: What to Include",
     description:
       "What an annual maintenance contract should include in Dubai: the scope, visit schedule, response times, exclusions and questions to ask before you sign.",
     keyword: "annual maintenance contract",
