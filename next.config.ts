@@ -45,6 +45,18 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Pages (not files, /_next or /api). Hostinger's CDN caches HTML only when the response
+        // says "public"; without it every visit went back to the server (x-hcdn-cache-status:
+        // DYNAMIC, 0.35-0.85 s before the first byte). Kept short so a deploy shows within
+        // minutes and a cached page never points at script files a new build has removed.
+        // Same plain "s-maxage" form as the homepage, which the CDN already cached; URLs with a
+        // query string (?_rsc= navigation data) are never cached by the CDN, so they stay separate.
+        // Agents asking for Markdown get a private response from /api/markdown instead.
+        source: "/:path((?!_next/|api/)[^.]*)",
+        missing: [{ type: "header", key: "accept", value: ".*text/markdown.*" }],
+        headers: [{ key: "Cache-Control", value: "public, s-maxage=300" }],
+      },
+      {
         // Self-hosted fonts (public/fonts): versioned file names, so they can be cached for a year.
         source: "/fonts/:file*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
