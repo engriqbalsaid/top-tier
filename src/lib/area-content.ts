@@ -11,6 +11,9 @@ export interface AreaGuide {
   // A 40 to 60 word direct answer, shown first so search and answer engines can quote it.
   quickAnswer?: string;
   paragraphs: string[];
+  // Optional subheaded sections after the paragraphs (H3 each), for guides that cover
+  // a villa system by system. Same rules: true, area-specific facts only.
+  sections?: { heading: string; paragraphs: string[] }[];
   figures?: AreaGuideFigure[];
   faqs: { question: string; answer: string }[];
   // Replaces the template meta description for this page.
@@ -18,6 +21,8 @@ export interface AreaGuide {
   // Replaces the template title (keep it under ~49 characters: " | Top Tier" is appended).
   // Use it when Search Console shows the page ranking for a wording the template misses.
   metaTitle?: string;
+  // Replaces the template H1 (an SEO dashboard override still wins).
+  h1?: string;
 }
 
 // Hand-written, area-specific content for service+area pages that need to be
@@ -1100,6 +1105,9 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "villa-maintenance:emirates-hills": {
     title: "Villa Maintenance in Emirates Hills",
+    // Search Console: people search "emirates hills villa maintenance"; lead with that wording.
+    metaTitle: "Emirates Hills Villa Maintenance: AC, MEP & Pools",
+    h1: "Emirates Hills Villa Maintenance",
     metaDescription:
       "Villa maintenance in Emirates Hills for large luxury villas: planned AC, plumbing, electrical and finishing care, coordinated with staff. Quote first.",
     quickAnswer:
@@ -1115,7 +1123,54 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Villas facing the lakes and fairways of the Montgomerie course tend to have big lawns, mature palms and pools with water features, all on automatic irrigation. Roots and irrigation lines close to the house can lift paving and wet the bottom of walls, so we look along those edges on each visit. Household staff often notice faults first, and a short walk-round with the house manager tells us what has changed since our previous call.",
       "Emirates Hills is the gated community of large private villas around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers. It is not the same as the newer Dubai Hills Estate, which has its own [[villa maintenance page|/services/villa-maintenance/dubai-hills-estate]].",
     ],
+    sections: [
+      {
+        heading: "AC Systems in Large Emirates Hills Villas",
+        paragraphs: [
+          "A large Emirates Hills villa is usually cooled zone by zone, with ducted units hidden in the ceilings and a row of outdoor units on the roof or in a plant area, and some homes use a VRF system instead. Double-height entrance halls and majlis rooms are the hardest spaces to keep cool, because warm air collects under the high ceiling while the floor feels cold.",
+          "On each planned visit we clean or change the filters, check the coils, clear the condensate drains and any drain pumps in the ceiling voids, test every thermostat and compare supply-air temperatures from zone to zone, so a weak unit shows up before the summer. Where a VRF system has a fault in its controls, the manufacturer's service agent usually has to be involved, and we tell you when that is the case. Dusty or musty ducts are cleaned with our [[AC duct cleaning|/services/ac-duct-cleaning]] service.",
+        ],
+      },
+      {
+        heading: "Water Tanks, Booster Pumps and Hot Water",
+        paragraphs: [
+          "Like other Dubai villas, an Emirates Hills home stores its water in a tank and relies on a booster pump to keep the pressure up on the upper floors. When the pump starts and stops every few seconds or the pressure drops while two showers run, the cause is often the pressure vessel or its switch rather than the pump itself. We check the pump, the pressure vessel and the float valve on each visit, and arrange [[water tank cleaning|/services/water-tank-cleaning]] when the tank is due.",
+          "Big homes have many bathrooms a long way from where the water is heated, so they often have several water heaters, or a central hot water cylinder with a return loop and a small pump that keeps hot water moving to distant bathrooms. If hot water takes minutes to arrive, that pump or its timer is the first thing we check. Heaters get their safety valves, thermostats and elements tested, as described on our [[water heater repair|/services/water-heater]] page.",
+        ],
+      },
+      {
+        heading: "Distribution Boards, Lighting and Outdoor Power",
+        paragraphs: [
+          "Power in a large villa is split between a main board and several sub-boards for each floor, the pool plant, staff quarters or a guest house. We label the boards where the circuit names are missing or wrong, test the earth leakage protection, and look for warm or discoloured connections, which are an early sign of a loose terminal under heavy load from AC, pool equipment and kitchens.",
+          "Garden lighting, uplighters on palms, facade lights and gate motors all sit outdoors in sprinkler spray and summer heat, so water getting into fittings and junction boxes is the common cause of tripping. Where the house has a smart home or lighting control system, we repair the wiring, fittings and power supplies, and leave programming to the company that installed the system.",
+        ],
+      },
+      {
+        heading: "Gate Access and Working Around the Household",
+        paragraphs: [
+          "Emirates Hills is a gated community developed by Emaar, and security at the gates only lets in contractors who are expected. We confirm each visit with the owner, house manager or property manager beforehand and share the team's names and vehicle details whenever security asks for them, so the visit starts on time.",
+          "The community also has design guidelines for how villas look from outside. Repairs that change the exterior, such as a new colour, extra structures or work on boundary walls, usually need community approval first, which is why we raise this before quoting any outside work. Inside the house, we protect floors and furniture, keep noisy work to agreed hours and work around family routines and staff.",
+        ],
+      },
+      {
+        heading: "What a Yearly Contract for an Emirates Hills Villa Covers",
+        paragraphs: [
+          "A yearly contract starts with a full walk-round of the villa, after which we list every AC unit, pump, water heater, distribution board and pool system we will look after. We then agree a visit calendar that suits the seasons, with AC servicing before the summer heat and roof outlets cleared before the winter rain.",
+          "After each visit you receive a short report with photos covering what we checked, what we fixed and what needs a decision. Repairs found between visits are quoted for your approval before we start. You can read how our contracts work on the [[maintenance contracts|/maintenance-contracts]] page.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        question: "How often should a large Emirates Hills villa be maintained?",
+        answer:
+          "Most large villas are best served by a planned visit every quarter, with the AC serviced before the summer and roof drains cleared before the winter rain. We confirm the right frequency for your Emirates Hills villa after the first walk-round, based on its systems and how heavily they are used.",
+      },
+      {
+        question: "Do you arrange gate access for work in Emirates Hills?",
+        answer:
+          "Yes. Security at the Emirates Hills gates only admits expected contractors, so we confirm every visit with the owner or house manager in advance and provide the team's details whenever security asks for them.",
+      },
       {
         question: "Do you maintain large and luxury villas in Emirates Hills?",
         answer:

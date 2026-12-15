@@ -195,7 +195,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
               {/* Same service name as the page title ("Swimming Pool Repair & Maintenance"), so the H1 carries its keyword. */}
-              {seoH1(locale, `/services/${service.slug}/${area.slug}`, t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name }))}
+              {seoH1(locale, `/services/${service.slug}/${area.slug}`, areaGuide.h1 ?? t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name }))}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
               {t("{tagline} in {area}.", { tagline: service.tagline, area: area.name })}
@@ -239,6 +239,16 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
                       {figure.caption && <p className="text-sm text-ink-500">{figure.caption}</p>}
                     </div>
                   ))}
+              </Fragment>
+            ))}
+            {areaGuide.sections?.map((section) => (
+              <Fragment key={section.heading}>
+                <h3 className="pt-2 text-xl font-extrabold text-ink-900">{section.heading}</h3>
+                {section.paragraphs.map((paragraph, index) => (
+                  <p key={index} className="text-base leading-relaxed text-ink-600">
+                    {renderRichText(paragraph)}
+                  </p>
+                ))}
               </Fragment>
             ))}
           </div>
