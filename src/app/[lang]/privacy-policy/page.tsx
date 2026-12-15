@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { siteConfig } from "@/lib/site-config";
 import { getLocalized } from "@/i18n/server";
-import { isLocale } from "@/i18n/config";
+import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
 import { translate } from "@/i18n/translate";
 
@@ -21,6 +21,8 @@ export async function generateMetadata(props: PageProps<"/[lang]/privacy-policy"
     }),
     title: { absolute: `${translate(lang, "Privacy Policy")} | ${brand}` },
     robots: { index: false, follow: true },
+    // Noindex page: no hreflang alternates, so indexed pages never point at it.
+    alternates: { canonical: localizePath("/privacy-policy", lang) },
   };
 }
 

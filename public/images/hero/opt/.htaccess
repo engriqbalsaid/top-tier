@@ -1,0 +1,4 @@
+# File names here are versioned or hashed, so they can be cached for a year.
+<IfModule mod_headers.c>
+  Header always set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

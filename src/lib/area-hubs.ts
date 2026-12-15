@@ -489,10 +489,10 @@ export const areaHubs: AreaHub[] = [
     slug: "painting-services-palm-jumeirah",
     name: "Palm Jumeirah, Dubai",
     serviceType: "Painting services",
-    metaTitle: "Painting Services in Palm Jumeirah",
+    metaTitle: "Villa Painting Services in Palm Jumeirah",
     metaDescription:
       "Painting in Palm Jumeirah for frond villas and Shoreline, Golden Mile and tower apartments: interiors, exteriors, railings and holiday home repaints.",
-    h1: "Painting Services in Palm Jumeirah",
+    h1: "Villa Painting Services in Palm Jumeirah",
     intro:
       "Interior and exterior painting on Palm Jumeirah for frond villas, trunk apartments and holiday homes. Surfaces prepared for sea air, furniture protected, and the work finished on the date we agree.",
     propertyHeading: "Why Painting on the Palm Is Different",

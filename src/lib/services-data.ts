@@ -48,6 +48,8 @@ export const services: Service[] = [
     slug: "ac-maintenance-repair",
     category: "trade",
     title: "AC Maintenance & Repair",
+    // "ac repair" is searched far more than "ac maintenance" in Dubai, so titles lead with it.
+    seoTitle: "AC Repair & Maintenance",
     shortTitle: "AC Maintenance & Repair",
     tagline: "Keep every room cool, all year round",
     ctaHeading: "Ready to Cool Down Your Home?",
