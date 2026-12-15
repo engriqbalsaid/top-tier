@@ -3,6 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 import { languageAlternates, localeMeta, localizePath, type Locale } from "./config";
 import { seoOverride } from "./seo-overrides";
+import { translate } from "./translate";
 
 interface PageMetadataInput {
   locale: Locale;
@@ -22,6 +23,19 @@ export function hasBrand(title: string): boolean {
   return /top tier|توب تير/i.test(title);
 }
 
+// Google shows about 60 characters of a title. The brand suffix is dropped when it would
+// push the title past that, so the words people search for are not cut off.
+const MAX_TITLE = 60;
+
+function pageTitle(title: string, locale: Locale, isOverride: boolean): Metadata["title"] {
+  if (isOverride && hasBrand(title)) {
+    const bare = title.replace(/\s*[|–-]\s*(top tier|توب تير)\s*$/i, "");
+    return { absolute: title.length > MAX_TITLE && bare !== title ? bare : title };
+  }
+  const suffix = ` | ${translate(locale, siteConfig.shortName)}`;
+  return title.length + suffix.length > MAX_TITLE ? { absolute: title } : title;
+}
+
 // Canonical + hreflang alternates + Open Graph for a page in the given locale.
 // An approved override from the SEO dashboard (seo-overrides.json) replaces the title/description.
 export function buildMetadata({
@@ -39,9 +53,9 @@ export function buildMetadata({
   title = override?.title ?? title;
   description = override?.description ?? description;
   return {
-    // The layout's template appends " | Top Tier". An override that already names the
-    // brand is used as written, so the brand is not repeated.
-    title: override?.title && hasBrand(override.title) ? { absolute: title } : title,
+    // The layout's template appends " | Top Tier" (see pageTitle). An override that already
+    // names the brand is used as written, so the brand is not repeated.
+    title: pageTitle(title, locale, Boolean(override?.title)),
     description,
     alternates: {
       canonical: localizePath(path, locale),
