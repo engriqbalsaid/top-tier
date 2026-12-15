@@ -437,7 +437,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "handyman:dubai-marina": {
     title: "Handyman in Dubai Marina: Apartment Repairs Done Neatly",
     metaDescription:
-      "Handyman in Dubai Marina for TV and shelf mounting, doors, taps, sockets and furniture assembly in apartments. Free quote on WhatsApp.",
+      "Handyman in Dubai Marina for TV mounting, curtain rails, shelves, furniture assembly and snag repairs in tower apartments, with building access arranged.",
     quickAnswer:
       "A handyman in Dubai Marina handles small repair and fixing jobs in waterfront apartments: TV and shelf mounting, doors, handles, taps, sockets, light fittings and furniture assembly. Top Tier Technical Services coordinates access with building management where needed and gives a clear quotation before work starts.",
     paragraphs: [
@@ -445,7 +445,57 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Many towers ask contractors to register with building management and work within set hours, so tell us your tower and we arrange access before the visit. Mounting a TV, hanging mirrors and shelves, replacing a socket or fixing a mixer are typical jobs, and anything bigger goes to the right specialist in our team.",
       "Owners who live abroad can ask for photo updates through our [[apartment maintenance|/services/apartment-maintenance/dubai-marina]] service.",
     ],
+    sections: [
+      {
+        heading: "TV, Shelf, Mirror and Curtain Rail Mounting",
+        paragraphs: [
+          "Walls in Marina towers are a mix of concrete or block and gypsum partitions, and a fixing that holds well in one will pull out of the other. Before drilling we check what the wall is made of and scan for cables and pipes, then choose fixings for the weight: a large TV on a gypsum partition needs the studs behind the board or heavy-duty cavity anchors, never plain plugs.",
+          "Many Marina apartments have floor-to-ceiling windows facing the water, so curtain rails and blind brackets often go into the ceiling or a curtain pocket in the false ceiling rather than the wall above the window. Send the width of the window and the ceiling height and we bring rails of the right length. For made-to-measure curtains and motorised blinds, see our [[curtains and blinds|/services/curtains-blinds]] service.",
+        ],
+      },
+      {
+        heading: "Furniture Assembly and Wall Fixing",
+        paragraphs: [
+          "New furniture for a Marina apartment usually arrives boxed through the service lift, and we assemble it in the room where it will stand, so nothing has to be carried through the corridors twice. Tall wardrobes, bookcases and TV units are fixed to the wall so they cannot tip, which matters in homes with children. Larger orders are covered by our [[furniture assembly|/services/furniture-assembly]] team, including [[shelving and TV unit assembly|/services/furniture-assembly/shelving-tv-unit-assembly]].",
+        ],
+      },
+      {
+        heading: "Snagging, Move-In and Move-Out Lists",
+        paragraphs: [
+          "Tenants come and go often in Dubai Marina, and each move leaves a list: holes from the last tenant's TV bracket, loose handles, cabinet doors out of line, tired silicone around the bath and door stoppers missing. We work through the whole list in one visit, fill and touch up the holes, and send photos to the landlord or agent when the flat is ready. Bigger handovers are covered by our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] service.",
+          "Balcony sliding doors in waterfront towers collect sand and salt in their tracks, so they start to drag and the locks stop catching. Cleaning the track, adjusting the rollers and lubricating the lock usually brings them back without replacing anything.",
+        ],
+      },
+      {
+        heading: "Tower Rules, NOCs and Drilling Hours",
+        paragraphs: [
+          "Every Marina tower sets its own rules for contractors: registration at reception or through the building's app, permitted hours for drilling and noisy work, service lift bookings for deliveries and protection for shared corridors. Some buildings also ask for an NOC or work permit before fixing anything into walls or ceilings. Tell us your tower when you book; if the building needs a permit, we send the details it asks for and schedule the visit inside its permitted hours.",
+        ],
+      },
+      {
+        heading: "Parking and Access for a Marina Visit",
+        paragraphs: [
+          "Visitor parking in Dubai Marina is limited and traffic along the marina walk and Al Marsa Street is slow at busy times, so we plan the arrival around your building. Send the tower name, apartment number, who will let us in and any loading bay or service lift instructions. If you will not be home, a concierge, property manager or holiday home host can give us access, and we send photos of the finished work.",
+        ],
+      },
+      {
+        heading: "Sending a Clear Job List",
+        paragraphs: [
+          "Group the jobs by room and add a photo of each, with the size of anything to be mounted and whether the parts are already in the flat. That lets us bring the right fixings and finish everything in one visit. Anything beyond a handyman's work goes to the right trade in our team: our [[electricians in Dubai Marina|/services/electrical/dubai-marina]] handle faulty circuits and new sockets, our [[plumbers in Dubai Marina|/services/plumbing/dubai-marina]] handle leaks and blocked drains, and [[painting in Dubai Marina|/services/painting/dubai-marina]] covers whole rooms.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        question: "Can you mount a TV on a gypsum wall in a Dubai Marina apartment?",
+        answer:
+          "Yes, with the right fixings. We find the metal studs behind the gypsum board or use heavy-duty cavity anchors rated for the TV and bracket, and we scan for cables first. If the partition is too weak for the weight, we tell you and suggest a floor-standing unit or another wall.",
+      },
+      {
+        question: "What should I send before a handyman visit in Dubai Marina?",
+        answer:
+          "Your tower and apartment number, a list of the jobs room by room with photos, sizes of anything to be mounted, and any building rules on drilling hours or permits. With that we can quote first and bring everything needed.",
+      },
       {
         question: "Can a handyman drill into the walls of my Dubai Marina apartment?",
         answer:
