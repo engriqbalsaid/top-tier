@@ -164,6 +164,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
     intro: [
       "Balconies and parapets are the most exposed part of a building: no shade, constant sun, rain running down the surface and, often, pooled water. Paint blisters and peels there first, and hairline cracks let water in.",
       "We inspect the surface for cracks, damp and loose paint, repair and prime, and apply weather-resistant coatings. Balcony painting on buildings may need permission from building management and access from a balcony, a cradle or a ladder, depending on the height, and we confirm this when we quote. If you suspect water is getting in, see [[waterproofing|/services/waterproofing]]. The full service is on our [[exterior painting|/services/exterior-painting]] page.",
+      "Balconies in Dubai take strong sun, humidity and wind-blown sand, and in towers near the coast the salty air makes metal railings rust and paint chalk faster. We wash off salt and dust before painting, treat rust on railings and fixings, and pay extra attention to the joint between the balcony floor and wall, where water collects after rain or washing.",
     ],
     signs: [
       "Peeling, blistered or stained paint on balcony walls and parapets",
@@ -218,6 +219,16 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
         question: "How much does balcony and parapet painting cost?",
         answer:
           "It depends on the size, access and condition. We confirm the scope and price before work starts.",
+      },
+      {
+        question: "Can you paint metal balcony railings?",
+        answer:
+          "Yes. We remove loose rust, apply a rust-inhibiting primer and finish with a paint made for metal outdoors, so the railings match the freshly painted walls.",
+      },
+      {
+        question: "When is the best time to paint a balcony in Dubai?",
+        answer:
+          "The cooler months, roughly October to April, are best, because paint applied to very hot surfaces can dry too fast and fail to bond. In summer we work early in the day and on walls in shade.",
       },
     ],
     image: sp[2],

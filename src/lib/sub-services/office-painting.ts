@@ -237,6 +237,7 @@ export const officePaintingSubServices: SubServicePage[] = [
     intro: [
       "At the end of an office lease the space often has to be returned in a specific condition, and a new tenant wants it fresh. Walls marked by shelving, fittings and partitions, and scuffed corridors, can be disputed at the handover, so it pays to deal with them beforehand.",
       "We ask what your lease requires and the handover date, walk the space and note the repairs, then repair and repaint to a clean finish. Your lease decides whether you need a full repaint, so check it first. We leave the property clean for the inspection. See [[move-out painting|/services/move-out-painting]] for residential handovers, and [[office painting|/services/office-painting]] for ongoing work. The full service is on our [[commercial painting|/services/commercial-painting]] page.",
+      "In Dubai, an office lease usually ends with a handover checklist from the landlord or the building's facilities team, and the inspection is often close to the final date, so the repaint has to fit around moving out furniture and IT. Most office towers also limit noisy or dusty work to set hours and ask for a work permit first, so we agree the dates with your facilities contact and provide the details the building needs.",
     ],
     signs: [
       "A lease ending and the office has to be returned",
@@ -291,6 +292,16 @@ export const officePaintingSubServices: SubServicePage[] = [
         question: "How much does a pre-handover repaint cost?",
         answer:
           "It depends on the area and condition. We confirm the scope and price before work starts.",
+      },
+      {
+        question: "Do you fill holes left by shelving, screens and wall fixings?",
+        answer:
+          "Yes. We remove leftover plugs and fixings, fill and sand the holes and spot-prime them so they do not show through the new paint.",
+      },
+      {
+        question: "How long does a pre-handover office repaint take?",
+        answer:
+          "It depends on the size of the office and how much repair the walls need. We give you a timeline with the quote so the work is finished before your handover inspection.",
       },
     ],
     image: sp[3],

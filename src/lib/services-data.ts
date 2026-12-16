@@ -1794,7 +1794,8 @@ export const services: Service[] = [
     category: "property",
     title: "Villa Maintenance",
     seoTitle: "Villa Maintenance Company",
-    pageSeoTitle: "Villa Maintenance Services & Contracts",
+    // Also the anchor text area pages use to link here, so keep it "Villa Maintenance" ("Villa Maintenance in Dubai").
+    pageSeoTitle: "Villa Maintenance",
     shortTitle: "Villa Maintenance",
     tagline: "Complete technical care for your villa",
     ctaHeading: "Ready to Maintain Your Villa?",

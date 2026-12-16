@@ -91,6 +91,7 @@ export const furnitureAssemblySubServices: SubServicePage[] = [
     intro: [
       "Setting up an office means assembling a lot of furniture in a short time, and delivery schedules rarely leave much slack before staff arrive. Desks that wobble, drawers that do not close and workstations that are not aligned make a poor first impression and are tiring to work at.",
       "We assemble desks, workstations, pedestals, storage and similar furniture, aligned and level, and can fix units to walls or to each other where needed. For several items, we plan the visit to do them together, and we clear packaging on request. See [[renovation and fit-out|/services/renovation-fit-out]] for fit-out works and [[handyman services|/services/handyman]] for small fixes. The full service is on our [[furniture assembly|/services/furniture-assembly]] page.",
+      "Offices in Dubai towers and business parks usually need deliveries booked through building management, with service lift slots and loading bay times, and some buildings only allow assembly noise outside working hours. We plan the assembly around those slots, bring tools for large orders and work through the floor zone by zone, so finished areas can be used straight away.",
     ],
     signs: [
       "A new or relocated office with furniture still in boxes",
@@ -145,6 +146,16 @@ export const furnitureAssemblySubServices: SubServicePage[] = [
         question: "How much does office furniture assembly cost?",
         answer:
           "It depends on the number and type of items. We confirm the price before any work starts.",
+      },
+      {
+        question: "Do I need building approval for office furniture assembly?",
+        answer:
+          "Some office buildings ask for a work permit or contractor registration even for furniture assembly. Tell us the building when you book and we provide the details management asks for.",
+      },
+      {
+        question: "Do you check that desks are level and stable?",
+        answer:
+          "Yes. Each desk and workstation is levelled, checked for wobble and lined up with its neighbours, and drawers and doors are adjusted so they open and close properly.",
       },
     ],
     image: sp[1],
