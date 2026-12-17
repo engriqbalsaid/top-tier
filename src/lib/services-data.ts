@@ -1856,11 +1856,6 @@ export const services: Service[] = [
           "Yes. A villa maintenance contract covers the trades you choose — AC, plumbing, electrical, painting, carpentry and general repairs — with scheduled visits and a single point of contact. See our Maintenance Contracts page for how it works, or request a free quote for your villa.",
       },
       {
-        question: "How much does villa maintenance cost in Dubai?",
-        answer:
-          "As a guide, villa maintenance contracts in Dubai typically cost about AED 3,000–7,500 a year for a basic 3–4-bedroom villa covering AC, plumbing and electrical checks. A standard or premium contract on a 4–5-bedroom villa with more trades and visits runs about AED 8,000–12,000 a year, and AED 18,000–25,000 or more with pool and garden care. These are market ranges, not fixed prices. The real figure depends on the villa size, the number of AC units, the trades included and how often we visit, so we quote each villa after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
-      },
-      {
         question: "What does a villa maintenance contract include?",
         answer:
           "You choose the scope: AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs. Your quotation sets out the visit schedule and what each visit covers, and contract holders get faster response times.",
@@ -1884,11 +1879,6 @@ export const services: Service[] = [
         question: "Do you handle garden or pool maintenance?",
         answer:
           "Our focus is technical maintenance — AC, electrical, plumbing and general repairs — rather than gardening or pool servicing.",
-      },
-      {
-        question: "Should I book villa maintenance as a one-off or on a schedule?",
-        answer:
-          "One-off visits suit a specific fault, while scheduled villa maintenance suits owners and landlords who want AC, plumbing, electrical and painting checked regularly so small issues are caught early. Both are available from the same team.",
       },
       {
         question: "Do you offer a handyman for villa repairs?",
