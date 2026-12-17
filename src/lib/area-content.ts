@@ -134,6 +134,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Building work carries on around Dubai Hills Estate as new phases go up, and its fine dust ends up in return-air grilles and outdoor coils. In a recently handed-over villa or townhouse, the first AC service often finds the filters already grey and a film of plaster dust on the indoor coil. Cleaning them early stops that dust from baking onto the coil during the first summer.",
       "Maple townhouses and other compact Dubai Hills homes have less room around their outdoor units than the larger villas. Where condensers sit close together in a narrow side passage or behind a boundary wall, hot air from one can be drawn into the next, and they trip or lose cooling on the hottest afternoons. We check the spacing and airflow around each unit, not only its gas pressure.",
       "Some faults in new Dubai Hills homes come from the original installation rather than wear: a condensate pipe laid without enough fall, a loose drain joint above a ceiling, or a thermostat fitted where sun through a window skews its reading. These usually show up in the first or second summer. Reporting them while the developer warranty still applies gives you the best chance of having them corrected at no cost.",
+      "If you would rather have the AC looked after together with the plumbing, the electrics and any snagging items, our [[Dubai Hills villa maintenance|/services/villa-maintenance/dubai-hills-estate]] covers the whole home in one visit or on a yearly plan.",
     ],
     faqs: [
       {
@@ -952,7 +953,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Many Motor City townhouses share a wall with the neighbour on one or both sides. Damp or a stain on that shared wall can come from your own bathroom or from the house next door, so we check your pipework and wet areas first and, if they are dry, let you know, so you can take it up with the neighbour or the community management. Where your roof meets the next unit, the waterproofing at the junction is checked the same way.",
       "Roof terraces and upper balconies on Motor City townhouses sit directly over bedrooms, and their outlets collect leaves from the community's trees as well as sand. When an outlet blocks, water pools against the door threshold and works its way through tired grout and membrane into the room below. Clearing the outlets, regrouting and renewing the membrane where it has failed is the usual repair on these terraces.",
       "Like most managed communities, Green Community Motor City sets rules on exterior colours, pergolas, canopies and garden structures. Alterations to a townhouse exterior usually need approval from the community management before work starts, while repairs inside the home normally do not. If you are planning a pergola, a new gate or an exterior repaint in a different colour, ask the management office first, and we will work to whatever they approve.",
-      "One visit can cover AC, plumbing, electrical and small repairs together, whether you own, rent or let the home. For packages and typical prices, see our main [[villa maintenance in Dubai|/services/villa-maintenance]] page.",
+      "One visit can cover AC, plumbing, electrical and small repairs together, whether you own, rent or let the home. For packages and typical prices, see our main [[villa maintenance service across Dubai|/services/villa-maintenance]] page.",
     ],
     faqs: [
       {
@@ -1236,6 +1237,21 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Gardens at the newer Dubai Hills villas are often only a few years old, and fresh planting is watered heavily while it establishes. Sprinklers aimed at walls, drip lines laid against the foundations and raised planters with no drain can leave damp patches low on the walls of villas and townhouses alike. Redirecting sprinkler heads and making sure planters drain away from the house protects paint and render that in Dubai Hills are still almost new.",
       "Our main page on [[villa maintenance across Dubai|/services/villa-maintenance]] sets out contracts and typical prices. In Dubai Hills, owners often add [[AC duct cleaning in Dubai Hills Estate|/services/ac-duct-cleaning/dubai-hills-estate]] after handover, or [[pool repair in Dubai Hills|/services/swimming-pool-maintenance/dubai-hills-estate]] for a private pool.",
     ],
+    sections: [
+      {
+        heading: "Where We Work in Dubai Hills Estate",
+        paragraphs: [
+          "Our Dubai Hills villa maintenance covers the villa and townhouse clusters across the community, including Sidra, Maple, Club Villas, Golf Place, Fairway Vistas and Parkway Vistas. Larger villas around the golf course usually have ducted AC on each floor and more bathrooms to look after, while Maple townhouses are more compact and the visit is shorter.",
+          "Dubai Hills Estate is not the same community as Emirates Hills, the older gated area beside The Springs and The Meadows. Both are covered, but the homes are very different, so each has its own villa maintenance page.",
+        ],
+      },
+      {
+        heading: "Hours, Quotes and Prices in Dubai Hills",
+        paragraphs: [
+          "Our team works in Dubai Hills Estate from 8 AM to 8 PM every day, weekends included. Small repairs can be booked as a handyman visit from AED 169 for the first hour. For snagging lists, painting and yearly maintenance plans, a technician looks round the villa or townhouse first and you receive a written quotation before any work begins. WhatsApp us a few photos and your cluster name to arrange the visit.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Should I use my developer warranty or a maintenance company in Dubai Hills?",
@@ -1257,6 +1273,16 @@ export const areaGuides: Record<string, AreaGuide> = {
         answer:
           "Usually not. Structural and exterior additions in Dubai Hills Estate generally need a no-objection certificate from community management, issued against drawings you submit. Get it before ordering materials, and keep a copy with the villa's documents for future maintenance and resale.",
       },
+      {
+        question: "How much does villa maintenance cost in Dubai Hills Estate?",
+        answer:
+          "A small repair is booked as a handyman visit from AED 169 for the first hour. Snagging lists, painting and yearly plans depend on the size of the home and what it needs, so we inspect first and send a written quotation before anything starts.",
+      },
+      {
+        question: "Do you work at weekends in Dubai Hills Estate?",
+        answer:
+          "Yes. We work from 8 AM to 8 PM every day, including Saturdays and Sundays, which suits owners who want work done while they are at home.",
+      },
     ],
   },
   "villa-maintenance:emirates-hills": {
@@ -1277,7 +1303,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Many larger Emirates Hills villas include a basement for a cinema, gym, staff rooms or plant. If yours has one, the waterproofing on its walls, the sump pump that clears water from the pit and the drains in any light wells all deserve a regular check. A tidemark on basement plaster, a musty smell or a pump that starts more often than usual are early signs of water getting in below ground.",
       "Flat roofs and broad terraces above living spaces are common in Emirates Hills designs, usually finished in stone or tiles over a waterproof membrane. When joints open in the heat or an outlet fills with leaves from trees along the fairways, water ponds on the membrane until it finds a weak spot. Clearing outlets before the winter rains and regrouting open joints protects the ornate ceilings below.",
       "Villas facing the lakes and fairways of the Montgomerie course tend to have big lawns, mature palms and pools with water features, all on automatic irrigation. Roots and irrigation lines close to the house can lift paving and wet the bottom of walls, so we look along those edges on each visit. Household staff often notice faults first, and a short walk-round with the house manager tells us what has changed since our previous call.",
-      "Emirates Hills is the gated community of large private villas around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers. It is not the same as the newer Dubai Hills Estate, which has its own [[villa maintenance page|/services/villa-maintenance/dubai-hills-estate]].",
+      "Emirates Hills is the gated community of large private villas around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers. It is not the same as the newer Dubai Hills Estate, which has its own page for [[villa maintenance in Dubai Hills Estate|/services/villa-maintenance/dubai-hills-estate]].",
     ],
     sections: [
       {
