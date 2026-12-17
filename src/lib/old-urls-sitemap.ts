@@ -100,6 +100,13 @@ export const OLD_URLS_SITEMAP_PATHS: readonly string[] = [
   "/services/plumbing-dubai/bathroom-fittings-installation",
   "/services/swimming-pool-maintenance-dubai/regular-villa-pool-care",
   "/services/swimming-pool-maintenance-emirates-hills-dubai",
+  // Added 17 December 2026: old villa maintenance area URLs that Search Console still shows
+  // competing with /services/villa-maintenance-dubai for "villa maintenance dubai" and
+  // "dubai hills villa maintenance" (Cannibalization report, last 28 days).
+  "/services/villa-maintenance-dubai-hills-estate",
+  "/services/villa-maintenance-dubai/dubai-hills-estate",
+  "/services/villa-maintenance-dubai/emirates-hills",
+  "/services/villa-maintenance-dubai/motor-city",
   "/services/villa-maintenance-dubai/villa-ac-electrical-checks",
   "/services/villa-painting-dubai/villa-interior-repaint",
 ];
