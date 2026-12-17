@@ -436,6 +436,8 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "handyman:dubai-marina": {
     title: "Handyman in Dubai Marina: Apartment Repairs Done Neatly",
+    metaTitle: "Handyman in Dubai Marina: TV Mounting & Repairs",
+    h1: "Handyman in Dubai Marina for Mounting, Fittings and Repairs",
     metaDescription:
       "Handyman in Dubai Marina for TV mounting, curtain rails, shelves, furniture assembly and snag repairs in tower apartments, with building access arranged.",
     quickAnswer:
@@ -457,6 +459,26 @@ export const areaGuides: Record<string, AreaGuide> = {
         heading: "Furniture Assembly and Wall Fixing",
         paragraphs: [
           "New furniture for a Marina apartment usually arrives boxed through the service lift, and we assemble it in the room where it will stand, so nothing has to be carried through the corridors twice. Tall wardrobes, bookcases and TV units are fixed to the wall so they cannot tip, which matters in homes with children. Larger orders are covered by our [[furniture assembly|/services/furniture-assembly]] team, including [[shelving and TV unit assembly|/services/furniture-assembly/shelving-tv-unit-assembly]].",
+        ],
+      },
+      {
+        heading: "Doors, Locks, Hinges and Cabinets",
+        paragraphs: [
+          "Doors in a busy Marina apartment wear at the small parts first: a handle that droops, a hinge that drops so the door catches the frame, a wardrobe sliding door that jumps its track, a kitchen cabinet door that no longer closes flush. We tighten or replace hinges and handles, re-hang doors that rub and adjust soft-close cabinet hinges until the doors line up again. Changing a lock cylinder fits into the same visit, and our [[locksmith|/services/locksmith]] service covers lockouts and smart locks.",
+          "The entrance door of a tower apartment is usually a fire-rated door with a self-closer, and it is part of the building's fire safety. We repair its handle, lock and closer, and before adding anything new to it, such as a door viewer or a second lock, we check with you whether the building has to agree first.",
+        ],
+      },
+      {
+        heading: "Wall Patching, Pictures, Baby Gates and Insect Screens",
+        paragraphs: [
+          "Gypsum partitions dent and crack easily, and a bracket taken down leaves holes with torn board around them. Small holes are filled, sanded and painted to match, while a badly damaged patch is cut back and a new piece of board set in, so the repair does not crack again. Mirrors, framed pictures and photo walls are hung level, with fixings chosen for the wall behind them.",
+          "Families ask for baby gates across kitchen doorways and at the top of the stairs in duplex and penthouse units; pressure-fit gates suit rented flats because they come out without leaving holes. Insect screens for balcony doors and windows are fitted inside the existing frame, because most towers do not allow anything fixed to the outside of the facade.",
+        ],
+      },
+      {
+        heading: "Small Electrical and Plumbing Jobs, and When Another Trade Takes Over",
+        paragraphs: [
+          "A handyman visit can include like-for-like swaps on existing points: a cracked socket or switch plate, a new ceiling light or pendant, a chandelier hung from a ceiling hook, a dripping shower head, a running cistern or a worn mixer tap. If the air conditioning is the problem, our [[AC maintenance in Dubai Marina|/services/ac-maintenance-repair/dubai-marina]] team checks the fan coil unit and its thermostat. Damp around a bathtub or a balcony that lets water through needs [[waterproofing|/services/waterproofing]], and made-to-measure wardrobes, doors and kitchen cabinets are built by our [[carpentry|/services/carpentry]] team.",
         ],
       },
       {
@@ -505,6 +527,21 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Do I need building approval for handyman work in a Marina tower?",
         answer:
           "Small jobs inside the apartment rarely need approval, but most towers ask contractors to register at reception. Tell us your tower when you book and we arrange it.",
+      },
+      {
+        question: "Can you do several small jobs in one handyman visit in Dubai Marina?",
+        answer:
+          "Yes, and in a Marina tower it is the easiest way to book, because the building only has to register one visit and one service lift slot. Send the whole list with photos and we plan the order of the jobs, so drilling happens inside the tower's permitted hours and quieter work fills the rest of the visit.",
+      },
+      {
+        question: "How do you quote for handyman work in a Dubai Marina apartment?",
+        answer:
+          "From the photos and details you send on WhatsApp, before anyone visits. The quotation lists each job, so you can add or drop items, and the price is confirmed before any work starts. If a job cannot be judged from photos, we say so and price it on site before starting.",
+      },
+      {
+        question: "What hours can a handyman come to my Dubai Marina apartment?",
+        answer:
+          "We work every day from 8:00 AM to 8:00 PM. The visit is booked inside your tower's permitted hours for contractors, which are often shorter than ours, so tell us your building's rules when you book.",
       },
     ],
   },
