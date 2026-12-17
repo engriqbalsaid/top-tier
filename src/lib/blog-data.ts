@@ -869,13 +869,13 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "move-out-painting-dubai",
     title: "Move Out Painting in Dubai: End of Tenancy Painting for Tenants and Landlords",
-    metaTitle: "End of Tenancy Painting in Dubai: Must You Repaint?",
+    metaTitle: "End of Tenancy Painting Dubai: Rules, Cost & Timeline",
     description:
-      "Do you have to repaint when moving out in Dubai? What Law No. 26 of 2007 says about wear and tear, what counts as damage and how to plan it before handover.",
+      "End of tenancy painting in Dubai: what Law No. 26 of 2007 says, typical repaint prices by property size, how long it takes and how to plan the handover.",
     keyword: "move out painting dubai",
     published: "2026-10-29",
-    updated: "2026-12-01",
-    readingMinutes: 6,
+    updated: "2026-12-17",
+    readingMinutes: 9,
     image: {
       src: "/images/painting/move-out-painting-empty-apartment-dubai.jpg",
       alt: "Freshly painted empty apartment room after move-out painting in Dubai",
@@ -889,6 +889,7 @@ export const blogPosts: BlogPost[] = [
       "Many tenancy contracts include specific terms about repainting, so check yours first.",
       "Photos and a condition report from move-in are the best evidence of the walls' original state.",
       "Book move-out painting early, because the end of the month is the busiest time.",
+      "Our typical prices for repainting an empty apartment start at AED 499 for a studio in white paint, and a full apartment usually takes a few days.",
     ],
     sections: [
       {
@@ -924,6 +925,54 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "There are two main routes. A [[full move-out repaint|/services/move-out-painting/full-move-out-repaint]] covers every wall and ceiling. [[Marks and scuff touch-ups|/services/move-out-painting/marks-scuff-touch-ups]] repair and repaint only the marked areas, which costs less and often meets handover expectations, though a patch can show against aged paint. A repaint of the whole wall often looks better when the original paint has faded.",
+          },
+          {
+            type: "p",
+            text: "For interiors we use washable, low-odour emulsion and match the existing colour as closely as we can, or to the colour your landlord confirms. We apply the number of coats needed for even coverage rather than a fixed minimum, so a coloured wall going back to white takes more coats than a white wall being refreshed. Ceilings, doors and frames can be painted in the same visit if they are marked.",
+          },
+        ],
+      },
+      {
+        heading: "How much does end of tenancy painting cost in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "The price depends mainly on the size of the property and whether the walls are white or coloured. These are our typical prices for painting the walls of an empty apartment, in white paint or colour paint:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Studio: AED 499 in white, AED 600 in colour",
+              "1 bedroom: AED 800 in white, AED 950 in colour",
+              "2 bedroom: AED 1,300 in white, AED 1,500 in colour",
+              "3 bedroom: AED 1,399 in white, AED 1,950 in colour",
+              "4 bedroom: AED 1,699 in white, AED 2,500 in colour",
+            ],
+          },
+          {
+            type: "p",
+            text: "For villas, typical prices are AED 1,799 in white or AED 2,100 in colour for 2 bedrooms, up to AED 2,999 in white or AED 4,500 in colour for 5 bedrooms. Ceilings are priced separately, from AED 349 for a studio, and a single wall starts from AED 299. Our [[painting services page|/services/painting]] has the full price tables.",
+          },
+          {
+            type: "p",
+            text: "These are typical prices for standard jobs. The final price also depends on how many holes and stains need filling and priming, whether coloured walls have to go back to white, whether ceilings and doors are included, access to the building and how close the handover date is. Touch-ups on a few marked areas cost less than a full repaint. We confirm the price in a written quote before any work starts.",
+          },
+          {
+            type: "p",
+            text: "To get a price for your property, send photos of the walls and your handover date on WhatsApp, or use our [[quote form|/contact]]. Our [[end of tenancy painting service|/services/move-out-painting]] page explains how the job works.",
+          },
+        ],
+      },
+      {
+        heading: "How long does move-out painting take?",
+        blocks: [
+          {
+            type: "p",
+            text: "A single room can often be finished in a day. A full apartment usually takes a few days, and a villa takes longer, depending on its size, the condition of the walls and the drying time between coats. We confirm the timeline in the quotation and plan it back from your handover date.",
+          },
+          {
+            type: "p",
+            text: "We work from 8 AM to 8 PM every day, including weekends, so the painting can start as soon as your furniture has gone. Book as soon as you know your move-out date, and leave time after the last coat for the paint to dry and the smell to clear before the inspection.",
           },
         ],
       },
@@ -1003,9 +1052,27 @@ export const blogPosts: BlogPost[] = [
             type: "p",
             text: "For the cleaning side of a handover, see our [[deep cleaning service|/services/deep-cleaning]]. Landlords with several units can also arrange repaints and repairs through a [[maintenance contract|/maintenance-contracts]].",
           },
+        ],
+      },
+      {
+        heading: "End of lease painting for offices, and painting with cleaning",
+        blocks: [
           {
             type: "p",
-            text: "We look after apartments in areas such as [[Downtown Dubai|/areas/downtown-dubai-maintenance-services]] and [[Meydan|/areas/meydan-maintenance-services]].",
+            text: "Commercial leases often require the office to be returned in its original condition too. Our [[pre-handover office repaint|/services/office-painting/pre-handover-office-repaint]] covers offices before the keys go back, with walls repaired and repainted to the original colour and the work planned around the handover date.",
+          },
+          {
+            type: "p",
+            text: "Painting and cleaning usually go together at handover. Paint first, then clean, so dust from sanding does not settle on a freshly cleaned floor. We offer [[move-in and move-out cleaning|/services/deep-cleaning/move-in-move-out-cleaning]], and our [[move-in and move-out maintenance|/services/move-in-move-out-maintenance]] service combines painting, repairs and cleaning in one booking. The same team can also repaint before you move into a new home, while the rooms are still empty.",
+          },
+        ],
+      },
+      {
+        heading: "Areas we cover for move-out painting",
+        blocks: [
+          {
+            type: "p",
+            text: "We paint apartments and villas across Dubai, including [[Dubai Marina|/areas/dubai-marina]], [[JLT|/areas/jumeirah-lake-towers]], [[Business Bay|/areas/business-bay]], [[Downtown Dubai|/areas/downtown-dubai-maintenance-services]], [[JVC|/areas/jumeirah-village-circle]], [[Al Barsha|/areas/al-barsha]] and [[Meydan|/areas/meydan-maintenance-services]]. Many towers ask contractors to register with building management before working, so tell us the building name when you book.",
           },
         ],
       },
@@ -1050,6 +1117,26 @@ export const blogPosts: BlogPost[] = [
         question: "How early should I book move-out painting?",
         answer:
           "As soon as you know your move-out date, especially if it falls near the end of the month, which is the busiest time for handovers.",
+      },
+      {
+        question: "How much does end of tenancy painting cost in Dubai?",
+        answer:
+          "Our typical prices for painting the walls of an empty apartment start at AED 499 for a studio in white paint and AED 600 in colour, rising to AED 1,699 in white for a 4-bedroom apartment. Ceilings, repairs and coloured walls going back to white add to the price. We confirm it in a written quote after seeing photos.",
+      },
+      {
+        question: "How long does end of tenancy painting take?",
+        answer:
+          "A single room can often be done in a day, a full apartment usually takes a few days and a villa takes longer. We confirm the timeline in the quotation and plan it around your handover date.",
+      },
+      {
+        question: "Do you paint ceilings and doors as well as walls?",
+        answer:
+          "Yes. Ceilings, doors and frames can be painted in the same visit if they are marked. Ceilings are priced separately from walls, so tell us which you need when you ask for a quote.",
+      },
+      {
+        question: "Can you do move-out painting at the weekend?",
+        answer:
+          "Yes. We work from 8 AM to 8 PM every day, including weekends. Send your handover date on WhatsApp and we tell you the earliest date we can start.",
       },
     ],
     sources: [
