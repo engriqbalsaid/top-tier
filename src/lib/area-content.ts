@@ -1560,27 +1560,57 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "swimming-pool-maintenance:emirates-hills": {
     title: "Swimming Pool Maintenance for Emirates Hills Villas",
-    metaTitle: "Swimming Pool Repair in Emirates Hills",
+    metaTitle: "Pool Maintenance & Repair in Emirates Hills, Dubai",
     metaDescription:
-      "Swimming pool repair in Emirates Hills: pumps, filters, leaks, overflow edges and water features in large villa pools. We diagnose first, then quote.",
+      "Pool maintenance and repair for Emirates Hills villas: water balancing, pumps, filters, overflow edges and leak checks. WhatsApp us for a free quote.",
+    h1: "Swimming Pool Maintenance & Repair in Emirates Hills",
     quickAnswer:
       "As a swimming pool contractor in Emirates Hills, we look after large private villa pools, often with water features, multiple pumps or a separate spa. A visit covers cleaning, testing and balancing the water, and checking the pumps, filters and any features, with the work planned around the household and the property's staff.",
     paragraphs: [
-      "Pools in Emirates Hills are usually larger and more complex than elsewhere in Dubai: overflow or infinity edges with a balance tank, spas, fountains and lighting, each with its own pump or valve. More equipment means more to check, and a problem in one part, such as a balance tank running low, can show up somewhere else as a pump drawing air.",
-      "Large pools hold a lot of water, so getting the chemistry wrong is expensive to correct. We test before adding anything, record the readings and adjust gradually rather than dosing heavily, which also protects finishes such as natural stone and glass mosaic.",
-      "Many villas here have household staff and security at the gate. We agree visit times in advance, check in on arrival and leave a short report of the work, so the owner has a record even when they are away.",
-      "Emirates Hills is the gated villa community around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers. It is a different community from the newer Dubai Hills Estate. Many of its pools have been running for years, so repairs often involve ageing pumps, valves and pipework in the plant room. For the rest of the villa, see [[villa maintenance in Emirates Hills|/services/villa-maintenance/emirates-hills]].",
+      "Emirates Hills villa pools are larger and more complex than most in Dubai: infinity or overflow edges with a balance tank, spas, fountains and lighting, each with its own pump or valve. Top Tier Technical Services keeps them clear and running. We clean the pool and test and balance the water. We also check pumps, filters, valves and features, and repair circulation faults and leaks at the equipment. Visits are agreed in advance with your household staff and security, and you get a short report after every visit, even when you are away. Tell us about your pool on WhatsApp for a free quote.",
+      "Emirates Hills is the gated villa community around the Montgomerie golf course, next to The Springs, The Meadows and Jumeirah Lake Towers, and a different community from the newer Dubai Hills Estate. For the rest of the villa, see [[villa maintenance in Emirates Hills|/services/villa-maintenance/emirates-hills]].",
+    ],
+    sections: [
+      {
+        heading: "Swimming Pool Repair in Emirates Hills",
+        paragraphs: [
+          "Our pool service repairs pumps, filters and valves, circulation problems, leaks at the equipment, and cloudy or green water. Many Emirates Hills pools have been running for years, so repairs here often involve ageing pumps, valves and pipework in the plant room.",
+          "We find the cause first and quote before any work starts. For problems with the pool shell, tiles or structure, send photos first so we can confirm whether we can help before we visit.",
+        ],
+      },
+      {
+        heading: "Infinity, Overflow and Spa Pool Care",
+        paragraphs: [
+          "On an overflow or infinity pool we check the level in the balance tank and the pumps that feed the edge, as well as the main pool and the spa. The parts depend on each other: a fault in one, such as a balance tank running low, can show up somewhere else as a pump drawing air, so we check the whole system rather than only the part that looks wrong.",
+          "Fountains and pool lighting often have their own pumps or valves, and they are part of the same check.",
+        ],
+      },
+      {
+        heading: "Green or Cloudy Pool Water Treatment",
+        paragraphs: [
+          "When the water turns green or cloudy, we bring it back to clear step by step. We test the water before adding anything, record the readings and adjust gradually rather than dosing heavily.",
+          "This matters in Emirates Hills, where large pools hold a lot of water and getting the chemistry wrong is expensive to correct. Gradual dosing also protects finishes such as natural stone and glass mosaic.",
+        ],
+      },
+      {
+        heading: "Pool Maintenance Visits: Schedule and Cost",
+        paragraphs: [
+          "You can book a one-off visit or a regular schedule matched to how often the pool is used. Each visit covers cleaning, testing and balancing the water, a check of the pumps, filters and features, and a short report.",
+          "The cost depends on the size of the pool, features such as an overflow edge or a spa, and how often we visit. Share your pool's size and features on WhatsApp for an accurate quote.",
+        ],
+      },
+      {
+        heading: "Working Around Your Household and Gate Security",
+        paragraphs: [
+          "Many villas here have household staff and security at the gate. We agree visit times in advance, follow the community's gate procedure and check in with your household staff on arrival. After every visit we leave a written report, so you have a record of each visit even while you are travelling.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Do you maintain infinity and overflow pools in Emirates Hills?",
         answer:
           "Yes. We check the balance tank level and the pumps that feed the overflow edge, as well as the main pool, since faults in an overflow system often show up away from their cause.",
-      },
-      {
-        question: "Can you work with our household staff and security?",
-        answer:
-          "Yes. We agree visit times in advance, follow the gate procedure and leave a report after each visit for the owner.",
       },
       {
         question: "Do you repair swimming pools in Emirates Hills, or only clean them?",
@@ -1591,6 +1621,21 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Why is my Emirates Hills pool losing water?",
         answer:
           "Some loss is evaporation, especially in summer. A steady drop usually points to a leak at the pump, valves, pipework, balance tank or shell. We check the plant room and equipment first, and tell you if the shell needs a specialist leak test.",
+      },
+      {
+        question: "How often should my villa pool be serviced?",
+        answer:
+          "It depends on how often the pool is used and on its features. You can book a single visit or a regular schedule that suits your household, and we will recommend a routine after testing the water and equipment.",
+      },
+      {
+        question: "How much does pool maintenance cost in Emirates Hills?",
+        answer:
+          "The cost depends on the size of the pool, features such as overflow edges or a spa, and how often we visit. Share your pool details on WhatsApp for a free, no-obligation quote.",
+      },
+      {
+        question: "Can you work with our household staff and security?",
+        answer:
+          "Yes. We agree visit times in advance, follow the gate procedure and leave a report after each visit for the owner.",
       },
     ],
   },
