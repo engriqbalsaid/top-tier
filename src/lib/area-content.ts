@@ -1363,8 +1363,9 @@ export const areaGuides: Record<string, AreaGuide> = {
   },
   "painting:dubai-marina": {
     title: "Painting a Dubai Marina Apartment: What to Know",
+    metaTitle: "Painting Services in Dubai Marina | Apartments from AED 499",
     metaDescription:
-      "Painting services in Dubai Marina for apartments: walls, ceilings and doors repainted within tower rules, with moisture-resistant finishes. Free quote.",
+      "Painting services in Dubai Marina: a white studio from AED 499, a 1-bedroom AED 800, repainted within tower rules. Open 8 AM to 8 PM daily. Free written quote.",
     quickAnswer:
       "Painting services in Dubai Marina are mostly apartment interiors: we repaint walls, ceilings, doors and skirting within each tower's working hours and approval rules. Waterfront humidity makes preparation and moisture-resistant finishes important, and many jobs fit around a tenancy change.",
     paragraphs: [
@@ -1375,6 +1376,22 @@ export const areaGuides: Record<string, AreaGuide> = {
       "At a Marina handover, the landlord or agent looks hardest at TV-bracket and picture-hook holes, scuffs along the corridor and marks behind doors. We fill and sand the holes, prime the repairs and repaint the affected walls in the existing colour, or in a colour your landlord confirms, so the repairs do not show as patches.",
       "The tower's management looks after façades and common areas, so apartment painting focuses on interior walls, ceilings, doors and skirting.",
       "For the whole flat, our [[apartment painting|/services/apartment-painting]] page shows what each apartment size includes, and [[move-out painting|/services/move-out-painting]] covers the repaint at the end of a lease. Our other services in the area are on the [[Dubai Marina|/areas/dubai-marina]] page.",
+    ],
+    sections: [
+      {
+        heading: "Apartment Painting Prices in Dubai Marina",
+        paragraphs: [
+          "Most painting jobs in Dubai Marina are full apartment repaints, and our typical prices here are the same as elsewhere in Dubai. In white paint, a studio is typically AED 499, a one-bedroom AED 800, a two-bedroom AED 1,300 and a three-bedroom AED 1,399. In a colour, the same apartments are AED 600, AED 950, AED 1,500 and AED 1,950.",
+          "Ceilings are priced on their own, from AED 349 for a studio, and a single wall in white starts from AED 299. Sealing a stain left by an AC leak, larger patch repairs or covering a dark colour with a light one can add to the price, so we confirm the final figure in a written quote after seeing the apartment or your photos.",
+        ],
+      },
+      {
+        heading: "How a Painting Job Runs in a Marina Tower",
+        paragraphs: [
+          "Before the first visit we ask which tower you live in and what its management needs from us, such as a work notice, contractor details or a booked service lift. Materials come up in the booked slot, floors and furniture are covered before any sanding starts, and the work stays within the hours the building allows.",
+          "Our team works from 8 AM to 8 PM every day, including weekends, but in a Marina tower the building's own rules come first. A single room can often be finished in a day, while a whole apartment usually takes a few days, depending on its size, the state of the walls and the drying time between coats. The timeline is written into the quote.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1401,6 +1418,16 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "Can you repaint a ceiling stained by an AC leak in my Marina apartment?",
         answer:
           "Yes, once the leak has been fixed. In most Marina towers the stain comes from the drain of the fan coil unit above the false ceiling. When the drain is cleared and the ceiling is dry, we seal the stain and repaint the ceiling so the mark does not come back through the new paint.",
+      },
+      {
+        question: "How much does it cost to paint an apartment in Dubai Marina?",
+        answer:
+          "A one-bedroom Marina apartment is typically AED 800 in white paint or AED 950 in a colour, and a two-bedroom AED 1,300 or AED 1,500. Ceilings, stain sealing and larger repairs are quoted on top, and the final price is confirmed in a written quote before work starts.",
+      },
+      {
+        question: "Can you paint my Dubai Marina apartment at the weekend?",
+        answer:
+          "We work from 8 AM to 8 PM every day, including weekends. Whether painting is allowed on a Saturday or Sunday depends on your tower's rules, so we check them with you before the dates are booked.",
       },
       {
         question: "Will you fill the TV-bracket holes before my Marina handover?",
