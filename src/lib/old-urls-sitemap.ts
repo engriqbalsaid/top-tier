@@ -87,12 +87,22 @@ export const OLD_URLS_SITEMAP_PATHS: readonly string[] = [
   "/services/appliance-repair-dubai/washing-machine-repair",
   "/services/cctv-installation-dubai/cctv-cabling-and-power",
   "/services/cctv-installation-dubai/home-cctv-installation",
+  // Added 17 December 2026: old URLs that Search Console's Cannibalization report still shows
+  // competing for "commercial building painting uae", "building maintenance dubai silicon oasis"
+  // and "commercial ppm maintenance dubai".
+  "/services/commercial-maintenance",
+  "/services/commercial-maintenance/deira",
+  "/services/commercial-maintenance/dubai-silicon-oasis",
+  "/services/commercial-painting-dubai",
+  "/services/commercial-painting-dubai/frontage-exterior-walls-painting",
   "/services/curtains-blinds-dubai/curtain-track-rod-fitting",
   "/services/deep-cleaning-dubai/kitchen-deep-cleaning",
   "/services/door-painting-dubai/interior-door-painting",
   "/services/drain-cleaning-dubai/drain-pipe-repairs",
   "/services/gypsum-false-ceiling-dubai/cove-and-recessed-lighting",
+  "/services/handyman/dubai-silicon-oasis",
   "/services/holiday-home-maintenance-dubai/owner-inspections",
+  "/services/industrial-painting",
   "/services/industrial-painting-dubai/workshop-unit-repaint",
   "/services/office-painting/private-office-corridor-painting",
   "/services/painting-dubai/wall-repair-crack-filling",
