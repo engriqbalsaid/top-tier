@@ -1029,7 +1029,7 @@ export const areaGuides: Record<string, AreaGuide> = {
   "villa-maintenance:mirdif": {
     title: "Villa Maintenance in Mirdif",
     metaDescription:
-      "Villa maintenance in Mirdif for large, established villas: AC servicing, plumbing, electrical, painting and pool care, one-off or yearly. Free quote.",
+      "Villa maintenance in Mirdif for large, established villas: AC servicing, plumbing, electrical, painting and pool care, one-off or yearly. Open 8 AM to 8 PM daily.",
     quickAnswer:
       "Villa maintenance in Mirdif looks after the area's spacious independent villas, many of them well established: AC servicing and repairs, plumbing and electrical faults, painting and general repairs, with gardens and pools on larger plots. Book a one-off visit or a planned yearly schedule, quoted in writing after an inspection.",
     paragraphs: [
@@ -1041,6 +1041,50 @@ export const areaGuides: Record<string, AreaGuide> = {
       "In older Mirdif villas, the original aluminium sliding doors and windows often have hardened seals and worn rollers, which let in the fine dust that settles across the area and make the doors heavy to open. Timber doors from the same period may stick or drop on their hinges. Replacing seals, rollers, hinges and locks is a small job compared with new frames, and a well-sealed house is also easier to keep cool through a Mirdif summer.",
       "Large Mirdif gardens usually come with carport shades, pergolas and boundary lighting on steel posts. After years of sun and sprinkler spray the fixings rust, shade fabric tears and buried cables to the garden lights deteriorate, so we check these outdoor structures and circuits alongside the house. Tightening or replacing a loose shade frame on a Mirdif plot early is safer than waiting for the next windy day.",
       "If you would rather have one team keep the whole villa in order, our [[professional villa maintenance services|/services/villa-maintenance]] cover planned visits and yearly contracts across Dubai, and Mirdif pool owners can add [[pool maintenance in Mirdif|/services/swimming-pool-maintenance/mirdif]] to the same plan.",
+    ],
+    sections: [
+      {
+        heading: "AC Servicing for Mirdif Villas",
+        paragraphs: [
+          "A Mirdif villa usually runs several split units or a ducted system, and many of the outdoor condensers sit on a flat roof or beside the boundary wall in full sun. We clean the filters and coils, clear the drain lines, check the gas pressure and look at the condensers, which matters more on older units that have run through many Mirdif summers. See [[AC maintenance in Mirdif|/services/ac-maintenance-repair/mirdif]] for the full service.",
+        ],
+      },
+      {
+        heading: "Plumbing, Water Heaters and Water Tanks",
+        paragraphs: [
+          "Independent Mirdif villas often store water in a roof or ground tank with a pump that pushes it to the bathrooms, so weak pressure upstairs is often a pump, float valve or pressure switch problem rather than a pipe. We repair leaks, replace mixers and water heaters and check the pump, and the tank itself can be cleaned through our [[water tank cleaning in Mirdif|/services/water-tank-cleaning/mirdif]] service. For other jobs, see our [[plumbing services|/services/plumbing]].",
+        ],
+      },
+      {
+        heading: "Electrical Work in Older Mirdif Villas",
+        paragraphs: [
+          "Electrical problems in Mirdif villas often trace back to an old distribution board carrying more than it was designed for, after new AC units, a kitchen upgrade or an extension. We find the tripping circuit, replace worn breakers and sockets, check earth leakage protection and repair garden and boundary lighting. See our [[electrical services|/services/electrical]] for the work we do.",
+        ],
+      },
+      {
+        heading: "Painting, Waterproofing and Exterior Upkeep",
+        paragraphs: [
+          "The exterior of a Mirdif villa, its boundary walls and gate take the full force of the sun and dust, so paint fades and cracks open faster than indoors. We repair cracks, repaint walls and seal the gaps where water can get in. Flat roofs and the joints around extensions need [[waterproofing|/services/waterproofing]] that can move with the heat, and our [[painting services|/services/painting]] cover interiors and exteriors.",
+        ],
+      },
+      {
+        heading: "Carpentry, Doors and Small Repairs",
+        paragraphs: [
+          "Sticking doors, loose cabinet hinges, broken locks, curtain rails and shelves are the small jobs that build up in a family villa. Our [[handyman service in Mirdif|/services/handyman/mirdif]] handles them in one visit, so you can hand the technician a list instead of booking each job separately.",
+        ],
+      },
+      {
+        heading: "Where We Work in and Around Mirdif",
+        paragraphs: [
+          "We look after independent villas across Mirdif, homes in Uptown Mirdif and townhouses in Mirdif's gated communities. We also cover villas in the neighbouring districts of Al Rashidiya, Al Warqa'a, Al Mizhar and Al Khawaneej. For everything we offer in the area in one place, see our [[Mirdif area page|/areas/mirdif]].",
+        ],
+      },
+      {
+        heading: "Hours, Quotes and Prices in Mirdif",
+        paragraphs: [
+          "We work in Mirdif from 8 AM to 8 PM every day, including weekends. For a single job, a handyman visit starts at AED 169 for one hour. For larger work and yearly contracts, a technician inspects the villa first and we send a written quotation before anything starts, so you know the price in advance. Send photos and your villa's location on WhatsApp to get started.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -1067,6 +1111,31 @@ export const areaGuides: Record<string, AreaGuide> = {
         question: "What should I check on my Mirdif villa before the summer?",
         answer:
           "Walk the flat roof and clear its drains, make sure the water tank lid closes properly, test the garden light circuits and look at the door and window seals. If any of these show problems, a planned visit in spring puts them right before the hottest months.",
+      },
+      {
+        question: "What are your working hours in Mirdif?",
+        answer:
+          "We work in Mirdif from 8 AM to 8 PM every day, including weekends. Message us on WhatsApp or call with the problem and your villa's location, and we confirm when a technician can come.",
+      },
+      {
+        question: "How do you price villa maintenance in Mirdif?",
+        answer:
+          "Single handyman jobs start at AED 169 for one hour. For bigger repairs and yearly contracts, we inspect the villa first and send a written quotation, so the price is agreed before any work starts.",
+      },
+      {
+        question: "How often does a Mirdif villa contract visit?",
+        answer:
+          "You choose the schedule. A common plan for a Mirdif villa is an AC check every three to four months with a full clean before summer, plus plumbing, electrical and roof checks on some of the same visits. The quotation lists every visit and what it covers.",
+      },
+      {
+        question: "Do you work for tenants as well as owners and landlords in Mirdif?",
+        answer:
+          "Yes. Tenants usually book single repairs, while owners and landlords tend to choose a yearly schedule. If you rent, check with your landlord who pays for the work before the visit.",
+      },
+      {
+        question: "Do you cover Uptown Mirdif and the areas next to Mirdif?",
+        answer:
+          "Yes. We work in Uptown Mirdif and across the rest of Mirdif, and in neighbouring Al Rashidiya, Al Warqa'a, Al Mizhar and Al Khawaneej.",
       },
     ],
   },
