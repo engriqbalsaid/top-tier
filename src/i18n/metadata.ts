@@ -73,3 +73,10 @@ export function buildMetadata({
     },
   };
 }
+
+// Metadata for a URL that 404s inside a language: without this the page inherits the
+// layout's "index, follow" robots tag and its canonical to the homepage.
+export const notFoundMetadata: Metadata = {
+  robots: { index: false, follow: true },
+  alternates: { canonical: null, languages: {} },
+};

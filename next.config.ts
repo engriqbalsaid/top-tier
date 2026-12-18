@@ -54,6 +54,12 @@ const nextConfig: NextConfig = {
         source: "/images/hero/opt/:file*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
+      {
+        // The hosting CDN served .avif files as text/plain (with nosniff), so browsers could
+        // reject the preloaded hero. State the type explicitly for every AVIF file.
+        source: "/:path*.avif",
+        headers: [{ key: "Content-Type", value: "image/avif" }],
+      },
     ];
   },
   async redirects() {

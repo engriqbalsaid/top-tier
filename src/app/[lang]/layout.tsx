@@ -12,7 +12,7 @@ import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
 import { WebMcpTools } from "@/components/layout/WebMcpTools";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
-import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
+import { isLocale, localeMeta, locales, localizePath } from "@/i18n/config";
 import { translate } from "@/i18n/translate";
 import { seoOverride } from "@/i18n/seo-overrides";
 import { LocaleProvider } from "@/i18n/context";
@@ -83,12 +83,9 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
       "property maintenance Dubai",
       "handyman services Dubai",
     ].map((keyword) => t(keyword)),
-    alternates: {
-      canonical: localizePath("/", lang),
-      languages: languageAlternates("/", siteConfig.url),
-      // Markdown version of the homepage for AI agents.
-      types: { "text/markdown": lang === "ar" ? "/index.ar.md" : "/index.md" },
-    },
+    // No canonical, hreflang or robots here: each page sets its own (the homepage in
+    // [lang]/page.tsx), so a 404 inside a language does not inherit "index, follow"
+    // and a canonical to the homepage.
     openGraph: {
       type: "website",
       locale: localeMeta[lang].ogLocale,
@@ -104,10 +101,6 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
       title: ogTitle,
       description,
       images: [images.heroHome],
-    },
-    robots: {
-      index: true,
-      follow: true,
     },
   };
 }

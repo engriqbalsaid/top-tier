@@ -24,6 +24,7 @@ import { localizePath } from "@/i18n/config";
 import type { Service, SubServicePage } from "@/types";
 import { lowerKeepAcronyms } from "@/lib/text";
 import { dubaiCity } from "@/lib/schema";
+import { Testimonials } from "@/components/home/Testimonials";
 
 export async function SubServicePageView({ page, parent }: { page: SubServicePage; parent: Service }) {
   const { locale, t, localize: loc } = await getLocalized();
@@ -199,6 +200,8 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
       {p.sectionsOverride && (
         <ServiceExtraSections sections={p.sectionsOverride.map((section) => ({ title: section.heading, paragraphs: section.paragraphs }))} />
       )}
+
+      <Testimonials limit={6} />
 
       <section className="bg-surface py-16 sm:py-20">
         <Container className="flex flex-col gap-10">

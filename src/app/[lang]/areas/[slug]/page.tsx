@@ -19,7 +19,7 @@ import { siteConfig } from "@/lib/site-config";
 import { absoluteUrl, organizationRef, speakableWebPage } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 
 // Two kinds of page share /areas/<slug>:
@@ -50,7 +50,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/areas/[slug]">)
     return { ...base, openGraph: { ...base.openGraph, title: `${String(base.title)} | ${translate(lang, siteConfig.name)}` } };
   }
   const found = getAreaHub(slug);
-  if (!found) return {};
+  if (!found) return notFoundMetadata;
   const hub = localize(lang, found);
   const base = buildMetadata({
     locale: lang,
