@@ -150,7 +150,7 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you work while the unit operates?",
         answer:
-          "Often yes, by phasing the work and keeping to agreed areas. We plan this after the survey.",
+          "Often yes, by painting steelwork and railings in sections and closing off only the area being worked on. We plan the sections after the survey.",
       },
       {
         question: "Can you paint lines or markings too?",
@@ -213,12 +213,12 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       {
         question: "What industrial premises do you paint?",
         answer:
-          "We paint warehouses, workshops, storage units and factory buildings, inside and out, within the scope we agree after a site survey.",
+          "Workshops, small industrial units and storage units, inside and out, within the scope we agree after a site survey.",
       },
       {
         question: "Can you paint a workshop while we are working?",
         answer:
-          "Often yes, by phasing the work and keeping to agreed areas. We plan this after the survey.",
+          "Usually, by splitting the workshop into zones and painting one at a time around your working hours. The phases are planned after the survey.",
       },
       {
         question: "Do you clean oil and dust off the walls first?",
@@ -291,12 +291,12 @@ export const industrialPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you repaint in time for my handover date?",
         answer:
-          "Often yes. Give us the date and photos and we will tell you what is realistic.",
+          "Often yes. Send the handover date, the size of the unit and photos, and after the survey we tell you what can be done in time.",
       },
       {
         question: "Can you match the landlord's colour?",
         answer:
-          "We match the existing colour as closely as we can, or you can confirm the colour with the landlord first.",
+          "Yes. Walls, doors and steelwork are repainted in the landlord's colour or, if none is specified, matched to the existing colour as closely as possible.",
       },
       {
         question: "Do you treat rust and damaged surfaces?",

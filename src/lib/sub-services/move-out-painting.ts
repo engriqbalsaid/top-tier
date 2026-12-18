@@ -134,12 +134,12 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you repaint in time for my handover date?",
         answer:
-          "Often yes. Give us the date and photos and we will tell you what is realistic.",
+          "Usually, because touch-ups take less time than a full repaint. Send the handover date and photos of the marks and we will tell you what is realistic.",
       },
       {
         question: "Do you match the landlord's colour?",
         answer:
-          "We match the existing colour as closely as we can, or you can confirm the colour with the landlord first.",
+          "Touch-ups have to blend with the wall around them, so we match the existing colour as closely as possible. If you are not sure which paint was used, check with the landlord first.",
       },
       {
         question: "How much do touch-ups cost?",
@@ -197,7 +197,7 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       {
         question: "Can landlords use you between tenants?",
         answer:
-          "Yes. We repaint properties between tenancies for landlords and agents.",
+          "Yes. Landlords and agents book between-tenancy repaints with us for the gap between one tenant leaving and the next moving in.",
       },
       {
         question: "Can you handle several units?",
@@ -217,7 +217,7 @@ export const moveOutPaintingSubServices: SubServicePage[] = [
       {
         question: "How much does a between-tenancy repaint cost?",
         answer:
-          "It depends on the size and condition. We confirm the scope and price before work starts.",
+          "It depends on the size of the property, how worn the walls are and how many rooms need painting. The scope and price are confirmed before work starts.",
       },
     ],
     image: sp[2],

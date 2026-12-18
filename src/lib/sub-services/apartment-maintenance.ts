@@ -144,7 +144,7 @@ export const apartmentMaintenanceSubServices: SubServicePage[] = [
       {
         question: "How much do apartment plumbing and electrical repairs cost?",
         answer:
-          "It depends on the fault and the parts. We confirm the price before any work starts.",
+          "It depends on the fault, for example a dripping mixer, a running cistern or a socket that has stopped working, and on the parts needed. The price is confirmed before any work starts.",
       },
     ],
     image: sp[1],

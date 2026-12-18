@@ -212,7 +212,7 @@ export const moveInMoveOutSubServices: SubServicePage[] = [
       {
         question: "Can you do repairs while the owner is abroad?",
         answer:
-          "Yes. We coordinate access, quote before work and send photos before and after.",
+          "Yes. We arrange access with the building or your agent, agree the quote with you first and send before-and-after photos of each repair.",
       },
       {
         question: "How much do fittings and small repairs cost?",

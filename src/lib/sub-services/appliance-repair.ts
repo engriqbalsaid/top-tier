@@ -139,12 +139,12 @@ export const applianceRepairSubServices: SubServicePage[] = [
       {
         question: "Is it worth repairing an older dishwasher?",
         answer:
-          "It depends on the fault, the cost of parts and the age of the machine. If repair is not worthwhile, we will say so.",
+          "It depends on what has failed and how old the dishwasher is. A blocked filter, drain pump or door seal is usually worth fixing; if the control board or heater has gone on an old machine, replacing it can make more sense, and we will tell you which.",
       },
       {
         question: "How much does dishwasher repair cost?",
         answer:
-          "It depends on the fault and any parts needed. We confirm the price before any work starts.",
+          "It depends on the fault, such as a blocked drain pump, a leaking door seal or water that no longer heats, and on the parts needed. The price is confirmed before any work starts.",
       },
     ],
     image: sp[1],
@@ -217,7 +217,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       {
         question: "How much does fridge and freezer repair cost?",
         answer:
-          "It depends on the fault and any parts needed. We confirm the price before any work starts.",
+          "It depends on whether the fault is a part such as a thermostat, fan or door seal, or the cooling system itself, and on the parts needed. The price is confirmed before any work starts.",
       },
     ],
     image: sp[2],

@@ -51,7 +51,7 @@ export const commercialMaintenanceSubServices: SubServicePage[] = [
       {
         question: "Can maintenance be scheduled outside business hours?",
         answer:
-          "Yes. We can schedule work outside business hours so it doesn't disrupt staff or customers.",
+          "Yes. AC and electrical checks can be booked outside your business hours, so cooling and power are not interrupted while staff are working.",
       },
       {
         question: "Can you provide a maintenance contract for our office?",
