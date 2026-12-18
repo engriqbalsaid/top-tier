@@ -126,6 +126,9 @@ export interface Testimonial {
   location?: string;
   rating: number;
   review: string;
+  // Jobs the reviewer names in the review itself (e.g. "painting"), used to show the most
+  // relevant reviews first on service pages. Only tag what the review text says.
+  topics?: string[];
   placeholder?: boolean;
 }
 

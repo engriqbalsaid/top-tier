@@ -11,6 +11,7 @@ import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import { Button } from "@/components/ui/Button";
 import { imageAlts } from "@/lib/images";
 import { renderRichText, stripRichText } from "@/lib/rich-text";
@@ -265,6 +266,7 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
           </Button>
         </Container>
       </section>
+      <Testimonials limit={6} topic={page.parent.includes("painting") ? "painting" : undefined} />
       <QuoteSection />
     </>
   );

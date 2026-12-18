@@ -9,6 +9,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import { areaHubPromises, areaHubSteps, areaHubs, getAreaHub } from "@/lib/area-hubs";
 import { areaPages, getAreaPage } from "@/lib/area-pages";
 import { areaHeroImage } from "@/lib/area-page-links";
@@ -342,6 +343,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
         </Container>
       </section>
 
+      <Testimonials limit={6} topic={found.slug.includes("painting") ? "painting" : undefined} />
       <QuoteSection />
     </>
   );

@@ -26,6 +26,7 @@ import { ServiceGuides } from "@/components/services/ServiceGuides";
 import { getGuidesForService } from "@/lib/service-guides";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata } from "@/i18n/metadata";
@@ -135,6 +136,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
       <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
       <ServiceCTA service={service} />
+      <Testimonials limit={6} topic={service.slug.includes("painting") ? "painting" : undefined} />
       <QuoteSection />
     </>
   );

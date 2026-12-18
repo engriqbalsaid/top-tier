@@ -6,12 +6,14 @@ import { siteConfig } from "@/lib/site-config";
 import { TestimonialsSlider } from "./TestimonialsSlider";
 
 // `limit` caps how many reviews are shown (the home page shows six, the About page shows all).
+// `topic` (e.g. "painting") moves reviews that mention that job to the front, for service pages.
 // The reviews are shown in a Google-style slider that scrolls left and right.
-export async function Testimonials({ limit }: { limit?: number } = {}) {
+export async function Testimonials({ limit, topic }: { limit?: number; topic?: string } = {}) {
   const { t, localize } = await getLocalized();
   // Reviewer names stay as written; only the review text and labels are translated.
   const testimonials = localize(allTestimonials)
-    .map((item, i) => ({ ...item, name: allTestimonials[i].name }))
+    .map((item, i) => ({ ...item, name: allTestimonials[i].name, matches: Boolean(topic && allTestimonials[i].topics?.includes(topic)) }))
+    .sort((a, b) => Number(b.matches) - Number(a.matches))
     .slice(0, limit);
   return (
     <section className="bg-surface py-20 sm:py-24">

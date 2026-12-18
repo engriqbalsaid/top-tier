@@ -9,6 +9,7 @@ import { Accordion } from "@/components/ui/Accordion";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { areaPhotos } from "@/lib/area-photos";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import type { AreaPage } from "@/lib/area-pages";
 import { areaServiceLinks, areaHeroImage, areaHeroAlt, type AreaServiceLink } from "@/lib/area-page-links";
 import { getAreaBySlug } from "@/lib/dubai-areas";
@@ -230,6 +231,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
         </Container>
       </section>
 
+      <Testimonials limit={6} />
       <QuoteSection />
     </>
   );
