@@ -132,7 +132,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       <ServiceVideos slug={service.slug} />
       <ServiceGuides guides={guides} shortTitle={service.shortTitle} />
       <RelatedServices services={related} />
-      <Testimonials limit={6} />
+      <Testimonials limit={6} topic={service.slug.includes("painting") ? "painting" : undefined} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
       <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />

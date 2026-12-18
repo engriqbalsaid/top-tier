@@ -262,7 +262,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
       <AreaPhotos areaSlug={area.slug} areaName={area.name} />
       <ServiceProcess service={service} />
       <ServiceBrands slug={service.slug} />
-      <Testimonials limit={6} />
+      <Testimonials limit={6} topic={service.slug.includes("painting") ? "painting" : undefined} />
       <ServiceFAQ
         service={{ ...service, faqs: [] }}
         areaName={area.name}
