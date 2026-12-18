@@ -7,7 +7,7 @@ export async function getQuoteFormText(): Promise<QuoteFormText> {
   const t = await getT();
   return {
     fullName: t("Full name"),
-    namePlaceholder: t("e.g. Ahmed Khan"),
+    namePlaceholder: t("e.g. John"),
     phone: t("Phone number"),
     phonePlaceholder: "+971 5X XXX XXXX",
     service: t("Required service"),
