@@ -281,7 +281,7 @@ export const officePaintingSubServices: SubServicePage[] = [
       {
         question: "Can you match the landlord's colour?",
         answer:
-          "We match the existing colour as closely as we can, or you can confirm the colour with the landlord first.",
+          "Yes. We repaint in the colour the landlord asks for, or match the existing office colour as closely as possible if none is specified.",
       },
       {
         question: "Can you do it out of hours?",

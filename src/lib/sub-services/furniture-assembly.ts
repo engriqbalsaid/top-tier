@@ -145,7 +145,7 @@ export const furnitureAssemblySubServices: SubServicePage[] = [
       {
         question: "How much does office furniture assembly cost?",
         answer:
-          "It depends on the number and type of items. We confirm the price before any work starts.",
+          "It depends on how many desks, chairs and storage units there are, and whether any of them need fixing to the wall. The price is confirmed before any work starts.",
       },
       {
         question: "Do I need building approval for office furniture assembly?",

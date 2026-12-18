@@ -134,7 +134,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you protect furniture and floors?",
         answer:
-          "Yes. Overspray travels, so we mask and cover everything that should stay clean before spraying.",
+          "Yes. Before a room is sprayed, floors, windows and fittings are masked and furniture is covered or moved out, because overspray travels.",
       },
       {
         question: "Is the finish better than rolling?",
@@ -271,7 +271,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       {
         question: "What can be spray-painted?",
         answer:
-          "Walls, ceilings, doors, cabinets, railings, gates and many metal or wooden items. We check the surface first to confirm spraying suits it.",
+          "Furniture and joinery such as wardrobes, cabinets, tables, shelving and doors, in wood or metal. We check the surface first to confirm spraying suits it.",
       },
       {
         question: "Can you spray built-in wardrobes?",
@@ -286,7 +286,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. The piece is cleaned, sanded and primed where needed so the sprayed colour covers evenly.",
       },
       {
         question: "How much does furniture and joinery spraying cost?",

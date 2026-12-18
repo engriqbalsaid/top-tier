@@ -62,7 +62,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you paint frames and skirting too?",
         answer:
-          "Yes. Frames, architraves and skirting are painted to match the doors.",
+          "Yes. Frames, architraves and skirting can be painted at the same time, in the door colour or a contrasting one.",
       },
       {
         question: "Do the doors have to be taken off?",
@@ -145,7 +145,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour of my entrance door?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. We prepare and prime the entrance door where needed, so the new colour covers evenly and stands up to daily use.",
       },
       {
         question: "Do you paint the frame as well?",
@@ -218,7 +218,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. Frames and skirting can be repainted in a new colour, either to match the doors or to contrast with them.",
       },
       {
         question: "Will the floor be protected?",
@@ -291,7 +291,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour of my kitchen cabinets?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. Cabinet fronts are degreased, sanded and primed so the new colour bonds and covers evenly.",
       },
       {
         question: "Is spraying better than brushing for cabinets?",

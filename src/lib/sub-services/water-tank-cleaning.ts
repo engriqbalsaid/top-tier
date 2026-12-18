@@ -66,7 +66,7 @@ export const waterTankCleaningSubServices: SubServicePage[] = [
       {
         question: "Can you repair a broken lid or float valve at the same time?",
         answer:
-          "Yes. We check the lid, float valve, overflow and inlet during every cleaning and can repair or replace them on the same visit, with your approval.",
+          "Yes. On a rooftop tank the lid, float valve, overflow and inlet are checked as part of the clean, and with your approval a broken part is repaired or replaced on the same visit.",
       },
       {
         question: "How much does rooftop tank cleaning cost?",

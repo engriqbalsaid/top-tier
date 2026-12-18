@@ -270,7 +270,7 @@ export const swimmingPoolSubServices: SubServicePage[] = [
       {
         question: "How often should a pool be serviced in Dubai?",
         answer:
-          "Most private pools need attention every week, and more often in summer, when heat and sun use up chlorine quickly. We suggest a schedule after seeing your pool and how you use it.",
+          "Weekly servicing suits most private villa pools, with extra visits in summer when heat and sun use up chlorine faster. The schedule is agreed after we have seen the pool and how often it is used.",
       },
       {
         question: "Can pool maintenance be added to a villa maintenance plan?",

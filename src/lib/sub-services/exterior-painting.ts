@@ -56,7 +56,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
+          "Yes. Cracks in the villa's walls are opened, filled and sealed before any paint goes on, so the new coat does not split along them.",
       },
       {
         question: "Do you need access from inside the villa?",
@@ -129,7 +129,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks before painting?",
         answer:
-          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
+          "Yes. Cracks and loose render on boundary walls are repaired first, because paint over a crack soon fails.",
       },
       {
         question: "Do I need approval for a compound wall?",
@@ -203,7 +203,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you repair cracks first?",
         answer:
-          "Yes. We fill and repair cracks and damaged render first, because paint will not hold over them.",
+          "Yes. Cracks in balcony and parapet walls are filled and sealed first, because water getting into them lifts the new paint.",
       },
       {
         question: "Will painting stop a leak?",
@@ -218,7 +218,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "How much does balcony and parapet painting cost?",
         answer:
-          "It depends on the size, access and condition. We confirm the scope and price before work starts.",
+          "It depends on the length of the balcony and parapet walls, how easy they are to reach and their condition. The scope and price are confirmed before work starts.",
       },
       {
         question: "Can you paint metal balcony railings?",
@@ -292,7 +292,7 @@ export const exteriorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you repair large areas of loose render?",
         answer:
-          "We repair small to moderate areas. For larger damage, we assess it and tell you what it needs.",
+          "Loose render is tapped and cut back to sound material. Small and moderate areas are repaired before painting; for large areas we assess the wall and tell you what it needs.",
       },
       {
         question: "Should the whole wall be repainted after a repair?",
