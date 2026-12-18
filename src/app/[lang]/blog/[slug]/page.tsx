@@ -78,7 +78,8 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       label: section.heading,
     })),
     { id: "faq", label: t("Frequently asked questions") },
-    { id: "sources", label: t("Sources") },
+    // Practical guides that cite no statistics or rules have no sources list.
+    ...(post.sources.length > 0 ? [{ id: "sources", label: t("Sources") }] : []),
   ];
   const relatedPosts = getRelatedPosts(found).map((other) => {
     const localized = loc(other);
@@ -216,20 +217,22 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               ))}
             </section>
 
-            <section aria-labelledby="sources" className="flex scroll-mt-8 flex-col gap-3 border-t border-ink-100 pt-8">
-              <h2 id="sources" className="text-lg font-extrabold text-ink-900">
-                {t("Sources")}
-              </h2>
-              <ol className="flex list-decimal flex-col gap-2 ps-6 text-sm leading-relaxed text-ink-600">
-                {post.sources.map((source) => (
-                  <li key={source.url}>
-                    <a href={source.url} target="_blank" rel="noopener" className="hover:text-primary hover:underline">
-                      {source.label}
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </section>
+            {post.sources.length > 0 && (
+              <section aria-labelledby="sources" className="flex scroll-mt-8 flex-col gap-3 border-t border-ink-100 pt-8">
+                <h2 id="sources" className="text-lg font-extrabold text-ink-900">
+                  {t("Sources")}
+                </h2>
+                <ol className="flex list-decimal flex-col gap-2 ps-6 text-sm leading-relaxed text-ink-600">
+                  {post.sources.map((source) => (
+                    <li key={source.url}>
+                      <a href={source.url} target="_blank" rel="noopener" className="hover:text-primary hover:underline">
+                        {source.label}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             <p className="text-base text-ink-700">
               <Link href="/blog" className="font-semibold text-primary hover:underline">

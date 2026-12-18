@@ -168,7 +168,7 @@ The Saturday article must link to and differ from the week 2 duct article ("how 
 | Fri | Home CCTV in Dubai: What to Know Before You Install | cctv installation dubai | 880 | 21 | cctv-installation |
 | Sat | Curtains and Blinds: How to Measure, Choose and Install | curtain installation dubai | 320 | 25 | curtains-blinds |
 
-## Week 8 — 14 to 19 December: winter and year-end
+## Week 8 — 21 to 26 December: winter and year-end (written; moved from 14–19 December, which were missed)
 
 Seasonal. The first two are likely to be searched in the weeks before the holidays.
 
