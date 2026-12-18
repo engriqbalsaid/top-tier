@@ -29,6 +29,9 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
   const pageUrl = `${siteConfig.url}${localizePath(`/areas/${page.slug}`, locale)}`;
   const hero = areaHeroImage(page.slug);
   const heroAlt = areaHeroAlt(page.slug);
+  // Service thumbnails: what the photo shows, or else the service name.
+  const serviceAlt = (link: AreaServiceLink) =>
+    imageAlts[link.service.image] ? t(imageAlts[link.service.image]) : t(link.label);
   // Second photo beside the paragraphs: the home type the area is known for.
   const sidePhoto = page.homes[0] === "villa" ? images.services["villa-maintenance"] : images.services["apartment-maintenance"];
   const links = areaServiceLinks(page);
@@ -160,7 +163,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
                 title={t("Our Services in {area}", { area: areaName })}
                 description={t("Each of these has its own page about the work in {area}.", { area: areaName })}
               />
-              <ServiceLinkGrid links={localLinks} label={(link) => t("{service} in {area}", { service: t(link.label), area: areaName })} />
+              <ServiceLinkGrid links={localLinks} label={(link) => t("{service} in {area}", { service: t(link.label), area: areaName })} alt={serviceAlt} />
             </div>
           )}
           <div className="flex flex-col gap-8">
@@ -173,7 +176,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
               }
               description={t("We cover {area} for these too. Each link opens the service's Dubai-wide page.", { area: areaName })}
             />
-            <ServiceLinkGrid links={dubaiLinks} label={(link) => t("{service} in Dubai", { service: t(link.label) })} />
+            <ServiceLinkGrid links={dubaiLinks} label={(link) => t("{service} in Dubai", { service: t(link.label) })} alt={serviceAlt} />
           </div>
         </Container>
       </section>
@@ -206,7 +209,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
       <section className="py-16 sm:py-20">
         <Container>
           <div className="relative overflow-hidden rounded-2xl bg-ink-950">
-            <Image src={hero} alt="" fill sizes="100vw" className="object-cover opacity-40" />
+            <Image src={hero} alt={heroAlt ? t(heroAlt) : content.h1} fill sizes="100vw" className="object-cover opacity-40" />
             <div className="absolute inset-0 bg-gradient-to-r from-ink-950/90 via-ink-950/70 to-transparent rtl:bg-gradient-to-l" />
             <div className="relative flex max-w-xl flex-col gap-5 p-8 sm:p-12">
               <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">{t("Need a Technician in {area}?", { area: areaName })}</h2>
@@ -232,7 +235,15 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
   );
 }
 
-function ServiceLinkGrid({ links, label }: { links: AreaServiceLink[]; label: (link: AreaServiceLink) => string }) {
+function ServiceLinkGrid({
+  links,
+  label,
+  alt,
+}: {
+  links: AreaServiceLink[];
+  label: (link: AreaServiceLink) => string;
+  alt: (link: AreaServiceLink) => string;
+}) {
   return (
     <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {links.map((link) => (
@@ -242,7 +253,7 @@ function ServiceLinkGrid({ links, label }: { links: AreaServiceLink[]; label: (l
             className="group flex items-center gap-4 rounded-2xl border border-ink-100 bg-white p-3 shadow-card transition-all duration-200 hover:border-primary hover:shadow-card-hover"
           >
             <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-ink-100">
-              <Image src={link.service.image} alt="" fill sizes="64px" quality={60} className="object-cover" />
+              <Image src={link.service.image} alt={alt(link)} fill sizes="64px" quality={60} className="object-cover" />
             </span>
             <span className="flex-1 text-sm font-bold text-ink-900 group-hover:text-primary sm:text-base">{label(link)}</span>
             <ChevronRight className="h-4 w-4 shrink-0 text-primary rtl:rotate-180" aria-hidden="true" />

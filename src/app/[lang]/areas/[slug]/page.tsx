@@ -327,7 +327,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
       <section className="pb-16 sm:pb-20">
         <Container>
           <div className="relative overflow-hidden rounded-2xl bg-ink-950">
-            {heroImage && <Image src={heroImage} alt="" fill sizes="100vw" className="object-cover opacity-40" />}
+            {heroImage && <Image src={heroImage} alt={imageAlts[heroImage] ? t(imageAlts[heroImage]) : hub.h1} fill sizes="100vw" className="object-cover opacity-40" />}
             <div className="absolute inset-0 bg-gradient-to-r from-ink-950/90 via-ink-950/70 to-transparent rtl:bg-gradient-to-l" />
             <div className="relative flex max-w-xl flex-col gap-5 p-8 sm:p-12">
               <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">{hub.ctaHeading}</h2>

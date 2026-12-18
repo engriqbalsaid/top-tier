@@ -10,6 +10,7 @@ export interface AreaCard {
   href: string;
   summary: string;
   image: string;
+  imageAlt: string;
   keywords: string; // name, alias and communities, lower-cased, for the search
 }
 
@@ -80,7 +81,7 @@ export function AreaSearch({
                 <span className="relative block aspect-[16/9] w-full overflow-hidden bg-ink-100">
                   <Image
                     src={area.image}
-                    alt=""
+                    alt={area.imageAlt}
                     fill
                     sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
                     quality={65}
