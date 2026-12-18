@@ -7710,6 +7710,1417 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["move-in-move-out-maintenance", "painting", "handyman", "apartment-maintenance"],
   },
+  {
+    slug: "heavy-rain-home-checklist-dubai",
+    author: "maghaz",
+    title: "Heavy Rain in Dubai: A Home Checklist for Before and After the Storm",
+    metaTitle: "Heavy Rain in Dubai: Your Home Checklist",
+    description:
+      "Heavy rain home checklist for Dubai: what to check before the storm, how to stay safe during it, and what to inspect after, from drains to sockets.",
+    keyword: "heavy rain dubai home checklist",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/roof-balcony-water-leak-dubai.jpg",
+      alt: "Ceiling with water damage and peeling, bubbled paint above a window with a teal curtain",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Before heavy rain in Dubai, clear roof, gutter and balcony drains, close outdoor electrical covers, secure loose items and lift valuables off the floor. During the storm, stay indoors and keep away from windows, floodwater and wet electrics. Afterwards, check ceilings, walls, sockets and AC units for water, photograph any damage and have wet electrics inspected before use.",
+    keyTakeaways: [
+      "A heavy rain home checklist for Dubai has three parts: prepare drains, doors, electrics and belongings before the storm, stay safe while it rains, and inspect the home once it stops.",
+      "Dubai Municipality advises owners and residents to keep the rainwater drains in homes and residential buildings clean and working, and to report rainwater accumulation to its Contact Centre on 800900 or its official WhatsApp service.",
+      "The US EPA says that if wet or damp materials are dried within 24 to 48 hours of a leak, in most cases mold will not grow, so drying out quickly after a storm matters.",
+      "Never touch wet electrics. Have a qualified electrician inspect any sockets, switches or distribution board that water has reached before they are used again.",
+    ],
+    sections: [
+      {
+        heading: "What should a heavy rain home checklist in Dubai include?",
+        blocks: [
+          {
+            type: "p",
+            text: "A good home checklist for heavy rain in Dubai covers three moments: the day or two before the storm, the hours while it rains, and the first walk round once it stops.",
+          },
+          {
+            type: "p",
+            text: "Rain is rare in Dubai, so most homes are not set up for it, and when it comes it can be heavy. The April 2024 storm showed how quickly water can reach balconies, ground floors and ceilings that had never leaked before. A short checklist, done each time a rain warning is issued, keeps most of that water out.",
+          },
+          {
+            type: "p",
+            text: "This checklist is about the home itself: drains, doors, AC units, electrics and belongings. If you want the roof surface checked properly before winter, read our guide to [[roof waterproofing in Dubai|/blog/roof-waterproofing-dubai]]. For the rest of the year, our [[villa maintenance checklist|/blog/villa-maintenance-checklist-dubai]] covers routine jobs.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do before heavy rain in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Before the rain, make sure water has a clear way out, keep it away from electrics, and move anything valuable out of its path.",
+          },
+          {
+            type: "p",
+            text: "Dubai Municipality advises residents to follow the weather bulletins issued by the UAE authorities. Once a rain warning is issued, work through these steps.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Clear roof drains, gutters and downpipe openings of sand, leaves and plastic. Dubai Municipality advises owners and residents to keep the rainwater drains in homes and residential buildings clean and working. Only go onto a roof with safe access and a proper parapet.",
+              "Test each balcony and terrace drain by pouring a bucket of water near it. If it drains slowly, clear it. Move plant pots, mats and storage boxes that sit over the drain or block the flow towards it.",
+              "Clean the tracks of sliding balcony doors and check that the small drainage slots at the bottom of the frame are open. Blocked tracks let water spill over the threshold into the room.",
+              "For doors at ground level, keep rolled towels or a door flood barrier ready, especially where the floor outside is level with, or higher than, the floor inside.",
+              "Look at the AC outdoor units. Check that they sit firmly on their brackets or stands, that nothing loose is stored around them, and that the cover of the isolator switch beside the unit is closed and undamaged. Do not wrap a unit that is still running: it needs airflow.",
+              "Close the covers on outdoor sockets, meter boxes and electrical cabinets outside the home, and have any cracked or missing cover replaced. Outdoor sockets and light fittings should be the weatherproof type.",
+              "Bring in or tie down loose outdoor furniture, parasols, cushions and anything on the roof or balcony that wind could lift.",
+              "Lift valuables, documents, electronics and rugs off the floor in ground-floor rooms and rooms with balcony doors. Move them away from windows and from under any ceiling that has leaked before.",
+              "Take a few photos of each room, the ceilings and the outside of the home. They give you a record of the condition before the storm.",
+              "Charge phones and a torch, keep a first aid kit to hand, and save Dubai Municipality's Contact Centre number, 800900, for reporting rainwater accumulation.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you find a drain that will not clear, damaged waterproofing on a balcony or a socket cover that will not close, get it fixed before the rain rather than after. Our [[waterproofing service|/services/waterproofing]] covers roofs, balconies and terraces.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do while it is raining?",
+        blocks: [
+          {
+            type: "p",
+            text: "While it rains, stay indoors, keep an eye on the places where water gets in, and never deal with electrics if water is near them.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Stay inside and keep away from glass windows and doors. Do not walk through flowing water outside, and stay away from power lines.",
+              "Check balcony doors and ground-floor thresholds every so often. Mop and use towels early, before water spreads under skirting and built-in wardrobes.",
+              "If a ceiling starts to drip, put a bucket under it, move furniture and electronics away and protect the floor. Our guide on a [[ceiling water leak in a Dubai apartment|/blog/ceiling-water-leak-dubai-apartment]] explains the next steps.",
+              "Unplug devices in damp areas if you can do so from a dry spot, and do not touch exposed wires or electrical equipment that may have been in contact with water.",
+              "If water is rising inside the home, switch off the main electrical panel only if you can reach it without standing in water, then move to the highest, safest spot.",
+              "If the power goes off while water is in the home, do not switch it back on until a qualified electrician has checked the wiring.",
+              "Report rainwater collecting around the home, and related emergencies, to Dubai Municipality's Contact Centre on 800900 or its official WhatsApp service, with the exact location.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check after heavy rain?",
+        blocks: [
+          {
+            type: "p",
+            text: "After the rain, walk through the whole home, top floor first, and look for water in the ceilings, walls, floors, electrics and AC units.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Check every ceiling, especially rooms below the roof, a balcony, a terrace or an AC platform. Look for stains, bubbled or peeling paint, cracks in gypsum and any sagging. A sagging ceiling may hold water: keep people out of the room underneath.",
+              "Look at the walls around windows, door frames and balcony doors, and along the skirting. Swollen skirting, flaking paint and a damp smell all mean water got in.",
+              "Lift rugs and check the bottoms of wardrobes, kitchen cabinets and wooden doors, which soak up water and swell.",
+              "Check sockets, switches and cords for water damage, and do not use any that are damaged. If water reached sockets, the distribution board or an outdoor isolator, have a qualified electrician inspect the system before it is used.",
+              "If a breaker trips after the rain, do not keep resetting it. Read [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] and have the circuit checked.",
+              "If floodwater reached an AC outdoor unit, leave it switched off until a technician has checked it.",
+              "Start drying wet areas straight away: mop up, open windows when the rain has stopped, run fans or the AC, and lift wet rugs and cushions off the floor. The US EPA says that if wet or damp materials are dried within 24 to 48 hours of a leak, in most cases mold will not grow. Anything still wet after two days needs a closer look.",
+              "Clear sand and debris that the rain washed into roof drains, balcony drains and door tracks, so they are ready for the next storm.",
+              "Look again a few days later. Water can travel through slabs and walls, so a stain may only show once it has had time to spread.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How should you photograph and record rain damage?",
+        blocks: [
+          {
+            type: "p",
+            text: "Photograph the damage before you clean or move anything, and keep a short written note of what happened and when.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Take a wide photo of each affected room, then close-ups of every stain, crack, wet patch and damaged item.",
+              "Record a short video walking through the home, saying what you see, so the order of rooms is clear.",
+              "Note the date, the time you first saw water and where it came in: ceiling, balcony door, window or front door.",
+              "Compare with the photos you took before the storm, so you can show what is new.",
+              "Keep damaged items until your landlord or insurer has seen them, or ask them first what they need before you throw anything away.",
+              "If you rent, send the photos and notes to your landlord or building management in writing as soon as you can.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A clear record makes it easier to agree who fixes what, and it helps a technician find the source faster.",
+          },
+        ],
+      },
+      {
+        heading: "When should you call a professional after the storm?",
+        blocks: [
+          {
+            type: "p",
+            text: "Call a professional when water has reached the electrics, when a ceiling sags, or when a stain or damp patch keeps growing after the rain has stopped.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Water got into sockets, switches, the distribution board or an outdoor isolator.",
+              "A ceiling is sagging, or gypsum boards have softened or cracked.",
+              "A stain keeps spreading days after the rain, which points to trapped water or a hidden leak path.",
+              "A balcony or terrace floods into the home in every heavy shower.",
+              "A damp, musty smell stays in a room after it has dried out.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services can trace where the water is getting in with our [[leak detection service|/services/leak-detection]], deal with urgent damage through [[emergency maintenance|/services/emergency-maintenance]], and add drain, balcony and roof checks to a [[villa maintenance plan|/services/villa-maintenance]] so they are done before each rainy season. We work 8 AM to 8 PM, 7 days a week. To book a visit, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I cover my AC outdoor unit when heavy rain is forecast?",
+        answer:
+          "No. Outdoor units are designed to sit outside in the rain, and wrapping one that is running blocks the airflow it needs. Make sure it is secure on its bracket and the isolator cover is closed. If floodwater reached the unit, keep it switched off until a technician has checked it.",
+      },
+      {
+        question: "Who should I tell if rain gets into my rented apartment in Dubai?",
+        answer:
+          "Tell your landlord, or the building management if the water came through a common area such as the roof, in writing and with photos. Do it as soon as you can, because water damage spreads. Your tenancy contract and building rules set out who repairs what.",
+      },
+      {
+        question: "Can I just paint over a ceiling stain after the rain?",
+        answer:
+          "Not straight away. Paint over a damp ceiling will bubble and the stain will come back. Find and fix where the water is coming from, let the ceiling dry fully, then seal the stain with a stain-blocking primer before repainting.",
+      },
+      {
+        question: "How can I tell if rainwater got inside my walls?",
+        answer:
+          "Look for bubbling or flaking paint, swollen skirting boards, a white salty residue on the wall and a musty smell. A technician can confirm it with a moisture meter or thermal camera without opening the wall.",
+      },
+      {
+        question: "Why do my doors stick after heavy rain?",
+        answer:
+          "Wooden doors and frames take up moisture from wet air and water at the threshold, and swell. Many settle again once the home dries out. If a door still sticks after a few dry weeks, see our guide on [[why doors stick and swell in Dubai|/blog/why-doors-stick-swell-dubai]].",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Dubai Municipality ready for rainy season",
+        url: "https://www.dm.gov.ae/dubai-municipality-ready-for-rainy-season/",
+      },
+      {
+        label: "US EPA: A Brief Guide to Mold, Moisture and Your Home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+    ],
+    relatedServiceSlugs: ["waterproofing", "villa-maintenance", "emergency-maintenance", "leak-detection"],
+  },
+  {
+    slug: "leaving-home-empty-holidays-dubai",
+    author: "maghaz",
+    title: "Pre-Travel Home Checklist for Dubai: Leaving Your Home Empty Over the Holidays",
+    metaTitle: "Pre-Travel Home Checklist for Dubai Homes",
+    description:
+      "A pre-travel home checklist for Dubai: what to switch off, what to leave on, and how to protect water, AC, fridge and security before the holidays.",
+    keyword: "pre travel home checklist dubai",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/water-pressure-valve-gauge-check-dubai.jpg",
+      alt: "Hand turning the lever of the main water valve next to a pressure gauge and filter on a wall-mounted water pipe",
+      width: 1920,
+      height: 1166,
+    },
+    quickAnswer:
+      "Before leaving a Dubai home empty over the holidays, close the main water valve, switch off the water heater, unplug electronics, empty the fridge of perishables, top up floor traps, lock every door and window, and decide whether the AC stays on at a higher setting. When you return, open the water slowly and check for leaks.",
+    keyTakeaways: [
+      "Water causes the most damage in an empty home, so closing the main valve and switching off the water heater come first.",
+      "Leave on only what needs power while you are away, such as the fridge, a timer light or a router for cameras, and unplug the rest.",
+      "Floor traps in a closed home can dry out and let in drain smells. Top them up before you leave and again when you get back.",
+      "The US EPA advises keeping indoor humidity below 60 percent, ideally 30 to 50 percent, and using air conditioners or dehumidifiers when needed. That is the case for leaving the AC on a higher setting in a home prone to damp.",
+      "When you get back, open the water slowly, run every tap, and look under sinks and at ceilings before you unpack.",
+    ],
+    sections: [
+      {
+        heading: "What should be on a pre-travel home checklist in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "A pre-travel home checklist for Dubai covers six things: water, electricity, the AC, security, the fridge and your plants. Most of it takes under an hour, and doing it in the same order each time means nothing gets forgotten on the last morning.",
+          },
+          {
+            type: "p",
+            text: "A fault that gets noticed within hours in an occupied home can run for days in one left empty over the winter holidays. The checklist below is grouped by system, with a short list for the day you come back.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do about the water before you travel?",
+        blocks: [
+          {
+            type: "p",
+            text: "Close the main water valve and switch off the water heater, because a leak in an empty home has nobody to stop it.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Find the main isolation valve. In many Dubai apartments it is in the kitchen, a utility cupboard or near the water heater. In a villa it is usually where the supply enters the property, and there may be separate valves on the tank outlet. Turn it fully clockwise, then open a tap to confirm the flow stops.",
+              "If your villa has a water tank and a pump, closing the inlet alone does not stop water reaching the taps: the tank keeps feeding the house. Close the valve on the tank outlet as well, or switch the pump off, if you know which one it is. If you are not sure, ask a plumber to label the valves before you go.",
+              "Switch the water heater off at its isolator switch. There is no point heating a full tank for weeks. If it already shows rust or drips at the base, read our guide to a [[water heater leaking from the bottom|/blog/water-heater-leaking-from-bottom]] before you leave it.",
+              "Close the small valves under the washing machine and dishwasher, if they have their own.",
+              "Pour a jug of clean water into every floor drain, including the ones in spare bathrooms, the balcony and the utility room. Traps that dry out let drain smells into a closed home. Our article on [[floor drain smell|/blog/floor-drain-smell-dubai]] explains why this happens.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Closing the main valve also stops any garden irrigation, so arrange hand watering if the trip is long.",
+          },
+          {
+            type: "p",
+            text: "A valve that will not turn, or that drips once closed, is worth fixing before you travel rather than after. A [[plumber|/services/plumbing]] can replace a seized isolation valve in a short visit.",
+          },
+        ],
+      },
+      {
+        heading: "What electrical items should you switch off, and what should stay on?",
+        blocks: [
+          {
+            type: "p",
+            text: "Unplug anything that does not need power while you are away, and leave on only the few things that do.",
+          },
+          { type: "h3", text: "Switch off or unplug" },
+          {
+            type: "ul",
+            items: [
+              "The water heater, at its isolator (see above).",
+              "TVs, sound systems, computers, game consoles and their chargers.",
+              "Kitchen appliances on the counter: kettle, coffee machine, toaster, microwave.",
+              "Irons, hair tools and anything with a heating element.",
+              "Extension leads and adaptors, especially older ones or any that have felt warm.",
+            ],
+          },
+          { type: "h3", text: "Leave on" },
+          {
+            type: "ul",
+            items: [
+              "The fridge and freezer, if you are keeping anything in them.",
+              "The AC, if you decide to leave it running (see the next section).",
+              "The internet router, if you use cameras, a smart doorbell or a smart lock.",
+              "One or two lamps on plug-in timers, so the home does not sit dark every evening.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Do not switch off the main breaker if the fridge or AC needs to stay on. If a breaker in your distribution board has been tripping recently, have it looked at before you go: a trip while you are away can switch off the fridge for days. Our article on [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] covers the common causes.",
+          },
+        ],
+      },
+      {
+        heading: "Should you leave the AC on while you are away?",
+        blocks: [
+          {
+            type: "p",
+            text: "For a short trip in the cooler months you can switch the AC off; leave it on at a higher setting if your home has had damp, mould or musty smells before.",
+          },
+          {
+            type: "p",
+            text: "A closed home with no air moving can hold moisture, particularly in bathrooms without windows and in wardrobes against outside walls, and damp air is what turns a flat musty and lets mould grow. The US EPA advises keeping indoor humidity below 60 percent, ideally between 30 and 50 percent, and using air conditioners or dehumidifiers when needed. That is why some owners leave the AC running a few degrees warmer than they normally would: it keeps air moving and takes some moisture out, without cooling an empty home to living temperature. Some units have a dry or dehumidify mode, which does the same job.",
+          },
+          { type: "p", text: "Whichever you choose, before you leave:" },
+          {
+            type: "ol",
+            items: [
+              "Clean or replace the filters, so the unit is not pulling air through dust for weeks.",
+              "Check that water from the drain pipe is flowing freely and there are no drips from the indoor unit. A blocked drain on a unit left running can overflow onto walls and floors while you are away. Our guide to [[a split AC leaking water|/blog/split-ac-leaking-water-indoor-unit]] shows what to look for.",
+              "Close curtains or blinds on sun-facing windows to reduce the heat the AC has to deal with.",
+              "If you switch the AC off, leave interior doors open so air can move between rooms.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If an indoor unit has been dripping or smelling, book [[AC maintenance and repair|/services/ac-maintenance-repair]] before you travel rather than leaving it to run unattended.",
+          },
+        ],
+      },
+      {
+        heading: "How do you keep an empty home secure over the holidays?",
+        blocks: [
+          {
+            type: "p",
+            text: "Lock every entry point, make the home look lived in, and make sure one trusted person knows you are away.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Lock the front door, balcony doors, windows and any door to a garden or roof terrace. Sliding doors are often the ones left on the latch.",
+              "Set lamps on timers rather than leaving lights on all day.",
+              "Pause regular deliveries, such as drinking water and newspapers, and ask a neighbour or building security to collect anything left at the door.",
+              "Tell building management or your security guard the dates you are away, and who, if anyone, has permission to enter.",
+              "Leave a spare key with one person you trust, not under a mat or in a meter cupboard.",
+              "Keep travel photos off social media until you are home.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you have just moved in and do not know who else holds keys, our article on [[changing the locks when you move into a new home|/blog/change-locks-moving-into-new-home-dubai]] explains your options.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do with the fridge, bins and appliances?",
+        blocks: [
+          {
+            type: "p",
+            text: "Empty the fridge of anything that will spoil, empty every bin, and leave appliances dry and open.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Use up or throw away milk, fresh food and leftovers. Keep only long-life items and frozen food.",
+              "If you switch the fridge off completely, empty it, wipe it dry and prop the door open so mould and smells do not build up inside.",
+              "If you keep the freezer running, put a cup of frozen water in it with a coin on top. If the coin has sunk to the bottom when you get back, the power went off long enough for the ice to melt.",
+              "Empty kitchen and bathroom bins, and take the rubbish out on your way out.",
+              "Run the dishwasher and washing machine empty or unload them, then leave their doors open to dry.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you look after plants while you travel?",
+        blocks: [
+          {
+            type: "p",
+            text: "Water indoor plants well, move them out of direct sun, and arrange help for anything that will not last the trip.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Group indoor plants together out of direct sun, so they dry out more slowly.",
+              "Stand pots in trays of water, or use self-watering spikes, for trips of a week or two.",
+              "Ask a neighbour or friend to water balcony and garden plants if the trip is longer, or if you have closed the main valve and the irrigation with it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check when you get back?",
+        blocks: [
+          {
+            type: "p",
+            text: "Open the water slowly, run every tap, and look for signs of a leak before you unpack.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Look at ceilings, walls and floors near bathrooms, the kitchen and the water heater for stains or damp patches before turning anything on.",
+              "If you find a leak, stop it and dry the wet area quickly. The US EPA says that if damp materials are dried within 24 to 48 hours of a leak, in most cases mould will not grow.",
+              "Open the main valve slowly, then open each tap and shower for a minute to clear water that has been standing in the pipes.",
+              "Pour water into every floor drain to refill the traps.",
+              "Switch the water heater back on and give it time to heat up before you shower.",
+              "Check the fridge, and the coin in the freezer cup.",
+              "Switch the AC on, and watch the indoor units for drips in the first hour.",
+              "Open windows for a short while to air the home.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you find a stain, a smell that does not go after the floor traps are refilled, or a unit that will not start, get it looked at before it gets worse. For a villa, these checks fit neatly into a regular [[villa maintenance checklist|/blog/villa-maintenance-checklist-dubai]].",
+          },
+        ],
+      },
+      {
+        heading: "Can someone check the property while you are away?",
+        blocks: [
+          {
+            type: "p",
+            text: "Yes: a neighbour or friend can do a quick walk-through, and for a longer trip a maintenance company can do the pre-travel checks for you.",
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services can label and test your valves, check the water heater and AC drains, and look over the electrics before you leave, through our [[villa maintenance|/services/villa-maintenance]] and [[apartment maintenance|/services/apartment-maintenance]] services. Our team works 8 AM to 8 PM, 7 days a week. [[Contact us|/contact]] with your travel dates and the type of home, and we will tell you what we can check.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I turn off the main electricity breaker before going on holiday?",
+        answer:
+          "Only if nothing needs power while you are away. If you are keeping the fridge, freezer, AC, router or timer lights on, leave the main breaker on and switch off or unplug individual items instead.",
+      },
+      {
+        question: "Is it safe to leave the water heater on while I travel?",
+        answer:
+          "There is no benefit in heating water nobody will use, so switch it off at its isolator. It takes a while to reheat when you get back, so turn it on as soon as you arrive.",
+      },
+      {
+        question: "Why does my home smell of drains after a holiday?",
+        answer:
+          "The water in floor traps that nobody uses can dry out, letting drain gas into the room. Refilling them with clean water usually stops it. If the smell comes back, a plumber should check for a blockage or a vent problem.",
+      },
+      {
+        question: "Should I tell my landlord or building management that I am travelling?",
+        answer:
+          "It helps to tell building management and security your dates and who may enter. If the building needs access for an emergency such as a leak from the flat above, they then know whom to call.",
+      },
+      {
+        question: "Do I need to close the main water valve for a weekend away?",
+        answer:
+          "It is a good habit for any trip, but most important for trips of a week or more. Closing it takes a minute and limits any leak to the water already in the pipes.",
+      },
+    ],
+    sources: [
+      {
+        label: "US EPA: A Brief Guide to Mold, Moisture and Your Home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+    ],
+    relatedServiceSlugs: ["villa-maintenance", "apartment-maintenance", "plumbing", "ac-maintenance-repair"],
+  },
+  {
+    slug: "damp-condensation-mould-dubai-apartment",
+    author: "maghaz",
+    title: "Damp, Condensation and Mould in Dubai Apartments: Causes and Fixes",
+    metaTitle: "Mould in a Dubai Apartment: Causes and Fixes",
+    description:
+      "Mould in your apartment in Dubai? Tell condensation from a leak or damp, what you can clean yourself, when to call a pro and how to stop it returning.",
+    keyword: "mold in apartment dubai",
+    published: "2026-12-23",
+    updated: "2026-12-23",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/ceiling-leak-stain-damage-dubai.jpg",
+      alt: "Brown water stain with flaking, bubbled paint on a white apartment ceiling next to a cornice",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Mould in an apartment in Dubai always comes from moisture: condensation where cold AC air meets warm, humid air, a leak from pipes, an AC drain or the unit above, or damp coming through walls and roofs. Clean small patches with detergent and water, find and fix the moisture source, then repaint with mould-resistant paint.",
+    keyTakeaways: [
+      "The U.S. EPA says the key to mould control is moisture control: cleaning without fixing the source only buys time.",
+      "Condensation forms on cold surfaces such as AC diffusers, ducts and pipes; a leak or penetrating damp shows up regardless of how you use the AC.",
+      "The EPA says you can usually clean mould yourself if the patch is smaller than about 10 square feet, roughly 3 by 3 feet.",
+      "The EPA advises keeping indoor relative humidity below 60%, ideally between 30% and 50%.",
+      "WHO links damp and mould in buildings to more respiratory symptoms, allergies and asthma.",
+    ],
+    sections: [
+      {
+        heading: "What causes mould in an apartment in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Mould in an apartment in Dubai grows wherever a surface stays damp, so the real question is where the water comes from. The U.S. Environmental Protection Agency (EPA) puts it simply: the key to mould control is moisture control.",
+          },
+          {
+            type: "p",
+            text: "In practice the moisture has one of three sources: condensation from the air inside the flat, a leak from a pipe, drain or the unit above, or damp coming in through the building itself. Each needs a different fix, which is why scrubbing the black spots and repainting rarely works for long.",
+          },
+          {
+            type: "p",
+            text: "It is worth dealing with early. The World Health Organization's guidelines on dampness and mould link damp buildings to increased respiratory symptoms, allergies and asthma, and WHO says the most important way to avoid these effects is to prevent persistent dampness and microbial growth on indoor surfaces and inside the building structure.",
+          },
+        ],
+      },
+      {
+        heading: "Is it condensation, a leak or damp?",
+        blocks: [
+          {
+            type: "p",
+            text: "You can usually tell condensation from a leak or damp by where the patch is, when it gets worse and whether the surface is cold. Compare what you see with this list.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Condensation: droplets or a fine film on cold surfaces such as AC diffusers, the ceiling around them, ducts, copper pipes and the corners of rooms near AC outlets. Mould spreads in spots over a wide area rather than from one point, and it gets worse when the AC runs hard and the air is humid.",
+              "Plumbing or AC drain leak: a patch that spreads out from one point, often with a brown tide mark, near a bathroom, kitchen, AC unit or the flat above. It grows whatever the weather and may get worse after someone showers or runs a machine.",
+              "Penetrating damp: water coming in from outside through a roof, terrace, balcony, cracked render or a badly sealed window frame. It appears on outside walls or top-floor ceilings and gets worse after rain or after the building's facade is washed.",
+              "Rising damp: moisture drawn up from the ground into walls. It is rare above the ground floor; in an apartment it is mostly a concern for ground-floor units and podium levels, with a damp band and salt marks along the bottom of the wall.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you are still unsure, try this simple check:",
+          },
+          {
+            type: "ol",
+            items: [
+              "Clean and dry the patch completely, then mark its edge lightly with a pencil.",
+              "Tape a square of cling film or foil tightly over part of the wall and leave it for a day or two.",
+              "If moisture forms on the room side of the film, the problem is condensation in the air. If the wall underneath is wet, the water is coming from inside the wall.",
+              "Watch the pencil line. A patch that keeps growing beyond it, especially without heavy AC use, points to a leak or damp.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A leak from the flat above needs a different first response. Our guide to [[water leaking from the ceiling in a Dubai apartment|/blog/ceiling-water-leak-dubai-apartment]] covers what to do and who to tell.",
+          },
+        ],
+      },
+      {
+        heading: "Why do Dubai apartments get so much condensation?",
+        blocks: [
+          {
+            type: "p",
+            text: "Dubai apartments get condensation because AC keeps indoor surfaces cold while the air around them, from outside, cooking or showers, is warm and humid. When humid air touches a surface colder than its dew point, the water in it turns into droplets.",
+          },
+          { type: "p", text: "The usual trouble spots are:" },
+          {
+            type: "ul",
+            items: [
+              "AC diffusers and grilles: very cold air leaves the diffuser and chills the surrounding ceiling. Warm air in the room, or humid air leaking into the ceiling void, condenses there, and mould often appears as a dark ring around the vent.",
+              "Ducts and refrigerant pipes: where insulation is torn, missing or poorly sealed, condensation forms on the duct or pipe and drips onto the ceiling board below. This is easy to mistake for a pipe leak.",
+              "AC drains: the indoor unit removes water from the air and sends it down a drain. If the drain is blocked, sagging or disconnected, that water soaks into the ceiling or wall. Our guide to [[a split AC leaking water indoors|/blog/split-ac-leaking-water-indoor-unit]] explains the causes and fixes.",
+              "Bathrooms without a working extract fan: many apartment bathrooms have no window, so the fan is the only way out for shower steam. A fan that is dead, clogged with dust or barely moving air leaves the ceiling, grout and silicone wet for hours.",
+              "Kitchens and laundry: cooking without the hood on, and drying clothes indoors, add a lot of water to the air.",
+              "Closed-up flats: an apartment left shut for weeks in the humid months with the AC off can get damp and musty, especially in wardrobes and behind furniture against outside walls.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What mould can you safely clean yourself?",
+        blocks: [
+          {
+            type: "p",
+            text: "You can usually clean small patches of mould on hard surfaces yourself: the EPA says that if the mouldy area is less than about 10 square feet, roughly a 3 by 3 foot patch, in most cases you can handle the job yourself.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Find and stop the source of moisture first, or the mould will be back.",
+              "Wear rubber gloves and avoid breathing in the dust or spores; open a window or run the extract fan.",
+              "Scrub mould off hard surfaces such as tiles, glass, sealed paintwork and metal grilles with detergent and water, as the EPA advises.",
+              "Dry the surface completely. The EPA notes that in most cases mould will not grow if damp materials are dried within 24 to 48 hours.",
+              "Bag up and throw away mouldy porous items you cannot clean properly. The EPA warns that absorbent or porous materials may need to be thrown away, because mould can grow into their gaps and be impossible to remove completely.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Do not paint or caulk over mould. The EPA says to clean the mould and dry the surface before painting, because paint applied over mouldy surfaces is likely to peel.",
+          },
+        ],
+      },
+      {
+        heading: "When should you call for leak detection or waterproofing?",
+        blocks: [
+          {
+            type: "p",
+            text: "Call a professional when the moisture is coming from inside the wall, floor or ceiling, or when the mould is too large or keeps coming back. Book a check if:",
+          },
+          {
+            type: "ul",
+            items: [
+              "The mould covers more than about 10 square feet. The EPA points people to its professional remediation guidance for larger areas and for extensive water damage.",
+              "The wall underneath the film test was wet, or the patch keeps spreading from one point.",
+              "There is mould or damp beside a shower, bath or kitchen sink, or on the ceiling below the flat above.",
+              "Tiles sound hollow, grout keeps cracking, or a damp patch appears in the room next to a bathroom.",
+              "Damp appears on an outside wall or top-floor ceiling after rain.",
+              "Mould returns within weeks of a thorough clean.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Hidden pipe leaks need [[leak detection|/services/leak-detection]] before anyone opens a wall; see how plumbers find [[hidden water leaks without breaking walls|/blog/water-leak-detection-hidden-leaks-dubai]]. Water coming through a bathroom floor, roof, terrace or balcony needs [[waterproofing|/services/waterproofing]], and our [[bathroom waterproofing guide|/blog/bathroom-waterproofing-dubai]] covers the signs. If the cause is the AC, our [[AC maintenance and repair|/services/ac-maintenance-repair]] technicians can clear the drain, repair duct and pipe insulation and check the diffusers. If you rent, report the problem to your landlord or building management before arranging work.",
+          },
+        ],
+      },
+      {
+        heading: "How do you stop mould coming back?",
+        blocks: [
+          {
+            type: "p",
+            text: "Mould stays away when the surface stays dry, so fix the cause, control humidity, and only then repaint.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Keep indoor humidity in check. The EPA advises keeping relative humidity below 60%, ideally between 30% and 50%. A cheap humidity meter tells you where you stand.",
+              "Run the bathroom fan or open the window when showering, as the EPA suggests, and leave the fan running for a while afterwards. Get a dead or weak extract fan repaired.",
+              "Use the cooker hood when cooking, and avoid drying laundry indoors without ventilation.",
+              "Keep the AC serviced so the drain is flushed and the insulation on ducts and pipes stays intact.",
+              "Leave a gap between furniture and outside walls, and keep wardrobe doors open now and then so air can move.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Repaint only after the cause is fixed and the wall or ceiling is clean and fully dry. In bathrooms, kitchens and around AC vents, a mould-resistant paint helps the surface resist new spots, but it will not stop mould if the moisture is still there. Our [[painting service|/services/painting]] can prepare and repaint the area once the repair is done.",
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services works across Dubai from 8 AM to 8 PM, 7 days a week. If you are not sure what is causing the mould in your apartment, [[contact us|/contact]] and a technician will check the source before recommending any work.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is mold in an apartment in Dubai a health risk?",
+        answer:
+          "It can be. WHO's guidelines on dampness and mould link damp, mouldy buildings to more respiratory symptoms, allergies and asthma, and to effects on the immune system. WHO notes that rising rates of asthma and allergies mean more people are susceptible, so clean small patches promptly and fix the moisture source.",
+      },
+      {
+        question: "Why is there mould around my AC vents?",
+        answer:
+          "The diffuser blows very cold air that chills the ceiling around it. When warm, humid air reaches that cold surface, it condenses and mould grows. Check the duct insulation, the seal around the diffuser and the AC settings.",
+      },
+      {
+        question: "Will a dehumidifier help?",
+        answer:
+          "It can, in rooms that stay humid, such as a windowless bathroom, a laundry room or a flat left shut up. Use a humidity meter and aim for the EPA's range of 30% to 50%. It will not fix a leak, so rule that out first.",
+      },
+      {
+        question: "Does mould-resistant paint stop mould?",
+        answer:
+          "It helps the paint surface resist mould, but it does not deal with moisture. If the wall is wet from a leak or condensation, mould will come back. The EPA advises against painting over mould: clean it and dry the surface first.",
+      },
+      {
+        question: "Can mould grow behind tiles or inside a false ceiling?",
+        answer:
+          "Yes. Mould can grow wherever materials stay damp, including the back of gypsum board and the void above a false ceiling. A musty smell with no visible mould is a reason to have the area checked.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA: A brief guide to mold, moisture and your home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "U.S. EPA: What are the basic mold cleanup steps?",
+        url: "https://www.epa.gov/mold/what-are-basic-mold-cleanup-steps",
+      },
+      {
+        label: "U.S. EPA: Mold cleanup in your home",
+        url: "https://www.epa.gov/mold/mold-cleanup-your-home",
+      },
+      {
+        label: "World Health Organization: WHO guidelines for indoor air quality: dampness and mould",
+        url: "https://www.who.int/publications/i/item/9789289041683",
+      },
+    ],
+    relatedServiceSlugs: ["waterproofing", "ac-maintenance-repair", "leak-detection", "painting"],
+  },
+  {
+    slug: "holiday-home-turnaround-checklist-dubai",
+    author: "maghaz",
+    title: "Holiday Home Maintenance in Dubai: A Between-Guest Checklist",
+    metaTitle: "Holiday Home Maintenance Checklist, Dubai",
+    description:
+      "Holiday home maintenance in Dubai: a between-guest checklist for AC, water heater, taps, lights, locks, appliances and balcony, plus what to log each time.",
+    keyword: "holiday home maintenance dubai",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/holiday-home-balcony-sea-view-dubai.jpg",
+      alt: "Holiday apartment living room with a lit floor lamp and curtains, and an open glass door onto a balcony with a white chair, a small table and a glass railing overlooking the sea",
+      width: 1920,
+      height: 1375,
+    },
+    quickAnswer:
+      "Between guests, run the AC on Cool and check its drain, switch the water heater on and look for drips, run every tap and flush every toilet, test the lights, sockets and smoke detectors, try every lock, start each appliance and check the balcony drain. Log what you found, and leave deeper checks to a monthly visit.",
+    keyTakeaways: [
+      "A turnaround maintenance check is a separate pass from cleaning: someone tests that things work, not that they look clean.",
+      "The faults guests notice first are AC that doesn't cool, no hot water, slow drains, dead bulbs and locks that won't open.",
+      "Run water into every drain and flush every toilet, because traps dry out while a unit stands empty.",
+      "Log each check with the date, what was found and what was fixed, so repeat faults show up early.",
+      "Smoke detector tests, filter cleaning in appliances, leak checks under sinks and sealant checks fit a monthly schedule rather than every turnaround.",
+    ],
+    sections: [
+      {
+        heading: "What does holiday home maintenance in Dubai involve between guests?",
+        blocks: [
+          {
+            type: "p",
+            text: "Holiday home maintenance in Dubai between guests is a short, fixed walk-through that tests every system a guest will use, so faults are found before check-in instead of in a review. It is not the same job as cleaning. A cleaner checks that a room looks right; a maintenance check makes sure the AC cools, the water runs hot, the doors lock and the appliances start.",
+          },
+          {
+            type: "p",
+            text: "The checklist below runs system by system, in the order most people walk a unit: AC first (so it has time to cool the rooms while you work), then water, electrics, locks, appliances and outside space. It suits an apartment or a villa, and the same list can be handed to a host, a property manager or a technician. For what a full clean covers, see [[what deep cleaning includes|/blog/deep-cleaning-dubai-what-included]].",
+          },
+          {
+            type: "p",
+            text: "If the unit is licensed as a holiday home, check the Department of Economy and Tourism's current standards for the safety items it must have. This article covers keeping things working, not licensing.",
+          },
+        ],
+      },
+      {
+        heading: "What should you check on the AC between guests?",
+        blocks: [
+          {
+            type: "p",
+            text: "Switch every AC unit on as soon as you arrive and confirm each one blows cold air and drains properly.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Set each unit to Cool at a normal setting and check the remote or thermostat responds. Replace weak remote batteries now rather than after a guest calls.",
+              "After a few minutes, hold your hand at the outlet: the air should be noticeably cold and the airflow even.",
+              "Open the front panel and look at the filter. If it is grey with dust, clean it. Our guide to [[AC vents and ducts|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]] explains what you can clean yourself and what needs a technician.",
+              "Check below the indoor unit and along the wall for drips or stains, which point to a blocked condensate drain.",
+              "Where you can reach it safely, check the drain outlet outside or on the balcony is running and not blocked.",
+              "Listen for rattles, clicks or a fan that runs without cooling, and note them in the log.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A unit that won't cool, leaks or smells musty needs more than a filter rinse. Our [[AC cleaning service|/services/ac-cleaning]] cleans the coil, fan and drain so the unit stays reliable through a busy season.",
+          },
+        ],
+      },
+      {
+        heading: "How do you check the water heater, taps and toilets?",
+        blocks: [
+          {
+            type: "p",
+            text: "Turn the water heater on early, then run every tap, shower and toilet once so you see leaks, slow drains and dry traps before a guest does.",
+          },
+          {
+            type: "ol",
+            items: [
+              "If the water heater was switched off between stays, switch it on first so it has time to heat. Check the heater and its valves for drips or rust marks.",
+              "Run hot and cold at every basin, sink and shower. Hot water should arrive at each one; weak flow often means a scaled aerator or shower head.",
+              "Watch each basin, shower and sink drain away. Standing water means a blockage starting.",
+              "Run water into every floor drain for a few seconds. In an empty unit the trap dries out and lets drain smells in; see [[why floor drains smell|/blog/floor-drain-smell-dubai]].",
+              "Flush every toilet, then check it stops filling. A cistern that keeps running wastes water and is often a worn flush valve or fill valve.",
+              "Look at the floor around each toilet and under the sinks for water.",
+              "Try the bidet spray and any mixer that guests use, since these are easy to miss.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If there is no hot water, or the heater trips the breaker, it needs a technician. See our [[water heater repair and maintenance|/services/water-heater]] page.",
+          },
+        ],
+      },
+      {
+        heading: "Which electrical checks matter before each check-in?",
+        blocks: [
+          {
+            type: "p",
+            text: "Switch every light on, test the sockets guests will use, and press the test button on each smoke detector you can reach.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Lights: every ceiling light, lamp, mirror light and balcony light. Replace dead bulbs and note any that flicker.",
+              "Sockets: bedside sockets, desk and kitchen sockets, and any USB outlets. A phone charger is a quick tester.",
+              "Switches and dimmers: loose, cracked or hot to the touch means an electrician should look at it.",
+              "Distribution board: check that nothing has tripped. A breaker that trips again after a reset is a fault to report, not to keep resetting.",
+              "Smoke detectors: press the test button and listen for the alarm. Replace the battery if it chirps or the test is weak.",
+              "Safety equipment: check that anything the unit provides, such as a fire extinguisher, fire blanket or first aid kit, is in place and has not been used.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you check door locks and smart locks?",
+        blocks: [
+          {
+            type: "p",
+            text: "Lock and unlock every door from both sides, and on a smart lock check the battery and the backup way in.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Open and lock the main door with the key and, if fitted, the code, card or app. The bolt should move fully without lifting or pushing the door.",
+              "Check the smart lock's battery level and replace batteries before they run low. Guests can't be left outside with a flat lock.",
+              "Confirm the backup key or mechanical override works and is stored where your team can reach it.",
+              "Reset or expire the previous guest's access code.",
+              "Lock and unlock the balcony door, bedroom and bathroom doors. A bathroom lock that sticks can trap a guest.",
+              "Check door closers, hinges and handles for looseness, and that windows and sliding doors close and latch.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Loose handles, sticking latches and worn cylinders are small jobs for our [[handyman team|/services/handyman]], usually done in the same visit as other repairs.",
+          },
+        ],
+      },
+      {
+        heading: "What appliance checks should you do between guests?",
+        blocks: [
+          {
+            type: "p",
+            text: "Start each appliance briefly and look at the parts that wear out with heavy use: seals, filters, knobs and doors.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Fridge and freezer: cold inside, door seals closing all the way round, no water pooling underneath.",
+              "Hob and oven: each burner or zone lights or heats, the oven heats and its light works, knobs are firm.",
+              "Microwave, kettle and coffee machine: each one powers on and the door or lid closes properly.",
+              "Washing machine and dishwasher: the door seal is intact, the door locks, and nothing is left in the drum or filter.",
+              "Extractor hood and bathroom fans: they run, and the fan is not unusually noisy.",
+              "TV and Wi-Fi router: both power on and the remote works. These are not maintenance items, but they are among the first things guests try.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check on the balcony and pool?",
+        blocks: [
+          {
+            type: "p",
+            text: "Check that outside space is safe and drains freely; leave pool water testing to the pool routine.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Balcony drain: clear sand, leaves and litter so rain and AC water can run away.",
+              "Railings and glass panels: firm, with no loose fixings or cracked glass.",
+              "Sliding door track: free of sand so the door runs smoothly and locks.",
+              "Outdoor furniture: no broken chairs or wobbly tables, and nothing light enough to blow off the balcony.",
+              "Pool, if there is one: the water looks clear, the pump is running and any gate or cover closes. Use our [[villa pool maintenance checklist|/blog/pool-maintenance-checklist-dubai-villa]] for testing and cleaning.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you log after every turnaround?",
+        blocks: [
+          {
+            type: "p",
+            text: "Log enough to show what was checked, what was wrong and what was done, so a pattern shows up before it becomes a complaint.",
+          },
+          {
+            type: "ul",
+            items: [
+              "The date, the unit and who did the check.",
+              "Each fault found, with a photo, and whether it was fixed on the spot or needs a technician.",
+              "Consumables replaced: bulbs, remote and lock batteries, smoke detector batteries.",
+              "Anything guests reported during their stay, even if it seemed fine on the day.",
+              "The next date for each monthly task below.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A shared spreadsheet or a form on a phone is enough. When the same AC unit leaks twice in a month, or the same toilet keeps running, the log tells you it is time for a proper repair rather than another quick fix.",
+          },
+        ],
+      },
+      {
+        heading: "Which tasks belong on a monthly schedule instead?",
+        blocks: [
+          {
+            type: "p",
+            text: "Anything that takes longer than a few minutes, or only changes slowly, fits a monthly visit better than a busy turnaround.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Test every smoke detector, including ones that need a ladder.",
+              "Look under sinks, behind toilets and around the water heater with a torch for slow leaks, damp or corrosion.",
+              "Check the sealant around showers, baths and basins for gaps or black mould.",
+              "Clean washing machine, dishwasher and extractor hood filters.",
+              "Descale aerators and shower heads where flow has dropped.",
+              "Tighten loose fittings: towel rails, curtain rails, cabinet hinges and handles.",
+              "Clean or check AC filters on every unit, including rooms that were not used.",
+              "Run water in all drains and flush toilets if the unit has been empty for weeks.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Professional AC cleaning, water heater servicing and pool equipment checks sit on a longer cycle again. Our [[holiday home maintenance service|/services/holiday-home-maintenance]] can take on the monthly visits, and a [[maintenance contract|/maintenance-contracts]] keeps them scheduled across several units.",
+          },
+          {
+            type: "p",
+            text: "If you manage a holiday home from abroad or have more units than time, Top Tier Technical Services can group the repairs from your log into one visit. [[Contact us|/contact]] with your booking gaps and the faults you have logged.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should the cleaning team do the maintenance checks?",
+        answer:
+          "They can do the quick ones, such as trying lights, running taps and noting drips, if they have a written list. Faults should be passed to someone who can fix them, and electrical, AC and water heater problems need a technician.",
+      },
+      {
+        question: "How do you look after a holiday home that stays empty for weeks?",
+        answer:
+          "Visit at least once between long gaps to run the taps, flush the toilets, run water into floor drains, start the AC and check for leaks. Before the next guest arrives, do the full turnaround check, because faults can develop while nobody is there.",
+      },
+      {
+        question: "What spare items should a holiday home keep?",
+        answer:
+          "Keep spare bulbs for each fitting, batteries for remotes, smoke detectors and the smart lock, a spare key in a secure place, and a few basic tools. That lets most small faults be fixed during the turnaround.",
+      },
+      {
+        question: "What should I do if a guest reports a fault mid-stay?",
+        answer:
+          "Ask for a photo or a short video, check the log to see whether it has happened before, and arrange a repair at a time that suits the guest. Record it, so the next turnaround check confirms it is fixed.",
+      },
+      {
+        question: "Which turnaround faults need a professional rather than a quick fix?",
+        answer:
+          "AC units that don't cool or keep leaking, no hot water, breakers that trip again after a reset, hot or cracked sockets and switches, and leaks you can't trace. These are safety or damage risks, not jobs to patch between guests.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["holiday-home-maintenance", "deep-cleaning", "ac-cleaning", "handyman"],
+  },
+  {
+    slug: "year-end-landlord-maintenance-checklist-dubai",
+    author: "maghaz",
+    title: "Year-End Landlord Maintenance Checklist for Dubai",
+    description:
+      "A year-end landlord maintenance checklist for Dubai: what to inspect in occupied units, how to plan next year by season, records to keep and tenant access.",
+    keyword: "landlord maintenance checklist dubai",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/property-agent-tablet-inspecting-empty-room-dubai.jpg",
+      alt: "Man in a suit holding a tablet and looking up at the ceiling while inspecting a room",
+      width: 1600,
+      height: 1066,
+    },
+    quickAnswer:
+      "Once a year, a Dubai landlord should inspect each occupied unit: service the AC, check the water heater, the waterproofing and sealant in wet areas, the electrical distribution board and the smoke detectors, and, in a villa, the water tank. Then plan next year's work by season, keep dated photos and invoices, and agree access with the tenant.",
+    keyTakeaways: [
+      "A yearly inspection of an occupied unit covers the AC, water heater, wet-area waterproofing and sealant, electrical distribution board, smoke detectors and, in villas, the water tank.",
+      "Under Article 16 of Dubai Law No. 26 of 2007, the landlord is responsible for the property's maintenance works and for repairing any defect or damage, unless the landlord and tenant have agreed otherwise.",
+      "Article 19 of the same law says the tenant may not carry out maintenance works without the landlord's permission.",
+      "Plan the next year around Dubai's seasons: AC work before the summer heat, roofs, terraces and drains before the rainy months.",
+      "Dated photos, invoices and service reports for each unit make repairs, renewals and handovers easier to settle.",
+    ],
+    sections: [
+      {
+        heading: "Why should Dubai landlords do a year-end maintenance review?",
+        blocks: [
+          {
+            type: "p",
+            text: "A year-end review lets you catch small faults in an occupied unit before they become expensive repairs or tenant complaints. This landlord maintenance checklist in Dubai is for owners of apartments and villas that are let and lived in, not empty units between tenancies. If you are preparing a unit for a new tenant, our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] and our guide to [[move-out repairs|/blog/move-out-repairs-dubai]] cover that stage.",
+          },
+          {
+            type: "p",
+            text: "Tenants often live with a slow drain, a weak AC or a cracked bead of sealant without reporting it. A single planned visit once a year shows you the real condition of the unit, gives you a list of jobs to schedule, and starts next year's records with a clear baseline.",
+          },
+        ],
+      },
+      {
+        heading: "What should a yearly inspection of an occupied unit cover?",
+        blocks: [
+          {
+            type: "p",
+            text: "Cover the systems that fail quietly and cause the most damage when they do: cooling, hot water, wet areas, electrics and fire detection, plus the water tank in a villa.",
+          },
+          { type: "h3", text: "AC units" },
+          {
+            type: "p",
+            text: "Have every indoor and outdoor unit serviced, with the coils, filters and condensate drains cleaned and checked. Ask the technician to note anything that is wearing out, such as a noisy fan or a unit that struggles to reach the set temperature, so you can budget for it before summer. Our [[AC maintenance and repair team|/services/ac-maintenance-repair]] can do this as part of the visit.",
+          },
+          { type: "h3", text: "Water heater" },
+          {
+            type: "p",
+            text: "Look for rust or drips at the base and around the fittings, check that the safety valve is not leaking, and ask the tenant whether the hot water has become slower or less hot. Note the age and brand of the heater, so a replacement can be planned rather than forced on you by a failure.",
+          },
+          { type: "h3", text: "Waterproofing and sealant in wet areas" },
+          {
+            type: "ul",
+            items: [
+              "Silicone sealant around showers, bathtubs, basins and kitchen worktops: look for black mould, gaps or sealant that has lifted.",
+              "Grout in shower areas: look for cracks or missing sections.",
+              "Ceilings and walls next to bathrooms: look for stains, bubbling paint or damp patches.",
+              "Floor drains: run water and check it drains away quickly.",
+              "Balconies and, in villas, the roof and terraces: look for cracks, lifting edges and standing water.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Resealing a shower is a small job. Water that has been getting behind the tiles for months is not.",
+          },
+          { type: "h3", text: "Electrical distribution board" },
+          {
+            type: "p",
+            text: "Ask a qualified electrician to check the distribution board (DB) for scorch marks, loose or warm connections, missing labels and breakers that trip often. Ask the tenant whether any breaker trips regularly and when it happens, because that points the electrician to the right circuit.",
+          },
+          { type: "h3", text: "Smoke detectors" },
+          {
+            type: "p",
+            text: "Press the test button on each detector, and check that none has been covered, painted over or taken down. Follow the manufacturer's instructions for batteries and replacement. In an apartment building the detectors may be part of the building's fire alarm system, so report any fault to building management rather than disconnecting it.",
+          },
+          { type: "h3", text: "Water tank (villas)" },
+          {
+            type: "p",
+            text: "Check the lid, the float valve and the visible pipework, and confirm when the tank was last cleaned. Our guide to the [[signs your water tank needs cleaning|/blog/signs-your-water-tank-needs-cleaning]] explains what to look for and how often to clean it.",
+          },
+        ],
+      },
+      {
+        heading: "How do you arrange access with the tenant?",
+        blocks: [
+          {
+            type: "p",
+            text: "Agree a date in writing, explain what will be checked and keep the visit as short as you can.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Read your tenancy contract for any terms on access and inspections.",
+              "Message the tenant with two or three possible dates, the expected duration and the purpose of the visit.",
+              "Ask them to list any problems in advance, so the right trades come on the same day.",
+              "Book the technicians for one visit, ideally the AC, plumbing and electrical checks together.",
+              "On the day, check each item on the list and photograph what you find.",
+              "Send the tenant a short summary afterwards, with the dates of any follow-up work.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Tenants are more willing to give access when the visit is planned, short and clearly about keeping the home in good order.",
+          },
+        ],
+      },
+      {
+        heading: "How should you plan next year's landlord maintenance in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Plan the year around two pressures: the long summer, when the AC works hardest, and the rainy months, when roofs, terraces and drains are tested.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Year end (now): the yearly inspection above, plus any resealing, waterproofing and electrical repairs it turns up.",
+              "Spring: AC servicing before the heat arrives. Our [[pre-summer AC service checklist|/blog/pre-summer-ac-service-checklist-dubai]] covers what the service should include.",
+              "Summer: deal quickly with tenant reports of weak cooling or AC leaks, because a unit that struggles in summer gets worse, not better. Ask tenants to clean washable filters regularly.",
+              "Before the rainy months: clear roof and balcony drains, check terraces and window seals, and repair cracks in external walls.",
+              "Through the year: book recurring jobs, such as water tank cleaning in villas and pest control, on fixed dates so they don't depend on someone remembering.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Put the dates in one calendar for all your units. If you own several properties, grouping visits by building or area saves time for you and your tenants.",
+          },
+        ],
+      },
+      {
+        heading: "What maintenance records should a landlord keep?",
+        blocks: [
+          {
+            type: "p",
+            text: "Keep a simple file for each unit with dated photos, invoices and reports, so you can show what was done and when.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Dated photos of each room, the wet areas, the DB and each AC unit from the yearly inspection.",
+              "Invoices and service reports for every job, with the company name and what was done.",
+              "The make, model and installation date of each AC unit and water heater, plus any manufacturer's warranty papers.",
+              "A log of tenant reports: the date, the problem and when it was fixed.",
+              "Your written messages with the tenant about access and repairs.",
+            ],
+          },
+          {
+            type: "p",
+            text: "These records help when a tenancy is renewed or ends, when you sell, and when you compare quotes, because you can see which units keep needing the same repair.",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for maintenance under Dubai tenancy law?",
+        blocks: [
+          {
+            type: "p",
+            text: "Unless the landlord and tenant have agreed otherwise, the landlord is responsible for maintenance during the tenancy.",
+          },
+          {
+            type: "p",
+            text: "Dubai's tenancy law is Law No. 26 of 2007 regulating the relationship between landlords and tenants. Article 16 makes the landlord responsible for the property's maintenance works and for repairing any defect or damage, unless the landlord and tenant have agreed otherwise.",
+          },
+          {
+            type: "p",
+            text: "Article 19 sets out the tenant's side: the tenant may not carry out maintenance works without the landlord's permission. So a tenant who notices a fault should report it to the landlord rather than arrange the repair.",
+          },
+          {
+            type: "p",
+            text: "In practice, your tenancy contract decides the split for items such as AC filter cleaning or minor repairs, so write it down clearly. For what a tenant must put right at the end of a tenancy, see our guide to [[move-out repairs in Dubai|/blog/move-out-repairs-dubai]]. This is general information, not legal advice.",
+          },
+        ],
+      },
+      {
+        heading: "Should you handle it yourself or use a maintenance contract?",
+        blocks: [
+          {
+            type: "p",
+            text: "If you own one unit and live nearby, you can arrange the yearly visit yourself. With several units, a contract keeps the inspections and seasonal jobs on a fixed schedule.",
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services offers [[property maintenance|/services/property-maintenance]] for landlords in Dubai, covering [[apartments|/services/apartment-maintenance]] and [[villas|/services/villa-maintenance]]. Our [[maintenance contracts|/maintenance-contracts]] put the visits in this checklist on a plan, and our guide to [[annual maintenance contracts|/blog/annual-maintenance-contract-dubai]] explains what a good one should include. To book a year-end inspection, [[contact us|/contact]]. We work from 8 AM to 8 PM, 7 days a week.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When is the best time of year for a landlord inspection in Dubai?",
+        answer:
+          "The cooler months work well. Technicians are less busy than in summer, tenants are more comfortable with the AC off for a while, and you have time to fix anything before the heat and the next tenancy renewal.",
+      },
+      {
+        question: "Do I need to inspect a unit if the tenant hasn't reported any problems?",
+        answer:
+          "Yes. Many faults, such as failing sealant, a slow leak under a sink or a water heater starting to rust, don't bother a tenant enough to report. A yearly visit finds them while they are still small repairs.",
+      },
+      {
+        question: "Who pays for AC servicing in a rented property in Dubai?",
+        answer:
+          "Under Article 16 of Law No. 26 of 2007, maintenance falls to the landlord unless the parties agree otherwise. Many tenancy contracts set out who handles routine items such as AC servicing, so check yours and agree it in writing.",
+      },
+      {
+        question: "Can a tenant arrange repairs themselves?",
+        answer:
+          "Article 19 of Law No. 26 of 2007 says the tenant may not carry out maintenance works without the landlord's permission. A tenant should report the problem in writing and agree the repair with the landlord first. For a specific dispute, take legal advice.",
+      },
+      {
+        question: "How long should I keep maintenance records for a rental unit?",
+        answer:
+          "Keep them at least for the whole tenancy, and keep records for each AC unit and water heater for as long as you own the equipment. They show its age and repair history when you decide whether to repair or replace it.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Law No. (26) of 2007 regulating the relationship between landlords and tenants (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["apartment-maintenance", "villa-maintenance", "property-maintenance", "ac-maintenance-repair"],
+  },
+  {
+    slug: "refresh-kitchen-bathroom-without-renovation-dubai",
+    author: "maghaz",
+    title: "Kitchen and Bathroom Refresh in Dubai Without a Full Renovation",
+    metaTitle: "Kitchen and Bathroom Refresh in Dubai",
+    description:
+      "A kitchen or bathroom refresh in Dubai: the jobs that change the most for the least disruption, the right order, and when you need a renovation instead.",
+    keyword: "kitchen bathroom refresh dubai",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/bathroom-fittings-plumber-new-vanity-dubai.jpg",
+      alt: "Technician kneeling to fit a new wooden vanity unit with a white basin and black tap in a white-tiled bathroom",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "You can refresh a tired kitchen or bathroom without a full renovation by resealing silicone, regrouting, changing taps, shower heads and handles, adjusting or repainting cabinet doors, repainting with a moisture-resistant paint, updating lights, and replacing just the vanity or worktop. A refresh only works if nothing underneath is leaking or loose.",
+    keyTakeaways: [
+      "New silicone, clean grout, new taps and handles, and fresh paint change how a room looks more than almost anything else, with little disruption.",
+      "Replacing one large item, such as the vanity or the worktop, keeps the existing plumbing, tiles and cabinets in place.",
+      "The U.S. EPA says the key to mould control is moisture control, and advises against painting or caulking over mouldy surfaces.",
+      "WaterSense-labelled showerheads use no more than 2.0 gallons (about 7.6 litres) per minute.",
+      "Hidden leaks, failed waterproofing and loose tiles over a large area need repair or renovation, not a refresh.",
+    ],
+    sections: [
+      {
+        heading: "What does a kitchen and bathroom refresh in Dubai involve?",
+        blocks: [
+          {
+            type: "p",
+            text: "A kitchen and bathroom refresh in Dubai means replacing the surfaces and fittings that look worn while keeping the layout, pipes, waterproofing and most of the tiles. A full renovation strips the room back. A refresh works on what you see and touch every day: sealant lines, grout, taps, handles, cabinet doors, paint and lights.",
+          },
+          {
+            type: "p",
+            text: "It suits a kitchen or bathroom that works but looks tired: yellowed silicone, dull grout, dated taps, chipped cabinet doors, stained ceilings. Most of the jobs take a day or two each, and you can usually keep using the rest of the home while they are done.",
+          },
+        ],
+      },
+      {
+        heading: "Which jobs give the most change for the least disruption?",
+        blocks: [
+          {
+            type: "p",
+            text: "Start with the jobs that touch the most visible surfaces and need the least demolition. Roughly in order of impact against disruption:",
+          },
+          { type: "h3", text: "1. Reseal the silicone" },
+          {
+            type: "p",
+            text: "Old silicone around the bath, shower tray, basin and worktop goes yellow, black or peels away, and it makes a clean room look dirty. Cutting it out, cleaning and drying the joint and running a new bead of sanitary silicone is one of the quickest visible improvements. Leave the shower unused for the full cure time printed on the cartridge. If the old silicone was black with mould, find out why the joint stays wet before you reseal.",
+          },
+          { type: "h3", text: "2. Regrout, if the tiles are sound" },
+          {
+            type: "p",
+            text: "Clean, even grout makes old tiles look newer. It only works if the tiles themselves are firmly bonded. Our guide to [[regrouting vs retiling|/blog/regrouting-vs-retiling-dubai]] explains how to check, and our [[tiling service|/services/tiling]] does both.",
+          },
+          { type: "h3", text: "3. Change taps, shower heads and hardware" },
+          {
+            type: "p",
+            text: "A new mixer, shower set, towel rail and cabinet handles in one matching finish give the room a new look for a small amount of work. When you choose a shower head, check its flow rate. The U.S. EPA's WaterSense label goes only to showerheads that use no more than 2.0 gallons (about 7.6 litres) per minute. A lower-flow head uses less water. If your current taps are crusted with scale, read our guide to [[hard water damage to taps and showers|/blog/hard-water-dubai-taps-heaters]] first, so the new ones last.",
+          },
+          { type: "h3", text: "4. Adjust, repaint or re-face cabinet doors" },
+          {
+            type: "p",
+            text: "Kitchen carcasses usually outlast the doors. Before you replace anything, check whether the cabinets just need adjusting.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Adjust: doors that sag, rub or won't close are often fixed by adjusting or replacing the hinges.",
+              "Repaint: sound doors can be cleaned, sanded, primed and repainted with a paint made for cabinets.",
+              "Re-face: new doors and drawer fronts fitted to the existing carcasses change the whole look without removing the worktop or plumbing.",
+              "Replace hardware: new handles and soft-close hinges make old cabinets feel newer.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[carpentry team|/services/carpentry]] repairs and adjusts kitchen and wardrobe cabinets, including doors, drawers and hinges. If grease is the main problem, see our [[kitchen deep cleaning guide|/blog/kitchen-deep-cleaning-dubai]] before you decide to repaint.",
+          },
+          { type: "h3", text: "5. Repaint walls and ceilings with a moisture-resistant paint" },
+          {
+            type: "p",
+            text: "Steam and cooking vapour make kitchen and bathroom paint stain, blister and peel sooner than in other rooms. Use a paint sold for kitchens and bathrooms, in a washable finish. Don't paint over mould: the U.S. EPA advises against painting or caulking mouldy surfaces, says to clean up the mould and dry the surface first, and warns that paint applied over mouldy surfaces is likely to peel. Our guide to [[how long interior paint lasts|/blog/how-long-does-interior-paint-last-dubai]] covers when to repaint, and our [[painting service|/services/painting]] handles the work.",
+          },
+          { type: "h3", text: "6. Swap the lighting" },
+          {
+            type: "p",
+            text: "Brighter, better-placed lights make a kitchen easier to work in and a bathroom look cleaner. Replacing a fitting on the same point is a small job. Under-cabinet lights or a lit mirror may need a new supply. In bathrooms, use fittings made for wet rooms and have an electrician do the work.",
+          },
+          { type: "h3", text: "7. Replace one big item: the vanity or the worktop" },
+          {
+            type: "p",
+            text: "Replacing only the vanity unit in a bathroom, or only the worktop in a kitchen, gives a large visual change while the tiles, cabinets and pipework stay where they are. Measure the old unit and the positions of the waste and supply pipes first. A replacement that fits the same footprint avoids moving pipes and retiling.",
+          },
+        ],
+      },
+      {
+        heading: "In what order should refresh jobs be done?",
+        blocks: [
+          {
+            type: "p",
+            text: "Work from the top down and from dirty jobs to clean ones, so each finished surface is not damaged by the next trade.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Check for leaks, loose tiles and damp before anything else (see the next section).",
+              "Do any electrical and plumbing changes, such as new light points or moving a tap.",
+              "Fit the new vanity or worktop.",
+              "Regrout and repair tiles.",
+              "Paint ceilings, then walls.",
+              "Fit taps, shower heads, cabinet doors, handles and light fittings.",
+              "Reseal the silicone last, once everything else is fixed in place.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you stop a refreshed bathroom going mouldy again?",
+        blocks: [
+          {
+            type: "p",
+            text: "Control the moisture, because new paint, grout and silicone will go black again if the room stays damp. The U.S. EPA says the key to mould control is moisture control. Its advice includes:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Run the bathroom fan or open a window when you shower.",
+              "Use exhaust fans in bathrooms and kitchens that take the moist air outside.",
+              "Fix leaks and water problems as soon as you find them.",
+              "Keep indoor humidity below 60%, ideally between 30% and 50%.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the extract fan runs but the mirror still stays misted long after a shower, have the fan and its duct checked as part of the refresh.",
+          },
+        ],
+      },
+      {
+        heading: "When is a refresh not enough?",
+        blocks: [
+          {
+            type: "p",
+            text: "A refresh is not enough when the problem is under the surface, because new finishes over a hidden fault will fail again. Stop and repair first if you find:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Signs of a hidden leak: stains on the ceiling below, damp skirting, a musty smell, or a water meter that moves with every tap off. Our guide to [[finding hidden leaks|/blog/water-leak-detection-hidden-leaks-dubai]] explains how plumbers locate them.",
+              "Failed waterproofing in the shower or bathroom floor. Read about the [[signs of failed bathroom waterproofing|/blog/bathroom-waterproofing-dubai]] before spending money on new finishes.",
+              "Loose or hollow-sounding tiles over a large area, which point to a failed bond or a moving base rather than worn grout.",
+              "Swollen or soft cabinet bases under the sink, which usually mean water has been getting in for some time.",
+              "A layout that doesn't work, such as too little worktop or a shower in the wrong place.",
+            ],
+          },
+          {
+            type: "p",
+            text: "In these cases the room needs repair, and sometimes a full renovation. Our [[renovation and fit-out service|/services/renovation-fit-out]] coordinates the trades, from plumbing and waterproofing to tiling and joinery.",
+          },
+        ],
+      },
+      {
+        heading: "Do you need permission to refresh a kitchen or bathroom in a Dubai apartment?",
+        blocks: [
+          {
+            type: "p",
+            text: "Often yes, so check with your building management and, if you rent, your landlord before any work starts.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Tenants: Article 19 of Dubai Law No. 26 of 2007 says tenants may not carry out maintenance works without the landlord's permission. Get the landlord's consent in writing and keep a copy. This is general information, not legal advice.",
+              "Owners in apartment buildings: check with building management first. Many buildings set their own rules for contractor access, working hours and noisy work.",
+              "Everyone: tell the neighbours below if water will be turned off, and protect lifts and corridors when materials come in.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services works in Dubai from 8 AM to 8 PM, 7 days a week. To plan a kitchen or bathroom refresh, [[contact us|/contact]] and a technician will check the room and tell you which jobs it needs.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I refresh a bathroom without removing the tiles?",
+        answer:
+          "Yes, if the tiles are firmly bonded and there is no leak. New grout and silicone, new taps and a shower head, fresh paint on the ceiling and a new vanity or mirror can change the room while the tiles stay. Hollow, loose or cracked tiles are a different job.",
+      },
+      {
+        question: "Can you paint over bathroom or kitchen tiles?",
+        answer:
+          "Tile paints exist, but painted tiles wear quickly where water and cleaning are constant, such as inside a shower or behind a sink. A deep clean and regrout usually last longer on wet walls. Painted tiles are more practical on dry areas away from direct water.",
+      },
+      {
+        question: "Is it cheaper to replace kitchen cabinet doors than the whole kitchen?",
+        answer:
+          "Usually, because the carcasses, worktop, sink and plumbing stay where they are. It only makes sense if the carcasses are sound. Swollen or soft cabinet bases, especially under the sink, should be repaired or replaced first.",
+      },
+      {
+        question: "How long does a kitchen or bathroom refresh take?",
+        answer:
+          "It depends on how many jobs you combine. Resealing, changing taps or fitting new handles are short jobs. Regrouting, painting and fitting a new vanity or worktop take longer, and each product needs its curing or drying time before the room is used.",
+      },
+      {
+        question: "Should I refresh before moving out of a rented flat?",
+        answer:
+          "Only with the landlord's written consent, and check your tenancy contract first. Cleaning and minor repairs are a different matter from changing fittings or finishes, which the landlord has to agree to.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA, A Brief Guide to Mold, Moisture and Your Home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+      {
+        label: "U.S. EPA, What are the main ways to control moisture in your home?",
+        url: "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+      },
+      {
+        label: "U.S. EPA WaterSense, Specification for Showerheads",
+        url: "https://www.epa.gov/sites/default/files/2018-07/documents/ws-products-specification-showerheads-v1-1.pdf",
+      },
+      {
+        label: "Dubai Law No. 26 of 2007 (Dubai Legislation Portal)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      },
+    ],
+    relatedServiceSlugs: ["renovation-fit-out", "tiling", "painting", "carpentry"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
