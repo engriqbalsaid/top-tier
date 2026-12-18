@@ -31,7 +31,6 @@ import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
-import { Testimonials } from "@/components/home/Testimonials";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
 import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
@@ -263,7 +262,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
       <AreaPhotos areaSlug={area.slug} areaName={area.name} />
       <ServiceProcess service={service} />
       <ServiceBrands slug={service.slug} />
-      <Testimonials limit={6} />
+      <Testimonials limit={6} topic={service.slug.includes("painting") ? "painting" : undefined} />
       <ServiceFAQ
         service={{ ...service, faqs: [] }}
         areaName={area.name}
@@ -321,7 +320,6 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
 
       <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />
       <ServiceCTA service={service} />
-      <Testimonials limit={6} topic={service.slug.includes("painting") ? "painting" : undefined} />
       <QuoteSection />
     </>
   );
