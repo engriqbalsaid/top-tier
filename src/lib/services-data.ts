@@ -2741,7 +2741,7 @@ export const services: Service[] = [
       {
         question: "What is included in AC cleaning?",
         answer:
-          "AC cleaning covers the filters, indoor and outdoor coils, drain tray and blower, and clearing the condensate drain. For ducted systems we can also clean the grilles and, with our AC duct cleaning service, the ducts themselves.",
+          "AC cleaning covers the filters, indoor and outdoor coils, drain tray and blower, and clearing the condensate drain. For ducted systems we can also clean the grilles and, with our [[AC duct cleaning|/areas/ac-duct-cleaning-services-al-barari]] service, the ducts themselves.",
       },
       {
         question: "How often should I clean my AC in Dubai?",
