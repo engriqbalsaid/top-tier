@@ -25,6 +25,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
+import { Testimonials } from "@/components/home/Testimonials";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
 import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
@@ -32,7 +33,7 @@ import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 import { stripRichText, renderRichText } from "@/lib/rich-text";
 import { dubaiCity } from "@/lib/schema";
@@ -73,7 +74,7 @@ export async function generateMetadata(
   }
   const foundService = getServiceBySlug(slug);
   const foundArea = getAreaBySlug(areaSlug);
-  if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) return {};
+  if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) return notFoundMetadata;
   const service = localize(lang, foundService);
   const area = localize(lang, foundArea);
   const t = (text: string, params?: Record<string, string | number>) => translate(lang, text, params);
@@ -261,6 +262,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
       <AreaPhotos areaSlug={area.slug} areaName={area.name} />
       <ServiceProcess service={service} />
       <ServiceBrands slug={service.slug} />
+      <Testimonials limit={6} />
       <ServiceFAQ
         service={{ ...service, faqs: [] }}
         areaName={area.name}

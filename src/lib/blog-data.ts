@@ -6676,7 +6676,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "To book a cooker repair, send a photo of the cooker and its model label, say whether it runs on gas or electricity and describe the fault, then [[contact us|/contact]]. We diagnose first and confirm the price before work starts.",
+            text: "To book a cooker repair, send a photo of the cooker and its model label, say whether it runs on gas or electricity and describe the fault, then [[contact us|/contact]]. We diagnose first and confirm the price before work starts. What the visit covers is set out on our [[cooker and oven repair|/services/appliance-repair/oven-cooker-repair]] page.",
           },
         ],
       },

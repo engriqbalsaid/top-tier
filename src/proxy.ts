@@ -52,6 +52,8 @@ const legacyPaths: Record<string, string> = {
   "/ar/المدونة/سخان-المياه-يتسرب-من-الأسفل": "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل",
   "/ar/اعمال-البلاط/تستبدال-واصلاط-البلاط/خدمات": "/ar/استبدال-واصلاح-البلاط/خدمات",
   "/services/electrical-dubai/home-rewiring": "/services/home-rewiring-dubai",
+  // Never published; Search Console and audits still request it. The service page carries the AC prices.
+  "/blog/ac-maintenance-cost-dubai": "/services/ac-maintenance-repair-dubai",
 };
 
 const decodePath = (path: string) => {

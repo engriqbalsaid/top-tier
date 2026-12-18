@@ -14,7 +14,7 @@ import { absoluteImageUrl, getPostBySlug, getPublishedPosts, getRelatedPosts, he
 import { getServiceBySlug } from "@/lib/services-data";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize } from "@/i18n/translate";
 import { siteConfig } from "@/lib/site-config";
 import { organizationRef } from "@/lib/schema";
@@ -32,7 +32,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/blog/[slug]">):
   const { lang, slug } = await props.params;
   if (!isLocale(lang)) return {};
   const found = getPostBySlug(slug);
-  if (!found) return {};
+  if (!found) return notFoundMetadata;
   const post = localize(lang, found);
 
   const base = buildMetadata({

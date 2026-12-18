@@ -26,9 +26,10 @@ import { ServiceGuides } from "@/components/services/ServiceGuides";
 import { getGuidesForService } from "@/lib/service-guides";
 import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 import { dubaiCity } from "@/lib/schema";
 import { withContentOverride } from "@/i18n/seo-overrides";
@@ -44,7 +45,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/services/[slug]
   const { lang, slug } = await props.params;
   if (!isLocale(lang)) return {};
   const found = getServiceBySlug(slug);
-  if (!found) return {};
+  if (!found) return notFoundMetadata;
   const service = localize(lang, found);
 
   const pageTitle =
@@ -131,6 +132,7 @@ export default async function ServicePage(props: PageProps<"/[lang]/services/[sl
       <ServiceVideos slug={service.slug} />
       <ServiceGuides guides={guides} shortTitle={service.shortTitle} />
       <RelatedServices services={related} />
+      <Testimonials limit={6} />
       <ServiceFAQ service={service} />
       <ServiceAreas slug={service.slug} shortTitle={service.shortTitle} />
       <ServiceGallery images={getServiceGalleryImages(service)} shortTitle={service.shortTitle} />

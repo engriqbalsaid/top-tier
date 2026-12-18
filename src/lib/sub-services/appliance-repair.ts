@@ -237,6 +237,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
     intro: [
       "Ovens and cookers fail in a few typical ways: a heating element that no longer glows, a thermostat or sensor that reads the wrong temperature, a worn door seal or hinge that lets heat escape, or a control or timer fault. Hob rings and burners can also stop working separately from the oven.",
       "We ask what the appliance is doing and the model, then test the element, thermostat and controls and check the supply to the appliance. Where the problem is the power supply or the circuit, we say so; see [[electrical services|/services/electrical]]. We tell you the fault and the cost before repairing, and if repair is not worthwhile, we will say so. The full service is on our [[appliance repair|/services/appliance-repair]] page.",
+      "Our guides take each question on its own: [[why an oven will not heat|/blog/oven-repair-in-dubai]], [[gas and electric cooker faults|/blog/cooker-repair-dubai]] and [[whether to repair or replace a stove oven|/blog/stove-oven-repair-dubai]]. When you are ready to book, this page is where the repair starts.",
     ],
     signs: [
       "A gas burner will not light, or the flame is weak or yellow",
