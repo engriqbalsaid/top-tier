@@ -6,6 +6,8 @@
 // style headings, an FAQ (emitted as FAQPage schema) and cited sources for any
 // statistic or regulation. See docs/content-plan.md for the writing checklist.
 
+import type { BlogAuthorId } from "@/lib/blog-authors";
+
 export type BlogBlock =
   | { type: "p"; text: string }
   | { type: "h3"; text: string }
@@ -15,6 +17,8 @@ export type BlogBlock =
 
 export interface BlogPost {
   slug: string;
+  // Who wrote it (src/lib/blog-authors.ts): "nadem" for painting topics, "maghaz" for the rest.
+  author: BlogAuthorId;
   title: string;
   // Shorter <title> when the headline would run past ~60 characters with " | Top Tier".
   metaTitle?: string;
@@ -38,6 +42,7 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: "signs-your-water-tank-needs-cleaning",
+    author: "maghaz",
     title: "Signs Your Water Tank Needs Cleaning and What to Do Next",
     metaTitle: "Signs Your Water Tank Needs Cleaning in Dubai",
     description:
@@ -343,6 +348,7 @@ export const blogPosts: BlogPost[] = [
     relatedServiceSlugs: ["water-tank-cleaning", "plumbing", "waterproofing", "villa-maintenance", "apartment-maintenance"],
   },  {
     slug: "why-is-my-ac-not-cooling",
+    author: "maghaz",
     title: "Why Is My AC Not Cooling? 9 Common Causes in Dubai Homes",
     metaTitle: "Why Is My AC Not Cooling? 9 Common Causes",
     description:
@@ -497,6 +503,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "split-ac-leaking-water-indoor-unit",
+    author: "maghaz",
     title: "Why Is My Split AC Leaking Water Inside? Indoor Unit Causes and Fixes",
     metaTitle: "Split AC Leaking Water Inside? Causes & Fixes",
     description:
@@ -715,6 +722,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ceiling-water-leak-dubai-apartment",
+    author: "maghaz",
     title: "Water Leaking From the Ceiling in a Dubai Apartment: What to Do First",
     metaTitle: "Ceiling Water Leak in Dubai: What to Do & Who Pays",
     description:
@@ -868,6 +876,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "move-out-painting-dubai",
+    author: "nadem",
     title: "Move Out Painting in Dubai: End of Tenancy Painting for Tenants and Landlords",
     metaTitle: "End of Tenancy Painting Dubai: Rules, Cost & Timeline",
     description:
@@ -1149,6 +1158,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "water-heater-leaking-from-bottom",
+    author: "maghaz",
     title: "Water Heater Leaking From the Bottom? 5 Causes and Fixes in Dubai",
     metaTitle: "Water Heater Leaking From Bottom? Causes & What to Do",
     callLabel: "Call a Plumber",
@@ -1479,6 +1489,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "split-ac-not-cooling-fan-running",
+    author: "maghaz",
     title: "Split AC Not Cooling but the Fan Is Running: What It Means",
     metaTitle: "Split AC Not Cooling but Fan Is Running: Fix",
     description:
@@ -1637,6 +1648,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "roof-waterproofing-dubai",
+    author: "maghaz",
     title: "Roof Waterproofing in Dubai: Get It Done Before the Winter Rains",
     metaTitle: "Roof Waterproofing in Dubai Before the Rains",
     description:
@@ -1793,6 +1805,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "pool-maintenance-checklist-dubai-villa",
+    author: "maghaz",
     title: "Swimming Pool Maintenance Checklist for Dubai Villas",
     metaTitle: "Dubai Villa Pool Maintenance Checklist",
     description:
@@ -1993,6 +2006,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-often-clean-ac-ducts-dubai",
+    author: "maghaz",
     title: "How Often Should AC Ducts Be Cleaned in Dubai?",
     metaTitle: "How Often Should AC Ducts Be Cleaned in Dubai?",
     description:
@@ -2145,6 +2159,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "50-or-80-litre-water-heater",
+    author: "maghaz",
     title: "50 or 80 Litre Water Heater: Which Size Does Your Home Need?",
     metaTitle: "50 vs 80 Litre Water Heater: Which Size to Buy?",
     description:
@@ -2289,6 +2304,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "villa-maintenance-checklist-dubai",
+    author: "maghaz",
     title: "Villa Maintenance Checklist for Dubai: Monthly, Seasonal and Yearly",
     metaTitle: "Dubai Villa Maintenance Checklist",
     description:
@@ -2458,6 +2474,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hard-water-dubai-taps-heaters",
+    author: "maghaz",
     title: "Hard Water in Dubai: How It Damages Taps, Showers and Water Heaters",
     metaTitle: "Hard Water in Dubai: Damage to Taps and Heaters",
     description:
@@ -2617,6 +2634,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-choose-handyman-dubai",
+    author: "maghaz",
     title: "How to Choose a Reliable Handyman in Dubai",
     metaTitle: "How to Choose a Reliable Handyman in Dubai",
     description:
@@ -2783,6 +2801,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "why-doors-stick-swell-dubai",
+    author: "maghaz",
     title: "Why Doors Stick and Swell in Dubai, and How a Carpenter Fixes Them",
     metaTitle: "Why Doors Stick in Dubai and How to Fix Them",
     description:
@@ -2928,6 +2947,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "why-does-my-breaker-keep-tripping",
+    author: "maghaz",
     title: "Why Does My Breaker Keep Tripping? Common Causes in Dubai Homes",
     metaTitle: "Why Does My Breaker Keep Tripping? Causes",
     description:
@@ -3089,6 +3109,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "bathroom-waterproofing-dubai",
+    author: "maghaz",
     title: "Bathroom Waterproofing: Signs It Has Failed and What Repair Involves",
     metaTitle: "Bathroom Waterproofing Dubai: Signs and Repair",
     description:
@@ -3257,6 +3278,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "water-leak-detection-hidden-leaks-dubai",
+    author: "maghaz",
     title: "Hidden Water Leaks: How Plumbers Find Them Without Breaking Walls",
     metaTitle: "Hidden Water Leaks: How Plumbers Find Them",
     description:
@@ -3420,6 +3442,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "water-heater-repair-dubai-common-faults",
+    author: "maghaz",
     title: "Electric Water Heater Repair in Dubai: The 6 Most Common Faults and How to Fix Them",
     metaTitle: "Electric Water Heater Repair in Dubai: Fixes",
     description:
@@ -3654,6 +3677,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "annual-maintenance-contract-dubai",
+    author: "maghaz",
     title: "Annual Maintenance Contracts in Dubai: What Should Be Included?",
     metaTitle: "Annual Maintenance Contract Dubai: What to Include",
     description:
@@ -3826,6 +3850,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "apartment-handover-checklist-dubai",
+    author: "maghaz",
     title: "Apartment Handover Checklist: What to Check Before You Move In",
     metaTitle: "Apartment Handover Checklist for Dubai",
     description:
@@ -4037,6 +4062,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "gypsum-false-ceiling-cracks-dubai",
+    author: "maghaz",
     title: "Cracks in Gypsum False Ceilings: Causes and When to Worry",
     metaTitle: "Gypsum False Ceiling Cracks: Causes and Fixes",
     description:
@@ -4193,6 +4219,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "regrouting-vs-retiling-dubai",
+    author: "maghaz",
     title: "Regrouting vs Retiling: Fixing Old Bathroom and Kitchen Tiles",
     metaTitle: "Regrouting or Retiling? How to Decide",
     description:
@@ -4358,6 +4385,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-long-does-interior-paint-last-dubai",
+    author: "nadem",
     title: "How Long Does Interior Paint Last in Dubai?",
     metaTitle: "How Long Does Interior Paint Last in Dubai?",
     description:
@@ -4528,6 +4556,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "pre-summer-ac-service-checklist-dubai",
+    author: "maghaz",
     title: "Pre-Summer AC Service Checklist for Dubai Homes",
     metaTitle: "Pre-Summer AC Service Checklist for Dubai",
     description:
@@ -4686,6 +4715,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "deep-cleaning-dubai-what-included",
+    author: "maghaz",
     title: "Deep Cleaning in Dubai: What It Includes and When You Need It",
     metaTitle: "Deep Cleaning in Dubai: What's Included",
     description:
@@ -4858,6 +4888,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "villa-deep-cleaning-checklist-dubai",
+    author: "maghaz",
     title: "Villa Deep Cleaning Checklist, Room by Room",
     metaTitle: "Villa Deep Cleaning Checklist for Dubai",
     description:
@@ -5041,6 +5072,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "move-in-move-out-cleaning-dubai",
+    author: "maghaz",
     title: "Move-In and Move-Out Cleaning for Dubai Tenants",
     metaTitle: "Move-In and Move-Out Cleaning in Dubai",
     description:
@@ -5184,6 +5216,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sofa-cleaning-dubai-methods-fabrics",
+    author: "maghaz",
     title: "Sofa Cleaning in Dubai: Methods, Fabrics and How Often",
     metaTitle: "Sofa Cleaning in Dubai: Methods and Fabrics",
     description:
@@ -5347,6 +5380,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "kitchen-deep-cleaning-dubai",
+    author: "maghaz",
     title: "Kitchen Deep Cleaning: Extractors, Ovens and Cabinets",
     metaTitle: "Kitchen Deep Cleaning: Extractor, Oven, Cabinets",
     description:
@@ -5515,6 +5549,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ac-vents-vs-ac-ducts-cleaning-dubai",
+    author: "maghaz",
     title: "AC Vents vs AC Ducts: What to Clean and When",
     metaTitle: "AC Vents vs AC Ducts: What to Clean and When",
     description:
@@ -5669,6 +5704,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "change-locks-moving-into-new-home-dubai",
+    author: "maghaz",
     title: "Should You Change the Locks When You Move Into a New Home in Dubai?",
     metaTitle: "Change Locks When Moving In? Dubai Guide",
     description:
@@ -5822,6 +5858,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ac-gas-filling-station-near-me-dubai",
+    author: "maghaz",
     title: "AC Gas Filling Station Near Me? How AC Gas Refilling Works in Dubai",
     metaTitle: "AC Gas Filling Station Near Me: How It Works",
     description:
@@ -5968,6 +6005,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ac-outdoor-unit-repair-dubai",
+    author: "maghaz",
     title: "AC Outdoor Unit Repair in Dubai: Common Faults and What to Check",
     metaTitle: "AC Outdoor Unit Repair in Dubai: Faults & Checks",
     description:
@@ -6110,6 +6148,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "air-conditioner-duct-cleaning-near-me-dubai",
+    author: "maghaz",
     title: "Air Conditioner Duct Cleaning Near Me in Dubai: How to Choose a Company",
     metaTitle: "Air Conditioner Duct Cleaning Near Me: Dubai",
     description:
@@ -6274,6 +6313,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ac-cleaning-in-jvc-dubai",
+    author: "maghaz",
     title: "AC Cleaning in JVC, Dubai: What to Expect for Apartments and Townhouses",
     metaTitle: "AC Cleaning in JVC, Dubai: What to Expect",
     description:
@@ -6422,6 +6462,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "oven-repair-in-dubai",
+    author: "maghaz",
     title: "Oven Repair in Dubai: Why Your Oven Won't Heat and What Can Be Fixed",
     metaTitle: "Oven Repair in Dubai: Won't Heat? Causes & Fixes",
     description:
@@ -6567,6 +6608,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "cooker-repair-dubai",
+    author: "maghaz",
     title: "Cooker Repair Dubai: Gas and Electric Cooker Faults Explained",
     metaTitle: "Cooker Repair Dubai: Gas & Electric Faults",
     description:
@@ -6722,6 +6764,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "stove-oven-repair-dubai",
+    author: "maghaz",
     title: "Stove Oven Repair Dubai: Should You Repair or Replace?",
     metaTitle: "Stove Oven Repair Dubai: Repair or Replace?",
     description:
@@ -6889,6 +6932,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "bathroom-deep-cleaning-dubai",
+    author: "maghaz",
     title: "Bathroom Deep Cleaning in Dubai: What It Covers and How to Do It Right",
     metaTitle: "Bathroom Deep Cleaning in Dubai: What's Included",
     description:
@@ -7048,6 +7092,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "post-construction-floor-cleaning-dubai",
+    author: "maghaz",
     title: "Post-Construction Floor Cleaning in Dubai: Dust, Cement and Grout Haze",
     metaTitle: "Post-Construction Floor Cleaning in Dubai",
     description:
@@ -7189,6 +7234,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "door-repair-dubai",
+    author: "maghaz",
     title: "Door Repair in Dubai: What Can Be Fixed and When to Replace",
     metaTitle: "Door Repair in Dubai: What Can Be Fixed",
     description:
@@ -7336,6 +7382,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "floor-drain-smell-dubai",
+    author: "maghaz",
     title: "Floor Drain Smell in Dubai: Why Floor Traps Stink and How to Fix It",
     metaTitle: "Floor Drain Smell in Dubai: Causes and Fixes",
     callLabel: "Call a Plumber",
@@ -7530,6 +7577,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "move-out-repairs-dubai",
+    author: "maghaz",
     title: "Move-Out Repairs in Dubai: What to Fix Before You Hand Back the Keys",
     metaTitle: "Move-Out Repairs in Dubai: Handover Checklist",
     description:

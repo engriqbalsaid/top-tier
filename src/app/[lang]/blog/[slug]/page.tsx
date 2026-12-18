@@ -18,6 +18,7 @@ import { buildMetadata } from "@/i18n/metadata";
 import { localize } from "@/i18n/translate";
 import { siteConfig } from "@/lib/site-config";
 import { organizationRef } from "@/lib/schema";
+import { blogAuthors } from "@/lib/blog-authors";
 import type { Service } from "@/types";
 
 // Articles scheduled after the build are rendered on first request once their
@@ -88,6 +89,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
     .filter((service): service is Service => Boolean(service))
     .map((service) => loc(service));
 
+  const author = blogAuthors[found.author];
   const schema = [
     {
       "@context": "https://schema.org",
@@ -100,8 +102,14 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       datePublished: post.published,
       dateModified: post.updated,
       speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "[data-speakable]"] },
-      // Written and published by the company (the organization node is on every page).
-      author: organizationRef(locale),
+      // Written by a named member of the team, published by the company.
+      author: {
+        "@type": "Person",
+        name: t(author.name),
+        jobTitle: t(author.role),
+        description: t(author.bio),
+        worksFor: organizationRef(locale),
+      },
       publisher: organizationRef(locale),
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
       keywords: post.keyword,
@@ -129,7 +137,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               <Breadcrumbs items={[{ label: t("Blog"), href: "/blog" }, { label: post.title }]} />
               <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{seoH1(locale, `/blog/${post.slug}`, post.title)}</h1>
               <p className="text-sm text-ink-500">
-                {t("By the {name} team", { name: t(siteConfig.name) })} · {t("Published")}{" "}
+                {t("By {author}, {role}", { author: t(author.name), role: t(author.role) })} · {t("Published")}{" "}
                 <time dateTime={post.published}>{dateFormat.format(new Date(post.published))}</time>
                 {post.updated !== post.published && (
                   <>
@@ -185,6 +193,16 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
                 <BlogBlocks blocks={section.blocks} />
               </section>
             ))}
+
+            <aside aria-labelledby="about-author" className="rounded-2xl border border-ink-100 bg-surface p-5">
+              <h2 id="about-author" className="text-sm font-bold uppercase tracking-wide text-ink-500">
+                {t("About the author")}
+              </h2>
+              <p className="mt-2 text-lg font-extrabold text-ink-900">
+                {t(author.name)} · {t(author.role)}
+              </p>
+              <p className="mt-1 text-base leading-relaxed text-ink-700">{t(author.bio)}</p>
+            </aside>
 
             <section aria-labelledby="faq" className="flex scroll-mt-8 flex-col gap-4">
               <h2 id="faq" className="text-2xl font-extrabold leading-tight text-ink-900">
