@@ -19,6 +19,10 @@ Keyword volumes and difficulty (SD) are Ubersuggest figures for the UAE, from Oc
 - [ ] No links to competitors' websites.
 - [ ] Brands and services match what Top Tier actually does. Water heaters are all brands including Ariston; there is no solar or heat-pump work.
 
+**Author**
+- [ ] Set `author` on the article (`src/lib/blog-authors.ts`): `"nadem"` (Nadem, Painter) for painting topics, `"maghaz"` (Maghaz, Handyman) for everything else. The byline, the "About the author" box and the BlogPosting schema use it.
+- [ ] Write as the named tradesman explaining the job, but only describe experience the owner has confirmed. No invented jobs, customers or anecdotes.
+
 **SEO**
 - [ ] The target keyword appears in the title, the first 100 words, one H2 and the meta description.
 - [ ] Title is 60 characters or fewer with " | Top Tier" (use `metaTitle` if the headline is longer). Meta description is 120–155 characters.
