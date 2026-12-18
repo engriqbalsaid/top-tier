@@ -7,3 +7,10 @@
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 </IfModule>
+
+# Apache/LiteSpeed does not know .avif by default and served it as text/plain, so
+# browsers that honour X-Content-Type-Options: nosniff refused the hero image.
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+</IfModule>
