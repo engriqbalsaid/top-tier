@@ -48,7 +48,7 @@ export async function Hero() {
         <div className="flex max-w-2xl flex-col gap-6 animate-fade-up">
           <HeroLocationBadge prefix={t("Now Serving")} areas={dubaiAreaShortNames.map((name) => t(name))} />
 
-          <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
+          <h1 className="text-3xl font-extrabold leading-[1.15] tracking-tight text-white text-balance sm:text-4xl lg:text-5xl">
             {seoH1(locale, "/", t("Property Maintenance & Technical Services in Dubai"))}
           </h1>
 
