@@ -80,8 +80,8 @@
   --color-ink-900: var(--color-ink-900);
   --color-ink-950: var(--color-ink-950);
 
-  --font-sans: var(--font-body);
-  --font-heading: var(--font-heading);
+  --font-sans: var(--font-lato-body);
+  --font-heading: var(--font-lato-heading);
 
   --shadow-card: 0 1px 2px rgba(15, 14, 14, 0.04), 0 8px 24px -12px rgba(15, 14, 14, 0.16);
   --shadow-card-hover: 0 4px 8px rgba(15, 14, 14, 0.06), 0 16px 32px -12px rgba(15, 14, 14, 0.22);
@@ -100,6 +100,47 @@
   }
 }
 
+/* Lato (English text), declared here instead of with next/font so it ships in the main
+   stylesheet: next/font put these rules in a second render-blocking CSS file, a separate
+   request on the critical path. Served from public/fonts (cached for a year, so a changed
+   file needs a new name) and preloaded in src/app/[lang]/layout.tsx. The fallback faces are
+   Arial adjusted to Lato's metrics (the values next/font generated), so the swap does not
+   shift the layout. */
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-latin-400-v1.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-latin-700-v1.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato Fallback";
+  src: local("Arial");
+  ascent-override: 100.88%;
+  descent-override: 21.77%;
+  line-gap-override: 0%;
+  size-adjust: 97.84%;
+}
+@font-face {
+  font-family: "Lato Heading Fallback";
+  src: local("Arial");
+  ascent-override: 98.27%;
+  descent-override: 21.21%;
+  line-gap-override: 0%;
+  size-adjust: 100.43%;
+}
+:root {
+  --font-lato-body: "Lato", "Lato Fallback";
+  --font-lato-heading: "Lato", "Lato Heading Fallback";
+}
+
 html {
   scroll-behavior: smooth;
   /* Keep page tops and #anchors clear of the sticky header (h-20 plus its 1px border). Next.js
@@ -111,7 +152,7 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-body), Helvetica, Arial, sans-serif;
+  font-family: var(--font-lato-body), Helvetica, Arial, sans-serif;
 }
 
 h1,
@@ -120,7 +161,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading), Helvetica, Arial, sans-serif;
+  font-family: var(--font-lato-heading), Helvetica, Arial, sans-serif;
 }
 
 @media (prefers-reduced-motion: reduce) {

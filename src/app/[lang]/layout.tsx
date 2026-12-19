@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import { preload } from "react-dom";
@@ -22,20 +21,10 @@ import { dubaiCity, organizationId, schemaTelephone, websiteId } from "@/lib/sch
 // Fonts are bundled from src/app/fonts (the same files Google Fonts serves) so
 // the build never has to download them: a failed Google Fonts request used to
 // fail the whole build on the host.
-const bodyFont = localFont({
-  variable: "--font-body",
-  src: [
-    { path: "../fonts/lato-latin-400.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/lato-latin-700.woff2", weight: "700", style: "normal" },
-  ],
-  display: "swap",
-});
-
-const headingFont = localFont({
-  variable: "--font-heading",
-  src: [{ path: "../fonts/lato-latin-700.woff2", weight: "700", style: "normal" }],
-  display: "swap",
-});
+// Lato (English text) is declared in globals.css and served from public/fonts, so its
+// @font-face rules ship in the main stylesheet instead of a second render-blocking CSS file.
+// Both weights are preloaded on English pages only; Arabic pages use Cairo throughout.
+const LATIN_FONTS = ["/fonts/lato-latin-400-v1.woff2", "/fonts/lato-latin-700-v1.woff2"];
 
 // The Arabic typeface (Cairo, variable weight) is declared in globals.css and served from
 // public/fonts, so Arabic pages can preload it (preload() in RootLayout) and English pages never
@@ -186,6 +175,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     inLanguage: lang === "ar" ? "ar-AE" : "en-AE",
   };
 
+  if (lang === "en") {
+    for (const href of LATIN_FONTS) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  }
   if (lang === "ar") {
     for (const href of ARABIC_FONTS) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   }
@@ -194,7 +186,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html
       lang={htmlLang}
       dir={dir}
-      className={`${bodyFont.variable} ${headingFont.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
       <head>
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />

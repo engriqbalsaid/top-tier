@@ -28,7 +28,7 @@ const sources: Record<string, string> = {
   "exterior-painting": "/images/painting/villa-exterior-painting-dubai.jpg",
   "move-out-painting": "/images/painting/move-out-painting-empty-room-dubai.jpg",
 };
-const widths = [640, 750, 828, 1080, 1280, 1920];
+const widths = [640, 750, 828, 1080, 1280, 1440, 1920];
 
 type Variant = { src: string; avif: string; webp: string; fallback: string; width: number; height: number };
 
@@ -70,8 +70,8 @@ async function main() {
     };
   }
 
-  // Remove files from earlier versions of a source.
-  for (const file of fs.readdirSync(outDir)) if (!keep.has(file)) fs.rmSync(path.join(outDir, file));
+  // Remove files from earlier versions of a source (not dotfiles such as .htaccess).
+  for (const file of fs.readdirSync(outDir)) if (!keep.has(file) && !file.startsWith(".")) fs.rmSync(path.join(outDir, file));
 
   fs.writeFileSync(
     manifestPath,
