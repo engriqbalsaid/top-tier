@@ -2451,6 +2451,7 @@ export const services: Service[] = [
         "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs. Scheduled AC servicing and electrical checks catch faults before they affect opening hours, and one team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
         "Our [[plumbing team|/services/plumbing]] handles washroom plumbing for offices and shops, with visits outside business hours where needed.",
         "Our [[carpentry team|/services/carpentry]] handles partitions, shelving and door fixes for offices and shops, scheduled around business hours.",
+        "Offices in a building cooled by a central chiller have two parts to maintain: the fan coil units in each office, which we service, and the chiller plant that supplies them. Our dedicated AC brand, run by the same Top Tier team, covers the plant through its [[chiller maintenance service in Dubai|https://acexpertsdubai.com/services/chiller-maintenance-dubai]], including maintenance contracts for building owners and property managers.",
       ],
     },
   },
