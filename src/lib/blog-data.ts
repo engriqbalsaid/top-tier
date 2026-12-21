@@ -6347,8 +6347,8 @@ export const blogPosts: BlogPost[] = [
       "AC cleaning in JVC, Dubai: what is cleaned, how often to do it, what to prepare in an apartment or townhouse and what to send us to get a quote.",
     keyword: "ac cleaning in jvc",
     published: "2026-12-04",
-    updated: "2026-12-04",
-    readingMinutes: 6,
+    updated: "2026-12-21",
+    readingMinutes: 8,
     image: {
       src: "/images/services/dubai/ac-cleaning-technician-washing-split-unit-dubai.jpg",
       alt: "Technician washing a split AC indoor unit during an AC cleaning visit",
@@ -6362,6 +6362,7 @@ export const blogPosts: BlogPost[] = [
       "Jumeirah Village Circle has mid-rise apartment buildings and townhouse clusters, so jobs range from one or two split units to several in one home.",
       "ENERGY STAR says to check the air filter once a month and to keep indoor and outdoor units clear of dust and debris.",
       "Send a photo of each unit and the number of units, and we can quote for the whole home.",
+      "In JVC, keep clear space around balcony condensers, and check the filters more often if a building site is nearby.",
     ],
     sections: [
       {
@@ -6385,6 +6386,34 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Which AC types do JVC homes have, and how is each one cleaned?",
+        blocks: [
+          {
+            type: "p",
+            text: "Homes in Jumeirah Village Circle usually fall into one of three setups, and the visit is slightly different for each.",
+          },
+          { type: "h3", text: "Split units in apartments" },
+          {
+            type: "p",
+            text: "Each room has an indoor unit on the wall and an outdoor condenser, often on the balcony or the roof. We clean the filter, coil, blower and drain tray of every indoor unit and the coil of the outdoor unit, one unit at a time.",
+          },
+          { type: "h3", text: "Ducted units in townhouses" },
+          {
+            type: "p",
+            text: "One indoor unit, often hidden in a ceiling, serves several rooms through ducts and return grilles. The indoor unit and the outdoor unit are cleaned the same way as a split unit. Cleaning the ducts themselves is a separate job, covered in our guide to [[air conditioner duct cleaning|/blog/air-conditioner-duct-cleaning-near-me-dubai]].",
+          },
+          { type: "h3", text: "Fan coil units in buildings with central cooling" },
+          {
+            type: "p",
+            text: "Some buildings cool the apartments with chilled water from a central plant, and each apartment has a fan coil unit. The unit inside your apartment can be cleaned like any indoor unit. The central plant and the chilled-water pipework belong to the building, so raise problems with those with building management.",
+          },
+          {
+            type: "p",
+            text: "If something is wrong beyond dirt, our page on [[AC maintenance and repair in JVC|/areas/ac-maintenance-services-jumeirah-village-circle]] explains how we diagnose the system.",
+          },
+        ],
+      },
+      {
         heading: "Why does the AC in a JVC apartment or townhouse need cleaning?",
         blocks: [
           {
@@ -6394,6 +6423,20 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "In the mid-rise apartment buildings and townhouse clusters of Jumeirah Village Circle, a home often has more than one split unit, one for the living room and one for each bedroom, so it helps to have them all cleaned together.",
+          },
+        ],
+      },
+      {
+        heading: "What can make an AC unit in JVC dirty faster?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Construction dust: if a building site is nearby, cement and sand dust settles on balcony condensers and on the indoor filters, so check the filters more often.",
+              "A crowded balcony: an outdoor unit needs open space around it to throw off hot air. Storage boxes, plants or a privacy screen placed close to it, or a cover over it, can make it work harder and collect more dust.",
+              "Several units in one home: with a unit in each room, a unit that is rarely used can still be dusty, so check every filter, not only the one in the living room.",
+              "A rented home: if you do not know when the units were last cleaned, assume they are due.",
+            ],
           },
         ],
       },
@@ -6439,6 +6482,19 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Renting or moving into a JVC apartment: who arranges the AC clean?",
+        blocks: [
+          {
+            type: "p",
+            text: "Your tenancy contract decides who pays for routine servicing, so check it before you book. If you are moving in, it helps to have the AC cleaned before the hot months, because you may not know when the units were last done. Our [[apartment handover checklist|/blog/apartment-handover-checklist-dubai]] lists what else to check on the first day, and [[move-in and move-out cleaning|/blog/move-in-move-out-cleaning-dubai]] covers the rest of the home.",
+          },
+          {
+            type: "p",
+            text: "Landlords and property managers with several JVC homes can have the units cleaned in one visit. Send the building, the number of homes and the number of units in each.",
+          },
+        ],
+      },
+      {
         heading: "How do you get an AC cleaning quote in JVC?",
         blocks: [
           {
@@ -6473,6 +6529,26 @@ export const blogPosts: BlogPost[] = [
         question: "My AC is still not cooling well after cleaning. What now?",
         answer:
           "The problem may be a gas leak, a faulty fan or a compressor fault rather than dirt. Our AC maintenance and repair service diagnoses the cause and tells you whether it can be repaired.",
+      },
+      {
+        question: "Why does the AC in a JVC apartment get dusty so quickly?",
+        answer:
+          "Cooling runs for much of the year in Dubai, so filters and coils collect dust, and dust from a nearby building site adds to it. The U.S. Department of Energy says a clogged filter restricts airflow, which is why ENERGY STAR advises checking the filter once a month.",
+      },
+      {
+        question: "Is AC cleaning the same as duct cleaning?",
+        answer:
+          "No. AC cleaning covers the unit itself: the filters, coil, blower, drain tray and outdoor unit. Duct cleaning covers the ducts that carry the air to the rooms of a ducted or central system, and it is a separate job.",
+      },
+      {
+        question: "Can a landlord or property manager book AC cleaning for several JVC homes?",
+        answer:
+          "Yes. Tell us the buildings, the number of homes and how many units each one has, and we will quote for all of them.",
+      },
+      {
+        question: "Should I have the AC cleaned before moving into a rented JVC apartment?",
+        answer:
+          "It is a good idea if you do not know when the units were last cleaned. Clean filters and coils and a clear drain help the AC cool properly from the start, and the visit is easier to arrange while the home is empty.",
       },
     ],
     sources: [
