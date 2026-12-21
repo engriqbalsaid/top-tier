@@ -1959,6 +1959,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Developers are still completing new buildings across JVC, and handover is when many small defects come to light: doors that do not close, missing sealant around wet areas, loose or dead sockets, and AC units that leak or still have protective film on the coil. Fixing a snagging list early saves bigger repairs later.",
       "Older JVC buildings have their own pattern of faults: split AC units overdue for cleaning, mixer taps and cisterns that drip, and wear from several tenancies. We handle both kinds of building, and can combine several small jobs into a single visit.",
       "JVC's roads and building entrances can be confusing to find, and parking is limited at some buildings. Share your building name and district number when you book, and we will plan the visit so the technician arrives on time.",
+      "Moving into a JVC apartment or handing one over to a new tenant? The AC is easy to forget: see our guide to [[AC cleaning in JVC|/blog/ac-cleaning-in-jvc-dubai]] for what a cleaning visit covers and what to prepare.",
     ],
     faqs: [
       {
