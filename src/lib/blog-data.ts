@@ -1166,7 +1166,7 @@ export const blogPosts: BlogPost[] = [
       "Water heater or geyser leaking from the bottom? The 5 common causes, what to do first, how serious it is and repair vs replacement costs in Dubai.",
     keyword: "water heater leak",
     published: "2026-10-30",
-    updated: "2026-11-19",
+    updated: "2026-12-21",
     readingMinutes: 10,
     image: {
       src: "/images/water-heater/repair.jpg",
@@ -1234,6 +1234,28 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "If water seeps from the tank's casing or seams, with no leaking fitting or valve above, the inner tank has corroded. Nobody can repair a leaking tank reliably, so the heater needs replacing; see [[water heater installation|/services/water-heater/water-heater-installation]] for what that involves.",
+          },
+        ],
+      },
+      {
+        heading: "What if the water heater is leaking from the top?",
+        blocks: [
+          {
+            type: "p",
+            text: "Water on top of a water heater almost always comes from something connected to it, not from the tank. Where the pipes join the heater depends on the model: many vertical heaters have them underneath, while others have them on top or at the side. If yours connect on top, these are the usual causes:",
+          },
+          {
+            type: "ul",
+            items: [
+              "A loose or worn joint on the cold inlet or hot outlet, or a flexible hose that has started to perish.",
+              "The pressure relief valve, if it is fitted on top, dripping from its seat or discharging because the pressure or temperature is too high.",
+              "Condensation on the cold supply pipe in humid weather, which runs down onto the heater.",
+              "Water arriving from above: a pipe, an AC drain line or the bathroom of the flat above, especially when the heater sits above a false ceiling.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A leak from the top is usually a repair rather than a replacement, because the tank is rarely the source. Switch the heater off at its isolator, close the cold water valve and dry the top so you can see where fresh water appears. Only if water seeps from the tank's seams or casing has the tank corroded, and then the heater needs replacing.",
           },
         ],
       },
@@ -1414,6 +1436,11 @@ export const blogPosts: BlogPost[] = [
         question: "Why is my water heater leaking from the bottom?",
         answer:
           "The most common causes are a loose or corroded pipe fitting, a leaking pressure relief valve, a worn drain valve or a corroded tank. Dry the heater and pipes, then see where fresh water appears. We can usually repair fitting, valve and drain leaks, but a leak from the tank body means the heater needs replacing.",
+      },
+      {
+        question: "Why is my water heater leaking from the top?",
+        answer:
+          "Usually because of a loose or worn inlet or outlet joint, a perished hose, a dripping pressure relief valve fitted on top, condensation on the cold pipe or water dripping from above. These can normally be repaired. The tank itself is rarely the cause of a leak from the top.",
       },
       {
         question: "Can a leaking water heater tank be repaired?",
