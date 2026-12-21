@@ -40,6 +40,11 @@ export function generateStaticParams() {
 // scheduled after the build render on their publish date instead of returning 404.
 export const dynamicParams = true;
 
+// Every page is regenerated at most hourly. Without this, pages with no revalidate of their own
+// (homepage, about, contact, area and sub-service pages) were sent with s-maxage=31536000, so the
+// hosting CDN could keep serving an edge copy from before a deploy for up to a year.
+export const revalidate = 3600;
+
 export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await props.params;
   if (!isLocale(lang)) return {};
