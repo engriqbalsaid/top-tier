@@ -883,7 +883,7 @@ export const blogPosts: BlogPost[] = [
       "End of tenancy painting in Dubai: what Law No. 26 of 2007 says, typical repaint prices by property size, how long it takes and how to plan the handover.",
     keyword: "move out painting dubai",
     published: "2026-10-29",
-    updated: "2026-12-17",
+    updated: "2026-12-22",
     readingMinutes: 9,
     image: {
       src: "/images/painting/move-out-painting-empty-apartment-dubai.jpg",
@@ -904,6 +904,10 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Do you have to do move out painting in Dubai?",
         blocks: [
+          {
+            type: "p",
+            text: "Need the walls repainted before handover? See our [[move-out painting services in Dubai|/services/move-out-painting-dubai]] and ask for a quote.",
+          },
           {
             type: "p",
             text: "Article 21 of Dubai Law No. 26 of 2007 says the tenant must hand the property back to the landlord in the same condition in which they received it, except for ordinary wear and tear. So the law doesn't automatically require repainting. It requires the walls to be in the condition you received them, allowing for normal wear.",
