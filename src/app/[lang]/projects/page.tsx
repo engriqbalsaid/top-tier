@@ -47,6 +47,9 @@ export default async function ProjectsPage() {
             {renderRichText(t("We also work in offices, shops and other business premises. See our [[commercial property maintenance|/services/commercial-maintenance]] service for what that covers."))}
           </p>
           <p className="max-w-3xl text-base leading-relaxed text-ink-600">
+            {renderRichText(t("Short clips recorded on some of these jobs are on our [[job videos|/job-videos]] page."))}
+          </p>
+          <p className="max-w-3xl text-base leading-relaxed text-ink-600">
             {t("Whatever the size of the job, the approach is the same: we confirm the scope and price before starting, protect floors and furniture while we work, test the repair before we leave and clean up afterwards. Many of these jobs were booked as a single visit; others are part of an ongoing maintenance contract with scheduled visits through the year.")}
           </p>
         </Container>

@@ -1,25 +1,16 @@
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { serviceVideos } from "@/lib/service-videos";
-import { siteConfig } from "@/lib/site-config";
+import Link from "@/i18n/link";
 import { getT } from "@/i18n/server";
 
-// Silent on-site job videos for a service page, with VideoObject schema.
+// Silent on-site job videos for a service page. Each clip also has its own watch page
+// (/job-videos/<slug>), which carries the VideoObject structured data: Google indexes a video
+// only on a page where it is the main content.
 export async function ServiceVideos({ slug }: { slug: string }) {
   const entry = serviceVideos[slug];
   if (!entry) return null;
   const t = await getT();
-
-  const schema = entry.videos.map((video) => ({
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    name: t(video.title),
-    description: t(video.caption),
-    thumbnailUrl: `${siteConfig.url}${video.poster}`,
-    contentUrl: `${siteConfig.url}${video.src}`,
-    uploadDate: video.uploaded,
-    duration: video.duration,
-  }));
 
   return (
     <section className="bg-surface py-16 sm:py-20">
@@ -50,11 +41,15 @@ export async function ServiceVideos({ slug }: { slug: string }) {
               >
                 <source src={video.src} type="video/mp4" />
               </video>
-              <figcaption className="text-sm leading-relaxed text-ink-600">{t(video.caption)}</figcaption>
+              <figcaption className="flex flex-col gap-1 text-sm leading-relaxed text-ink-600">
+                <span>{t(video.caption)}</span>
+                <Link href={`/job-videos/${video.slug}`} className="font-semibold text-primary hover:underline">
+                  {t("Watch this video on its own page")}
+                </Link>
+              </figcaption>
             </figure>
           ))}
         </div>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Container>
     </section>
   );
