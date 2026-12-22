@@ -65,7 +65,7 @@ export function ServiceSubServicesCarousel({ subServices, hrefs, text }: Service
            (Lighthouse NO_LCP). */}
         <div
           ref={scrollerRef}
-          className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 scroll-px-5 sm:mx-0 sm:px-0 sm:scroll-px-0"
+          className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth scroll-px-5 px-5 sm:mx-0 sm:scroll-px-0 sm:px-0"
         >
           {subServices.map((sub, subIndex) => (
             <article

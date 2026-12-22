@@ -89,7 +89,7 @@ export function TestimonialsSlider({ reviews, text }: Props) {
          (Lighthouse NO_LCP). */}
       <div
         ref={scrollerRef}
-        className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-2 scroll-px-5 sm:mx-0 sm:px-0 sm:scroll-px-0"
+        className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth scroll-px-5 px-5 pb-2 sm:mx-0 sm:scroll-px-0 sm:px-0"
       >
         {reviews.map((r, i) => {
           const long = r.review.length > LONG_REVIEW || r.review.split("\n").length > 4;
