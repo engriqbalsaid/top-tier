@@ -8,11 +8,14 @@ const nextConfig: NextConfig = {
     root: path.join(__dirname),
   },
   experimental: {
-    // Off since Nov 2026: inlining put the whole stylesheet (55 KB) into every page twice,
-    // once as <style> and again in the RSC payload. As a separate file the HTML shrinks
-    // from about 61 KB to 41 KB compressed, the CSS is cached across pages, and the
-    // mobile Lighthouse score went from 0.87-0.88 to 0.91-0.96 (FCP unchanged).
-    inlineCss: false,
+    // On again since Dec 2026. Inlining puts the stylesheet into every page twice (as <style>
+    // and in the RSC payload): compressed HTML grows from about 45 KB to 64 KB. As a separate
+    // file, though, the CSS was requested together with ~135 KB of framework JavaScript and on a
+    // slow phone took ~0.8 s to arrive, holding back first paint (live PageSpeed: CSS done at
+    // 1.84 s, FCP ~1.8 s). With a 150 ms RTT / 1.6 Mbps connection, inlining moves mobile FCP from
+    // 1.7 s to 0.8 s and LCP from 1.7-1.8 s to 1.4 s (home 92-94 -> 96). Local Lighthouse runs
+    // without network latency cannot show this: they scored both settings the same (98).
+    inlineCss: true,
     // Branded 404 for URLs that match no route (src/app/global-not-found.tsx). The root
     // layout sits under [lang], so a plain not-found.tsx cannot catch those.
     globalNotFound: true,

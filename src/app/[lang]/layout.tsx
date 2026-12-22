@@ -23,8 +23,9 @@ import { dubaiCity, organizationId, schemaTelephone, websiteId } from "@/lib/sch
 // fail the whole build on the host.
 // Lato (English text) is declared in globals.css and served from public/fonts, so its
 // @font-face rules ship in the main stylesheet instead of a second render-blocking CSS file.
-// Both weights are preloaded on English pages only; Arabic pages use Cairo throughout.
-const LATIN_FONTS = ["/fonts/lato-latin-400-v1.woff2", "/fonts/lato-latin-700-v1.woff2"];
+// Lato is not preloaded: its fallback faces in globals.css match Lato's metrics, so text paints at
+// once and the swap does not shift the layout. Preloading both weights (46 KB) made them compete
+// with the stylesheet and the hero image on slow phones, delaying first paint (mobile FCP ~1.8 s).
 
 // The Arabic typeface (Cairo, variable weight) is declared in globals.css and served from
 // public/fonts, so Arabic pages can preload it (preload() in RootLayout) and English pages never
@@ -180,9 +181,6 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     inLanguage: lang === "ar" ? "ar-AE" : "en-AE",
   };
 
-  if (lang === "en") {
-    for (const href of LATIN_FONTS) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
-  }
   if (lang === "ar") {
     for (const href of ARABIC_FONTS) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   }
