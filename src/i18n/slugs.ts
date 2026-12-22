@@ -18,6 +18,12 @@ export const arabicSegments: Record<string, string> = {
   "maintenance-contracts": "عقود-الصيانة",
   contact: "اتصل-بنا",
   blog: "المدونة",
+  "job-videos": "فيديوهات-الاعمال",
+  // Job video watch pages (/job-videos/<slug>, src/lib/service-videos.ts)
+  "water-tank-flushing-dubai": "شطف-خزان-المياه-في-دبي",
+  "water-tank-pump-out-dubai": "سحب-مياه-الخزان-بالمضخة-في-دبي",
+  "bathroom-tile-grouting-dubai": "ترويب-بلاط-الحمام-في-دبي",
+  "ceiling-cornice-painting-dubai": "دهان-السقف-والكورنيش-في-دبي",
   "privacy-policy": "سياسة-الخصوصية",
   terms: "الشروط-والاحكام",
 
