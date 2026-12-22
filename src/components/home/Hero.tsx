@@ -45,7 +45,8 @@ export async function Hero() {
       </div>
 
       <Container className="relative flex min-h-[600px] flex-col justify-center gap-8 py-20 sm:min-h-[640px] sm:py-24">
-        <div className="flex max-w-2xl flex-col gap-6 animate-fade-up">
+        {/* No entrance animation: the hero copy and H1 must be fully visible in the first paint. */}
+        <div className="flex max-w-2xl flex-col gap-6">
           <HeroLocationBadge prefix={t("Now Serving")} areas={dubaiAreaShortNames.map((name) => t(name))} />
 
           <h1 className="text-3xl font-extrabold leading-[1.15] tracking-tight text-white text-balance sm:text-4xl lg:text-5xl">

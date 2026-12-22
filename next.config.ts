@@ -1,6 +1,30 @@
 import type { NextConfig } from "next";
 import path from "path";
 
+// Content-Security-Policy. Pages are pre-rendered and cached (ISR), so there is no per-request
+// nonce: Next's inline bootstrap scripts, the inline GTM loader and the JSON-LD blocks need
+// 'unsafe-inline'. Script hosts are the ones the site and its GTM container (GTM-PXWKC2WB) load:
+// Google Tag Manager, Google Analytics 4, the Google Ads conversion tag and Ahrefs Web Analytics
+// (a Custom HTML tag in GTM). A new GTM tag that loads a script from another host needs that
+// host added here. Images and beacons go to many Google country domains (google.ae, ...), so
+// img-src and connect-src allow any HTTPS origin; scripts, frames, forms, plugins and <base> are
+// locked down. React needs 'unsafe-eval' in development only.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "production" ? "" : " 'unsafe-eval'"} https://www.googletagmanager.com https://*.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://analytics.ahrefs.com`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self'",
+  "connect-src 'self' https:",
+  "frame-src https://www.googletagmanager.com https://td.doubleclick.net https://www.google.com",
+  "worker-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'self'",
+  "upgrade-insecure-requests",
+].join("; ");
+
 const nextConfig: NextConfig = {
   // Don't advertise the framework in an x-powered-by header.
   poweredByHeader: false,
@@ -37,7 +61,10 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: [
-          { key: "Strict-Transport-Security", value: "max-age=31536000" },
+          // Two years, every subdomain included (all must serve HTTPS). Not on the HSTS preload list.
+          { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
+          { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+          { key: "Content-Security-Policy", value: contentSecurityPolicy },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },

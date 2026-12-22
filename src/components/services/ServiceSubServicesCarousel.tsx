@@ -59,9 +59,13 @@ export function ServiceSubServicesCarousel({ subServices, hrefs, text }: Service
           </div>
         </div>
 
+        {/* scroll-px-5 matches px-5, so the first card already sits on a snap point when the page
+           loads. Without it the browser snapped the row 20px on load, and that load-time scroll
+           stopped Chrome from recording Largest Contentful Paint on every page with this row
+           (Lighthouse NO_LCP). */}
         <div
           ref={scrollerRef}
-          className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 sm:mx-0 sm:px-0"
+          className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 scroll-px-5 sm:mx-0 sm:px-0 sm:scroll-px-0"
         >
           {subServices.map((sub, subIndex) => (
             <article

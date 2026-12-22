@@ -2,24 +2,24 @@
 export const heroImageVariants = {
   "home": {
     "src": "/images/hero/home.jpg",
-    "avif": "/images/hero/opt/home-125898a7-640.avif 640w, /images/hero/opt/home-125898a7-750.avif 750w, /images/hero/opt/home-125898a7-828.avif 828w, /images/hero/opt/home-125898a7-1080.avif 1080w, /images/hero/opt/home-125898a7-1280.avif 1280w, /images/hero/opt/home-125898a7-1440.avif 1440w, /images/hero/opt/home-125898a7-1920.avif 1920w",
-    "webp": "/images/hero/opt/home-125898a7-640.webp 640w, /images/hero/opt/home-125898a7-750.webp 750w, /images/hero/opt/home-125898a7-828.webp 828w, /images/hero/opt/home-125898a7-1080.webp 1080w, /images/hero/opt/home-125898a7-1280.webp 1280w, /images/hero/opt/home-125898a7-1440.webp 1440w, /images/hero/opt/home-125898a7-1920.webp 1920w",
+    "avif": "/images/hero/opt/home-125898a7-480.avif 480w, /images/hero/opt/home-125898a7-640.avif 640w, /images/hero/opt/home-125898a7-750.avif 750w, /images/hero/opt/home-125898a7-828.avif 828w, /images/hero/opt/home-125898a7-1080.avif 1080w, /images/hero/opt/home-125898a7-1280.avif 1280w, /images/hero/opt/home-125898a7-1440.avif 1440w, /images/hero/opt/home-125898a7-1920.avif 1920w",
+    "webp": "/images/hero/opt/home-125898a7-480.webp 480w, /images/hero/opt/home-125898a7-640.webp 640w, /images/hero/opt/home-125898a7-750.webp 750w, /images/hero/opt/home-125898a7-828.webp 828w, /images/hero/opt/home-125898a7-1080.webp 1080w, /images/hero/opt/home-125898a7-1280.webp 1280w, /images/hero/opt/home-125898a7-1440.webp 1440w, /images/hero/opt/home-125898a7-1920.webp 1920w",
     "fallback": "/images/hero/opt/home-125898a7-1080.webp",
     "width": 1920,
     "height": 1280
   },
   "exterior-painting": {
     "src": "/images/painting/villa-exterior-painting-dubai.jpg",
-    "avif": "/images/hero/opt/exterior-painting-ef983c98-640.avif 640w, /images/hero/opt/exterior-painting-ef983c98-750.avif 750w, /images/hero/opt/exterior-painting-ef983c98-760.avif 760w",
-    "webp": "/images/hero/opt/exterior-painting-ef983c98-640.webp 640w, /images/hero/opt/exterior-painting-ef983c98-750.webp 750w, /images/hero/opt/exterior-painting-ef983c98-760.webp 760w",
+    "avif": "/images/hero/opt/exterior-painting-ef983c98-480.avif 480w, /images/hero/opt/exterior-painting-ef983c98-640.avif 640w, /images/hero/opt/exterior-painting-ef983c98-750.avif 750w, /images/hero/opt/exterior-painting-ef983c98-760.avif 760w",
+    "webp": "/images/hero/opt/exterior-painting-ef983c98-480.webp 480w, /images/hero/opt/exterior-painting-ef983c98-640.webp 640w, /images/hero/opt/exterior-painting-ef983c98-750.webp 750w, /images/hero/opt/exterior-painting-ef983c98-760.webp 760w",
     "fallback": "/images/hero/opt/exterior-painting-ef983c98-760.webp",
     "width": 760,
     "height": 512
   },
   "move-out-painting": {
     "src": "/images/painting/move-out-painting-empty-room-dubai.jpg",
-    "avif": "/images/hero/opt/move-out-painting-6d7e8288-640.avif 640w, /images/hero/opt/move-out-painting-6d7e8288-750.avif 750w, /images/hero/opt/move-out-painting-6d7e8288-828.avif 828w, /images/hero/opt/move-out-painting-6d7e8288-1080.avif 1080w, /images/hero/opt/move-out-painting-6d7e8288-1280.avif 1280w, /images/hero/opt/move-out-painting-6d7e8288-1440.avif 1440w, /images/hero/opt/move-out-painting-6d7e8288-1600.avif 1600w",
-    "webp": "/images/hero/opt/move-out-painting-6d7e8288-640.webp 640w, /images/hero/opt/move-out-painting-6d7e8288-750.webp 750w, /images/hero/opt/move-out-painting-6d7e8288-828.webp 828w, /images/hero/opt/move-out-painting-6d7e8288-1080.webp 1080w, /images/hero/opt/move-out-painting-6d7e8288-1280.webp 1280w, /images/hero/opt/move-out-painting-6d7e8288-1440.webp 1440w, /images/hero/opt/move-out-painting-6d7e8288-1600.webp 1600w",
+    "avif": "/images/hero/opt/move-out-painting-6d7e8288-480.avif 480w, /images/hero/opt/move-out-painting-6d7e8288-640.avif 640w, /images/hero/opt/move-out-painting-6d7e8288-750.avif 750w, /images/hero/opt/move-out-painting-6d7e8288-828.avif 828w, /images/hero/opt/move-out-painting-6d7e8288-1080.avif 1080w, /images/hero/opt/move-out-painting-6d7e8288-1280.avif 1280w, /images/hero/opt/move-out-painting-6d7e8288-1440.avif 1440w, /images/hero/opt/move-out-painting-6d7e8288-1600.avif 1600w",
+    "webp": "/images/hero/opt/move-out-painting-6d7e8288-480.webp 480w, /images/hero/opt/move-out-painting-6d7e8288-640.webp 640w, /images/hero/opt/move-out-painting-6d7e8288-750.webp 750w, /images/hero/opt/move-out-painting-6d7e8288-828.webp 828w, /images/hero/opt/move-out-painting-6d7e8288-1080.webp 1080w, /images/hero/opt/move-out-painting-6d7e8288-1280.webp 1280w, /images/hero/opt/move-out-painting-6d7e8288-1440.webp 1440w, /images/hero/opt/move-out-painting-6d7e8288-1600.webp 1600w",
     "fallback": "/images/hero/opt/move-out-painting-6d7e8288-1080.webp",
     "width": 1600,
     "height": 1066
