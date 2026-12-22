@@ -1241,7 +1241,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       {
         heading: "Where We Work in Dubai Hills Estate",
         paragraphs: [
-          "Our Dubai Hills villa maintenance covers the villa and townhouse clusters across the community, including Sidra, Maple, Club Villas, Golf Place, Fairway Vistas and Parkway Vistas. Larger villas around the golf course usually have ducted AC on each floor and more bathrooms to look after, while Maple townhouses are more compact and the visit is shorter.",
+          "Our [[Dubai Hills villa maintenance|/areas/ac-maintenance-services-dubai-hills-estate]] covers the villa and townhouse clusters across the community, including Sidra, Maple, Club Villas, Golf Place, Fairway Vistas and Parkway Vistas. Larger villas around the golf course usually have ducted AC on each floor and more bathrooms to look after, while Maple townhouses are more compact and the visit is shorter.",
           "Dubai Hills Estate is not the same community as Emirates Hills, the older gated area beside The Springs and The Meadows. Both are covered, but the homes are very different, so each has its own villa maintenance page.",
         ],
       },
