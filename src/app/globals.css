@@ -103,7 +103,7 @@
 /* Lato (English text), declared here instead of with next/font so it ships in the main
    stylesheet: next/font put these rules in a second render-blocking CSS file, a separate
    request on the critical path. Served from public/fonts (cached for a year, so a changed
-   file needs a new name) and preloaded in src/app/[lang]/layout.tsx. The fallback faces are
+   file needs a new name), not preloaded (see src/app/[lang]/layout.tsx). The fallback faces are
    Arial adjusted to Lato's metrics (the values next/font generated), so the swap does not
    shift the layout. */
 @font-face {
@@ -186,20 +186,23 @@ h6 {
 /* ---- Arabic / RTL ---- */
 /* Cairo (variable weight) in two files like Google Fonts serves it: Arabic letters, then Latin
    letters and digits. Served from public/fonts and preloaded on Arabic pages only
-   (src/app/[lang]/layout.tsx). Changing a file needs a new file name: they are cached for a year. */
+   (src/app/[lang]/layout.tsx). Changing a file needs a new file name: they are cached for a year.
+   font-display: optional, because the stylesheet is inlined and Arabic pages paint before these
+   files arrive on a slow phone; swapping them in then reflowed the text (CLS 0.16 on Arabic blog
+   posts). A visit where they arrive late keeps the phone's Arabic font; the next page has Cairo. */
 @font-face {
   font-family: "Cairo Arabic";
   src: url("/fonts/cairo-arabic-v1.woff2") format("woff2");
   font-weight: 200 1000;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "Cairo Latin";
   src: url("/fonts/cairo-latin-v1.woff2") format("woff2");
   font-weight: 200 1000;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 html[lang="ar"] body,
 html[lang="ar"] h1,
