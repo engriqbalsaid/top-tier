@@ -2673,7 +2673,7 @@ export const services: Service[] = [
       {
         question: "How much does property maintenance cost in Dubai?",
         answer:
-          "It depends on the size of the property, the number of AC units, the services included and how often we visit. We quote each property individually and confirm the scope and price before work starts.",
+          "It depends on the size of the property, the number of AC units, the services included and how often we visit. Our [[villa maintenance|/services/villa-maintenance]] page shows typical yearly contract prices by villa size, and pages such as [[plumbing|/services/plumbing]] and [[AC cleaning|/services/ac-cleaning]] list typical job prices in AED. We confirm the scope and price for your property in writing before work starts.",
       },
     ],
     relatedSlugs: ["villa-maintenance", "apartment-maintenance", "commercial-maintenance"],

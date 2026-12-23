@@ -750,6 +750,45 @@ export const serviceExtras: Record<string, Extras> = {
           ],
         },
       },
+      {
+        title: "Who Pays for Maintenance in a Dubai Rental?",
+        paragraphs: [
+          "Dubai's tenancy law, Law No. 26 of 2007, gives the starting point. Under Article 16, the landlord carries out maintenance and repairs any breakdown or defect that affects the tenant's use of the property during the tenancy, unless the two sides have agreed something different. Many tenancy contracts do agree something different for small jobs, so read the maintenance clause in yours first.",
+          "Article 19 says a tenant may not make changes or carry out maintenance works without the landlord's approval, and Article 21 says the tenant hands the property back in the condition they received it, apart from ordinary wear and tear. If landlord and tenant cannot agree, the Rental Disputes Center at the Dubai Land Department decides. This is a general guide, not legal advice.",
+        ],
+        table: {
+          caption: "Who usually pays for maintenance in a Dubai rental",
+          headers: ["Situation", "Who usually pays", "Where it comes from"],
+          rows: [
+            ["AC, plumbing or electrical fault from normal use", "Landlord", "Article 16, unless the contract says otherwise"],
+            ["Small repairs and consumables, such as bulbs and filters", "Tenant, if the contract says so", "The maintenance clause in the tenancy contract"],
+            ["Damage caused by the tenant or their guests", "Tenant", "Damage beyond ordinary wear and tear"],
+            ["Changes or upgrades by the tenant", "Tenant, with the landlord's approval first", "Article 19"],
+            ["Condition at move-out", "Tenant, apart from ordinary wear and tear", "Article 21"],
+            ["Lifts, corridors, roofs and other common areas", "Building management or the owners association", "Service charges paid by the owners"],
+          ],
+        },
+      },
+      {
+        title: "Property Maintenance Checklist for Dubai Owners",
+        paragraphs: [
+          "This is a typical yearly routine for a villa or apartment in Dubai. Properties with more AC units, a pool or tenants changing often may need visits more often. For a room-by-room version, see our [[villa maintenance checklist|/blog/villa-maintenance-checklist-dubai]].",
+        ],
+        table: {
+          caption: "Typical yearly maintenance routine for a Dubai property",
+          headers: ["Check", "Typical frequency", "Why it matters"],
+          rows: [
+            ["AC service and filter clean", "Every three to four months", "Units run most of the year, and dust clogs filters and coils"],
+            ["AC check before summer", "Once a year, before the hottest months", "Faults show up when the AC works hardest"],
+            ["Plumbing and leak check", "Once or twice a year", "Hard water scales fittings, and small leaks damage ceilings below"],
+            ["Water heater service", "Once a year", "Scale reduces heating and wears out elements"],
+            ["Electrical check", "Once a year", "Loose connections and worn sockets are a fire risk"],
+            ["Water tank cleaning (villas)", "Once or twice a year", "Sediment builds up in rooftop and underground tanks"],
+            ["Smoke detector test", "Once a month", "A quick test press confirms the alarm works"],
+            ["Exterior paint and sealants", "Every few years", "Sun and sand crack paint and open gaps where water gets in"],
+          ],
+        },
+      },
     ],
   },
   "painting": {
