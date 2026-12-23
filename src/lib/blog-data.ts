@@ -937,7 +937,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "There are two main routes. A [[full move-out repaint|/services/move-out-painting/full-move-out-repaint]] covers every wall and ceiling. [[Marks and scuff touch-ups|/services/move-out-painting/marks-scuff-touch-ups]] repair and repaint only the marked areas, which costs less and often meets handover expectations, though a patch can show against aged paint. A repaint of the whole wall often looks better when the original paint has faded.",
+            text: "There are two main routes. A [[full move-out repaint|/services/move-out-painting]] covers every wall and ceiling. [[Marks and scuff touch-ups|/services/move-out-painting/marks-scuff-touch-ups]] repair and repaint only the marked areas, which costs less and often meets handover expectations, though a patch can show against aged paint. A repaint of the whole wall often looks better when the original paint has faded.",
           },
           {
             type: "p",
@@ -1051,7 +1051,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[move-out painting service|/services/move-out-painting]] and our [[between-tenancy repaint|/services/move-out-painting/between-tenancy-repaint]] page, or our [[apartment maintenance service in Dubai|/services/apartment-maintenance]] if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
+            text: "We repaint apartments and villas across Dubai between tenancies, including filling, sanding and priming. See our [[move-out painting service|/services/move-out-painting]]. You can also see our [[apartment maintenance service in Dubai|/services/apartment-maintenance]] if the property needs other repairs before the next tenant. [[Contact us|/contact]] for a quote.",
           },
           {
             type: "p",

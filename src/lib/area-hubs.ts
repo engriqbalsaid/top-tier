@@ -551,7 +551,7 @@ export const areaHubs: AreaHub[] = [
         summary: "Touch-ups and repaints planned around your guest bookings.",
         points: ["Scuffs and marks removed", "Finished before the next check-in", "Rooms cleaned after painting"],
         places: ["Tiara Residences", "Oceana Residences", "Palm Views"],
-        href: "/services/move-out-painting/between-tenancy-repaint",
+        href: "/services/move-out-painting",
         linkText: "Between-tenancy repaints",
         image: paintingPhotos.coveredSofa,
       },
