@@ -74,7 +74,7 @@ export default async function BlogPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {posts.map((post) => (
+            {posts.map((post, index) => (
               <article
                 key={post.slug}
                 className="flex flex-col overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card"
@@ -86,6 +86,8 @@ export default async function BlogPage() {
                     width={post.image.width}
                     height={post.image.height}
                     sizes="(min-width: 1024px) 384px, (min-width: 768px) 50vw, 100vw"
+                    // The first row is above the fold, and its first image is the page's LCP.
+                    loading={index < 3 ? "eager" : "lazy"}
                     className="aspect-[3/2] h-auto w-full object-cover"
                   />
                 </Link>

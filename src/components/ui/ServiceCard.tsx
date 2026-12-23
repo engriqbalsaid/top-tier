@@ -5,7 +5,9 @@ import type { Service } from "@/types";
 import { imageAlts } from "@/lib/images";
 import { getT } from "@/i18n/server";
 
-export async function ServiceCard({ service }: { service: Service }) {
+// eager: the card is in the first row of a listing, above the fold, so its image is often the
+// page's Largest Contentful Paint and must not wait for lazy loading.
+export async function ServiceCard({ service, eager = false }: { service: Service; eager?: boolean }) {
   const t = await getT();
   const scene = imageAlts[service.image];
   return (
@@ -18,7 +20,7 @@ export async function ServiceCard({ service }: { service: Service }) {
           src={service.image}
           alt={scene ? t("{service} in Dubai: {scene}", { service: service.title, scene: t(scene) }) : t("{service} in Dubai", { service: service.title })}
           fill
-          loading="lazy"
+          loading={eager ? "eager" : "lazy"}
           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />

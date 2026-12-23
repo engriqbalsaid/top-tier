@@ -72,7 +72,7 @@ export function AreaSearch({
         <p className="text-center text-ink-600">{text.empty}</p>
       ) : (
         <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {areas.map((area) => (
+          {areas.map((area, index) => (
             <li key={area.href} hidden={!visible.has(area.href)}>
               <Link
                 href={area.href}
@@ -85,6 +85,8 @@ export function AreaSearch({
                     fill
                     sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
                     quality={65}
+                    // The first row is above the fold, and its first image is the page's LCP.
+                    loading={index < 3 ? "eager" : "lazy"}
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </span>
