@@ -236,7 +236,7 @@ export const apartmentPaintingSubServices: SubServicePage[] = [
       "A pre-tenancy repaint prepares an apartment for a new tenant by repairing marks and repainting walls, ceilings and trims. We work to your key dates, handle building access and leave the flat clean and ready for viewings or handover.",
     intro: [
       "A freshly painted flat lets faster and presents better. Landlords and agents usually have a short window between tenants, and the painting has to fit around key handover, cleaning and viewings.",
-      "We repair marks and damage, repaint the rooms that need it, or the whole flat, and schedule around your dates. For landlords and agents who do this regularly we can plan repeat jobs. See [[between-tenancy repaint|/services/move-out-painting/between-tenancy-repaint]] for the landlord side, and [[deep cleaning|/services/deep-cleaning]] for after the painting. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
+      "We repair marks and damage, repaint the rooms that need it, or the whole flat, and schedule around your dates. For landlords and agents who do this regularly we can plan repeat jobs. See [[move-out painting|/services/move-out-painting]] for the landlord side, and [[deep cleaning|/services/deep-cleaning]] for after the painting. The full service is on our [[apartment painting|/services/apartment-painting]] page.",
     ],
     signs: [
       "An apartment between tenants",

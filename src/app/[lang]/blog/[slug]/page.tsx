@@ -19,6 +19,7 @@ import { localize } from "@/i18n/translate";
 import { siteConfig } from "@/lib/site-config";
 import { organizationRef } from "@/lib/schema";
 import { blogAuthors } from "@/lib/blog-authors";
+import { renderRichText, stripRichText } from "@/lib/rich-text";
 import type { Service } from "@/types";
 
 // Articles scheduled after the build are rendered on first request once their
@@ -122,7 +123,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       mainEntity: post.faqs.map((faq) => ({
         "@type": "Question",
         name: faq.question,
-        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        acceptedAnswer: { "@type": "Answer", text: stripRichText(faq.answer) },
       })),
     },
   ];
@@ -212,7 +213,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               {post.faqs.map((faq) => (
                 <div key={faq.question} className="rounded-2xl border border-ink-100 bg-white p-5 shadow-card">
                   <h3 className="text-lg font-extrabold leading-tight text-ink-900">{faq.question}</h3>
-                  <p className="mt-2 text-base leading-relaxed text-ink-700">{faq.answer}</p>
+                  <p className="mt-2 text-base leading-relaxed text-ink-700">{renderRichText(faq.answer)}</p>
                 </div>
               ))}
             </section>

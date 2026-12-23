@@ -88,7 +88,11 @@ export function redirectTarget(pathname: string): string | null {
     return null;
   }
 
-  if (pathname === "/en" || pathname.startsWith("/en/")) return toPublicServicePath(pathname.slice(3) || "/");
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    // Resolve the path under /en too, so a removed page reaches its replacement in one hop.
+    const rest = pathname.slice(3) || "/";
+    return redirectTarget(rest) ?? toPublicServicePath(rest);
+  }
 
   // Removed service + area pages and retired sub-services, in any URL form
   // (/areas/x-services-deira, /services/x-deira-dubai, /services/x-dubai/deira): the page
