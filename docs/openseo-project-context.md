@@ -71,7 +71,7 @@ Homepage: https://www.toptiertechservices.com
 
 ## 7. Facts the skill must not invent
 
-- Contact: phone 052 827 7836, hours Mon to Sat 8 AM to 6 PM, Sunday emergencies only.
+- Contact: phone 052 827 7836, hours 8 AM to 8 PM, every day.
 - Trade licence number 1381823 (issuer not stated, so don't name the authority).
 - Google Business Profile: category "Property maintenance", service-area business, 4.6 stars from 9 reviews when last checked (21 Oct).
 - Do not claim: Dubai Municipality approval for pest control or water tank cleaning, a CCTV licence, 24-hour locksmith service, a founding year, awards, or any fixed prices. Services are quoted before work starts.
