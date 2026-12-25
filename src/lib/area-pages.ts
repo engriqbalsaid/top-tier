@@ -608,6 +608,11 @@ export const areaPages: AreaPage[] = [
         question: "Do you maintain private pools in Damac Hills?",
         answer: "Yes. We service villa pools, including the pump and filter, and repair leaks and loose tiles.",
       },
+      {
+        question: "Do you do renovation and fit-out work in Damac Hills?",
+        answer:
+          "Yes. We renovate villas and apartments in Damac Hills, from kitchen and bathroom upgrades to flooring, tiling, ceilings, partitions and painting, with one team coordinating the trades. Alterations usually need approval from the community management first, and we tell you what needs approval when we quote. See our [[renovation and fit-out service|/services/renovation-fit-out]].",
+      },
     ],
     nearby: ["arabian-ranches", "motor-city", "al-barari"],
   },

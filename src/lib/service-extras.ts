@@ -153,6 +153,13 @@ export const serviceExtras: Record<string, Extras> = {
           ],
         },
       },
+      {
+        title: "Full-System AC Cleaning for Villas, Landlords and Property Managers",
+        paragraphs: [
+          "A full-system clean covers every indoor unit, the outdoor units and the drain lines in one visit. In a villa with ducted or central AC, we tell you when the ducts are dirty enough to need [[AC duct cleaning|/services/ac-duct-cleaning]] as well, and the supply and return vents can be taken down and washed with [[AC vent and grille cleaning|/services/ac-duct-cleaning/ac-diffuser-and-grille-cleaning]].",
+          "Landlords and property managers can have several units or apartments cleaned in one visit, booked before the summer peak or between tenants, or added to a [[maintenance contract|/maintenance-contracts]] so every unit is cleaned on a schedule.",
+        ],
+      },
     ],
   },
   "ac-installation": {

@@ -1527,7 +1527,7 @@ export const blogPosts: BlogPost[] = [
       "Split AC not cooling but the fan is running? The outdoor unit or compressor usually isn't working. The common causes and what you can safely check first.",
     keyword: "split ac not cooling but fan is running",
     published: "2026-10-31",
-    updated: "2026-11-23",
+    updated: "2026-12-25",
     readingMinutes: 5,
     image: {
       src: "https://images.unsplash.com/photo-1757219525975-03b5984bc6e8?auto=format&fit=crop&w=1600&h=1067&q=80",
@@ -1643,6 +1643,26 @@ export const blogPosts: BlogPost[] = [
         question: "Split AC compressor not working but the fan is running: what does it mean?",
         answer:
           "If the indoor fan runs but the outdoor unit's compressor isn't starting, the air won't cool. Common causes are a tripped breaker or isolator, a failed capacitor, a faulty compressor or control board, or very low refrigerant. Check that the AC is in Cool mode and that the outdoor unit has power. If it isn't running, switch the AC off and call a technician rather than restarting it repeatedly.",
+      },
+      {
+        question: "The outdoor unit fan is running but the AC still isn't cooling. Why?",
+        answer:
+          "If the outdoor fan spins but the air stays warm, the compressor usually isn't starting. The common causes are a failed capacitor, a fault on the outdoor control board, or very low refrigerant from a leak. These can't be checked safely without tools, as the outdoor unit carries mains power. Switch the AC off and book an [[AC repair|/services/ac-maintenance-repair]] visit.",
+      },
+      {
+        question: "Is it different for Daikin, Haier or other brands?",
+        answer:
+          "The causes are the same whatever the brand: the outdoor unit isn't doing its part of the job. Most inverter units flash a light on the indoor unit or show an error code on the display or remote when this happens. Note the code and the model number from the unit's label and send them when you book, so the technician can bring the right parts.",
+      },
+      {
+        question: "My apartment AC isn't cooling but the fan is running. Is it the same problem?",
+        answer:
+          "Only if the apartment has its own split units. Many Dubai apartment buildings are cooled with chilled water from a central plant or district cooling, with a fan coil unit in each flat. There, warm air from a running fan usually points to the chilled-water valve, the thermostat or the building's supply, not a compressor. Ask building management whether other flats are affected, and see our [[central AC repair|/services/ac-maintenance-repair/central-ac-system-repair]] service for the unit inside your flat.",
+      },
+      {
+        question: "Does the same apply to a window AC?",
+        answer:
+          "Mostly, yes. A window AC can fail in the same ways: a failed capacitor, a faulty fan motor or control, low refrigerant or a very dirty coil. The difference is that the compressor and both fans are in one box, so you can usually hear whether the compressor starts. If only the fan runs, switch the unit off and have it checked.",
       },
       {
         question: "Is it safe to keep running the AC if only the fan works?",
@@ -2342,7 +2362,7 @@ export const blogPosts: BlogPost[] = [
       "A monthly, seasonal and yearly villa maintenance checklist for Dubai owners and landlords, covering AC, water tanks, pools, roofs, smoke alarms and more.",
     keyword: "villa maintenance dubai",
     published: "2026-11-06",
-    updated: "2026-11-06",
+    updated: "2026-12-25",
     readingMinutes: 7,
     image: {
       src: "/images/services/dubai/villa-white-exterior-garden-dubai.jpg",
@@ -2435,6 +2455,30 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "What extra maintenance does a beachfront villa in Dubai need?",
+        blocks: [
+          {
+            type: "p",
+            text: "A villa by the sea needs the same checks as any other villa, done more often. Salty, humid air corrodes metal and coats outdoor surfaces faster than it does inland, so outdoor AC units, railings, light fittings and the tracks of sliding doors wear out sooner. This applies on Palm Jumeirah, in Jumeirah and Umm Suqeim, and in the other waterfront communities.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Clean the coils of the outdoor AC units between yearly services, and ask the technician to check the fins and fixings for corrosion.",
+              "Check metal railings, gates and brackets for rust spots, and treat them before the coating fails.",
+              "Clear sand and salt from sliding door and window tracks, and replace worn rollers and seals.",
+              "Inspect the sealant around windows, doors and the roof edge, as wind-blown sand and humidity break it down.",
+              "Check outdoor lights, sockets and their covers for corrosion.",
+              "Keep the pool and terrace drains free of sand, especially after windy days.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[AC cleaning|/services/ac-cleaning]] covers the outdoor units, and we repair [[sliding doors and windows|/services/aluminium-glass/sliding-door-window-repair]]. Our [[Palm Jumeirah|/areas/palm-jumeirah]] and [[Jumeirah|/areas/jumeirah]] pages show the work we do in those communities.",
+          },
+        ],
+      },
+      {
         heading: "Should you do it yourself or use a maintenance contract?",
         blocks: [
           {
@@ -2461,6 +2505,11 @@ export const blogPosts: BlogPost[] = [
         question: "How often should a villa be inspected in Dubai?",
         answer:
           "A short check every month, bigger checks every three to six months, and a full inspection once a year works for most villas. Water tanks should be cleaned at least every six months, according to Dubai Municipality.",
+      },
+      {
+        question: "How often should I schedule property maintenance in Dubai?",
+        answer:
+          "For most Dubai homes: a short check every month, an AC service at least once a year before summer, water tank cleaning every six months as Dubai Municipality advises, and a full inspection of the roof, plumbing and electrics once a year. Apartments need fewer of these, as the building looks after the roof and tanks. A [[maintenance contract|/maintenance-contracts]] puts the visits on a schedule.",
       },
       {
         question: "Which maintenance jobs should be done before summer?",
@@ -2672,7 +2721,7 @@ export const blogPosts: BlogPost[] = [
       "How to check a handyman's licence, what to ask before you hire, which jobs need a specialist and the warning signs to avoid in Dubai.",
     keyword: "handyman dubai",
     published: "2026-11-09",
-    updated: "2026-11-09",
+    updated: "2026-12-25",
     readingMinutes: 6,
     image: {
       src: "/images/services/dubai/apartment-handyman-carrying-toolbox-dubai.jpg",
@@ -2725,6 +2774,19 @@ export const blogPosts: BlogPost[] = [
           {
             type: "p",
             text: "You can't check someone who gives only a mobile number and no company name this way. That alone is a reason to look elsewhere.",
+          },
+        ],
+      },
+      {
+        heading: "How do you check a handyman or maintenance company is insured?",
+        blocks: [
+          {
+            type: "p",
+            text: "Ask for a copy of the company's third-party liability insurance certificate before work starts. This is the cover that pays if a technician damages your property or injures someone in your home. Check that the insured name matches the company name on the trade licence, and that the policy is still in date.",
+          },
+          {
+            type: "p",
+            text: "Health insurance is a different thing. Dubai law requires employers to provide health insurance for their staff, but that covers the worker's own medical care, not damage in your home. A freelancer or casual worker may have neither, so for larger jobs, and for anything involving water, electrics or glass, choose a company that can show both its licence and its liability cover.",
           },
         ],
       },
@@ -2786,7 +2848,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How do I know a home maintenance technician is certified and insured?",
         answer:
-          "Ask the company for its trade licence number and check it with the authority that issued it, such as the Department of Economy and Tourism in mainland Dubai, including that the licensed activities cover your job. Certification depends on the trade: electrical changes must follow DEWA's regulations, so ask what approval or qualification the technician holds for electrical, gas or AC refrigerant work. Insurance is not something to assume, so ask whether the company's insurance covers damage to your property and get the answer in writing before work starts.",
+          "Ask for the company's trade licence number and check it with the authority that issued it, such as the Department of Economy and Tourism for mainland Dubai, then ask for a copy of its third-party liability insurance certificate and check the insured name matches the licence. For electrical, gas or AC refrigerant work, also ask what approval or qualification the technician holds, as electrical changes must follow DEWA's regulations. Get the answers in writing before work starts.",
       },
       {
         question: "How much does a handyman cost in Dubai?",

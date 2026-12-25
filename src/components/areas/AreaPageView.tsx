@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
+import { stripRichText } from "@/lib/rich-text";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { areaPhotos } from "@/lib/area-photos";
 import { QuoteSection } from "@/components/home/QuoteSection";
@@ -78,7 +79,7 @@ export async function AreaPageView({ page }: { page: AreaPage }) {
       mainEntity: content.faqs.map((faq) => ({
         "@type": "Question",
         name: faq.question,
-        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        acceptedAnswer: { "@type": "Answer", text: stripRichText(faq.answer) },
       })),
     },
   ];
