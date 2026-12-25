@@ -6916,7 +6916,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do you repair electric cookers and hobs?",
         answer:
-          "Our appliance repair service covers oven and cooker repair. Send a photo of the cooker and its model label and describe the fault so we can tell you what is involved.",
+          "Our [[appliance repair|/services/appliance-repair-dubai]] service covers oven and cooker repair. Send a photo of the cooker and its model label and describe the fault so we can tell you what is involved.",
       },
     ],
     sources: [
