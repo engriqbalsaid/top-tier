@@ -9290,6 +9290,1088 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedServiceSlugs: ["renovation-fit-out", "tiling", "painting", "carpentry"],
   },
+  {
+    slug: "washing-machine-not-draining-dubai",
+    author: "maghaz",
+    title: "Washing Machine Not Draining? Causes and What to Check First",
+    metaTitle: "Washing Machine Not Draining? What to Check",
+    callLabel: "Book a Repair",
+    description:
+      "Washing machine not draining? The usual causes, the safe checks to do yourself in a Dubai home, and when the pump, hose or waste pipe needs a technician.",
+    keyword: "washing machine not draining",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/technician-repairing-washing-machine-dubai.jpg",
+      alt: "Technician kneeling beside a front-loading washing machine to check it for a drainage fault",
+      width: 1920,
+      height: 1600,
+    },
+    quickAnswer:
+      "A washing machine that is not draining usually has a blocked pump filter, a kinked or blocked drain hose, or a blocked waste pipe under the sink. Unplug it, turn off the tap, check the hose and clean the filter. If it still holds water, the drain pump or the controls need a technician.",
+    keyTakeaways: [
+      "Most drainage faults start at the pump filter, the drain hose or the waste pipe the hose empties into.",
+      "If the kitchen sink is also slow, or water rises in the sink while the machine drains, the blockage is in the plumbing, not the machine.",
+      "A humming machine that moves no water often has something stuck in the pump.",
+      "Always unplug the machine and turn off its water tap before you open the filter or move the machine.",
+      "Pouring chemical drain unblocker into the drum or the filter can damage seals and is not a fix for a pump fault.",
+    ],
+    sections: [
+      {
+        heading: "Why is my washing machine not draining?",
+        blocks: [
+          {
+            type: "p",
+            text: "When a washing machine is not draining, the water has nowhere to go: something is blocking the filter, the pump, the hose or the pipe it empties into, or the pump is not running. The first three are often things you can check yourself in a few minutes.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Blocked pump filter: coins, hair grips, buttons, tissue and lint collect in the trap in front of the pump.",
+              "Kinked or squashed drain hose: common after the machine has been pushed back against the wall or moved for cleaning.",
+              "Blocked waste pipe: in most Dubai apartments the hose empties into the kitchen sink waste or a standpipe behind the machine, and grease or lint can build up there.",
+              "Failed drain pump: the pump hums but moves no water, or makes no sound at all.",
+              "A programme or control problem: a setting that holds the water, a door-lock fault or a fault in the controls.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check before calling anyone?",
+        blocks: [
+          {
+            type: "p",
+            text: "Work from the easiest check to the messiest one, and stop as soon as you find the cause.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Unplug the machine and turn off the water tap that feeds it.",
+              "Check the programme. Some options stop the machine before it drains or spins. Look up the manual for your model and cancel or reset the cycle.",
+              "Pull the machine forward a little and look at the drain hose. Straighten any kink and make sure nothing is pressing on it.",
+              "If the hose goes into a standpipe, check it is not pushed too far down. If it connects under the sink, run the sink tap: if the sink drains slowly too, the blockage is in the pipe.",
+              "Clean the pump filter, as described in the next section.",
+              "Plug the machine back in, turn the tap on and run a rinse and spin cycle while you watch the hose and the floor.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the machine was installed recently and has never drained properly, check the sink connection. New sink waste connectors are sometimes fitted with a sealing disc that has to be removed before a hose can drain into them.",
+          },
+        ],
+      },
+      {
+        heading: "How do you clean a washing machine pump filter?",
+        blocks: [
+          {
+            type: "p",
+            text: "On most front-loading machines the pump filter sits behind a small panel at the bottom front corner. Expect several litres of water to come out, so prepare before you open it.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Wait for the water to cool if the last wash was hot.",
+              "Lay towels on the floor and put a shallow tray or baking dish under the panel. A bucket usually won't fit under the opening.",
+              "If your machine has a small emergency drain tube next to the filter, pull it out and drain the water into the tray first.",
+              "Turn the filter slowly anticlockwise, letting the water out a little at a time.",
+              "Remove the filter, clear out lint and objects, rinse it under the tap and look inside the opening for anything caught on the pump.",
+              "Refit the filter firmly and check it does not drip when the machine next runs.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Top-loading machines vary more, and some have no filter you can reach. Follow your model's manual, and don't open the machine's casing yourself.",
+          },
+        ],
+      },
+      {
+        heading: "Is the problem the washing machine or the plumbing?",
+        blocks: [
+          {
+            type: "p",
+            text: "Watch what happens when the machine tries to drain, because the symptoms point to different places.",
+          },
+          {
+            type: "ul",
+            items: [
+              "The sink is slow or gurgles as well: the waste pipe is blocked. This is a plumbing job, not a machine repair. Our [[kitchen sink unblocking|/services/drain-cleaning/kitchen-sink-unblocking]] service clears it.",
+              "Water rises in the sink while the machine empties: the shared waste pipe can't take the flow and is partly blocked.",
+              "The machine hums and no water moves: something is probably stuck in the pump, or the pump has failed.",
+              "No pumping sound at all: the pump or its control may have failed.",
+              "An error code appears: look it up in the manual for your model, because codes differ between brands.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a drain in the floor next to the machine smells, read our guide to [[floor drain smells|/blog/floor-drain-smell-dubai]]. A dry trap is a separate problem from a blocked one.",
+          },
+        ],
+      },
+      {
+        heading: "When should you call a technician?",
+        blocks: [
+          {
+            type: "p",
+            text: "Call a technician when the filter is clean and the hose and pipe are clear but the machine still holds water. Also call one if you see any of these:",
+          },
+          {
+            type: "ul",
+            items: [
+              "A burning smell, sparks or a tripping breaker. Switch it off at the socket and don't use it.",
+              "Water leaking from underneath the machine, not from the filter cap.",
+              "The same drainage error coming back after you cleared it.",
+              "A door that stays locked with water inside after you have cancelled the cycle.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[washing machine repair|/services/appliance-repair/washing-machine-repair]] technicians check the pump, filter, hose and controls, and the water and waste connections around the machine. Other appliances are covered by our [[appliance repair service|/services/appliance-repair]].",
+          },
+        ],
+      },
+      {
+        heading: "How can you stop it happening again?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Empty pockets before every wash. Coins and hair grips are the most common things found in pump filters.",
+              "Wash small items and underwired bras in a mesh wash bag.",
+              "Clean the pump filter as often as your manual recommends, and more often if you wash a lot of towels or pet bedding.",
+              "Use the detergent dose on the pack. Too much foam can stop some machines draining or spinning properly.",
+              "Keep the drain hose in a smooth curve when you push the machine back.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services works in Dubai from 8 AM to 8 PM, 7 days a week. If your machine still won't drain, [[contact us|/contact]] with the model and a photo of the fault.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I pour drain unblocker into my washing machine?",
+        answer:
+          "No. Chemical drain unblockers are made for pipes, not appliances, and can damage the pump, seals and hoses. Clean the filter by hand. If the waste pipe is blocked, have it cleared from the pipe side.",
+      },
+      {
+        question: "Is it normal for a little water to stay in the washing machine?",
+        answer:
+          "A small amount of water in the bottom of the drum or the filter housing is normal on many machines. Water that covers the bottom of the drum after a spin cycle is not, and means the machine did not drain.",
+      },
+      {
+        question: "Why can't I open the washing machine door after it stops draining?",
+        answer:
+          "Most front-loaders keep the door locked while there is water inside, for safety. Drain the machine through the filter or the emergency tube first. If the door still won't open, the door lock may be faulty.",
+      },
+      {
+        question: "Why does water come up in my kitchen sink when the washing machine drains?",
+        answer:
+          "The machine and the sink usually share a waste pipe. When that pipe is partly blocked, the water from the machine has nowhere to go and rises in the sink. The pipe needs clearing.",
+      },
+      {
+        question: "Should I keep using the washing machine if it drains slowly?",
+        answer:
+          "Clean the filter and check the hose first. A machine that keeps draining slowly is working its pump harder and may stop mid-cycle with a full drum, so get it checked.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["appliance-repair", "drain-cleaning", "plumbing"],
+  },
+  {
+    slug: "wall-cracks-before-painting-dubai",
+    author: "nadem",
+    title: "Wall Cracks Before Painting: Filler, Flexible Sealant or Repair?",
+    metaTitle: "Wall Cracks Before Painting: Fill or Repair?",
+    description:
+      "Wall cracks before painting in Dubai: when to use filler, flexible sealant or crack-bridging paint, and which cracks need checking before anyone paints.",
+    keyword: "wall cracks before painting",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    readingMinutes: 6,
+    image: {
+      src: "/images/painting/wall-repair-white-filler-spatula-dubai.jpg",
+      alt: "Painter smoothing white filler over a crack in a wall with a spatula before painting",
+      width: 1600,
+      height: 1067,
+    },
+    quickAnswer:
+      "Fine, static wall cracks in plaster can be raked out, filled, sanded and primed before painting. Cracks at joints that move, such as around door frames and skirting, need a flexible sealant instead. Wide cracks, cracks that keep growing and cracks with damp need to be checked before anyone paints over them.",
+    keyTakeaways: [
+      "Paint alone doesn't hide cracks for long. Most cracks need raking out and filling first.",
+      "Rigid filler suits fine static cracks. Joints between materials that move need a flexible, paintable sealant.",
+      "Filled patches should be primed before the top coats, or they can show through as dull patches.",
+      "Cracks that widen, run diagonally through blockwork or come with damp need checking before painting.",
+      "The U.S. EPA advises increasing ventilation when you use products that release VOCs, such as paints and solvents.",
+    ],
+    sections: [
+      {
+        heading: "Which wall cracks can a painter fix before painting?",
+        blocks: [
+          {
+            type: "p",
+            text: "A painter can fix the cracks that sit in the surface: fine lines in plaster or paint, small gaps where a wall meets a door frame or skirting, and cracks over joints in plasterboard. These are part of normal preparation before painting.",
+          },
+          {
+            type: "p",
+            text: "Other cracks are signs of a problem behind the surface, and filling them only hides it until it comes back. Before I quote for painting, I sort the cracks in a room into those two groups.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Usually preparation work: hairline cracks in plaster, cracks around door and window frames, cracks along a ceiling corner, and small cracks over patched holes.",
+              "Needs checking first: cracks you can fit a coin into, cracks that are wider than they were a few weeks ago, diagonal or stepped cracks through blockwork, and any crack with damp, rust staining or bubbling paint around it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What is the difference between filler, flexible sealant and crack-bridging paint?",
+        blocks: [
+          {
+            type: "p",
+            text: "They do different jobs, and using the wrong one is the most common reason a crack reappears after painting.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Filler: a powder you mix or a ready-mixed paste that sets hard and can be sanded smooth. Fillers come in grades: fine surface fillers for hairlines and shallow marks, and deeper-fill grades for larger cracks and holes. Use it on cracks that don't move.",
+              "Flexible decorator's sealant (acrylic caulk): stays slightly flexible after it dries and takes paint. Use it where two materials meet and move a little, such as around door frames, skirting and the joint between a wall and a gypsum ceiling.",
+              "Joint tape or scrim: a mesh or paper tape bedded into filler over a joint that keeps cracking, such as the seam between two plasterboards.",
+              "Crack-bridging or elastomeric paint: a thicker, stretchy coating that can span hairline cracks. It is mostly used on exterior walls. It is not a substitute for repairing wider cracks.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How should wall cracks be repaired before painting?",
+        blocks: [
+          {
+            type: "p",
+            text: "The repair has to bond to sound material and sit flush with the wall, or it will show through the new paint. This is the order I work in:",
+          },
+          {
+            type: "ol",
+            items: [
+              "Rake out loose plaster and old filler with a scraper until the edges of the crack are firm.",
+              "Open fine cracks slightly into a shallow V so the filler has something to grip.",
+              "Brush out the dust and, if the product label says so, dampen or prime the crack.",
+              "Fill slightly proud of the surface. Fill deep cracks in layers, letting each one dry as the label says.",
+              "Sand the dry filler flush with the wall and wipe off the dust.",
+              "Spot-prime every filled area. Filler absorbs paint differently from the wall around it.",
+              "Apply the top coats over the whole wall, not just the patch, so the finish matches.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Paints, fillers and solvents release vapours while you use them. The U.S. EPA advises increasing ventilation when using products that emit VOCs and following label instructions carefully. Keep windows open where you can, and run extract fans while you sand and paint.",
+          },
+        ],
+      },
+      {
+        heading: "Why do cracks come back after painting?",
+        blocks: [
+          {
+            type: "p",
+            text: "Cracks come back when the cause is still there or the repair was not bonded properly. The usual reasons are:",
+          },
+          {
+            type: "ul",
+            items: [
+              "A rigid filler was used on a joint that moves, so it cracked again along the same line.",
+              "The crack was painted over without being raked out, so the paint film split along it.",
+              "The filler was painted before it was fully dry and shrank afterwards.",
+              "Water behind the wall kept the plaster damp, so the paint blistered and the crack opened.",
+              "The wall is still moving, which needs investigating before any repair will last.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When is a wall crack a sign of a bigger problem?",
+        blocks: [
+          {
+            type: "p",
+            text: "A crack is a sign of a bigger problem when it keeps changing or comes with water. Mark the ends of the crack with a pencil and the date, and look again after a few weeks. If it has grown, don't paint over it.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Cracks with damp or staining: find the water first. Our guide to [[damp, condensation and mould|/blog/damp-condensation-mould-dubai-apartment]] helps you tell the causes apart.",
+              "Cracks in outside walls that let rain in: these need [[crack repair and sealing|/services/waterproofing/crack-repair-and-sealing]] before any exterior paint.",
+              "Doors or windows that start sticking at the same time as a crack appears: report it to building management or, in a villa, have it checked by a qualified engineer.",
+              "Cracks in a gypsum ceiling: see our guide to [[gypsum false ceiling cracks|/blog/gypsum-false-ceiling-cracks-dubai]].",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Can you leave cracks unfilled if you are moving out?",
+        blocks: [
+          {
+            type: "p",
+            text: "Fine cracks from normal wear are a common item on move-out inspections, and filling them is part of a normal repaint. If you rent, check your tenancy contract and ask the landlord what they expect before you hand back the keys. Our [[move-out painting guide|/blog/move-out-painting-dubai]] explains what to plan for.",
+          },
+          {
+            type: "p",
+            text: "Our [[wall repair and crack filling|/services/painting/wall-repair-crack-filling]] service prepares walls before painting, and our [[painting team|/services/painting]] repaints whole rooms. To have the cracks in a room checked, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I just paint over hairline cracks?",
+        answer:
+          "Paint may hide a hairline crack for a short time, but it usually reappears because the paint film splits along the same line. Rake it out, fill, sand and prime it first, or use a flexible sealant if the crack is at a joint.",
+      },
+      {
+        question: "Does crack-bridging paint fix cracks?",
+        answer:
+          "It can cover hairline cracks because the coating stretches, and it is used mainly on exterior walls. It does not repair the cause. Wider or moving cracks need repairing first.",
+      },
+      {
+        question: "Why does the filled patch look dull after painting?",
+        answer:
+          "Filler absorbs paint differently from the wall around it, so an unprimed patch can dry duller or shinier than the rest. Spot-prime each repair before the top coats.",
+      },
+      {
+        question: "How long should filler dry before painting?",
+        answer:
+          "It depends on the product, how deep the crack is and the conditions in the room. Follow the drying time on the label, and allow longer for deep fills done in layers.",
+      },
+      {
+        question: "Are cracks normal in a new apartment?",
+        answer:
+          "Fine cracks often appear at joints and corners in the first months as new plaster dries. Report any cracks to the developer or landlord, especially if they keep growing.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA, Volatile Organic Compounds' Impact on Indoor Air Quality",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+      },
+    ],
+    relatedServiceSlugs: ["painting", "wall-painting", "waterproofing"],
+  },
+  {
+    slug: "roof-waterproofing-signs-dubai",
+    author: "maghaz",
+    title: "Does Your Roof Need Waterproofing? Signs to Check Before the Rain",
+    metaTitle: "Roof Waterproofing: Signs to Check Before Rain",
+    description:
+      "Roof waterproofing in Dubai: the signs a flat roof needs it, what to check before the rain, which parts leak first, and what to do if water gets in.",
+    keyword: "roof waterproofing",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/roof-waterproofing-membrane-application-dubai.jpg",
+      alt: "Technician applying a waterproofing membrane to a flat concrete roof in Dubai",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "A flat roof needs waterproofing work when the top-floor ceiling stains after rain, water stays in pools on the roof, or the membrane or coating is cracked, blistered or lifting at the edges. Check the roof drains, upstands and pipe openings before the rain, and have leaks traced before the whole roof is redone.",
+    keyTakeaways: [
+      "Stains on top-floor ceilings after rain are the clearest sign that roof waterproofing has failed somewhere.",
+      "Drains, upstands and the openings around pipes and fixings are where flat roofs usually leak first.",
+      "Dubai Municipality advises property owners and residents to keep rainwater drains in homes and buildings clean and working.",
+      "The U.S. EPA says that drying wet materials within 24 to 48 hours after a leak usually prevents mould from growing.",
+      "Finding the leak first decides whether a local repair is enough or the whole roof needs a new system.",
+    ],
+    sections: [
+      {
+        heading: "How do you know if a roof needs waterproofing?",
+        blocks: [
+          {
+            type: "p",
+            text: "A flat roof needs new roof waterproofing, or a repair to it, when water is getting through or is about to. Rain is rare in Dubai, so a failed roof can go unnoticed for months and then show itself in a single storm. Look for:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Brown stains, bubbling paint or damp patches on the ceilings of top-floor rooms, especially after rain.",
+              "Water that stays in pools on the roof long after the rain has stopped.",
+              "A membrane or coating that is cracked, blistered, split or peeling at the edges.",
+              "Gaps or cracks where the roof meets the parapet walls, plant bases or the stair room.",
+              "A musty smell or mould in rooms directly under the roof.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check on a flat roof before the rain?",
+        blocks: [
+          {
+            type: "p",
+            text: "Check only if you can reach the roof safely, through a door or a fixed ladder, with a parapet or guardrail around the edge. Don't go up in rain or strong wind. In an apartment building the roof is usually a common area, so report problems to building management instead.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Clear leaves, sand and rubbish from every roof drain and outlet. Dubai Municipality has asked property owners and residents to make sure rainwater drains in homes and buildings are kept clean and working.",
+              "Look for dark tide marks or dried silt, which show where water has been pooling.",
+              "Walk the edges and look at the upstands, where the waterproofing turns up the wall. Check that it is still stuck down and not cracked or lifting.",
+              "Check around everything that passes through the roof: AC pipes, cable entries, vent pipes, and the legs of water tanks and plant stands.",
+              "Look for cracks in the protective screed or tiles over the membrane.",
+              "Take photos of anything you find, with something in the frame to show the size.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which parts of a flat roof usually leak first?",
+        blocks: [
+          {
+            type: "p",
+            text: "Leaks usually start where the waterproofing is cut, joined or turned, not in the middle of an open roof.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Roof drains: the joint between the membrane and the drain body, and drains that block and let water build up.",
+              "Upstands and parapets: where the membrane turns up the wall and where the coping on top of the wall has open joints.",
+              "Penetrations: AC refrigerant pipes, conduits and vent pipes added after the roof was waterproofed.",
+              "Fixings: brackets for satellite dishes, solar or plant frames, and water tank supports bolted through the membrane.",
+              "Cracks in the screed that have opened up as the roof heats and cools.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Water travels under the membrane before it comes through, so a stain inside is not always directly below the fault. Our [[roof and balcony leak detection|/services/leak-detection/roof-and-balcony-leaks]] service traces where the water gets in.",
+          },
+        ],
+      },
+      {
+        heading: "Should you repair the roof or waterproof it again?",
+        blocks: [
+          {
+            type: "p",
+            text: "Repair it when the fault is local and the rest of the system is sound. Waterproof it again when the membrane has failed across the roof.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Local repair: one failed drain detail, a split at an upstand, or a new pipe that was never sealed. These can be cut out and patched with a compatible material.",
+              "New system: a membrane that is brittle, blistered or lifting across large areas, or a roof that leaks in several places.",
+              "Tiled or screeded roofs: the membrane is under the finish, so the tiles or screed often have to be lifted where the leak is.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[roof waterproofing|/services/waterproofing/roof-waterproofing]] service covers both repairs and new systems, and our main [[waterproofing service|/services/waterproofing]] also covers balconies, terraces and wet areas.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do if the roof leaks during rain?",
+        blocks: [
+          {
+            type: "p",
+            text: "Protect the room first, then deal with the roof once the rain has stopped.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Move furniture and electronics away from the leak and catch the water in a bucket.",
+              "If water is near light fittings, sockets or a ceiling fan, switch off that circuit at the distribution board.",
+              "Once it is safe, check whether a blocked roof drain is making the water build up.",
+              "Take photos of the ceiling and the roof for the repair and for your landlord, building management or insurer.",
+              "Dry wet materials as quickly as you can. The U.S. EPA says that if wet or damp materials are dried within 24 to 48 hours after a leak, mould will not grow in most cases.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Dubai Municipality asks residents to report rainwater pooling and related emergencies to its Contact Centre on 800900. For a checklist covering the whole home, read our guide to [[preparing your home for heavy rain|/blog/heavy-rain-home-checklist-dubai]].",
+          },
+        ],
+      },
+      {
+        heading: "Who is responsible for roof waterproofing in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "In a villa, the owner usually is. In an apartment building, the roof is normally a common area looked after by building management or the owners' association, so report leaks to them. Tenants should report leaks to the landlord, with photos and dates.",
+          },
+          {
+            type: "p",
+            text: "Top Tier Technical Services works in Dubai from 8 AM to 8 PM, 7 days a week. To have a roof checked before the rain, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When is the best time to waterproof a roof in Dubai?",
+        answer:
+          "In dry weather, before the rain is expected. Most waterproofing products need a clean, dry surface and a curing time before they get wet, and the product data sheet gives the temperature range for applying them.",
+      },
+      {
+        question: "Can a roof be waterproofed over the existing tiles?",
+        answer:
+          "Some liquid systems can be applied over sound, well-bonded tiles after the right preparation. Loose or hollow tiles, or a leak under the tiles, mean the tiles have to be lifted first. An inspection decides which applies.",
+      },
+      {
+        question: "Will a coat of paint stop a roof leak?",
+        answer:
+          "No. Ordinary paint is not a waterproofing system. Roof coatings made for waterproofing are applied at a set thickness and detailed around drains and upstands. Paint over a leaking roof only hides the fault.",
+      },
+      {
+        question: "Is water pooling on a flat roof normal?",
+        answer:
+          "A thin film that dries soon after rain is normal. Water that stays for a long time points to a blocked drain or a roof without enough fall, and it puts extra strain on the waterproofing.",
+      },
+      {
+        question: "How long does roof waterproofing last?",
+        answer:
+          "It depends on the system, how well it was applied and how well the roof is maintained. Ask for the manufacturer's stated service life for the system, and check the drains and details every year before the rain.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality, Dubai Municipality ready for rainy season",
+        url: "https://www.dm.gov.ae/dubai-municipality-ready-for-rainy-season/",
+      },
+      {
+        label: "U.S. EPA, A Brief Guide to Mold, Moisture and Your Home",
+        url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      },
+    ],
+    relatedServiceSlugs: ["waterproofing", "leak-detection", "villa-maintenance"],
+  },
+  {
+    slug: "curtains-or-blinds-dubai",
+    author: "maghaz",
+    title: "Curtains or Blinds? How to Choose and Measure for a Dubai Home",
+    metaTitle: "Curtains or Blinds? How to Choose and Measure",
+    description:
+      "Curtains or blinds for a Dubai home: which suits each room, how to measure windows and balcony doors, and what to check before anything is drilled.",
+    keyword: "curtains or blinds",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/curtain-installation-technician-dubai.jpg",
+      alt: "Technician installing a curtain track above a large window in a Dubai apartment",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Choose curtains for bedrooms and living rooms where you want softness and full blackout, and blinds for kitchens, bathrooms, studies and narrow windows. Measure each window separately: for curtains, measure the track width and the drop; for blinds, decide inside or outside the recess and measure in three places.",
+    keyTakeaways: [
+      "Curtains suit bedrooms and living rooms. Blinds suit kitchens, bathrooms, studies and windows with little space around them.",
+      "Measure every window on its own, even ones that look the same size.",
+      "For a blind inside a recess, measure the width and height in three places and use the smallest figure.",
+      "Gypsum ceilings and boards need the right fixings, or the track has to be fixed into solid backing.",
+      "Keep blind and curtain cords and chains out of children's reach.",
+    ],
+    sections: [
+      {
+        heading: "Should you choose curtains or blinds?",
+        blocks: [
+          {
+            type: "p",
+            text: "Choose by room, because each room needs something different from its windows. Many homes in Dubai use both: curtains in the bedrooms and living room, and blinds in the kitchen, bathroom and study.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Bedrooms: blackout curtains, or a blackout roller blind behind lighter curtains, to block early morning light.",
+              "Living rooms: curtains with a sheer layer, so you have privacy in the day and full cover at night.",
+              "Kitchens and bathrooms: blinds made from materials that tolerate moisture and wipe clean. Keep fabric away from the hob.",
+              "Studies and home offices: roller or vertical blinds that cut glare on screens without closing off the room.",
+              "Balcony sliding doors: curtains on a track, or vertical blinds, that slide fully clear of the door.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you check about your windows first?",
+        blocks: [
+          {
+            type: "p",
+            text: "Look at what is around the window before you choose, because it decides where a track or blind can go.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Window handles and locks that stick out and stop a blind sitting inside the recess.",
+              "Sliding doors and windows, which need the curtain or blind to clear the opening completely.",
+              "Floor-to-ceiling glass, common in towers, which often means a ceiling-fixed track.",
+              "Curtain boxes or pelmets built into a gypsum ceiling, which set the space you have for the track.",
+              "AC grilles, sockets and light switches near the window that the curtain shouldn't cover.",
+              "Building rules: some buildings ask residents to keep what shows from outside a certain colour. Ask building management before you order.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you measure for curtains?",
+        blocks: [
+          {
+            type: "p",
+            text: "Decide where the track or rod goes before you measure, because every other measurement comes from it.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Choose the fixing position: on the ceiling, or on the wall above the window frame.",
+              "Measure the width the track will cover. Let it run past the frame on each side, so the curtains can open fully clear of the glass.",
+              "Measure the drop from the track to where the curtain should end: just above the floor, on the floor, or at the sill.",
+              "Measure at both ends and in the middle. Floors and ceilings are not always level.",
+              "Write down each window separately, with its room and position.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Give the curtain maker the track width and the drop, and tell them which heading style you want. They work out how much fabric the heading needs. Our [[curtain track and rod fitting|/services/curtains-blinds/curtain-track-rod-fitting]] service fits the track, and our [[curtain hanging|/services/curtains-blinds/curtain-hanging]] service hangs and dresses the curtains.",
+          },
+        ],
+      },
+      {
+        heading: "How do you measure for blinds?",
+        blocks: [
+          {
+            type: "p",
+            text: "Decide first whether the blind will sit inside the window recess or outside it on the wall.",
+          },
+          { type: "h3", text: "Inside the recess" },
+          {
+            type: "ol",
+            items: [
+              "Measure the width at the top, middle and bottom of the recess. Use the smallest figure.",
+              "Measure the height on the left, in the middle and on the right. Use the smallest figure.",
+              "Measure the depth of the recess, and check it is deep enough for the brackets and for the window handles.",
+            ],
+          },
+          { type: "h3", text: "Outside the recess" },
+          {
+            type: "ol",
+            items: [
+              "Measure the opening, then add an overlap on each side and above, so light doesn't leak round the edges.",
+              "Check there is flat wall above the window for the brackets.",
+              "Make sure the blind won't hit a window handle, a light switch or a door that opens next to it.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[blinds installation|/services/curtains-blinds/blinds-installation]] service measures, fits and levels roller, vertical and other blinds.",
+          },
+        ],
+      },
+      {
+        heading: "What does curtain and blind installation involve?",
+        blocks: [
+          {
+            type: "p",
+            text: "Installation is mostly about fixing into the right material and getting the track or blind level.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Concrete and blockwork: drilled and plugged with fixings sized for the weight.",
+              "Gypsum ceilings and boards: need fixings made for hollow boards, or the track fixed through to the timber, metal frame or slab behind. Heavy curtains on gypsum alone can pull away.",
+              "Hidden pipes and cables: the wall is checked before drilling, especially above windows where cables often run.",
+              "Heavy or wide curtains: more brackets along the track so it doesn't sag.",
+              "Cords and chains: fitted with a tensioner or cleat and kept out of children's reach. Cordless or motorised blinds avoid loose cords altogether.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Can you take curtains and blinds to a new home?",
+        blocks: [
+          {
+            type: "p",
+            text: "Often yes, if the windows are a similar size. Measure the new windows before you move, and keep the brackets and fixings with each blind. Our [[curtain and blind removal and refitting|/services/curtains-blinds/remove-refit-curtains-blinds]] service takes them down and fits them in the new home.",
+          },
+          {
+            type: "p",
+            text: "If you rent, ask the landlord before drilling new holes, and check your tenancy contract for what has to be made good when you leave. Our [[move-out repairs guide|/blog/move-out-repairs-dubai]] covers filling old fixing holes. To book a measure or an installation through our [[curtains and blinds service|/services/curtains-blinds]], [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are curtains or blinds better for blocking light in a bedroom?",
+        answer:
+          "Blackout curtains that run past the window on each side and down to the floor block the most light. A blackout roller blind inside the recess still lets some light in around the edges, so many people use both.",
+      },
+      {
+        question: "Can a curtain track be fixed to a gypsum ceiling?",
+        answer:
+          "Yes, with fixings made for hollow boards for light curtains, or by fixing through to the frame or slab above for heavier ones. Gypsum alone is not strong enough for heavy curtains.",
+      },
+      {
+        question: "Can blinds be fitted on sliding balcony doors?",
+        answer:
+          "Yes. Vertical blinds or a track that clears the opening work best, so the door can slide fully. A blind fixed to the door panel itself is another option for some doors.",
+      },
+      {
+        question: "Should I measure windows myself or have them measured?",
+        answer:
+          "You can measure yourself using the steps above. For blinds made to measure, many people have the installer measure, so any mistake in the size is the installer's to fix.",
+      },
+      {
+        question: "Which blinds suit a bathroom?",
+        answer:
+          "Choose blinds made for wet rooms, in materials that tolerate moisture and wipe clean. Avoid fabric blinds in a shower area.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["curtains-blinds", "handyman", "gypsum-false-ceiling"],
+  },
+  {
+    slug: "painting-old-furniture-dubai",
+    author: "nadem",
+    title: "Painting Old Furniture: Preparation, Paint and Mistakes to Avoid",
+    metaTitle: "Painting Old Furniture: Prep, Paint and Mistakes",
+    description:
+      "Furniture painting in Dubai: whether a piece is worth painting, the right primer for each surface, the preparation steps and how to ventilate safely.",
+    keyword: "furniture painting",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    readingMinutes: 6,
+    image: {
+      src: "/images/painting/spraying-wooden-chair-paint-booth-dubai.jpg",
+      alt: "Painter spraying a wooden chair with paint in a spray booth",
+      width: 1600,
+      height: 1068,
+    },
+    quickAnswer:
+      "To paint old furniture so it lasts, check it is solid first, then clean and degrease it, repair damage, sand to give the surface a key, and use a primer that suits the surface: wood, varnish, laminate or metal. Apply thin coats and let the paint cure fully before the piece is used.",
+    keyTakeaways: [
+      "Paint changes how furniture looks, not how it is built. Loose joints and swollen boards need repairing first.",
+      "The primer has to suit the surface: bare wood, varnish, laminate and metal each need a different one.",
+      "Thin coats with a light sand in between give a smoother, tougher finish than one thick coat.",
+      "The U.S. EPA says paints and varnishes contain organic solvents and release organic compounds while you use them, so ventilate well.",
+      "The EPA lists refinishing old furniture among activities that can expose people to lead, and advises against dry sanding lead paint.",
+    ],
+    sections: [
+      {
+        heading: "Is your furniture worth painting?",
+        blocks: [
+          {
+            type: "p",
+            text: "Furniture is worth painting when the frame is sound and only the surface looks worn. Before I quote for furniture painting, I check the piece itself.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Worth painting: solid wood or good plywood with scratches, faded varnish or a dated colour; sound metal frames; wardrobes and cabinets that open and close properly.",
+              "Repair first: wobbly joints, loose legs, doors that sag or drawers that stick. Our [[cabinet and wardrobe repair|/services/carpentry/cabinet-wardrobe-repair]] service fixes these.",
+              "Not usually worth it: chipboard that has swollen from water, or veneer lifting over a large area.",
+              "Think twice: antiques and pieces with a valuable original finish. Painting them can lower their value.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which primer does each furniture surface need?",
+        blocks: [
+          {
+            type: "p",
+            text: "The primer is what makes the paint stick, so choose it for the surface you are painting.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Bare wood: a wood primer. Some woods, such as oak and mahogany, contain tannins that can bleed through light paint, so use a stain-blocking primer on them.",
+              "Varnished or lacquered wood: clean, sand to dull the shine, then use a bonding primer made for glossy surfaces.",
+              "Laminate and melamine: a primer sold for laminate or for hard, shiny surfaces. Ordinary primer peels off them.",
+              "Metal: remove loose rust back to sound metal, then use a rust-inhibiting metal primer.",
+              "Outdoor furniture: primers and paints rated for exterior use, because sun and heat break down interior paints.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How do you prepare and paint old furniture?",
+        blocks: [
+          {
+            type: "p",
+            text: "Most of the work is preparation. This is the order I follow:",
+          },
+          {
+            type: "ol",
+            items: [
+              "Take off handles, knobs and hinges, and label where each one goes.",
+              "Clean and degrease the piece. Kitchen and dining furniture often carries grease that stops paint sticking.",
+              "Fill dents, holes and open joints with a wood filler and let it dry.",
+              "Sand the whole surface to dull it and give the primer a key, then remove all the dust.",
+              "Apply the primer and let it dry as the label says.",
+              "Apply thin top coats, sanding lightly between them with a fine abrasive.",
+              "Let the paint cure before you put things on it, refit the hardware or close doors and drawers fully. Curing takes longer than drying, so follow the label.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Kitchen cabinet doors follow the same steps. For other ways to update a kitchen, read our guide to a [[kitchen and bathroom refresh without a full renovation|/blog/refresh-kitchen-bathroom-without-renovation-dubai]].",
+          },
+        ],
+      },
+      {
+        heading: "Should you brush, roll or spray furniture paint?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Brush: good for detail, mouldings and small pieces. A good-quality brush and a paint that levels well reduce brush marks.",
+              "Small foam roller: gives a smoother finish on flat doors, tops and panels.",
+              "Spray: gives the smoothest, most even finish, especially on chairs, louvred doors and detailed pieces. It needs masking, space and good extraction, so it is usually done in a workshop or spray booth rather than in an apartment.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[spray painting service|/services/spray-painting]] handles pieces that need a factory-like finish.",
+          },
+        ],
+      },
+      {
+        heading: "Is it safe to sand and paint furniture indoors?",
+        blocks: [
+          {
+            type: "p",
+            text: "It can be, with good ventilation and care with old paint. The U.S. EPA notes that paints, varnishes and wax contain organic solvents and release organic compounds while you use them. It says levels of many VOCs are consistently higher indoors, up to ten times higher, than outdoors. It advises increasing ventilation when using these products and following label instructions carefully.",
+          },
+          {
+            type: "p",
+            text: "Old paint needs extra care. The EPA lists refinishing old furniture among activities that can expose people to lead, and its advice on lead-based paint is not to remove it yourself. If you must sand, wet the area first, sand as little as possible and clean up thoroughly. Most furniture in Dubai homes is too recent to have lead paint, but antiques and old imported pieces may not be. If you don't know what an old finish is, don't dry-sand it.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Open windows, and work near a window or on a covered balcony.",
+              "Wear a dust mask when sanding, and vacuum the dust rather than sweeping it.",
+              "Keep children and pets away while you sand and paint.",
+              "Store and close tins and solvents away from the living area.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which finishes last on furniture in Dubai?",
+        blocks: [
+          {
+            type: "p",
+            text: "Choose the finish for how the piece is used. Tables, chairs and kitchen cabinets need a hard-wearing, washable paint. Bedroom furniture can take a softer finish. Outdoor furniture faces strong sun, heat and dust, so use exterior-rated paints, and remember that dark colours get hotter in the sun than light ones.",
+          },
+          {
+            type: "p",
+            text: "Don't paint outdoors in direct midday sun. Paint can dry too quickly to level out, and the label gives the temperature range for applying it.",
+          },
+          {
+            type: "p",
+            text: "Our [[furniture painting service|/services/furniture-painting]] repaints indoor and outdoor furniture, wood and metal. For doors, see our [[door painting service|/services/door-painting]]. To get a piece checked and quoted, [[contact us|/contact]] with a photo.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you paint furniture without sanding?",
+        answer:
+          "Some bonding primers are sold for use with little or no sanding, but a light sand still helps paint grip, especially on varnish and gloss. Cleaning and degreasing can never be skipped.",
+      },
+      {
+        question: "Can you paint laminate or flat-pack furniture?",
+        answer:
+          "Yes, with a primer made for laminate or shiny surfaces, after cleaning and a light sand. Without the right primer, paint peels off laminate easily. Chipboard that has swollen from water should be replaced, not painted.",
+      },
+      {
+        question: "How long should painted furniture be left before use?",
+        answer:
+          "Paint can feel dry within hours but take much longer to cure and harden. Follow the cure time on the label before you put heavy or hot items on it, or close doors and drawers fully.",
+      },
+      {
+        question: "Is chalk paint durable on furniture?",
+        answer:
+          "Chalk-style paints are easy to use but usually need a sealing wax or topcoat to resist marks and water. On tables and kitchen furniture, a hard-wearing paint lasts longer.",
+      },
+      {
+        question: "Should I paint or replace my kitchen cabinets?",
+        answer:
+          "If the cabinet boxes are sound and only the doors look tired, painting or replacing the doors is usually enough. Swollen or soft cabinet bases, especially under the sink, need repairing or replacing first.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA, Volatile Organic Compounds' Impact on Indoor Air Quality",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+      },
+      {
+        label: "U.S. EPA, Reduce the Risk of Lead Exposure at Home",
+        url: "https://www.epa.gov/lead/protect-your-family-sources-lead",
+      },
+    ],
+    relatedServiceSlugs: ["furniture-painting", "spray-painting", "carpentry"],
+  },
+  {
+    slug: "washing-machine-repair-or-replace-dubai",
+    author: "maghaz",
+    title: "Washing Machine Repair or Replace? How to Decide",
+    callLabel: "Book a Repair",
+    description:
+      "Washing machine repair or replace? Which faults are usually worth repairing in Dubai, which often mean a new machine, and what to ask before deciding.",
+    keyword: "washing machine repair or replace",
+    published: "2027-01-02",
+    updated: "2027-01-02",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/washing-machine-drum-belt-repair-dubai.jpg",
+      alt: "Technician replacing the drive belt on the drum of an opened washing machine",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Repair a washing machine when one replaceable part has failed, such as the drain pump, door seal, door lock, inlet valve or belt, and the rest of the machine is in good condition. Consider replacing it when the drum bearings fail on a sealed-tub model, the frame is rusting, parts are no longer available or faults keep coming back.",
+    keyTakeaways: [
+      "Drain pumps, door seals, door locks, inlet valves, hoses and belts are usually worth replacing.",
+      "Worn drum bearings on a machine with a sealed tub often mean replacing the whole tub, which can make a new machine the better choice.",
+      "Compare the full repair cost, including labour, with a similar new machine, and ask how old the machine is and what has failed before.",
+      "Check whether the machine is still under the manufacturer's warranty before anyone else repairs it.",
+      "A level machine, the right detergent dose and a clean filter help it last longer.",
+    ],
+    sections: [
+      {
+        heading: "Should you repair or replace a washing machine?",
+        blocks: [
+          {
+            type: "p",
+            text: "Repair a washing machine when the fault is one part and the machine is otherwise sound. Replace it when the fault is in the drum, tub or frame, when parts can no longer be found, or when it has had several faults in a short time.",
+          },
+          {
+            type: "p",
+            text: "The decision comes down to three things: what has failed, how old the machine is, and whether the parts are available. A technician can tell you the first and third after checking the machine. You know the second, and how often it has broken down before.",
+          },
+        ],
+      },
+      {
+        heading: "Which washing machine faults are usually worth repairing?",
+        blocks: [
+          {
+            type: "p",
+            text: "Faults in parts that can be changed on their own are usually worth repairing.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Drain pump: a blocked or failed pump stops the machine draining. A blockage is often cleared without new parts. See our guide to a [[washing machine not draining|/blog/washing-machine-not-draining-dubai]].",
+              "Door seal: a torn or mouldy seal on a front-loader leaks onto the floor, and can be replaced.",
+              "Door lock: a faulty lock stops the machine starting or keeps the door shut after the cycle.",
+              "Inlet valve and hoses: faults that stop the machine filling, or let it fill when it shouldn't.",
+              "Drive belt: a worn or slipping belt stops the drum turning properly while the motor runs.",
+              "Heating element: clothes come out cold, or the breaker trips when the machine heats.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which faults often mean replacing the washing machine?",
+        blocks: [
+          {
+            type: "p",
+            text: "Faults in the drum, the tub or the main structure are often the point where a new machine makes more sense.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Drum bearings on a sealed tub: loud rumbling on spin is often worn bearings. On many machines the tub is sealed, so the bearings can't be changed on their own and the whole tub has to be replaced.",
+              "A cracked tub or a broken drum support (the spider arm), which can make the drum sag or knock.",
+              "A failed main control board on an older model, when a replacement board is hard to find.",
+              "Rust through the cabinet or frame.",
+              "Several faults in a short time, which usually means more are coming.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should you ask before deciding?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "How old is the machine, and what has been repaired before?",
+              "What exactly has failed, and is the part available? How long will it take to arrive?",
+              "What is the full repair cost, including labour, and how does it compare with a similar new machine?",
+              "Is the machine still under the manufacturer's warranty? Repairs by someone else can affect the warranty, so check the warranty terms first.",
+              "If you replace it, will the new machine fit the space and use the same water, waste and power connections?",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a repair costs close to the price of a new machine, and the machine is already old, replacing it is usually the better value. If the fault is a single part on a machine in good condition, repair usually is.",
+          },
+        ],
+      },
+      {
+        heading: "How can you make a washing machine last longer?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Level the machine using its adjustable feet. A machine that rocks on spin puts extra wear on the bearings and suspension.",
+              "Don't overload the drum. Follow the load size in the manual for each programme.",
+              "Use the detergent dose on the pack. Too much detergent leaves residue and can cause foam faults.",
+              "Leave the door and the detergent drawer open after washing so they dry, and wipe the door seal.",
+              "Clean the pump filter as often as the manual says.",
+              "Check the inlet hoses once in a while and replace any that bulge, crack or drip.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Hard water leaves scale on heating elements and fittings. Our guide to [[hard water damage to taps and heaters|/blog/hard-water-dubai-taps-heaters]] explains what scale does in Dubai homes.",
+          },
+        ],
+      },
+      {
+        heading: "What happens when you book a washing machine repair?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send us the make and model, a photo or video of the fault and any error code on WhatsApp. A technician checks the machine and its water, waste and power connections, then tells you what has failed and what the repair costs before any work starts. If the machine isn't worth repairing, we tell you.",
+          },
+          {
+            type: "p",
+            text: "Our [[washing machine repair|/services/appliance-repair/washing-machine-repair]] service covers front-loading and top-loading machines, and our [[appliance repair service|/services/appliance-repair]] covers other kitchen appliances. Top Tier Technical Services works in Dubai from 8 AM to 8 PM, 7 days a week. [[Contact us|/contact]] to book a visit.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does a washing machine last?",
+        answer:
+          "It varies with the make, how often the machine is used and how well it is looked after. Check the manufacturer's information for your model, and expect a machine used every day to wear sooner than one used a few times a week.",
+      },
+      {
+        question: "Is it worth repairing an old washing machine?",
+        answer:
+          "It can be if the fault is a single part, the rest of the machine is sound and the part is available. If it needs a major part such as the tub or the main board, a new machine is often better value.",
+      },
+      {
+        question: "Can the drum bearings be replaced?",
+        answer:
+          "On some machines, yes. On many newer machines the bearings sit in a sealed tub, so the whole tub has to be replaced, which costs much more.",
+      },
+      {
+        question: "Is it safe to use a washing machine that leaks?",
+        answer:
+          "Water near an appliance plugged into the mains is a risk. Stop using it, unplug it, turn off its tap, dry the floor and find where the water comes from before using it again.",
+      },
+      {
+        question: "Should I call the manufacturer or a local technician?",
+        answer:
+          "If the machine is still under the manufacturer's warranty, contact the manufacturer or its authorised service centre first. Outside the warranty, a local technician can check it and tell you whether it is worth repairing.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["appliance-repair", "plumbing", "handyman"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
