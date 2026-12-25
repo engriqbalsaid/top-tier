@@ -1884,7 +1884,7 @@ export const areaGuides: Record<string, AreaGuide> = {
     quickAnswer:
       "Apartment maintenance in Al Barsha deals with the repairs that come with established low-rise buildings: ageing plumbing and fittings, split and ducted AC that needs regular service, tired electrics and general wear and tear. We work for tenants, landlords and property managers, and quote before any work.",
     paragraphs: [
-      "Many of Al Barsha's apartment buildings have been occupied for well over a decade, through several tenancies. The faults we see most reflect that: dripping mixers and cisterns, slow drains, loose sockets and switches, worn door hardware and kitchen cabinets that no longer close properly. Fixing them together on one visit is usually cheaper than calling separate trades.",
+      "Many of [[Al Barsha|/areas/handyman-services-al-barsha]]'s apartment buildings have been occupied for well over a decade, through several tenancies. The faults we see most reflect that: dripping mixers and cisterns, slow drains, loose sockets and switches, worn door hardware and kitchen cabinets that no longer close properly. Fixing them together on one visit is usually cheaper than calling separate trades.",
       "Unlike the district-cooled towers in newer areas, many Al Barsha buildings use split units or a building-wide system with units inside each flat. Split units in particular need their filters, coils and drains cleaned regularly in Dubai's dust and heat.",
       "Al Barsha has a high turnover of tenants near Mall of the Emirates and the metro. Before a new tenancy starts, landlords often ask us to check and repair the whole flat in one go, so the new tenant moves into a home that works.",
     ],
