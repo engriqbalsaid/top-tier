@@ -183,11 +183,28 @@ Seasonal. The first two are likely to be searched in the weeks before the holida
 
 **Sources already identified:** the National Center of Meteorology statement on the April 2024 rainfall (used in week 2) and the EPA mould guidance (used in week 4) for the rain and damp articles. DEWA publishes pre-travel advice for households, which should be fetched and read before the Tuesday article is written.
 
+## Week 9 — 28 December to 2 January: repairs, roofs and finishes (written)
+
+Planned on 25 December from Search Console (28 days to 22 December). Week 7's washing machine and curtain topics were never written, so they are used here. Its locksmith and CCTV topics still wait for the owner (see below). Every topic has a service page already, so each article takes the how-to question and links to that page instead of competing with it.
+
+| Day | Article | Search demand (Search Console, 28 days) | Author | Links to |
+|---|---|---|---|---|
+| Mon 28 Dec | Washing Machine Not Draining? Causes and What to Check First | plan keyword "washing machine repair dubai"; "appliance repair dubai" 25 impressions | maghaz | washing-machine-repair, drain-cleaning |
+| Tue 29 Dec | Wall Cracks Before Painting: Filler, Flexible Sealant or Repair? | "crack bridging heavy texture uae" 73, "graded filler for walls dubai" 36, "crack bridging wall paint dubai" 31, "wall repair" 47 | nadem | wall-repair-crack-filling, crack-repair-and-sealing |
+| Wed 30 Dec | Does Your Roof Need Waterproofing? Signs to Check Before the Rain | "house roof waterproofing" 76, "roof waterproofing" 36, "roof waterproofing dubai" 24 | maghaz | roof-waterproofing, roof-and-balcony-leaks |
+| Thu 31 Dec | Curtains or Blinds? How to Choose and Measure for a Dubai Home | plan keyword "curtain installation dubai" | maghaz | curtains-blinds and its sub-services |
+| Fri 1 Jan | Painting Old Furniture: Preparation, Paint and Mistakes to Avoid | "furniture painting dubai" 46 at position 18.7 | nadem | furniture-painting, spray-painting |
+| Sat 2 Jan | Washing Machine Repair or Replace? How to Decide | plan keyword "lg / samsung washing machine repair dubai" | maghaz | washing-machine-repair, appliance-repair |
+
+**Sources:** only pages that were fetched and read are cited (two EPA pages on VOCs and lead, Dubai Municipality's rainy-season notice and the EPA mould guide). energy.gov, cpsc.gov, energystar.gov and gulfnews.com could not be reached from the writing session, so their figures (window-covering heat gain, cord injuries, washer efficiency) were left out. The Dubai Legislation Portal did not load either, so the curtains article tells tenants to ask the landlord without citing Law No. 26 of 2007.
+
+**Week 10 (4 to 9 January) is not planned yet.** Plan it at the next weekly run. Candidates with demand and no article yet: underground water tank cleaning ("underground water tank cleaning" 121 impressions plus variants), end-of-tenancy painting ("end of tenancy painting dubai" 206, "move out painting dubai" 225, check against the existing move-out painting article first), and AC filter cleaning ("ac filter cleaning dubai" 81) for March.
+
 ## Month 2 housekeeping
 
 - **From 23 November:** check each week 1 article in Search Console (impressions, position). Anything at positions 8–20 after four weeks is a refresh candidate.
 - **Internal links:** link the new articles to the area pages for AC repair where relevant, since those pages already collect the most impressions.
-- **Next planning round:** 14 December, for weeks 9–12 (21 December to 16 January). Expect AC servicing and duct cleaning topics to return from late February.
+- **Planning rounds:** week 9 was planned on 25 December (see above). Expect AC servicing and duct cleaning topics to return from late February.
 
 ## Topics that need the owner's input first
 
