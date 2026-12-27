@@ -1998,7 +1998,7 @@ export const services: Service[] = [
         ],
       },
       {
-        title: "How to Choose a Villa Maintenance Company in Dubai",
+        title: "What to Compare in Villa Maintenance Quotations",
         paragraphs: [
           "Villa maintenance companies in Dubai range from single-trade contractors to firms that cover everything. These are the points that separate them, so you can compare quotations fairly.",
         ],
