@@ -66,12 +66,12 @@ export const paintingSubServices: SubServicePage[] = [
       {
         question: "Do you supply the paint?",
         answer:
-          "We can supply suitable paint as part of the quotation, or work with paint you have already chosen.",
+          "Yes, ceiling paint can be included in the quotation, or we can use paint you already have, such as leftover paint from the original finish.",
       },
       {
         question: "How much does ceiling painting cost?",
         answer:
-          "It depends on the size, the condition and the paint. We provide a clear quotation, so you know the price before work starts.",
+          "It depends on the ceiling area, any stains or patches that need treating first and the paint. The quotation shows the price before work starts.",
       },
     ],
     image: sp[2],

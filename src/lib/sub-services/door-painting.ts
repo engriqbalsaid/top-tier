@@ -18,6 +18,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
     intro: [
       "Interior doors collect fingerprints, knocks and scuffs, particularly around handles and at the bottom edge. They are often the first thing that looks worn in a room, even when the walls are fine. A quick coat over the top rarely lasts, because paint will not hold well over a shiny or dirty surface.",
       "We check the door material and the condition of the old finish, remove or mask the hardware, sand, fill dents and prime so the new coat sticks and looks smooth. Doors are checked for drips and missed edges before we finish. Frames and skirting can be painted to match; see [[frames and skirting painting|/services/door-painting/frames-skirting-painting]]. The full service is on our [[door painting|/services/door-painting]] page.",
+      "Interior doors in Dubai homes are usually timber or MDF, and most sit in a constant stream of air-conditioned air that dries the finish and opens hairline cracks along panel joints. Bathroom doors also take steam on one side, so the bottom edge and joints swell or flake first. We seal every edge we can reach, including the bottom edge where the door comes off, so moisture does not get back under the new paint.",
     ],
     signs: [
       "Fingerprints, scuffs and marks around handles and edges",
@@ -61,7 +62,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you paint frames and skirting too?",
         answer:
-          "Yes. Frames, architraves and skirting are painted to match the doors.",
+          "Yes. Frames, architraves and skirting can be painted at the same time, in the door colour or a contrasting one.",
       },
       {
         question: "Do the doors have to be taken off?",
@@ -72,6 +73,16 @@ export const doorPaintingSubServices: SubServicePage[] = [
         question: "How much does interior door painting cost?",
         answer:
           "It depends on the number of doors and their condition. We confirm the scope and price before work starts.",
+      },
+      {
+        question: "What paint do you use on interior doors?",
+        answer:
+          "A hard-wearing door paint suited to the door's existing finish, in matt, satin or gloss. We confirm the finish and colour with you before we start, and use the same system on frames if they are included.",
+      },
+      {
+        question: "How soon can the doors be used after painting?",
+        answer:
+          "Doors are usually dry to the touch within a few hours, but the paint keeps hardening for several days. Close them gently and avoid hanging anything on them for the first few days; we tell you the drying time for the paint we used.",
       },
     ],
     image: sp[0],
@@ -134,7 +145,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour of my entrance door?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. We prepare and prime the entrance door where needed, so the new colour covers evenly and stands up to daily use.",
       },
       {
         question: "Do you paint the frame as well?",
@@ -207,7 +218,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. Frames and skirting can be repainted in a new colour, either to match the doors or to contrast with them.",
       },
       {
         question: "Will the floor be protected?",
@@ -280,7 +291,7 @@ export const doorPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour of my kitchen cabinets?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. Cabinet fronts are degreased, sanded and primed so the new colour bonds and covers evenly.",
       },
       {
         question: "Is spraying better than brushing for cabinets?",

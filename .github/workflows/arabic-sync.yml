@@ -3,19 +3,25 @@ name: Arabic sync
 # When English content changes, translate anything missing into Arabic and commit
 # it back to the branch, so the Arabic pages always match the English ones.
 # Needs the repository secret ANTHROPIC_API_KEY (Settings > Secrets > Actions).
+#
+# Runs on pull requests only. It used to run on every branch push as well, which started it
+# twice for each change (once for the push, once for the pull request) and used up the free
+# GitHub Actions minutes. A newer push to the same pull request cancels the older run.
 on:
-  push:
-    branches-ignore: [main]
-    paths: ["src/**", "scripts/i18n*.ts"]
   pull_request:
-    paths: ["src/**"]
+    paths: ["src/**", "scripts/i18n*.ts"]
 
 permissions:
   contents: write
 
+concurrency:
+  group: arabic-sync-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   arabic:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:

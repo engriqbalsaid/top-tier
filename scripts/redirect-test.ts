@@ -12,6 +12,7 @@
  *   - every URL in the sitemap (expect 200, no redirect)
  *   - old URLs built from the site's own rules: removed service + area pages and retired
  *     sub-services, the old nested service URLs, the old -dubai and Arabic forms, /en/... URLs
+ *   - every URL in the temporary old-URLs sitemap (src/lib/old-urls-sitemap.ts)
  *   - with --csv, every URL from the inventory (npm run seo:url-inventory) that is not in the sitemap
  *   - the same old URLs on the bare domain (toptiertechservices.com); against a local server this
  *     sends that Host header, so the bare-domain redirect is tested before deploying
@@ -25,6 +26,7 @@ import https from "node:https";
 import { ALL_AREAS, excludedServiceAreas, retiredSubServices } from "../src/lib/service-area-rules";
 import { previousPublicSlugs, publicServiceSlugs } from "../src/i18n/public-paths";
 import { toArabicPath } from "../src/i18n/slugs";
+import { OLD_URLS_SITEMAP_PATHS } from "../src/lib/old-urls-sitemap";
 
 const CANONICAL = "https://www.toptiertechservices.com";
 const BARE_HOST = "toptiertechservices.com";
@@ -135,6 +137,8 @@ async function main() {
   const inSitemap = new Set(sitemap);
   const cases: Case[] = sitemap.map((path) => ({ path, expect: "200" }));
   const oldPaths = new Set(ruleCases().map((p) => pathOf(encodeURI(p))));
+  // The temporary old-URLs sitemap: each listed URL must still redirect once to a live page.
+  for (const p of OLD_URLS_SITEMAP_PATHS) oldPaths.add(pathOf(encodeURI(p)));
   if (a.csv) {
     const lines = fs.readFileSync(a.csv, "utf8").replace(/^﻿/, "").split(/\r?\n/).slice(1);
     for (const line of lines) {

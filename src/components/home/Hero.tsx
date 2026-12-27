@@ -36,7 +36,7 @@ export async function Hero() {
             width={1920}
             height={1280}
             fetchPriority="high"
-            decoding="async"
+            decoding="sync"
             className="absolute inset-0 h-full w-full object-cover opacity-85"
           />
         </picture>
@@ -45,10 +45,11 @@ export async function Hero() {
       </div>
 
       <Container className="relative flex min-h-[600px] flex-col justify-center gap-8 py-20 sm:min-h-[640px] sm:py-24">
-        <div className="flex max-w-2xl flex-col gap-6 animate-fade-up">
-          <HeroLocationBadge prefix={t("Now Serving")} areas={dubaiAreaShortNames.map((name) => t(name))} />
+        {/* No entrance animation: the hero copy and H1 must be fully visible in the first paint. */}
+        <div className="flex max-w-2xl flex-col gap-6">
+          <HeroLocationBadge prefix={t("All of Dubai, including")} areas={dubaiAreaShortNames.map((name) => t(name))} />
 
-          <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white text-balance sm:text-5xl lg:text-6xl">
+          <h1 className="text-3xl font-extrabold leading-[1.15] tracking-tight text-white text-balance sm:text-4xl lg:text-5xl">
             {seoH1(locale, "/", t("Property Maintenance & Technical Services in Dubai"))}
           </h1>
 

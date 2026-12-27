@@ -5,7 +5,8 @@ import { getPublishedPosts } from "@/lib/blog-data";
 import { localizePath, type Locale } from "@/i18n/config";
 import { localize, translate, type TParams } from "@/i18n/translate";
 import { areaHubLinks, areaPages } from "@/lib/area-pages";
-import { getAreaBySlug } from "@/lib/dubai-areas";
+import { getAreaBySlug, getAreasForService } from "@/lib/dubai-areas";
+import { subServicePages } from "@/lib/sub-service-pages";
 
 // [[link text|/path]] in the data becomes a Markdown link with an absolute URL.
 const richTextToMarkdown = (text: string, toUrl: (path: string) => string) =>
@@ -78,7 +79,21 @@ export function llmsSection(locale: Locale): string[] {
     `> ${businessSummary(locale)}`,
     "",
     `## ${t("Services")}`,
+    `- [${t("All services")}](${url("/services")})`,
     ...serviceList(locale).map((service) => `- [${service.title}](${service.url}): ${service.description}`),
+    "",
+    `## ${t("Specific services")}`,
+    ...localize(locale, subServicePages).map(
+      (page) => `- [${page.title}](${url(`/services/${page.parent}/${page.slug}`)}): ${page.metaDescription}`
+    ),
+    "",
+    `## ${t("Services by area")}`,
+    ...localize(locale, services).flatMap((service) =>
+      getAreasForService(service.slug).map(
+        (area) =>
+          `- [${t("{service} in {area}", { service: service.shortTitle, area: t(area.name) })}](${url(`/services/${service.slug}/${area.slug}`)})`
+      )
+    ),
     "",
     `## ${t("Areas")}`,
     `- [${t("Areas We Cover in Dubai")}](${url("/areas")}): ${t("Every Dubai area we serve, with a search box.")}`,
@@ -89,10 +104,13 @@ export function llmsSection(locale: Locale): string[] {
     ...areaHubLinks.map((hub) => `- [${t(hub.name)}](${url(hub.href)}): ${t(hub.summary)}`),
     "",
     `## ${t("Guides")}`,
+    `- [${t("Blog")}](${url("/blog")})`,
     ...posts.map((post) => `- [${post.title}](${url(`/blog/${post.slug}`)}): ${post.description}`),
     "",
     `## ${t("Company")}`,
+    `- [${t("Home")}](${url("/")})`,
     `- [${t("About us")}](${url("/about")})`,
+    `- [${t("Projects")}](${url("/projects")})`,
     `- [${t("Maintenance contracts")}](${url("/maintenance-contracts")})`,
     `- [${t("Contact")}](${url("/contact")})`,
     "",

@@ -16,7 +16,7 @@ Use **exactly** these details on every site. Consistent NAP (name, address, phon
 | Area / district | Al Khabeesi (Deira) |
 | City / emirate | Dubai |
 | Country | United Arab Emirates |
-| Hours | Monday–Saturday 8:00 AM – 8:00 PM; Sunday closed |
+| Hours | Every day, 8:00 AM – 8:00 PM |
 | Trade licence no. | 1381823 |
 | Service area | All of Dubai |
 | Instagram | https://www.instagram.com/toptiertechservices |
@@ -55,7 +55,7 @@ Use **exactly** these details on every site. Consistent NAP (name, address, phon
 > - Swimming pool maintenance
 > - Annual maintenance contracts for villas, apartments and commercial properties
 >
-> Every job starts with a written quote. We are open Monday to Saturday, 8 AM to 8 PM. Call or WhatsApp +971 52 827 7836, or visit toptiertechservices.com.
+> Every job starts with a written quote. We are open every day, 8 AM to 8 PM. Call or WhatsApp +971 52 827 7836, or visit toptiertechservices.com.
 
 ## Arabic description (for Arabic fields)
 
@@ -72,7 +72,7 @@ Use **exactly** these details on every site. Consistent NAP (name, address, phon
 > - صيانة حمامات السباحة
 > - عقود الصيانة السنوية
 >
-> نقدّم عرض سعر مكتوباً قبل كل عمل. نعمل من الاثنين إلى السبت، من 8 صباحاً حتى 8 مساءً. اتصل أو راسلنا على واتساب: ‎+971 52 827 7836.
+> نقدّم عرض سعر مكتوباً قبل كل عمل. نعمل يومياً من 8 صباحاً حتى 8 مساءً. اتصل أو راسلنا على واتساب: ‎+971 52 827 7836.
 
 ## Keywords / tags
 

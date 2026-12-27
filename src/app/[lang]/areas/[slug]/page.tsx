@@ -9,6 +9,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Accordion } from "@/components/ui/Accordion";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import { areaHubPromises, areaHubSteps, areaHubs, getAreaHub } from "@/lib/area-hubs";
 import { areaPages, getAreaPage } from "@/lib/area-pages";
 import { areaHeroImage } from "@/lib/area-page-links";
@@ -18,7 +19,7 @@ import { siteConfig } from "@/lib/site-config";
 import { absoluteUrl, organizationRef, speakableWebPage } from "@/lib/schema";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 
 // Two kinds of page share /areas/<slug>:
@@ -49,7 +50,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/areas/[slug]">)
     return { ...base, openGraph: { ...base.openGraph, title: `${String(base.title)} | ${translate(lang, siteConfig.name)}` } };
   }
   const found = getAreaHub(slug);
-  if (!found) return {};
+  if (!found) return notFoundMetadata;
   const hub = localize(lang, found);
   const base = buildMetadata({
     locale: lang,
@@ -327,7 +328,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
       <section className="pb-16 sm:pb-20">
         <Container>
           <div className="relative overflow-hidden rounded-2xl bg-ink-950">
-            {heroImage && <Image src={heroImage} alt="" fill sizes="100vw" className="object-cover opacity-40" />}
+            {heroImage && <Image src={heroImage} alt={imageAlts[heroImage] ? t(imageAlts[heroImage]) : hub.h1} fill sizes="100vw" className="object-cover opacity-40" />}
             <div className="absolute inset-0 bg-gradient-to-r from-ink-950/90 via-ink-950/70 to-transparent rtl:bg-gradient-to-l" />
             <div className="relative flex max-w-xl flex-col gap-5 p-8 sm:p-12">
               <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">{hub.ctaHeading}</h2>
@@ -342,6 +343,7 @@ export default async function AreaHubPage(props: PageProps<"/[lang]/areas/[slug]
         </Container>
       </section>
 
+      <Testimonials limit={6} topic={found.slug.includes("painting") ? "painting" : undefined} />
       <QuoteSection />
     </>
   );

@@ -204,6 +204,8 @@ export function isServiceOfferedInArea(serviceSlug: string, areaSlug: string): b
 export const retiredSubServices: Record<string, string[]> = {
   // The water heater page itself targets "water heater repair in Dubai".
   "water-heater": ["water-heater-repair"],
+  // Both competed with the move-out painting page for "end of tenancy painting".
+  "move-out-painting": ["full-move-out-repaint", "between-tenancy-repaint"],
 };
 
 export function isRetiredSubService(serviceSlug: string, slug: string): boolean {

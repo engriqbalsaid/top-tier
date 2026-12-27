@@ -118,7 +118,7 @@ and across to the Dubai-wide service page.
 | --- | --- | --- |
 | "maintenance company dubai" (1,600) not named on the homepage | Coverage scan | **Done:** homepage direct answer now says "a Dubai property maintenance company" |
 | AC system types and brands (fan-out: daikin / lg / samsung / gree / window / central ac repair dubai) | Autocomplete | **Done:** FAQ on system types, plus brand and warranty guidance. **Owner to confirm** which brands you service, so they can be named. |
-| Emergency fan-out (emergency ac repair 210, emergency plumber 390) | Volumes | **Done:** AC and electrical FAQs route to emergency maintenance, with honest hours (closed Sundays). No "24/7" claims. |
+| Emergency fan-out (emergency ac repair 210, emergency plumber 390) | Volumes | **Done:** AC and electrical FAQs route to emergency maintenance, with honest hours (8 AM–8 PM, every day). No "24/7" claims. |
 | Water pumps (260 family) | Volume | **Done:** plumbing FAQ on villa water pumps |
 | "Does duct cleaning work?", mould, "how often" | Autocomplete questions | **Done:** two FAQs on the duct page, with the guide linked |
 | DEWA approval for new circuits; DEWA bill and hidden leaks | Autocomplete + blog | **Done:** electrical and plumbing FAQs |

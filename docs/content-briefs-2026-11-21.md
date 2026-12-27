@@ -75,7 +75,7 @@ There are eight briefs, one for each of the highest-demand pages. Each brief lis
 | --- | --- | --- |
 | ac repair dubai price / cost / ac service cost in dubai | Price guide on page (owner-approved) | ✅ |
 | ac repair dubai near me / [area] | 21 AC area pages + ServiceAreas links | ✅ |
-| emergency / 24 7 / same day / urgent ac repair | FAQ "My AC stopped in the summer heat" → emergency maintenance; closed Sundays (no 24/7 claim) | ➕ |
+| emergency / 24 7 / same day / urgent ac repair | FAQ "My AC stopped in the summer heat" → emergency maintenance; open 8 AM–8 PM every day (no 24/7 claim) | ➕ |
 | central / duct / split / window / vrf ac repair | FAQ "Which types of AC system do you repair?" (VRF not claimed) | ➕ |
 | daikin / lg / samsung / gree / o general / midea / carrier ac repair dubai | FAQ "Can you repair my AC brand?" (label photo + warranty advice) | ➕ ⚠️ name the brands you service |
 | ac maintenance contract dubai | Link to maintenance contracts | ✅ |
@@ -147,7 +147,7 @@ There are eight briefs, one for each of the highest-demand pages. Each brief lis
 
 | Fan-out query | Answered by | Status |
 | --- | --- | --- |
-| emergency plumber dubai / 24 hours / urgent | FAQ "Do you offer an emergency plumber in Dubai?" → emergency maintenance; closed Sundays | ➕ |
+| emergency plumber dubai / 24 hours / urgent | FAQ "Do you offer an emergency plumber in Dubai?" → emergency maintenance; open 8 AM–8 PM every day | ➕ |
 | water pump services | FAQ "Do you repair villa water pumps?" | ➕ |
 | plumber in dubai price / hourly rate | Price guide (hourly sessions) | ✅ |
 | high DEWA water bill / hidden leak | FAQ "Why is my DEWA water bill suddenly high?" | ➕ |
@@ -210,7 +210,7 @@ There are eight briefs, one for each of the highest-demand pages. Each brief lis
 **Intent:** commercial investigation. The searcher is comparing companies.
 
 **Main entity:** Top Tier Technical Services LLC (Organization / HomeAndConstructionBusiness). **Attributes:**
-- trade licence (in schema), address, opening hours (closed Sundays), phone, Google Business Profile
+- trade licence (in schema), address, opening hours (8 AM–8 PM, every day), phone, Google Business Profile
 - services, property types, areas, contracts (AMC), response time, written quotes
 
 | Fan-out query | Answered by | Status |

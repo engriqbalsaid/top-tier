@@ -4,10 +4,10 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { AreaSearch, type AreaCard } from "@/components/areas/AreaSearch";
 import { areaHubLinks, areaPages } from "@/lib/area-pages";
-import { areaHeroImage } from "@/lib/area-page-links";
+import { areaHeroAlt, areaHeroImage } from "@/lib/area-page-links";
 import { areaPhotos } from "@/lib/area-photos";
 import { getAreaBySlug } from "@/lib/dubai-areas";
-import { images } from "@/lib/images";
+import { imageAlts, images } from "@/lib/images";
 import { renderRichText } from "@/lib/rich-text";
 import { siteConfig } from "@/lib/site-config";
 import { getLocalized } from "@/i18n/server";
@@ -29,6 +29,9 @@ export async function generateMetadata(props: PageProps<"/[lang]/areas">): Promi
   return buildMetadata({ locale: lang, path: "/areas", title: translate(lang, title), description: translate(lang, description) });
 }
 
+const hubImage = (slug: string): string =>
+  areaPhotos[slug]?.[0].src ?? images.areas[slug] ?? images.services["villa-maintenance"];
+
 export default async function AreasPage() {
   const { locale, t, localize: loc } = await getLocalized();
 
@@ -39,6 +42,7 @@ export default async function AreasPage() {
       href: `/areas/${page.slug}`,
       summary: t(page.summary),
       image: areaHeroImage(page.slug),
+      imageAlt: t(areaHeroAlt(page.slug) ?? area.name),
       keywords: [area.name, area.alias, t(area.name), ...page.places, ...loc(page.places)].filter(Boolean).join(" ").toLowerCase(),
     };
   });
@@ -46,7 +50,8 @@ export default async function AreasPage() {
     name: t(hub.name),
     href: hub.href,
     summary: t(hub.summary),
-    image: areaPhotos[hub.slug]?.[0].src ?? images.areas[hub.slug] ?? images.services["villa-maintenance"],
+    image: hubImage(hub.slug),
+    imageAlt: t(areaPhotos[hub.slug]?.[0].alt ?? imageAlts[hubImage(hub.slug)] ?? hub.name),
     keywords: `${hub.name} ${t(hub.name)}`.toLowerCase(),
   }));
   const cards = [...pages, ...hubs].sort((a, b) => a.name.localeCompare(b.name, locale));

@@ -144,7 +144,7 @@ export const holidayHomeSubServices: SubServicePage[] = [
       {
         question: "How much does AC care for a rental cost?",
         answer:
-          "It depends on the number and type of units. We confirm the price before any work starts.",
+          "It depends on how many AC units the rental has and how often they are serviced between guests. The price is confirmed before any work starts.",
       },
     ],
     image: sp[1],
@@ -285,7 +285,7 @@ export const holidayHomeSubServices: SubServicePage[] = [
       {
         question: "Can you work with my rental manager?",
         answer:
-          "Yes. We coordinate access with owners, property managers and building management.",
+          "Yes. Your rental manager can book visits and arrange access with us directly, and we contact building management where the work needs it.",
       },
       {
         question: "How much does rental villa and apartment care cost?",

@@ -25,6 +25,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { AreaPhotos } from "@/components/services/AreaPhotos";
 import { ServiceFAQ } from "@/components/services/ServiceFAQ";
+import { Testimonials } from "@/components/home/Testimonials";
 import { ServiceProcess } from "@/components/services/ServiceProcess";
 import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { ServiceGallery } from "@/components/services/ServiceGallery";
@@ -32,7 +33,7 @@ import { ServiceCTA } from "@/components/services/ServiceCTA";
 import { QuoteSection } from "@/components/home/QuoteSection";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize, translate } from "@/i18n/translate";
 import { stripRichText, renderRichText } from "@/lib/rich-text";
 import { dubaiCity } from "@/lib/schema";
@@ -73,7 +74,7 @@ export async function generateMetadata(
   }
   const foundService = getServiceBySlug(slug);
   const foundArea = getAreaBySlug(areaSlug);
-  if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) return {};
+  if (!foundService || !foundArea || !isServiceOfferedInArea(foundService.slug, foundArea.slug)) return notFoundMetadata;
   const service = localize(lang, foundService);
   const area = localize(lang, foundArea);
   const t = (text: string, params?: Record<string, string | number>) => translate(lang, text, params);
@@ -195,7 +196,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
           <div className="flex flex-col gap-4">
             <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
               {/* Same service name as the page title ("Swimming Pool Repair & Maintenance"), so the H1 carries its keyword. */}
-              {seoH1(locale, `/services/${service.slug}/${area.slug}`, t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name }))}
+              {seoH1(locale, `/services/${service.slug}/${area.slug}`, areaGuide.h1 ?? t("{service} in {area}", { service: service.seoTitle ?? service.title, area: area.name }))}
             </h1>
             <p className="max-w-xl text-lg text-ink-200">
               {t("{tagline} in {area}.", { tagline: service.tagline, area: area.name })}
@@ -241,6 +242,16 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
                   ))}
               </Fragment>
             ))}
+            {areaGuide.sections?.map((section) => (
+              <Fragment key={section.heading}>
+                <h3 className="pt-2 text-xl font-extrabold text-ink-900">{section.heading}</h3>
+                {section.paragraphs.map((paragraph, index) => (
+                  <p key={index} className="text-base leading-relaxed text-ink-600">
+                    {renderRichText(paragraph)}
+                  </p>
+                ))}
+              </Fragment>
+            ))}
           </div>
           <ContentFigure
             src={getServiceContentImages(foundService)[0]}
@@ -251,6 +262,7 @@ export default async function ServiceAreaPage(props: PageProps<"/[lang]/services
       <AreaPhotos areaSlug={area.slug} areaName={area.name} />
       <ServiceProcess service={service} />
       <ServiceBrands slug={service.slug} />
+      <Testimonials limit={6} topic={service.slug.includes("painting") ? "painting" : undefined} />
       <ServiceFAQ
         service={{ ...service, faqs: [] }}
         areaName={area.name}

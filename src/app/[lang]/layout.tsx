@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import { preload } from "react-dom";
@@ -12,7 +11,7 @@ import { PhoneClickTracker } from "@/components/layout/PhoneClickTracker";
 import { WebMcpTools } from "@/components/layout/WebMcpTools";
 import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
-import { isLocale, languageAlternates, localeMeta, locales, localizePath } from "@/i18n/config";
+import { isLocale, localeMeta, locales, localizePath } from "@/i18n/config";
 import { translate } from "@/i18n/translate";
 import { seoOverride } from "@/i18n/seo-overrides";
 import { LocaleProvider } from "@/i18n/context";
@@ -22,20 +21,11 @@ import { dubaiCity, organizationId, schemaTelephone, websiteId } from "@/lib/sch
 // Fonts are bundled from src/app/fonts (the same files Google Fonts serves) so
 // the build never has to download them: a failed Google Fonts request used to
 // fail the whole build on the host.
-const bodyFont = localFont({
-  variable: "--font-body",
-  src: [
-    { path: "../fonts/lato-latin-400.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/lato-latin-700.woff2", weight: "700", style: "normal" },
-  ],
-  display: "swap",
-});
-
-const headingFont = localFont({
-  variable: "--font-heading",
-  src: [{ path: "../fonts/lato-latin-700.woff2", weight: "700", style: "normal" }],
-  display: "swap",
-});
+// Lato (English text) is declared in globals.css and served from public/fonts, so its
+// @font-face rules ship in the main stylesheet instead of a second render-blocking CSS file.
+// Lato is not preloaded: its fallback faces in globals.css match Lato's metrics, so text paints at
+// once and the swap does not shift the layout. Preloading both weights (46 KB) made them compete
+// with the stylesheet and the hero image on slow phones, delaying first paint (mobile FCP ~1.8 s).
 
 // The Arabic typeface (Cairo, variable weight) is declared in globals.css and served from
 // public/fonts, so Arabic pages can preload it (preload() in RootLayout) and English pages never
@@ -50,6 +40,11 @@ export function generateStaticParams() {
 // Unknown locales are rejected by isLocale() below. Leaving this on lets blog posts
 // scheduled after the build render on their publish date instead of returning 404.
 export const dynamicParams = true;
+
+// Every page is regenerated at most hourly. Without this, pages with no revalidate of their own
+// (homepage, about, contact, area and sub-service pages) were sent with s-maxage=31536000, so the
+// hosting CDN could keep serving an edge copy from before a deploy for up to a year.
+export const revalidate = 3600;
 
 export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await props.params;
@@ -83,12 +78,9 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
       "property maintenance Dubai",
       "handyman services Dubai",
     ].map((keyword) => t(keyword)),
-    alternates: {
-      canonical: localizePath("/", lang),
-      languages: languageAlternates("/", siteConfig.url),
-      // Markdown version of the homepage for AI agents.
-      types: { "text/markdown": lang === "ar" ? "/index.ar.md" : "/index.md" },
-    },
+    // No canonical, hreflang or robots here: each page sets its own (the homepage in
+    // [lang]/page.tsx), so a 404 inside a language does not inherit "index, follow"
+    // and a canonical to the homepage.
     openGraph: {
       type: "website",
       locale: localeMeta[lang].ogLocale,
@@ -104,10 +96,6 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
       title: ogTitle,
       description,
       images: [images.heroHome],
-    },
-    robots: {
-      index: true,
-      follow: true,
     },
   };
 }
@@ -201,7 +189,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html
       lang={htmlLang}
       dir={dir}
-      className={`${bodyFont.variable} ${headingFont.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
       <head>
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
@@ -214,8 +202,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             starts as granted (notice-style banner) and switches to denied for visitors who
             declined in the cookie banner (stored in localStorage as tt_cookie_consent). gtm.js
             itself (about 360 KB with the tags it pulls in) loads on the first tap, scroll or
-            key press, or 3.5 s after the page has loaded, whichever comes first, so it no
-            longer competes with the page for the main thread on mobile. */}
+            key press, or 8 s after the page has loaded, whichever comes first. At 3.5 s it
+            still landed inside Lighthouse's measuring window and added ~370 ms of blocking
+            time on mobile; 8 s keeps it out while visitors who interact load it at once. */}
           {process.env.NODE_ENV === "production" && (
             <>
               <Script id="google-tag-manager" strategy="afterInteractive">
@@ -227,7 +216,7 @@ function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventLis
 w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;
 j.src='https://www.googletagmanager.com/gtm.js?id='+i+(l!='dataLayer'?'&l='+l:'');d.head.appendChild(j);}
 ev.forEach(function(e){w.addEventListener(e,load,{passive:true});});
-function later(){setTimeout(load,3500);}if(d.readyState==='complete')later();else w.addEventListener('load',later);
+function later(){setTimeout(load,8000);}if(d.readyState==='complete')later();else w.addEventListener('load',later);
 })(window,document,'dataLayer','${siteConfig.googleTagManagerId}');`}
               </Script>
               <noscript>

@@ -1,11 +1,11 @@
 import { siteConfig } from "@/lib/site-config";
 import type { Locale } from "@/i18n/config";
 
-// JSON-LD @ids. English keeps the original ids; Arabic pages get their own so
-// the Arabic organization and website (Arabic names, Arabic URLs) are separate
-// nodes instead of overwriting the English ones under the same @id.
-export const organizationId = (locale: Locale) =>
-  locale === "ar" ? `${siteConfig.url}/ar#organization` : `${siteConfig.url}/#organization`;
+// JSON-LD @ids. The business is one entity in both languages, so English and Arabic
+// pages share one organization @id (the Arabic node carries the Arabic name, with the
+// English names in alternateName). Each language keeps its own WebSite node.
+// eslint-disable-next-line @typescript-eslint/no-unused-vars -- kept so callers need not change
+export const organizationId = (_locale: Locale) => `${siteConfig.url}/#organization`;
 
 export const websiteId = (locale: Locale) =>
   locale === "ar" ? `${siteConfig.url}/ar#website` : `${siteConfig.url}/#website`;

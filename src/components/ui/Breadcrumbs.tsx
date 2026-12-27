@@ -51,8 +51,9 @@ export async function Breadcrumbs({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <Link href="/" className={`-m-2.5 flex items-center gap-1 p-2.5 ${classes.link}`} aria-label={t("Home")}>
+      <Link href="/" className={`-m-2.5 flex items-center gap-1 p-2.5 ${classes.link}`}>
         <Home className="h-4 w-4" aria-hidden="true" />
+        <span className="sr-only">{t("Home")}</span>
       </Link>
       {items.map((item, index) => (
         <span key={item.label} className="flex items-center gap-1.5">

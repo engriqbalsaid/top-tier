@@ -155,7 +155,7 @@ export const pestControlSubServices: SubServicePage[] = [
     slug: "rodent-control",
     cardTitle: "Rodent Control",
     title: "Rodent Control",
-    seoTitle: "Rodent Control",
+    seoTitle: "Rodent Control & Exterminator",
     metaDescription:
       "Rodent control in Dubai: rats and mice exterminated in homes, shops and warehouses, with signs traced and entry points found. Free quote.",
     tagline: "Signs of rodents traced and entry points identified",

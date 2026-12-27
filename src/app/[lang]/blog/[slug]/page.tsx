@@ -14,10 +14,12 @@ import { absoluteImageUrl, getPostBySlug, getPublishedPosts, getRelatedPosts, he
 import { getServiceBySlug } from "@/lib/services-data";
 import { getLocalized } from "@/i18n/server";
 import { isLocale, localizePath } from "@/i18n/config";
-import { buildMetadata } from "@/i18n/metadata";
+import { buildMetadata, notFoundMetadata } from "@/i18n/metadata";
 import { localize } from "@/i18n/translate";
 import { siteConfig } from "@/lib/site-config";
 import { organizationRef } from "@/lib/schema";
+import { blogAuthors } from "@/lib/blog-authors";
+import { renderRichText, stripRichText } from "@/lib/rich-text";
 import type { Service } from "@/types";
 
 // Articles scheduled after the build are rendered on first request once their
@@ -32,7 +34,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/blog/[slug]">):
   const { lang, slug } = await props.params;
   if (!isLocale(lang)) return {};
   const found = getPostBySlug(slug);
-  if (!found) return {};
+  if (!found) return notFoundMetadata;
   const post = localize(lang, found);
 
   const base = buildMetadata({
@@ -77,7 +79,8 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       label: section.heading,
     })),
     { id: "faq", label: t("Frequently asked questions") },
-    { id: "sources", label: t("Sources") },
+    // Practical guides that cite no statistics or rules have no sources list.
+    ...(post.sources.length > 0 ? [{ id: "sources", label: t("Sources") }] : []),
   ];
   const relatedPosts = getRelatedPosts(found).map((other) => {
     const localized = loc(other);
@@ -88,6 +91,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
     .filter((service): service is Service => Boolean(service))
     .map((service) => loc(service));
 
+  const author = blogAuthors[found.author];
   const schema = [
     {
       "@context": "https://schema.org",
@@ -100,8 +104,14 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       datePublished: post.published,
       dateModified: post.updated,
       speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "[data-speakable]"] },
-      // Written and published by the company (the organization node is on every page).
-      author: organizationRef(locale),
+      // Written by a named member of the team, published by the company.
+      author: {
+        "@type": "Person",
+        name: t(author.name),
+        jobTitle: t(author.role),
+        description: t(author.bio),
+        worksFor: organizationRef(locale),
+      },
       publisher: organizationRef(locale),
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
       keywords: post.keyword,
@@ -113,7 +123,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
       mainEntity: post.faqs.map((faq) => ({
         "@type": "Question",
         name: faq.question,
-        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        acceptedAnswer: { "@type": "Answer", text: stripRichText(faq.answer) },
       })),
     },
   ];
@@ -129,7 +139,7 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               <Breadcrumbs items={[{ label: t("Blog"), href: "/blog" }, { label: post.title }]} />
               <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-ink-900 sm:text-4xl">{seoH1(locale, `/blog/${post.slug}`, post.title)}</h1>
               <p className="text-sm text-ink-500">
-                {t("By the {name} team", { name: t(siteConfig.name) })} · {t("Published")}{" "}
+                {t("By {author}, {role}", { author: t(author.name), role: t(author.role) })} · {t("Published")}{" "}
                 <time dateTime={post.published}>{dateFormat.format(new Date(post.published))}</time>
                 {post.updated !== post.published && (
                   <>
@@ -186,6 +196,16 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               </section>
             ))}
 
+            <aside aria-labelledby="about-author" className="rounded-2xl border border-ink-100 bg-surface p-5">
+              <h2 id="about-author" className="text-sm font-bold uppercase tracking-wide text-ink-500">
+                {t("About the author")}
+              </h2>
+              <p className="mt-2 text-lg font-extrabold text-ink-900">
+                {t(author.name)} · {t(author.role)}
+              </p>
+              <p className="mt-1 text-base leading-relaxed text-ink-700">{t(author.bio)}</p>
+            </aside>
+
             <section aria-labelledby="faq" className="flex scroll-mt-8 flex-col gap-4">
               <h2 id="faq" className="text-2xl font-extrabold leading-tight text-ink-900">
                 {t("Frequently asked questions")}
@@ -193,25 +213,27 @@ export default async function BlogPostPage(props: PageProps<"/[lang]/blog/[slug]
               {post.faqs.map((faq) => (
                 <div key={faq.question} className="rounded-2xl border border-ink-100 bg-white p-5 shadow-card">
                   <h3 className="text-lg font-extrabold leading-tight text-ink-900">{faq.question}</h3>
-                  <p className="mt-2 text-base leading-relaxed text-ink-700">{faq.answer}</p>
+                  <p className="mt-2 text-base leading-relaxed text-ink-700">{renderRichText(faq.answer)}</p>
                 </div>
               ))}
             </section>
 
-            <section aria-labelledby="sources" className="flex scroll-mt-8 flex-col gap-3 border-t border-ink-100 pt-8">
-              <h2 id="sources" className="text-lg font-extrabold text-ink-900">
-                {t("Sources")}
-              </h2>
-              <ol className="flex list-decimal flex-col gap-2 ps-6 text-sm leading-relaxed text-ink-600">
-                {post.sources.map((source) => (
-                  <li key={source.url}>
-                    <a href={source.url} target="_blank" rel="noopener" className="hover:text-primary hover:underline">
-                      {source.label}
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </section>
+            {post.sources.length > 0 && (
+              <section aria-labelledby="sources" className="flex scroll-mt-8 flex-col gap-3 border-t border-ink-100 pt-8">
+                <h2 id="sources" className="text-lg font-extrabold text-ink-900">
+                  {t("Sources")}
+                </h2>
+                <ol className="flex list-decimal flex-col gap-2 ps-6 text-sm leading-relaxed text-ink-600">
+                  {post.sources.map((source) => (
+                    <li key={source.url}>
+                      <a href={source.url} target="_blank" rel="noopener" className="hover:text-primary hover:underline">
+                        {source.label}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             <p className="text-base text-ink-700">
               <Link href="/blog" className="font-semibold text-primary hover:underline">

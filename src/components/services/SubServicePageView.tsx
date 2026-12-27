@@ -11,6 +11,7 @@ import { HeroContactButtons } from "@/components/services/HeroContactButtons";
 import { ContentFigure } from "@/components/services/ContentFigure";
 import { ServiceBrands } from "@/components/services/ServiceBrands";
 import { QuoteSection } from "@/components/home/QuoteSection";
+import { Testimonials } from "@/components/home/Testimonials";
 import { Button } from "@/components/ui/Button";
 import { imageAlts } from "@/lib/images";
 import { renderRichText, stripRichText } from "@/lib/rich-text";
@@ -198,6 +199,8 @@ export async function SubServicePageView({ page, parent }: { page: SubServicePag
       {p.sectionsOverride && (
         <ServiceExtraSections sections={p.sectionsOverride.map((section) => ({ title: section.heading, paragraphs: section.paragraphs }))} />
       )}
+
+      <Testimonials limit={6} topic={page.parent.includes("painting") ? "painting" : undefined} />
 
       <section className="bg-surface py-16 sm:py-20">
         <Container className="flex flex-col gap-10">

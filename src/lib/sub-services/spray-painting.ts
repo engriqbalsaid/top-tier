@@ -134,7 +134,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       {
         question: "Do you protect furniture and floors?",
         answer:
-          "Yes. Overspray travels, so we mask and cover everything that should stay clean before spraying.",
+          "Yes. Before a room is sprayed, floors, windows and fittings are masked and furniture is covered or moved out, because overspray travels.",
       },
       {
         question: "Is the finish better than rolling?",
@@ -237,6 +237,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
     intro: [
       "Sound furniture and joinery often outlive their finish: a wardrobe that is solid but dated, built-in shelving with chipped paint, a marked table. Respraying can bring them up to date for far less than replacement, and a brush can't easily match the smooth finish.",
       "We check the piece, its material and its condition, and whether spraying suits it. We sand and prime the surfaces, remove or mask the hardware, and spray in coats, either on site with masking or in a controlled area. If the piece is better replaced or repaired first, we say so. See [[carpentry|/services/carpentry]] for repairs before refinishing. The full service is on our [[spray painting|/services/spray-painting]] page.",
+      "Many Dubai homes and offices have fitted wardrobes, kitchen cabinets and TV units in MDF with a sprayed lacquer, often called duco, because it gives a smooth, even colour. Duco chips at edges and around handles over time, and as long as the boards underneath are sound it can be resprayed in the same or a new colour without removing the units.",
     ],
     signs: [
       "Built-in wardrobes or shelving with a worn or dated finish",
@@ -270,7 +271,7 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       {
         question: "What can be spray-painted?",
         answer:
-          "Walls, ceilings, doors, cabinets, railings, gates and many metal or wooden items. We check the surface first to confirm spraying suits it.",
+          "Furniture and joinery such as wardrobes, cabinets, tables, shelving and doors, in wood or metal. We check the surface first to confirm spraying suits it.",
       },
       {
         question: "Can you spray built-in wardrobes?",
@@ -285,12 +286,22 @@ export const sprayPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you change the colour?",
         answer:
-          "Yes. We prepare the surface so the new colour covers evenly.",
+          "Yes. The piece is cleaned, sanded and primed where needed so the sprayed colour covers evenly.",
       },
       {
         question: "How much does furniture and joinery spraying cost?",
         answer:
           "It depends on the number and size of pieces and their condition. We confirm the method, scope and price before work starts.",
+      },
+      {
+        question: "What is duco painting?",
+        answer:
+          "Duco is a sprayed lacquer finish, widely used in the UAE on MDF wardrobes, cabinets and doors. It is built up in several coats with sanding in between, for a smooth surface in matt, satin or gloss.",
+      },
+      {
+        question: "Is there a smell when you spray indoors?",
+        answer:
+          "Spray coatings give off fumes while they dry, so we mask and ventilate the room, and for large pieces we may suggest spraying them in a controlled area instead. We tell you how long to keep the room aired before using it.",
       },
     ],
     image: sp[3],

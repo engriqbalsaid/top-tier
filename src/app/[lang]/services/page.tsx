@@ -33,10 +33,11 @@ export default async function ServicesPage() {
   const { t, localize } = await getLocalized();
   const tradeServices = localize(allTrade);
   const propertyServices = localize(allProperty);
-  const toItem = (service: (typeof tradeServices)[number]) => ({
+  // The first row of the first list (four cards on desktop) is above the fold: load those images eagerly.
+  const toItem = (service: (typeof tradeServices)[number], eager = false) => ({
     slug: service.slug,
     searchText: [service.title, service.shortTitle, service.tagline, service.description].join(" "),
-    card: <ServiceCard service={service} />,
+    card: <ServiceCard service={service} eager={eager} />,
   });
   return (
     <>
@@ -64,8 +65,8 @@ export default async function ServicesPage() {
               results: t("{count} services found"),
             }}
             groups={[
-              { id: "trade", eyebrow: t("Trade Services"), title: t("By Type of Work"), items: tradeServices.map(toItem) },
-              { id: "property", eyebrow: t("Property Maintenance"), title: t("By Property Type"), items: propertyServices.map(toItem) },
+              { id: "trade", eyebrow: t("Trade Services"), title: t("By Type of Work"), items: tradeServices.map((service, index) => toItem(service, index < 4)) },
+              { id: "property", eyebrow: t("Property Maintenance"), title: t("By Property Type"), items: propertyServices.map((service) => toItem(service)) },
             ]}
           />
         </Container>

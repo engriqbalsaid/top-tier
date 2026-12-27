@@ -14,12 +14,14 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Alistair Gilchrist",
+    topics: ["painting"],
     propertyType: "",
     rating: 5,
     review: "Very good painting job, good quality and attention to detail, hard working, and professional service.",
   },
   {
     name: "Begoña Albaladejo",
+    topics: ["painting"],
     propertyType: "",
     rating: 5,
     review:
@@ -27,6 +29,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Madhurima Ray",
+    topics: ["painting"],
     propertyType: "Local Guide",
     rating: 5,
     review:
@@ -34,6 +37,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Sherif Baheeg",
+    topics: ["painting"],
     propertyType: "Local Guide",
     rating: 5,
     review:
@@ -48,6 +52,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Maria Acuna",
+    topics: ["painting"],
     propertyType: "",
     rating: 5,
     review: "Really good job, they paint the ceiling the same color we had",

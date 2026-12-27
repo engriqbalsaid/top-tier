@@ -10,6 +10,8 @@ import { images } from "@/lib/images";
 import { areaPhotos } from "@/lib/area-photos";
 import { projects } from "@/lib/projects-data";
 import { getPublishedPosts } from "@/lib/blog-data";
+import { durationSeconds, watchVideos } from "@/lib/service-videos";
+import { translate } from "@/i18n/translate";
 import { languageAlternates, localizePath } from "@/i18n/config";
 
 // Image sitemap entries for our self-hosted photos (as absolute URLs). External
@@ -96,5 +98,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...areaPages.flatMap((page) => bothLocales(`/areas/${page.slug}`, { images: uniqueImages([areaHeroImage(page.slug)]) })),
   ];
 
-  return [...staticEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...areaHubEntries, ...areaPageEntries, ...blogEntries];
+  // Watch pages carry a video sitemap entry each, in the page's language. Next.js writes these
+  // values into the XML unescaped, so titles and captions must not contain & < or >.
+  const videoEntries: MetadataRoute.Sitemap = [
+    ...bothLocales("/job-videos", {}),
+    ...watchVideos.flatMap((video) =>
+      bothLocales(`/job-videos/${video.slug}`, {}).map((entry, i) => {
+        const locale = i === 0 ? "en" : "ar";
+        return {
+          ...entry,
+          videos: [
+            {
+              title: translate(locale, video.title),
+              description: translate(locale, video.caption),
+              thumbnail_loc: `${siteConfig.url}${video.poster}`,
+              content_loc: `${siteConfig.url}${video.src}`,
+              duration: durationSeconds(video.duration),
+              publication_date: `${video.uploaded}T00:00:00+04:00`,
+            },
+          ],
+        };
+      })
+    ),
+  ];
+
+  return [...staticEntries, ...videoEntries, ...serviceEntries, ...subServiceEntries, ...serviceAreaEntries, ...areaHubEntries, ...areaPageEntries, ...blogEntries];
 }

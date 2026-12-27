@@ -8,8 +8,8 @@ export const locksmithSubServices: SubServicePage[] = [
     parent: "locksmith",
     slug: "lock-repair",
     cardTitle: "Lock Repair",
-    title: "Lock Repair",
-    seoTitle: "Lock Repair",
+    title: "Door Lock Repair",
+    seoTitle: "Door Lock Repair",
     metaDescription:
       "Door lock repair in Dubai: sticking, loose, jammed and hard-to-turn locks repaired, with the lock, latch and door checked. Free quote.",
     tagline: "Sticking, loose or jammed locks repaired",

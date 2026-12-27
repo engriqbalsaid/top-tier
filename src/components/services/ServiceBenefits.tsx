@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { Service } from "@/types";
+import { imageAlts } from "@/lib/images";
 import { getT } from "@/i18n/server";
 
 const cardTones = [
@@ -36,8 +37,7 @@ export async function ServiceBenefits({ service, areaName }: { service: Service;
                     competing with the hero image). */}
                 <Image
                   src={service.image}
-                  alt=""
-                  aria-hidden="true"
+                  alt={imageAlts[service.image] ? t(imageAlts[service.image]) : service.shortTitle}
                   fill
                   quality={60}
                   sizes="(min-width: 640px) 33vw, 100vw"

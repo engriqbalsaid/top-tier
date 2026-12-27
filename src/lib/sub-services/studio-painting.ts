@@ -134,7 +134,7 @@ export const studioPaintingSubServices: SubServicePage[] = [
       {
         question: "Can landlords use you between tenants?",
         answer:
-          "Yes. We repaint properties between tenancies for landlords and agents.",
+          "Yes. Landlords and agents book us to touch up studios between tenants, so the flat is ready for the next one.",
       },
       {
         question: "How quickly can you do it?",
@@ -290,7 +290,7 @@ export const studioPaintingSubServices: SubServicePage[] = [
       {
         question: "How much does a feature wall in a studio cost?",
         answer:
-          "It depends on the size of the wall and its condition. We confirm the price before work starts.",
+          "It depends on the size of the wall, its condition and the finish you choose for the studio. The price is confirmed before work starts.",
       },
     ],
     image: sp[3],

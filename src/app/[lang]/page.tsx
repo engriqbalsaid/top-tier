@@ -13,8 +13,23 @@ import { QuoteSection } from "@/components/home/QuoteSection";
 import { QuickAnswers } from "@/components/home/QuickAnswers";
 import { siteConfig } from "@/lib/site-config";
 import { getLocalized } from "@/i18n/server";
-import { localizePath } from "@/i18n/config";
+import type { Metadata } from "next";
+import { isLocale, languageAlternates, localizePath } from "@/i18n/config";
 import { organizationId, websiteId } from "@/lib/schema";
+
+// Canonical and hreflang for the homepage (title and description come from the layout).
+export async function generateMetadata(props: PageProps<"/[lang]">): Promise<Metadata> {
+  const { lang } = await props.params;
+  if (!isLocale(lang)) return {};
+  return {
+    alternates: {
+      canonical: localizePath("/", lang),
+      languages: languageAlternates("/", siteConfig.url),
+      // Markdown version of the homepage for AI agents.
+      types: { "text/markdown": lang === "ar" ? "/index.ar.md" : "/index.md" },
+    },
+  };
+}
 
 export default async function Home() {
   const { locale, t } = await getLocalized();

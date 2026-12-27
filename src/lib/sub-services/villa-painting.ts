@@ -66,7 +66,7 @@ export const villaPaintingSubServices: SubServicePage[] = [
       {
         question: "Can you match our existing colours?",
         answer:
-          "Yes. We can match existing colours or help you choose a new palette.",
+          "Yes. We can match the colours already in the villa room by room, or help you choose a new palette for the whole house.",
       },
       {
         question: "How much does a villa interior repaint cost?",

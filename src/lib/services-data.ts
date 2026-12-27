@@ -48,6 +48,8 @@ export const services: Service[] = [
     slug: "ac-maintenance-repair",
     category: "trade",
     title: "AC Maintenance & Repair",
+    // "ac repair" is searched far more than "ac maintenance" in Dubai, so titles lead with it.
+    seoTitle: "AC Repair & Maintenance",
     shortTitle: "AC Maintenance & Repair",
     tagline: "Keep every room cool, all year round",
     ctaHeading: "Ready to Cool Down Your Home?",
@@ -221,7 +223,7 @@ export const services: Service[] = [
       {
         question: "Where do you offer air duct and vent cleaning in Dubai?",
         answer:
-          "We clean air ducts and vents in villas, apartments and offices across Dubai, including areas such as Downtown Dubai, Dubai Marina, Al Barari and Arabian Ranches. Tell us your location and we can usually schedule a visit within the same week.",
+          "We clean air ducts and vents in villas, apartments and offices across Dubai, including areas such as Downtown Dubai, [[Dubai Marina|/areas/apartment-maintenance-services-dubai-marina]], Al Barari and Arabian Ranches. Tell us your location and we can usually schedule a visit within the same week.",
       },
       {
         question: "Can you clean central air conditioning ducts?",
@@ -549,7 +551,7 @@ export const services: Service[] = [
       paragraphs: [
         "Dubai's water is notably hard, so limescale builds up in pipes, mixer taps and water heaters faster than in softer-water cities. In high-rise apartments, water pressure can vary a lot from floor to floor. Villas are more prone to slow, hidden leaks under tiled floors and behind walls, which often show only as a damp patch or a high water bill.",
         "A hidden leak can quietly damage flooring and paintwork before anyone notices it, so plumbing problems often turn up alongside other repairs. See some of the leak investigations in our [[recent projects|/projects]]. If your water heater is part of the problem, our [[Water Heater Services|/services/water-heater]] team can check it on the same visit instead of sending a second technician.",
-        "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles emergency call-outs, leak repairs, drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
+        "Need a plumber fast for a single job? Our dedicated plumbing brand, [[Rapid Plumbers Dubai|https://rapidplumbersdubai.com]], handles [[emergency plumber call-outs|https://rapidplumbersdubai.com/services/emergency-plumber]], [[leakage repairs|https://rapidplumbersdubai.com/services/leakage-repair]], drain blockages and hourly plumber bookings across Dubai, backed by the same Top Tier team.",
         "White crust on taps, clogged showerheads and falling flow can be signs of hard water. Our guide to [[hard water in Dubai|/blog/hard-water-dubai-taps-heaters]] explains what to look for and what you can do.",
         "Villa owners can bundle plumbing checks with AC, electrical and painting under one [[villa maintenance contract|/services/villa-maintenance]], with a single point of contact.",
         "Our [[water heater repair and installation|/services/water-heater]] service covers leaking tanks, valves and connections, and it fits replacements too.",
@@ -1792,7 +1794,8 @@ export const services: Service[] = [
     category: "property",
     title: "Villa Maintenance",
     seoTitle: "Villa Maintenance Company",
-    pageSeoTitle: "Villa Maintenance Services & Contracts",
+    // Also the anchor text area pages use to link here, so keep it "Villa Maintenance" ("Villa Maintenance in Dubai").
+    pageSeoTitle: "Villa Maintenance",
     shortTitle: "Villa Maintenance",
     tagline: "Complete technical care for your villa",
     ctaHeading: "Ready to Maintain Your Villa?",
@@ -1853,11 +1856,6 @@ export const services: Service[] = [
           "Yes. A villa maintenance contract covers the trades you choose — AC, plumbing, electrical, painting, carpentry and general repairs — with scheduled visits and a single point of contact. See our Maintenance Contracts page for how it works, or request a free quote for your villa.",
       },
       {
-        question: "How much does villa maintenance cost in Dubai?",
-        answer:
-          "As a guide, villa maintenance contracts in Dubai typically cost about AED 3,000–7,500 a year for a basic 3–4-bedroom villa covering AC, plumbing and electrical checks. A standard or premium contract on a 4–5-bedroom villa with more trades and visits runs about AED 8,000–12,000 a year, and AED 18,000–25,000 or more with pool and garden care. These are market ranges, not fixed prices. The real figure depends on the villa size, the number of AC units, the trades included and how often we visit, so we quote each villa after assessing it. Request a free quote and you will get a clear written scope and price before any work starts.",
-      },
-      {
         question: "What does a villa maintenance contract include?",
         answer:
           "You choose the scope: AC servicing, plumbing and water heater checks, electrical checks, painting touch-ups, carpentry and general repairs. Your quotation sets out the visit schedule and what each visit covers, and contract holders get faster response times.",
@@ -1881,11 +1879,6 @@ export const services: Service[] = [
         question: "Do you handle garden or pool maintenance?",
         answer:
           "Our focus is technical maintenance — AC, electrical, plumbing and general repairs — rather than gardening or pool servicing.",
-      },
-      {
-        question: "Should I book villa maintenance as a one-off or on a schedule?",
-        answer:
-          "One-off visits suit a specific fault, while scheduled villa maintenance suits owners and landlords who want AC, plumbing, electrical and painting checked regularly so small issues are caught early. Both are available from the same team.",
       },
       {
         question: "Do you offer a handyman for villa repairs?",
@@ -2005,7 +1998,7 @@ export const services: Service[] = [
         ],
       },
       {
-        title: "How to Choose a Villa Maintenance Company in Dubai",
+        title: "What to Compare in Villa Maintenance Quotations",
         paragraphs: [
           "Villa maintenance companies in Dubai range from single-trade contractors to firms that cover everything. These are the points that separate them, so you can compare quotations fairly.",
         ],
@@ -2458,6 +2451,7 @@ export const services: Service[] = [
         "Commercial property maintenance in Dubai, UAE usually works best as a planned arrangement rather than emergency call-outs. Scheduled AC servicing and electrical checks catch faults before they affect opening hours, and one team covering every unit or floor keeps a clear maintenance history for landlords and property managers.",
         "Our [[plumbing team|/services/plumbing]] handles washroom plumbing for offices and shops, with visits outside business hours where needed.",
         "Our [[carpentry team|/services/carpentry]] handles partitions, shelving and door fixes for offices and shops, scheduled around business hours.",
+        "Offices in a building cooled by a central chiller have two parts to maintain: the fan coil units in each office, which we service, and the chiller plant that supplies them. Our dedicated AC brand, run by the same Top Tier team, covers the plant through its [[chiller maintenance service in Dubai|https://acexpertsdubai.com/services/chiller-maintenance-dubai]], including maintenance contracts for building owners and property managers.",
       ],
     },
   },
@@ -2679,7 +2673,7 @@ export const services: Service[] = [
       {
         question: "How much does property maintenance cost in Dubai?",
         answer:
-          "It depends on the size of the property, the number of AC units, the services included and how often we visit. We quote each property individually and confirm the scope and price before work starts.",
+          "It depends on the size of the property, the number of AC units, the services included and how often we visit. Our [[villa maintenance|/services/villa-maintenance]] page shows typical yearly contract prices by villa size, and pages such as [[plumbing|/services/plumbing]] and [[AC cleaning|/services/ac-cleaning]] list typical job prices in AED. We confirm the scope and price for your property in writing before work starts.",
       },
     ],
     relatedSlugs: ["villa-maintenance", "apartment-maintenance", "commercial-maintenance"],
@@ -2748,7 +2742,7 @@ export const services: Service[] = [
       {
         question: "What is included in AC cleaning?",
         answer:
-          "AC cleaning covers the filters, indoor and outdoor coils, drain tray and blower, and clearing the condensate drain. For ducted systems we can also clean the grilles and, with our AC duct cleaning service, the ducts themselves.",
+          "AC cleaning covers the filters, indoor and outdoor coils, drain tray and blower, and clearing the condensate drain. For ducted systems we can also clean the grilles and, with our [[AC duct cleaning|/areas/ac-duct-cleaning-services-al-barari]] service, the ducts themselves.",
       },
       {
         question: "How often should I clean my AC in Dubai?",
@@ -3693,7 +3687,7 @@ export const services: Service[] = [
       {
         question: "Do you offer move-in and move-out cleaning in Dubai?",
         answer:
-          "Yes. We clean properties before you move in or after you move out, and can combine it with painting and repairs through our move-in and move-out maintenance service.",
+          "Yes. We clean properties before you move in or after you [[move out|/services/move-out-painting-dubai]], and can combine it with painting and repairs through our move-in and move-out maintenance service.",
       },
       {
         question: "How long does a deep clean take?",

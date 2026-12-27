@@ -27,7 +27,7 @@ home-services business, not from a competitor link gap.
 Use the **same name, address, phone and opening hours (NAP)** everywhere, exactly as on the
 Google Business Profile:
 - Top Tier Technical Services LLC
-- Closed Sundays
+- Open every day, 8 AM – 8 PM
 
 Link to the homepage, or to the most relevant service page where the site allows it.
 

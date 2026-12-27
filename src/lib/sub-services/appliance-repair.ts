@@ -139,12 +139,12 @@ export const applianceRepairSubServices: SubServicePage[] = [
       {
         question: "Is it worth repairing an older dishwasher?",
         answer:
-          "It depends on the fault, the cost of parts and the age of the machine. If repair is not worthwhile, we will say so.",
+          "It depends on what has failed and how old the dishwasher is. A blocked filter, drain pump or door seal is usually worth fixing; if the control board or heater has gone on an old machine, replacing it can make more sense, and we will tell you which.",
       },
       {
         question: "How much does dishwasher repair cost?",
         answer:
-          "It depends on the fault and any parts needed. We confirm the price before any work starts.",
+          "It depends on the fault, such as a blocked drain pump, a leaking door seal or water that no longer heats, and on the parts needed. The price is confirmed before any work starts.",
       },
     ],
     image: sp[1],
@@ -217,7 +217,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
       {
         question: "How much does fridge and freezer repair cost?",
         answer:
-          "It depends on the fault and any parts needed. We confirm the price before any work starts.",
+          "It depends on whether the fault is a part such as a thermostat, fan or door seal, or the cooling system itself, and on the parts needed. The price is confirmed before any work starts.",
       },
     ],
     image: sp[2],
@@ -237,6 +237,7 @@ export const applianceRepairSubServices: SubServicePage[] = [
     intro: [
       "Ovens and cookers fail in a few typical ways: a heating element that no longer glows, a thermostat or sensor that reads the wrong temperature, a worn door seal or hinge that lets heat escape, or a control or timer fault. Hob rings and burners can also stop working separately from the oven.",
       "We ask what the appliance is doing and the model, then test the element, thermostat and controls and check the supply to the appliance. Where the problem is the power supply or the circuit, we say so; see [[electrical services|/services/electrical]]. We tell you the fault and the cost before repairing, and if repair is not worthwhile, we will say so. The full service is on our [[appliance repair|/services/appliance-repair]] page.",
+      "Our guides take each question on its own: [[why an oven will not heat|/blog/oven-repair-in-dubai]], [[gas and electric cooker faults|/blog/cooker-repair-dubai]] and [[whether to repair or replace a stove oven|/blog/stove-oven-repair-dubai]]. When you are ready to book, this page is where the repair starts.",
     ],
     signs: [
       "A gas burner will not light, or the flame is weak or yellow",

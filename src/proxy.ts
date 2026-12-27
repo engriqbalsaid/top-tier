@@ -52,6 +52,8 @@ const legacyPaths: Record<string, string> = {
   "/ar/المدونة/سخان-المياه-يتسرب-من-الأسفل": "/ar/المدونة/سخان-المياه-يتسرب-من-الاسفل",
   "/ar/اعمال-البلاط/تستبدال-واصلاط-البلاط/خدمات": "/ar/استبدال-واصلاح-البلاط/خدمات",
   "/services/electrical-dubai/home-rewiring": "/services/home-rewiring-dubai",
+  // Never published; Search Console and audits still request it. The service page carries the AC prices.
+  "/blog/ac-maintenance-cost-dubai": "/services/ac-maintenance-repair-dubai",
 };
 
 const decodePath = (path: string) => {
@@ -86,7 +88,11 @@ export function redirectTarget(pathname: string): string | null {
     return null;
   }
 
-  if (pathname === "/en" || pathname.startsWith("/en/")) return toPublicServicePath(pathname.slice(3) || "/");
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    // Resolve the path under /en too, so a removed page reaches its replacement in one hop.
+    const rest = pathname.slice(3) || "/";
+    return redirectTarget(rest) ?? toPublicServicePath(rest);
+  }
 
   // Removed service + area pages and retired sub-services, in any URL form
   // (/areas/x-services-deira, /services/x-deira-dubai, /services/x-dubai/deira): the page
