@@ -8514,7 +8514,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             type: "p",
-            text: "Repaint only after the cause is fixed and the wall or ceiling is clean and fully dry. In bathrooms, kitchens and around AC vents, a mould-resistant paint helps the surface resist new spots, but it will not stop mould if the moisture is still there. Our [[painting service|/services/painting]] can prepare and repaint the area once the repair is done.",
+            text: "Repaint only after the cause is fixed and the wall or ceiling is clean and fully dry. In bathrooms, kitchens and around [[AC vents|/blog/ac-vents-vs-ac-ducts-cleaning-dubai]], a mould-resistant paint helps the surface resist new spots, but it will not stop mould if the moisture is still there. Our [[painting service|/services/painting]] can prepare and repaint the area once the repair is done.",
           },
           {
             type: "p",
