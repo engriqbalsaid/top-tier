@@ -296,4 +296,77 @@ export const acDuctCleaningSubServices: SubServicePage[] = [
     image: sp[3],
     related: ["ac-cleaning", "ac-maintenance-repair", "apartment-maintenance"],
   },
+  {
+    parent: "ac-duct-cleaning",
+    slug: "villa-duct-cleaning",
+    cardTitle: "Villa Duct Cleaning",
+    title: "Villa AC Duct Cleaning",
+    seoTitle: "Villa AC Duct Cleaning",
+    metaDescription:
+      "Villa AC duct cleaning in Dubai: duct runs, diffusers and return grilles cleaned for every system in the villa, filters and drains checked. Free quote.",
+    tagline: "Ducts, diffusers and grilles cleaned system by system, with your home protected",
+    quickAnswer:
+      "Villa AC duct cleaning removes dust and sand from the ducts, diffusers and return grilles of a ducted or central system. Villas often have more than one indoor unit, so the price depends on how many there are: a typical deep clean of filters and ducts runs from AED 559 for one unit to AED 2,829 for five.",
+    intro: [
+      "Many ducted villas are cooled by more than one indoor unit, each with its own ducts above the ceiling. Dust and sand come back through the return grilles and settle inside those runs, so cleaning one system leaves the others as they were. That is why we start by counting the units and vents in the whole villa.",
+      "We then work through the villa system by system. Our [[duct cleaning process|/services/ac-duct-cleaning/duct-cleaning-process]] page shows each step, and our [[AC duct cleaning|/services/ac-duct-cleaning]] page covers apartments and offices as well. If your villa has wall-mounted units instead of ceiling vents, [[split AC cleaning|/services/ac-cleaning/split-ac-cleaning]] is the service you need.",
+    ],
+    signs: [
+      "Dust settles on furniture again soon after cleaning",
+      "One floor or wing gets weaker airflow than the rest",
+      "Dark dust marks have formed around ceiling diffusers",
+      "A musty smell comes from the vents when the AC starts",
+      "You have just moved into the villa or finished renovation work",
+    ],
+    scope: [
+      { title: "Every System in the Villa", text: "We count the indoor units and vents first, so no floor, wing or annexe is left out." },
+      { title: "Floors and Furniture Covered", text: "We cover the area under each vent before a grille comes down." },
+      { title: "Diffusers and Grilles Washed", text: "We take down supply diffusers and return grilles, wash them and refit them dry." },
+      { title: "Ducts Brushed and Vacuumed", text: "We loosen the dust in the duct runs we can reach with brushes and remove it with a vacuum." },
+      { title: "Filters and Drains Checked", text: "We check the filters, drain tray and condensate line of each unit on the same visit." },
+      { title: "Airflow Check", text: "With the vents back in place, we check the airflow and tell you about any section we could not reach." },
+    ],
+    steps: [
+      { title: "Send the Layout", description: "Tell us the number of floors, indoor units and vents on WhatsApp, with a photo of the grilles." },
+      { title: "Confirm Access and Price", description: "We check that the units and ducts can be reached and agree the price before starting." },
+      { title: "Clean One System at a Time", description: "We cover the rooms, then clean the ducts, diffusers and grilles of one system before moving to the next." },
+      { title: "Check and Hand Back", description: "We check the airflow, refit everything and tidy the work area." },
+    ],
+    factors: [
+      "The number of indoor units in the villa",
+      "The number of vents and the length of the duct runs",
+      "How easy it is to reach the units and ducts above the ceiling",
+      "Whether the coils need cleaning as well as the filters and ducts",
+      "Whether we find repairs that need your separate approval",
+    ],
+    faqs: [
+      {
+        question: "How much does villa AC duct cleaning cost in Dubai?",
+        answer:
+          "It depends on the number of units. Typical prices for a deep clean of filters and ducts are AED 559 for one unit, AED 1,129 for two, AED 1,699 for three, AED 2,259 for four and AED 2,829 for five. We confirm the price for your villa before work starts.",
+      },
+      {
+        question: "How do I know how many AC units my villa has?",
+        answer:
+          "Look for large indoor units in ceiling voids, cupboards or on the roof. Each thermostat often points to a separate unit, though not always. If you are not sure, send us photos and we will confirm before quoting.",
+      },
+      {
+        question: "Can we stay at home while you clean?",
+        answer:
+          "Yes. We cover the area under each vent and work on one system at a time. The AC on that system is switched off while we work on it.",
+      },
+      {
+        question: "Do you clean the coils too?",
+        answer:
+          "Coil cleaning is priced separately from a filter and duct clean. A full clean covering filter, duct and coil is also available, and we can tell you whether your coils need it.",
+      },
+      {
+        question: "Which villa communities do you cover?",
+        answer:
+          "We work in villa communities across Dubai, including [[Al Barari|/areas/ac-duct-cleaning-services-al-barari]] and [[Arabian Ranches|/areas/ac-duct-cleaning-services-arabian-ranches]].",
+      },
+    ],
+    image: sp[4],
+    related: ["ac-cleaning", "villa-maintenance", "water-tank-cleaning"],
+  },
 ];

@@ -89,6 +89,7 @@ export const arabicSegments: Record<string, string> = {
   "ac-diffuser-and-grille-cleaning": "تنظيف-فتحات-وشبكات-المكيف",
   "ducted-and-central-ac-systems": "انظمة-التكييف-المركزي-والمجاري",
   "ac-filter-and-drain-check": "فحص-فلاتر-وتصريف-المكيف",
+  "villa-duct-cleaning": "تنظيف-مجاري-مكيفات-الفلل",
   "split-ac-cleaning": "تنظيف-مكيف-سبليت",
   "outdoor-ac-unit-cleaning": "تنظيف-الوحدة-الخارجية-للمكيف",
   "ac-drain-line-clearing": "تسليك-تصريف-المكيف",

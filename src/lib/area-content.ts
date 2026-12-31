@@ -315,6 +315,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "On the day, we open the access points, loosen the dust from the duct walls, extract it, and wash and dry the grilles and diffusers. The filter and the condensate drain are checked on the same visit, since a blocked drain is a common cause of water stains near vents. Airflow is tested at each room at the end, so you can feel the difference.",
       "How often to clean ducts depends on the house, the number of occupants and pets, and how much dust builds up. A sensible approach is to inspect first and clean only when the inspection shows dust or other problems worth fixing. Our [[AC duct cleaning service|/services/ac-duct-cleaning]] page explains what a visit includes.",
       "Many Arabian Ranches villas also have outdoor condensers and older indoor units that benefit from a service at the same time. We can combine duct cleaning with [[AC maintenance and repair in Arabian Ranches|/services/ac-maintenance-repair/arabian-ranches]] in one visit, or plan it as part of [[villa maintenance|/services/villa-maintenance/arabian-ranches]].",
+      "For prices by number of units and what a whole-villa visit covers, see our [[villa AC duct cleaning|/services/ac-duct-cleaning/villa-duct-cleaning]] page.",
     ],
     figures: [
       {
@@ -2033,6 +2034,7 @@ export const areaGuides: Record<string, AreaGuide> = {
       "Al Barari is known for dense planting and water features, and the villas sit inside lush, irrigated gardens. That greenery raises the humidity around the house and adds pollen to the air drawn into the AC. Damp dust inside ducts and on cooling coils is what leads to musty smells, so we check for moisture and growth as well as dust.",
       "Villas here typically have several air handling units serving different zones, often with long duct runs through ceiling voids. We work zone by zone, so part of the house stays cool while we clean, and we record the condition of each unit and its drain.",
       "Condensate drains matter more in humid surroundings. A drain that is slow or blocked can overflow into the ceiling and stain it, so clearing and testing each drain line is part of every Al Barari duct cleaning visit.",
+      "For prices by number of units and what a whole-villa visit covers, see our [[villa AC duct cleaning|/services/ac-duct-cleaning/villa-duct-cleaning]] page.",
     ],
     faqs: [
       {

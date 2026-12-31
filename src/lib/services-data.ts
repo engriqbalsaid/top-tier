@@ -212,6 +212,7 @@ export const services: Service[] = [
       { title: "Diffuser & Grille Cleaning", description: "Cleaning ceiling diffusers, supply and return grilles.", image: images.subServices["ac-duct-cleaning"][1] },
       { title: "Ducted & Central AC Systems", description: "Duct cleaning for ducted splits and central AC in villas and offices.", image: images.subServices["ac-duct-cleaning"][2] },
       { title: "AC Filter & Drain Check", description: "Checking and cleaning the AC filters and condensate drain on the same visit.", image: images.subServices["ac-duct-cleaning"][3] },
+      { title: "Villa Duct Cleaning", description: "Duct, diffuser and grille cleaning for every AC system in a villa.", image: images.subServices["ac-duct-cleaning"][4] },
     ],
     process: serviceProcess["ac-duct-cleaning"],
     faqs: [
