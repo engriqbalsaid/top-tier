@@ -60,7 +60,8 @@ export function counterpartKey(key: string): string {
   return overrideKey(localizePath(stripLocale(key), localeOf(key) === "ar" ? "en" : "ar"));
 }
 
-export const TITLE_MAX = 70;
+// Google shows about 60 characters of a title; the layout uses the same limit (MAX_TITLE in metadata.ts).
+export const TITLE_MAX = 60;
 export const DESCRIPTION_MAX = 170;
 export const H1_MIN = 10;
 export const H1_MAX = 90;
