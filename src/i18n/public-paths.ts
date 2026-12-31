@@ -30,6 +30,7 @@ export const publicServiceSlugs: Record<string, string> = {
   "ac-duct-cleaning/ac-diffuser-and-grille-cleaning": "ac-diffuser-grille-cleaning-dubai",
   "ac-duct-cleaning/ducted-and-central-ac-systems": "ducted-central-ac-duct-cleaning-dubai",
   "ac-duct-cleaning/ac-filter-and-drain-check": "ac-filter-drain-check-dubai",
+  "ac-duct-cleaning/villa-duct-cleaning": "villa-ac-duct-cleaning-dubai",
 
   "ac-cleaning/split-ac-cleaning": "split-ac-cleaning-dubai",
   "ac-cleaning/outdoor-ac-unit-cleaning": "outdoor-ac-unit-cleaning-dubai",

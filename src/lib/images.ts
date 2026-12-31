@@ -990,7 +990,7 @@ const pp = paintingPhotos;
 const kept = (slug: string, index: number) => images.subServices[slug][index];
 Object.assign(images.subServices, {
   "ac-maintenance-repair": [sp["ac-gas-refilling"], sp["ac-duct-cleaning"], sp["ac-installation"], sp["central-ac-repair"]],
-  "ac-duct-cleaning": [sp["duct-cleaning-process"], sp["ac-diffuser-grille"], sp["ducted-central-ac"], sp["ac-filter-drain"]],
+  "ac-duct-cleaning": [sp["duct-cleaning-process"], sp["ac-diffuser-grille"], sp["ducted-central-ac"], sp["ac-filter-drain"], workPhotos.acDiffuserRemoved],
   "ac-cleaning": [sp["split-ac-cleaning"], sp["outdoor-ac-cleaning"], sp["ac-duct-cleaning"], sp["ac-drain-line"]],
   "ac-installation": [sp["new-split-ac"], sp["ac-replacement"], sp["outdoor-unit-mounting"], sp["ac-pipework"]],
   plumbing: [sp["leak-detection"], sp["drain-cleaning"], sp["bathroom-fittings"], sp["water-pressure"]],
