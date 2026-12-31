@@ -236,6 +236,11 @@ export const areaHubs: AreaHub[] = [
           "Yes. Our handyman team in Meydan handles small repairs, fixtures, mounting, sealing and general upkeep, and can bring in AC, plumbing or electrical technicians on the same visit if needed.",
       },
       {
+        question: "What should I look for when choosing a handyman in Meydan?",
+        answer:
+          "Check that the company is licensed, gives a written price before starting, and can cover the jobs Meydan homes usually need, such as snagging fixes in newer villas, mounting, sealing and small plumbing or electrical repairs, without sending you to separate contractors. Our guide on [[how to choose a handyman in Dubai|/blog/how-to-choose-handyman-dubai]] lists the questions to ask.",
+      },
+      {
         question: "Do you offer villa maintenance in District One?",
         answer:
           "Yes. We provide villa maintenance in District One, Meydan Heights and Meydan South, from one-off repairs to annual maintenance contracts.",
@@ -456,6 +461,11 @@ export const areaHubs: AreaHub[] = [
         question: "Do you repair AC in Downtown Dubai apartments?",
         answer:
           "Yes. We repair and service AC in Downtown Dubai apartments and offices: weak cooling, leaks, smells, thermostats and fan coil units, with coils and filters cleaned at the same visit.",
+      },
+      {
+        question: "Can I get urgent AC repair in Downtown Dubai?",
+        answer:
+          "Yes, from 8:00 AM to 8:00 PM, seven days a week. Call or WhatsApp us with your building name and a photo or video of the unit, and we confirm when a technician can reach you. Many Downtown towers need a work permit or contractor access from building management, so have your unit number and the building's contact ready. Our [[emergency maintenance|/services/emergency-maintenance]] page explains how urgent jobs are handled.",
       },
       {
         question: "Do you offer AC duct cleaning near me in Downtown Dubai?",

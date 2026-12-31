@@ -145,6 +145,36 @@ export const services: Service[] = [
         answer:
           "Switch the unit off at the remote and the breaker, check the filter and the breaker, and call or WhatsApp us with a photo. Our [[emergency maintenance|/services/emergency-maintenance]] page explains how we handle urgent breakdowns. We are open from 8:00 AM to 8:00 PM, seven days a week.",
       },
+      {
+        question: "How much does AC repair cost in Dubai, and do I get a quote first?",
+        answer:
+          "AC repairs are charged at AED 195 an hour for the technician; cleaning and servicing are priced separately in the table on this page. The technician finds the fault first and gives you a written quote, showing the labour and any parts, before any repair starts. Nothing is replaced without your approval.",
+      },
+      {
+        question: "What should I check before hiring an AC technician in Dubai?",
+        answer:
+          "Check that the company holds a trade licence for AC work, that the technician explains the fault before quoting, and that you get the price in writing before work starts, with parts listed separately. Ask whether the old part will be shown to you, and keep a record of what was done so a repeat fault is easy to trace.",
+      },
+      {
+        question: "Can you find out why my AC is leaking water?",
+        answer:
+          "Yes. Most leaks come from a blocked condensate drain, a dirty filter that lets the coil freeze, a cracked drain tray or an indoor unit that is not level. We trace the cause before repairing it, clear or fix the drain, and check the ceiling or wall around the unit. Our guide to [[water leaking from a split AC|/blog/split-ac-leaking-water-indoor-unit]] explains the common causes.",
+      },
+      {
+        question: "My AC is running but not cooling. Can you diagnose it?",
+        answer:
+          "Yes. The usual causes are a clogged filter or coil, a refrigerant leak, a failed fan or capacitor in the outdoor unit, or a thermostat fault. We check airflow, the outdoor unit, the electrical parts and the refrigerant, tell you what we found and quote the repair. See [[split AC not cooling but the fan is running|/blog/split-ac-not-cooling-fan-running]] for checks you can do first.",
+      },
+      {
+        question: "Can you repair office AC outside business hours?",
+        answer:
+          "We work from 8:00 AM to 8:00 PM every day, including weekends, so office AC repairs can be booked early in the morning, in the evening or at the weekend, when the office is quiet. For regular servicing across several units, a [[commercial maintenance|/services/commercial-maintenance]] plan schedules the visits around your hours.",
+      },
+      {
+        question: "Do AC repairs come with a warranty?",
+        answer:
+          "New parts usually carry the manufacturer's warranty, which depends on the brand and the part. Before you approve a repair, ask for the warranty on the parts and on the labour to be written on the quote, so you know exactly what is covered and for how long.",
+      },
     ],
     relatedSlugs: ["ac-duct-cleaning", "electrical", "villa-maintenance", "ac-cleaning", "water-heater"],
     metaDescription:
@@ -2521,6 +2551,11 @@ export const services: Service[] = [
           "For basic jobs such as a dripping tap, a loose mixer, a worn socket or a light fitting, yes. For anything larger, such as burst pipes, rewiring or a distribution board, the job goes to our plumbing or electrical team under the same booking.",
       },
       {
+        question: "Can one handyman visit cover carpentry, painting and plumbing jobs?",
+        answer:
+          "Yes, for small jobs. Send us the list, such as a sticking door, a wall touch-up, a dripping tap and a shelf to fix, and we plan one visit for all of it. Larger work, such as a full repaint or new plumbing, goes to our painting, carpentry or plumbing team under the same booking.",
+      },
+      {
         question: "Do you assemble furniture and mount TVs and shelves?",
         answer:
           "Yes. We assemble beds, wardrobes, desks and other flat-pack furniture, and fix shelves, mirrors, TVs and tall units securely to the wall.",
@@ -2660,6 +2695,11 @@ export const services: Service[] = [
         question: "Do you offer property maintenance for landlords with several units?",
         answer:
           "Yes. We work with landlords, property managers and real estate companies, coordinate visits across several units and keep a record of the work carried out.",
+      },
+      {
+        question: "Can you fix plumbing, electrical and AC problems in one visit?",
+        answer:
+          "Yes. Tell us every problem when you book, with photos if you can, and we send the technicians needed for all of them on the same visit, so you deal with one team and one booking instead of three contractors.",
       },
       {
         question: "Is it better to book one-off visits or a maintenance contract?",
