@@ -2397,7 +2397,7 @@ export const services: Service[] = [
       "Commercial maintenance in Dubai is the upkeep and repair of an office, shop or business unit's AC, electrical, plumbing, painting and fittings, planned so the business keeps running. Top Tier Technical Services does it as scheduled visits or call-outs, outside business hours where needed, with one team across every unit or floor.",
     extraSections: [
       {
-        title: "Commercial Maintenance for Every Type of Premises",
+        title: "Commercial Building Maintenance for Every Type of Premises",
         paragraphs: [
           "An office, a shop and a multi-floor building each fail in different ways, and each has different times when work can happen. We plan the arrangement around the premises, not the other way around.",
         ],
