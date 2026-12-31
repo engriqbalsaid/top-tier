@@ -82,7 +82,7 @@ export const gypsumSubServices: SubServicePage[] = [
     parent: "gypsum-false-ceiling",
     slug: "gypsum-partitions",
     cardTitle: "Gypsum Partitions",
-    title: "Gypsum Partitions",
+    title: "Gypsum Partition Walls",
     seoTitle: "Gypsum Partition Walls",
     metaDescription:
       "Gypsum partition walls in Dubai: metal-stud frames boarded, jointed and finished to divide rooms, offices and villas quickly and cleanly. Free quote.",
@@ -122,6 +122,11 @@ export const gypsumSubServices: SubServicePage[] = [
       "Whether the job includes painting and other finishing",
     ],
     faqs: [
+      {
+        question: "What does gypsum partition work include?",
+        answer:
+          "Setting out the wall line, fixing the floor and ceiling tracks, erecting the metal studs, running cables and services through the frame, adding insulation if needed, then boarding, taping and jointing both sides. Door and glazing openings are framed as the wall goes up, and painting can be added at the end.",
+      },
       {
         question: "Are gypsum partitions strong enough for shelves or a TV?",
         answer:

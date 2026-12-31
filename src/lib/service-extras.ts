@@ -238,6 +238,13 @@ export const serviceExtras: Record<string, Extras> = {
           ],
         },
       },
+      {
+        title: "Electrical Panel Maintenance in Dubai",
+        paragraphs: [
+          "The distribution board, or electrical panel, protects every circuit in the property, so it is worth checking before a fault shows up. On an electrical panel maintenance visit we look for loose or discoloured connections, breakers that run warm, missing or wrong circuit labels and signs of water or dust inside the board, and we press the test button on each RCD to confirm it trips.",
+          "Book a check if a breaker trips often, the board buzzes or smells of burning, you have added AC units or appliances since the board was installed, or you are taking over a villa or apartment and do not know when the board was last looked at. If we find a fault, we explain it and quote for the repair before doing it. Repairs inside the board are covered on our [[distribution board repair|/services/electrical/distribution-board-repair]] page.",
+        ],
+      },
     ],
   },
   "leak-detection": {
@@ -795,6 +802,20 @@ export const serviceExtras: Record<string, Extras> = {
             ["Exterior paint and sealants", "Every few years", "Sun and sand crack paint and open gaps where water gets in"],
           ],
         },
+      },
+      {
+        title: "Choosing a Property Maintenance Company in Dubai",
+        paragraphs: [
+          "Most property maintenance companies in Dubai offer the same list of trades, so the useful questions are about how the work is run. Ask for the company's trade licence, and check that one team covers AC, plumbing and electrical work rather than passing jobs to different subcontractors. Ask for a written quote before work starts, with labour and parts shown separately.",
+          "Ask what records you get after each visit, so you can see what was serviced and spot faults that keep coming back. If you are considering a contract, ask what the visits include, how often they happen and how urgent faults between visits are handled. We answer all of these in writing before you book.",
+        ],
+      },
+      {
+        title: "Property Maintenance for Landlords",
+        paragraphs: [
+          "Landlords usually need three things: tenant requests fixed without having to be there, the property checked between tenancies, and a record of what was done. We arrange access with the tenant or the building, send photos of the fault and the finished repair, and keep the history of every unit together, so you can see what each property has cost to maintain.",
+          "Between tenancies we can service the AC, check plumbing and electrics, and touch up or repaint walls in one visit, so the unit is ready for the next tenant. Landlords with several units can put them on one [[maintenance contract|/maintenance-contracts]].",
+        ],
       },
     ],
   },
