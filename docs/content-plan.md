@@ -198,13 +198,55 @@ Planned on 25 December from Search Console (28 days to 22 December). Week 7's wa
 
 **Sources:** only pages that were fetched and read are cited (two EPA pages on VOCs and lead, Dubai Municipality's rainy-season notice and the EPA mould guide). energy.gov, cpsc.gov, energystar.gov and gulfnews.com could not be reached from the writing session, so their figures (window-covering heat gain, cord injuries, washer efficiency) were left out. The Dubai Legislation Portal did not load either, so the curtains article tells tenants to ask the landlord without citing Law No. 26 of 2007.
 
-**Week 10 (4 to 9 January) is not planned yet.** Plan it at the next weekly run. Candidates with demand and no article yet: underground water tank cleaning ("underground water tank cleaning" 121 impressions plus variants), end-of-tenancy painting ("end of tenancy painting dubai" 206, "move out painting dubai" 225, check against the existing move-out painting article first), and AC filter cleaning ("ac filter cleaning dubai" 81) for March.
+## Weeks 10 to 13 — planned 1 January 2027
+
+Planned from Search Console (28 days to 29 December). For each query, Search Console was checked for the page that already ranks, so no article competes with a service page for the same search. Each article takes the question behind the search and links to the service page.
+- Dropped: floor tile replacement ("كيف تستبدل بلاط الارضية التالف", 64 impressions). The Arabic tile-replacement service page already ranks 5.5 for it with that exact title.
+- Dropped: end-of-tenancy painting ("end of tenancy painting dubai" 189, "move out painting dubai" 244). The move-out painting article and service page cover it.
+
+**Sources:** dm.gov.ae, dmpmedia.dm.gov.ae and dewa.gov.ae all refused automated requests (HTTP 403) on 1 January, so their figures are not used. That covers Dubai Municipality's six-monthly tank cleaning advice, DEWA's 24°C setting and DEWA's wiring tips. who.int and epa.gov load.
+
+### Week 10 — 4 to 9 January (written)
+
+| Day | Article | Search demand (Search Console, 28 days) | Author | Links to |
+|---|---|---|---|---|
+| Mon 4 Jan | Underground Water Tank Cleaning After Heavy Rain: What to Check | "underground water tank cleaning" 119, "underground water tank cleaning services near me" 52, "villa water tank cleaning" 85 | maghaz | ground-underground-tank-cleaning, water-tank-cleaning |
+| Tue 5 Jan | AC Thermostat Not Working? What to Check Before Replacing It | "ac thermostat replacement dubai" 108 at 10 | maghaz | thermostat-installation, ac-maintenance-repair |
+| Wed 6 Jan | Why Does Epoxy Flooring Peel? Causes and How to Prevent It | "best epoxy garage floor service" 381 at 9.6, "epoxy floor repairing" 17 | nadem | epoxy-flooring |
+| Thu 7 Jan | Is Your Pool Losing Water? Evaporation or a Leak | "swimming pool repair" plus area variants, about 1,300 in all | maghaz | swimming-pool-maintenance, pump-filter-maintenance |
+| Fri 8 Jan | Does Your Home Need Rewiring? Warning Signs to Look For | "best home rewiring service" 588, "enterprise home rewiring" 347 | maghaz | home-rewiring, electrical |
+| Sat 9 Jan | Gypsum Partition or Block Wall? Choosing for a Dubai Home or Office | "gypsum partition dubai" 57, "gypsum partition in dubai" 34 | maghaz | gypsum-partitions, gypsum-false-ceiling |
+
+### Weeks 11 to 13 — candidates (not written yet)
+
+Check each one against Search Console again, and against the service page that ranks, before writing.
+
+| Week | Topic | Search demand (Search Console, 28 days) | Author | Links to |
+|---|---|---|---|---|
+| 11 (11–16 Jan) | Central AC: repair or replace? | "hire central ac replacement" 121 at 7.2 | maghaz | ac-installation, ac-maintenance-repair |
+| 11 | Instant (tankless) or tank water heater for an apartment? | "best tankless water heater service" 73 at 5.1 | maghaz | water-heater |
+| 11 | Kitchen cabinet doors and hinges: repair or replace? | "custom carpentry repair dubai" 69, "joinery repair" 52 | maghaz | carpentry |
+| 11 | Cracked window or glass door: what to do first | "glass repair" variants, about 180 in all | maghaz | aluminium-glass |
+| 11 | Exterior villa painting: when and how often in Dubai | "hire exterior house painting" 108, "exterior wall painting dubai" 32 | nadem | exterior-painting, villa-painting |
+| 11 | Terrace waterproofing: check against the two roof articles first | "terrace waterproofing dubai" 45, "terrace waterproofing services" 30 | maghaz | waterproofing |
+| 12 (18–23 Jan) | Planned preventive maintenance (PPM) for commercial buildings | "commercial ppm maintenance dubai" 99, "commercial property maintenance services" 214 | maghaz | commercial-maintenance, maintenance-contracts |
+| 12 | Painting a warehouse floor and walls | "warehouse painting services in dubai" 121 at 5.5 | nadem | industrial-painting, epoxy-flooring |
+| 12 | Furniture assembly: what to check before booking | "furniture assembly and setup services in dubai" 43, "furniture assembly service dubai" 36 | maghaz | furniture-assembly |
+| 12 | Pool pump noisy or not priming? | pool repair variants | maghaz | pump-filter-maintenance |
+| 12 | Painting a shop or retail unit | "retail shop painting services in dubai" 80 at 12.6 | nadem | commercial-painting |
+| 12 | Door frames that crack or swell: check against the door articles first | "door frame repair dubai" 50 | maghaz | carpentry |
+| 13 (25–30 Jan) | Getting the home ready for Ramadan guests (Ramadan 2027 is expected to begin around 8 February) | seasonal | maghaz | handyman, deep-cleaning |
+| 13 | Apartment maintenance for landlords between tenants: check against the landlord articles first | "landlord property maintenance dubai" 142 | maghaz | apartment-maintenance |
+| 13 | AC filter cleaning: how often in Dubai (brought forward from March) | "ac filter cleaning dubai" 105 at 22.5 | maghaz | ac-cleaning |
+| 13 | High-rise apartment maintenance: what the building manages and what you do | "residential tower maintenance dubai" 153, "high-rise maintenance dubai" 68 | maghaz | apartment-maintenance |
+| 13 | Commercial exterior painting: access, timing and finishes | "commercial exterior painting services" 62 at 10.6 | nadem | commercial-painting, exterior-painting |
+| 13 | Villa boundary wall painting and repair | painting area queries | nadem | exterior-painting |
 
 ## Month 2 housekeeping
 
 - **From 23 November:** check each week 1 article in Search Console (impressions, position). Anything at positions 8–20 after four weeks is a refresh candidate.
 - **Internal links:** link the new articles to the area pages for AC repair where relevant, since those pages already collect the most impressions.
-- **Planning rounds:** week 9 was planned on 25 December (see above). Expect AC servicing and duct cleaning topics to return from late February.
+- **Planning rounds:** week 9 was planned on 25 December, and weeks 10 to 13 on 1 January (see above). The next round is due around 29 January. Expect AC servicing and duct cleaning topics to return from late February.
 
 ## Topics that need the owner's input first
 
