@@ -10372,6 +10372,1266 @@ export const blogPosts: BlogPost[] = [
     sources: [],
     relatedServiceSlugs: ["appliance-repair", "plumbing", "handyman"],
   },
+  {
+    slug: "underground-water-tank-cleaning-after-rain-dubai",
+    author: "maghaz",
+    title: "Underground Water Tank Cleaning After Heavy Rain: What to Check",
+    metaTitle: "Underground Water Tank Cleaning After Rain",
+    callLabel: "Book a Tank Check",
+    description:
+      "Underground water tank cleaning after heavy rain in Dubai: how runoff gets in, what to check after a storm and when to stop using the water.",
+    keyword: "underground water tank cleaning",
+    published: "2027-01-04",
+    updated: "2027-01-04",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/large-white-ground-water-storage-tank-dubai.jpg",
+      alt: "Large white water storage tank standing at ground level beside a building in Dubai",
+      width: 1600,
+      height: 1120,
+    },
+    quickAnswer:
+      "After heavy rain, check an underground water tank's manhole cover, vents and overflow pipe for standing water or gaps, and look at the water for cloudiness, colour, smell or debris. If runoff may have got in, stop drinking the water and have the tank drained, cleaned and disinfected before using it again.",
+    keyTakeaways: [
+      "Underground and ground-level tanks sit below or close to the surface, so rain runoff can reach them through loose manhole covers, vents, overflow pipes and cracks.",
+      "After a storm, look at the tank's surroundings first: standing water over or around the manhole is the clearest warning sign.",
+      "Cloudy, discoloured or smelly water, or silt and debris in the tank, means it needs cleaning and disinfecting before the water is used again.",
+      "The WHO says microbial contamination from faeces poses the greatest risk to drinking-water safety, and runoff can carry it.",
+      "Boiling kills bacteria, viruses and protozoa but does not remove chemicals, so it is a stopgap, not a substitute for cleaning the tank.",
+    ],
+    sections: [
+      {
+        heading: "Why does heavy rain matter for an underground water tank?",
+        blocks: [
+          {
+            type: "p",
+            text: "Heavy rain matters because an underground water tank sits at the lowest point of the water system, where runoff collects. A rooftop tank has rain falling on its lid. An underground or ground-level tank can have muddy water pooling around and over its manhole for hours after a storm.",
+          },
+          {
+            type: "p",
+            text: "Runoff in Dubai picks up whatever is on the ground: soil, sand, garden fertiliser, oil from driveways and, in places, sewage from overflowing drains. If that water finds a way into the tank, it mixes with the water you drink, cook with and shower in. This guide covers underground water tank cleaning after rain: how water gets in, what to check and when the tank needs to be cleaned. For the general signs that any tank is overdue, see our guide to the [[signs your water tank needs cleaning|/blog/signs-your-water-tank-needs-cleaning]].",
+          },
+        ],
+      },
+      {
+        heading: "How can rainwater get into an underground tank?",
+        blocks: [
+          {
+            type: "p",
+            text: "Rainwater usually gets in through an opening that was never meant to be under water.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Manhole covers that are loose, cracked, missing a seal or set flush with the ground, so surface water flows straight over the edge.",
+              "Air vents that open close to ground level, where standing water can reach them.",
+              "Overflow pipes that run into a drain or a low part of the garden. When the drain backs up, water can flow the wrong way into the tank.",
+              "Cracks in the tank walls or the concrete chamber around it, and gaps where pipes pass through.",
+              "Inspection chambers and pump rooms next to the tank that flood and drain into it.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Most of these are easy to miss in dry weather. The first heavy rain of the winter is often when they show up.",
+          },
+        ],
+      },
+      {
+        heading: "What should you check after a storm?",
+        blocks: [
+          {
+            type: "p",
+            text: "Check the outside of the tank first, then the water. Do not climb into the tank or lean into the opening: tank chambers are confined spaces, and the air inside can be unsafe.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Look at the ground around the manhole. Is there standing water, mud or a silt line over or around the cover?",
+              "Check the cover. Is it in place, closed properly and undamaged? Is the seal or gasket still there?",
+              "Find the vents and the overflow pipe. Were they under water, or is there debris around them?",
+              "Look at the drain the overflow runs into. Did it back up or overflow during the rain?",
+              "Run a cold tap fed from the tank into a clear glass. Look for cloudiness, colour, particles or a new smell.",
+              "If you can see into the tank safely from outside, with a torch, look for a brown tint, floating debris or a layer of silt that wasn't there before.",
+              "Take photos of anything you find. They help whoever cleans the tank see what happened.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the area around your home flooded, work through the rest of our [[heavy rain home checklist|/blog/heavy-rain-home-checklist-dubai]] too. It covers roofs, drains and electrics after a storm.",
+          },
+        ],
+      },
+      {
+        heading: "What are the signs that runoff has got into the tank?",
+        blocks: [
+          {
+            type: "p",
+            text: "The signs are changes in the water, and evidence that water reached the tank's openings.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Water from the taps that is cloudy, brown or yellow, or that leaves sediment in a glass.",
+              "A musty, earthy or sewage smell from cold taps that wasn't there before the rain.",
+              "Silt, sand, leaves or insects floating in the tank or collecting in tap filters.",
+              "A mud or water line on the inside of the manhole cover or around the tank opening.",
+              "Stomach upsets in the household after the rain. Tell your doctor the water may be affected.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Clear water is not proof that the tank is safe. Bacteria can't be seen, so if runoff reached an opening, treat the tank as affected even if the water looks normal.",
+          },
+        ],
+      },
+      {
+        heading: "When should you stop drinking the tank water?",
+        blocks: [
+          {
+            type: "p",
+            text: "Stop drinking the water as soon as you suspect runoff got in, and use bottled water until the tank has been cleaned and disinfected.",
+          },
+          {
+            type: "p",
+            text: "The World Health Organization says microbial contamination of drinking water with faeces poses the greatest risk to drinking-water safety, and that contaminated water can transmit diseases such as diarrhoea, cholera, dysentery and typhoid. Runoff that has passed through drains and gardens can carry exactly that kind of contamination.",
+          },
+          {
+            type: "p",
+            text: "Until the tank is cleaned, the U.S. Environmental Protection Agency's emergency advice applies: only use bottled water or properly disinfected water for drinking, cooking, making drinks, washing dishes and brushing teeth. Boiling water at a rolling boil for at least one minute kills bacteria, viruses and protozoa. It does not remove heavy metals, salts or most other chemicals, so boiling is a short-term measure, not a fix for a contaminated tank.",
+          },
+        ],
+      },
+      {
+        heading: "What does underground water tank cleaning after rain involve?",
+        blocks: [
+          {
+            type: "p",
+            text: "Cleaning after rain is the same full clean as a routine one, with extra attention to the silt and to where the water got in.",
+          },
+          {
+            type: "ol",
+            items: [
+              "The water supply to the tank is isolated and the tank is pumped out.",
+              "Silt, sand and sludge are removed from the floor of the tank.",
+              "The walls, floor and underside of the cover are scrubbed and flushed.",
+              "The tank is disinfected, then rinsed so no disinfectant is left in the water.",
+              "The cover, seal, vents, overflow and any cracks are checked, and the way the runoff got in is noted so it can be fixed.",
+              "The tank is refilled, and the household is told when the water can be used again.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Ask for a written note of what was found and what was done. Our [[underground water tank cleaning|/services/water-tank-cleaning/ground-underground-tank-cleaning]] service follows these steps for ground and underground tanks, and our [[water tank cleaning service|/services/water-tank-cleaning]] covers rooftop tanks as well.",
+          },
+        ],
+      },
+      {
+        heading: "How can you stop rain getting into the tank next time?",
+        blocks: [
+          {
+            type: "p",
+            text: "Keep the openings above the water and the covers sealed.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Replace a cracked or loose manhole cover, and make sure its seal is in place.",
+              "Where water pools over the cover, consider raising the manhole frame above the surrounding ground.",
+              "Fit screens on vents and overflow pipes, and keep their openings clear of the ground.",
+              "Keep the drain that takes the overflow clear, so it can't back up into the tank.",
+              "Have cracks in the tank or its chamber repaired, and the gaps around pipes sealed.",
+              "Before the rainy months, check that garden levels and paving slope away from the tank.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What happens when you book a tank check after rain?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send us photos of the manhole, the area around the tank and a glass of tap water on WhatsApp, with the type and rough size of the tank. We tell you whether it needs cleaning and arrange a visit. You can also [[contact us|/contact]] by phone or email.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does every underground tank need cleaning after rain?",
+        answer:
+          "No. If the cover is sealed, the openings stayed above the water and the water looks, smells and tastes normal, the tank may be fine. If runoff reached the manhole, vents or overflow, have it checked and cleaned.",
+      },
+      {
+        question: "Can I use the tank water for showering while I wait?",
+        answer:
+          "If you suspect contamination, it is safest to avoid using the water on broken skin, in the eyes or for young children until the tank has been cleaned. Use bottled water for drinking, cooking and brushing teeth.",
+      },
+      {
+        question: "Is a rooftop tank affected by rain in the same way?",
+        answer:
+          "Less so, because runoff doesn't pool around it. A rooftop tank with a damaged or loose lid can still let in rainwater, dust and insects, so check the lid after a storm as well.",
+      },
+      {
+        question: "Will adding chlorine to the tank myself make the water safe?",
+        answer:
+          "Not reliably. Silt and sludge in the tank use up the disinfectant, and the wrong dose can leave the water unsafe or unpleasant. The tank needs emptying and cleaning first, then disinfecting and rinsing.",
+      },
+      {
+        question: "How soon after the rain should the tank be cleaned?",
+        answer:
+          "As soon as you can arrange it once you suspect runoff got in. Use bottled water until then, and keep the manhole closed so more debris can't get in.",
+      },
+    ],
+    sources: [
+      {
+        label: "World Health Organization, Drinking-water fact sheet",
+        url: "https://www.who.int/news-room/fact-sheets/detail/drinking-water",
+      },
+      {
+        label: "U.S. EPA, Emergency Disinfection of Drinking Water",
+        url: "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+      },
+    ],
+    relatedServiceSlugs: ["water-tank-cleaning", "plumbing", "leak-detection"],
+  },
+  {
+    slug: "ac-thermostat-not-working-dubai",
+    author: "maghaz",
+    title: "AC Thermostat Not Working? What to Check Before Replacing It",
+    metaTitle: "AC Thermostat Not Working? Checks to Do First",
+    callLabel: "Book a Repair",
+    description:
+      "AC thermostat not working? Check the display, settings, placement and breaker first, then learn when the fault is the thermostat or the AC unit in Dubai.",
+    keyword: "ac thermostat not working",
+    published: "2027-01-05",
+    updated: "2027-01-05",
+    readingMinutes: 6,
+    image: {
+      src: "/images/work/thermostat-installation/thermostat-wall-unit-cooling-28c-dubai.jpg",
+      alt: "Digital AC thermostat on a wall showing a cooling setting of 28°C",
+      width: 1440,
+      height: 988,
+    },
+    quickAnswer:
+      "When an AC thermostat is not working, first check the batteries where the model uses them, the mode and fan settings, the AC breaker, and whether sun, a lamp or a draught is affecting its reading. If those are fine, the fault may be the thermostat, its wiring or the AC unit, so have it tested before replacing anything.",
+    keyTakeaways: [
+      "A blank screen is often a power problem: flat batteries, a tripped breaker or a loose connection, not always a dead thermostat.",
+      "A thermostat in direct sun, above a lamp or next to a door reads the wrong temperature and makes the AC run too long or too little.",
+      "If the thermostat asks for cooling and the AC blows warm air, the problem is usually in the AC unit, such as low gas or a dirty coil, not the thermostat.",
+      "Test the thermostat, its wiring and the AC unit before fitting a new thermostat, so you don't replace a part that works.",
+    ],
+    sections: [
+      {
+        heading: "Why is my AC thermostat not working?",
+        blocks: [
+          {
+            type: "p",
+            text: "An AC thermostat stops working for one of three reasons: it has no power, it is set or placed wrongly, or something has failed in the thermostat, its wiring or the AC unit it controls. The first two you can usually check yourself in a few minutes.",
+          },
+          {
+            type: "p",
+            text: "The thermostat is the switch and sensor on the wall. It measures the room temperature and tells the AC when to cool and when to stop. In a Dubai home that might control a split unit, a ducted system in a villa, or a fan coil unit on a chilled-water system in an apartment building. The controls look similar, but what sits behind them is different, and that matters when you work out where the fault is.",
+          },
+        ],
+      },
+      {
+        heading: "What do the symptoms usually point to?",
+        blocks: [
+          {
+            type: "p",
+            text: "Match what you see to the most likely cause. This is a starting point, not a diagnosis.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Blank or flickering screen: flat batteries on models that use them, a tripped breaker or isolator, or a loose wire behind the thermostat.",
+              "Screen on but the AC does not respond: the wrong mode is selected, a schedule or timer is overriding you, or the wiring between the thermostat and the AC has a fault.",
+              "Room temperature shown is clearly wrong: the thermostat is in sun, near a heat source or in a draught, or its sensor has failed.",
+              "AC runs non-stop or keeps switching on and off: a misreading thermostat, a setting far below the room temperature, or an AC that cannot reach the setting because it needs service.",
+              "Buttons do nothing: a locked keypad (check the manual for the unlock step), a frozen display that needs a power reset, or a failed thermostat.",
+              "Thermostat asks for cooling but the air is warm: usually the AC unit, such as low refrigerant gas, a dirty coil or filter, or a fault in the outdoor unit, not the thermostat.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What can you check yourself first?",
+        blocks: [
+          {
+            type: "p",
+            text: "Work through these in order. Stop if you see burnt marks, smell burning or find loose wires, and call a technician instead.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Look at the display. If it is blank and the model uses batteries, fit new ones of the type shown in the manual.",
+              "Check the mode. It should be on cool (often a snowflake symbol), not fan only, heat or dry.",
+              "Set the temperature a few degrees below what the room shows, and wait a few minutes. Many systems have a short delay before the compressor starts.",
+              "Check the fan setting. On auto the fan stops between cycles, which some people mistake for a fault.",
+              "Turn off any schedule, timer, holiday or away mode, and check the keypad is not locked.",
+              "Check the AC breaker and any isolator switch near the unit. If a breaker has tripped, reset it once. If it trips again, leave it off and see our guide to [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]].",
+              "In an apartment on chilled water, ask building management whether the chilled-water supply or the fan coil unit has a known problem on your floor.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Could the thermostat's position be the problem?",
+        blocks: [
+          {
+            type: "p",
+            text: "Yes. A thermostat only knows the temperature of the air around it, so a bad position gives a bad reading even when the thermostat works perfectly.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Direct sun through a window warms the thermostat, so it keeps calling for cooling after the room is cold.",
+              "A lamp, TV or other warm appliance right below it has the same effect.",
+              "A spot next to a door or in the path of the AC's own airflow cools it faster than the rest of the room, so the AC stops too early.",
+              "An outside wall can be warmer than the room itself in summer.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If you suspect this, hold a separate room thermometer at the same height in the middle of the room and compare. A large gap that changes with the sun or the lights points to placement, not a fault. Moving a thermostat means new wiring, so it is a job for a technician.",
+          },
+        ],
+      },
+      {
+        heading: "How do you tell a faulty thermostat from a faulty AC?",
+        blocks: [
+          {
+            type: "p",
+            text: "If the thermostat clearly asks for cooling and the AC does not cool, the AC is usually the problem. If the AC works but does not follow the thermostat, the thermostat or its wiring is more likely.",
+          },
+          {
+            type: "p",
+            text: "Warm air with the fan running is the classic AC fault, and our guide to [[a split AC not cooling with the fan running|/blog/split-ac-not-cooling-fan-running]] covers it. Low gas, a blocked filter, a dirty coil, a failed capacitor and outdoor unit faults all cause it, and none of them are fixed by a new thermostat. For rooms that cool poorly for other reasons, see [[why an AC is not cooling|/blog/why-is-my-ac-not-cooling]].",
+          },
+          {
+            type: "p",
+            text: "On the other side, a thermostat that shows the wrong temperature, ignores button presses after a power reset, or loses its settings is more likely to be at fault. Between the two sits the wiring and, on some systems, a control board in the AC unit that receives the thermostat's signal. A technician tests each part before deciding what to replace.",
+          },
+        ],
+      },
+      {
+        heading: "When should the thermostat be replaced?",
+        blocks: [
+          {
+            type: "p",
+            text: "Replace the thermostat when testing shows it is the part that has failed, or when you want features an old one lacks.",
+          },
+          {
+            type: "ul",
+            items: [
+              "The display stays blank with power confirmed at the thermostat.",
+              "It reads the wrong temperature in a good position and cannot be recalibrated.",
+              "Buttons or the touchscreen no longer respond after a reset.",
+              "It is an old dial type and you want a digital thermostat with a schedule.",
+              "Parts or a matching model are no longer available after a failure.",
+            ],
+          },
+          {
+            type: "p",
+            text: "A replacement has to suit your system. Split, ducted and chilled-water systems are wired differently, and a thermostat that works with one may not work with another, so check compatibility before buying one yourself.",
+          },
+        ],
+      },
+      {
+        heading: "What happens when you book a thermostat check?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send us a photo of the thermostat, a short description of what it does, and the type of AC you have on WhatsApp. A technician checks whether the thermostat, the wiring or the AC unit is at fault before recommending a replacement, so you don't pay for a part that works.",
+          },
+          {
+            type: "p",
+            text: "Our [[thermostat installation and replacement|/services/thermostat-installation]] service fits, wires and tests new thermostats and sets them up with you. If the fault is in the AC itself, our [[AC maintenance and repair|/services/ac-maintenance-repair]] team handles it. You can also [[contact us|/contact]] with any questions.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why is my thermostat screen blank?",
+        answer:
+          "The most common reasons are flat batteries on models that use them, a tripped breaker or isolator, or a loose connection. If power is confirmed at the thermostat and the screen stays blank, the thermostat has probably failed.",
+      },
+      {
+        question: "Can a faulty thermostat stop the AC from cooling?",
+        answer:
+          "Yes. If it misreads the room or does not send the signal to cool, the AC won't cool properly. But if the thermostat asks for cooling and the air coming out is warm, the fault is usually in the AC unit.",
+      },
+      {
+        question: "Why does my AC turn on and off every few minutes?",
+        answer:
+          "Short cycling can come from a thermostat placed in a draught or in the AC's own airflow, a misreading sensor, or a problem in the AC unit. Check the thermostat's position first, then have the system checked.",
+      },
+      {
+        question: "Can I replace an AC thermostat myself?",
+        answer:
+          "It involves isolating the power and connecting wiring that differs between split, ducted and chilled-water systems. A wrong connection can damage the thermostat or the AC, so it is safer to have a technician fit it.",
+      },
+      {
+        question: "Do I need a new thermostat when I service my AC?",
+        answer:
+          "No. A thermostat only needs replacing if it is faulty or you want different features. A routine AC service looks after the unit itself, and the technician can check the thermostat responds at the same time.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["thermostat-installation", "ac-maintenance-repair", "electrical"],
+  },
+  {
+    slug: "why-epoxy-flooring-peels-dubai",
+    author: "nadem",
+    title: "Why Does Epoxy Flooring Peel? Causes and How to Prevent It",
+    metaTitle: "Epoxy Flooring Peeling? Causes and Fixes",
+    callLabel: "Get a Floor Quote",
+    description:
+      "Epoxy flooring peeling, lifting or bubbling? The usual causes, from damp concrete and poor preparation to hot tyres, and how a peeling floor is put right.",
+    keyword: "epoxy flooring peeling",
+    published: "2027-01-06",
+    updated: "2027-01-06",
+    readingMinutes: 7,
+    image: {
+      src: "/images/work/epoxy-flooring/epoxy-floor-coating-edge-detail-site-dubai.jpg",
+      alt: "White epoxy coating applied over a grey primed concrete floor in a studio, with spiked shoes and paint tins on the uncoated part",
+      width: 1600,
+      height: 720,
+    },
+    quickAnswer:
+      "Epoxy flooring peels when the coating never bonds properly to the concrete. The usual causes are damp rising through the slab, a surface that was not ground and cleaned, oil or an old sealer left underneath, coats that were too thin, or a product not made for the traffic. Peeling areas must be removed, not painted over.",
+    keyTakeaways: [
+      "Most epoxy flooring peeling is a bond failure between the coating and the concrete, not a fault in the top surface.",
+      "Damp in the slab, dust or laitance, oil stains and old sealers are the most common reasons epoxy lets go.",
+      "Epoxy that peels only under car tyres usually points to hot tyre pickup or a coating not made for vehicles.",
+      "Never coat over peeling epoxy: the loose coating has to come off and the cause has to be fixed first.",
+      "The back of a peeled flake often shows the cause: clean concrete, white dust, oil or a wet patch.",
+    ],
+    sections: [
+      {
+        heading: "Why does epoxy flooring peel?",
+        blocks: [
+          {
+            type: "p",
+            text: "Epoxy flooring peels because the coating has lost its grip on the floor underneath. Epoxy itself is hard and tough once it has cured, so when it lifts in sheets, flakes at the edges or rises in bubbles, the problem is almost always at the bond between the coating and the concrete or screed.",
+          },
+          {
+            type: "p",
+            text: "That bond depends on what happened before the first coat went down: how dry the slab was, how it was prepared and what was on the surface. This guide covers the usual causes of epoxy flooring peeling, how to tell which one you are looking at, and how a peeling floor is repaired so the new coating lasts.",
+          },
+        ],
+      },
+      {
+        heading: "Which causes of epoxy flooring peeling are most common?",
+        blocks: [
+          {
+            type: "p",
+            text: "Most peeling floors trace back to one of these, and sometimes to two at once.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Damp in the concrete. Moisture rising through a ground-floor slab pushes against the coating from below. It is common on slabs laid without a damp barrier and on new concrete coated before it had dried out.",
+              "Laitance and dust. Fresh concrete is left with a weak, powdery top layer called laitance. Coating over it, or over dust left after sweeping, bonds the epoxy to something that crumbles.",
+              "No surface profile. Smooth, power-floated concrete is too slick for epoxy to key into. It normally needs grinding or shot blasting to open the surface first.",
+              "Oil, grease and chemicals. Old oil stains in a garage or workshop, or residue from cleaning products, stop the primer from wetting the concrete.",
+              "An old coating or sealer. Epoxy laid over floor paint, a curing compound or a previous sealer is only as strong as that old layer's grip on the floor.",
+              "Coats that are too thin, or the wrong product. A thin floor paint used where a garage or workshop needs a full coating system wears through and lifts under traffic.",
+              "Mixing and curing mistakes. Epoxy is two parts that must be mixed in the right ratio and used within its working time. Poor mixing leaves soft or sticky patches, and a second coat put on too early or too late can fail to bond to the first.",
+              "Heat and humidity while it is laid. Working in a very hot garage, in direct sun or in high humidity can shorten the working time and affect how the surface cures.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How can you tell what made your epoxy peel?",
+        blocks: [
+          {
+            type: "p",
+            text: "Pick up a loose flake and look at its underside. The back of the coating, and the floor it came off, usually tell you what went wrong.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Clean, smooth grey concrete with nothing stuck to the flake: the surface was not ground or profiled, so the epoxy never keyed in.",
+              "A layer of white or grey powder on the back of the flake: laitance or dust was coated over.",
+              "Dark, damp-looking concrete, blisters with liquid inside, or a white crust: moisture is coming up through the slab.",
+              "An oily or shiny patch where the coating let go: oil or grease was left on the surface.",
+              "Old paint or sealer attached to the back of the flake: the new coating was laid on a layer that was itself coming loose.",
+              "The top coat separating from the coat below it: the recoat time between coats was missed or the first coat was contaminated.",
+              "Soft, tacky spots that never hardened: the two parts were not mixed properly or in the right ratio.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the floor is damp, fix that first. Nothing else matters until the slab is dry enough to coat, because any coating laid on a wet slab is likely to lift again.",
+          },
+        ],
+      },
+      {
+        heading: "Why does garage epoxy peel where the car tyres sit?",
+        blocks: [
+          {
+            type: "p",
+            text: "Peeling in two neat strips where the car parks is usually hot tyre pickup. Tyres get hot on the road, and when a hot tyre sits on the coating and then pulls away, it can lift a coating that is too soft or not made for vehicles.",
+          },
+          {
+            type: "p",
+            text: "In a Dubai villa garage, where a car comes in off hot roads for much of the year, this matters more than in a cooler climate. The fix is a coating system made for vehicle traffic, applied at the right thickness on a properly ground floor, and left to cure fully before the car is parked on it.",
+          },
+        ],
+      },
+      {
+        heading: "Can you put a new coat over peeling epoxy?",
+        blocks: [
+          {
+            type: "p",
+            text: "No. A new coat laid over peeling epoxy is only as good as the old coating underneath, and that has already lost its bond. The loose coating has to come off first.",
+          },
+          {
+            type: "p",
+            text: "If only a small area is lifting and the rest of the floor is firmly bonded, a patch repair can work: the loose area is cut back to sound coating, the concrete is prepared and the area is recoated. If the coating is lifting in many places, the whole floor usually needs stripping back to bare concrete.",
+          },
+        ],
+      },
+      {
+        heading: "How is a peeling epoxy floor repaired?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Find the cause. Check the flakes and the bare concrete, and test the slab for damp, for example with a moisture meter or a sheet of plastic taped to the floor to see if moisture collects under it.",
+              "Remove all loose coating by scraping and grinding until only firmly bonded coating or bare concrete is left.",
+              "Fix the cause: degrease oil stains, grind off laitance and old sealers, and deal with damp before any new coating goes on. A slab with rising damp may need a damp-tolerant primer or a different system.",
+              "Repair cracks, holes and joints so they don't show through the new finish.",
+              "Vacuum the floor so no dust is left.",
+              "Prime, then apply the base and top coats in stages, within the recoat times on the product data sheet.",
+              "Keep foot traffic and cars off the floor until it has cured for the time the manufacturer gives.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Our [[epoxy flooring service|/services/epoxy-flooring]] covers recoating and repairing existing epoxy floors as well as new floors, with the surface checked, cleaned, ground and patched before coating.",
+          },
+        ],
+      },
+      {
+        heading: "How do you stop a new epoxy floor peeling?",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Check the slab for damp before coating, especially on ground-floor slabs and new concrete.",
+              "Grind or shot blast the surface, and vacuum it clean, rather than relying on sweeping.",
+              "Remove oil stains, old paint and sealers completely.",
+              "Choose a product made for the traffic: a garage or workshop needs more than a decorative floor paint.",
+              "Mix each batch in the ratio on the data sheet, and use it within its working time.",
+              "Lay it in the conditions the product allows, out of direct sun, and keep to the recoat and curing times.",
+              "Ventilate while it is applied and while it cures. The U.S. Environmental Protection Agency advises increasing ventilation when using products that release VOCs, such as paints and solvents, and following the label precautions.",
+            ],
+          },
+          {
+            type: "p",
+            text: "After a new-build or renovation, a floor is often full of dust and cement residue. Our guide to [[floor cleaning after construction|/blog/post-construction-floor-cleaning-dubai]] explains what that clean involves.",
+          },
+        ],
+      },
+      {
+        heading: "What should you send us if your epoxy is peeling?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send a few photos on WhatsApp: the whole floor, a close-up of the peeling area and the back of a loose flake if you can. Tell us whether it is a garage, a studio, a shop or a workshop, whether it is on the ground floor, and roughly when it was coated. We will tell you what the photos suggest and what the repair is likely to involve, then confirm it on site.",
+          },
+          {
+            type: "p",
+            text: "You can [[contact us|/contact]] for a free quote from photos.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is peeling epoxy covered by a warranty?",
+        answer:
+          "It depends on who laid it and what they agreed in writing. Check the quotation or contract from the original installer, and contact them first if the floor is still within any period they gave.",
+      },
+      {
+        question: "How long should epoxy cure before I park a car on it?",
+        answer:
+          "It depends on the product and the temperature, so follow the curing times on the manufacturer's data sheet. Parking on it too early is one of the reasons garage coatings lift under the tyres.",
+      },
+      {
+        question: "Can I use epoxy on a floor with rising damp?",
+        answer:
+          "Ordinary epoxy laid on a damp slab is likely to blister or lift. Some primers are made to tolerate a degree of moisture, but the damp has to be measured first so the right system can be chosen.",
+      },
+      {
+        question: "Why is my epoxy floor bubbling?",
+        answer:
+          "Bubbles that appear soon after coating are often air or solvent trapped while the coating cured. Blisters that grow later, or hold liquid, usually mean moisture is coming up through the concrete.",
+      },
+    ],
+    sources: [
+      {
+        label: "U.S. EPA, Volatile Organic Compounds' Impact on Indoor Air Quality",
+        url: "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+      },
+    ],
+    relatedServiceSlugs: ["epoxy-flooring", "painting", "industrial-painting"],
+  },
+  {
+    slug: "pool-losing-water-evaporation-or-leak-dubai",
+    author: "maghaz",
+    title: "Is Your Pool Losing Water? Evaporation or a Leak",
+    callLabel: "Book a Pool Check",
+    description:
+      "Pool losing water in Dubai? How to tell normal evaporation from a leak with the bucket test, where leaks usually are and what to check before calling.",
+    keyword: "pool losing water",
+    published: "2027-01-07",
+    updated: "2027-01-07",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/pool-pump-pit-technician-toolbox-dubai.jpg",
+      alt: "Pool technician with a toolbox beside the pump and filter in a villa pool plant pit",
+      width: 1600,
+      height: 1069,
+    },
+    quickAnswer:
+      "A pool losing water is not always leaking. Sun, heat, wind and splashing all lower the level. To tell the difference, do a bucket test: if the pool drops noticeably more than a bucket of pool water beside it over the same days, the pool is probably leaking and the pump, filter and pipework should be checked.",
+    keyTakeaways: [
+      "Every outdoor pool loses some water to evaporation, and Dubai's sun, heat and wind make that loss higher than many owners expect.",
+      "The bucket test compares the pool with a bucket of its own water, so weather affects both the same way.",
+      "If the pool drops faster than the bucket, a leak is likely. If the two drop by about the same amount, it is evaporation.",
+      "Most leaks a homeowner can see are in the plant room: the pump, filter, valves and the pipework around them.",
+      "Leaks in buried pipes or in the pool shell usually need a specialist leak-detection or pool contractor to find.",
+    ],
+    sections: [
+      {
+        heading: "Why is my pool losing water?",
+        blocks: [
+          {
+            type: "p",
+            text: "A pool loses water for three reasons: evaporation, water carried out of the pool, and leaks. Only the last one is a fault. The first two are part of owning an outdoor pool in Dubai, and the trick is to know how much of each to expect before you start looking for a leak.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Evaporation: water turns to vapour from the surface. Strong sun, warm water, dry air and wind all speed it up.",
+              "Water carried out: splashing, swimmers getting out wet, and backwashing the filter, which sends pool water to the drain on purpose.",
+              "Leaks: water escaping through the equipment, the pipes or the pool itself.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the pool has been busy with swimmers, or the filter was backwashed recently, a drop in the level is expected. If none of that happened and the level still falls steadily day after day, it is worth testing.",
+          },
+        ],
+      },
+      {
+        heading: "How does Dubai's weather affect evaporation?",
+        blocks: [
+          {
+            type: "p",
+            text: "Dubai's weather makes evaporation higher than in cooler, more humid places, so a falling level on its own does not mean a leak.",
+          },
+          {
+            type: "p",
+            text: "Long hours of strong sun warm the water and the surface. Wind across the pool carries the moist air away and lets more water evaporate. Dry days speed it up further. A pool heated in winter can also lose more water than an unheated one, because warm water evaporates faster than cool water. A pool cover, used when the pool is not in use, reduces evaporation.",
+          },
+          {
+            type: "p",
+            text: "Because the loss changes with the weather, there is no single figure that tells you what is normal for your pool. That is why the bucket test compares the pool with itself, under the same conditions.",
+          },
+        ],
+      },
+      {
+        heading: "How do you do the bucket test?",
+        blocks: [
+          {
+            type: "p",
+            text: "The bucket test puts a bucket of pool water on the pool step, so it sits in the same sun, wind and temperature as the pool. Then you compare how far each one drops.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Top the pool up to its normal level, and don't add water again until the test is finished.",
+              "Fill a plastic bucket with pool water to about 10 cm from the top and stand it on the first or second step, so the water inside and outside the bucket is at a similar level. Put a weight in the bucket if it might float or tip.",
+              "Mark the water level inside the bucket with a waterproof marker or tape.",
+              "Mark the pool's water level on the outside of the bucket, or on the skimmer opening or a tile.",
+              "Leave the pump running on its normal schedule for 24 hours, and don't use the pool or backwash during the test.",
+              "After 24 hours, compare the drop inside the bucket with the drop in the pool.",
+              "Repeat the test with the pump switched off for 24 hours. This shows whether the leak is on the pressure side of the system, which is pushing water back to the pool.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the pool dropped noticeably more than the bucket, there is probably a leak. If the two dropped by about the same amount, the loss is evaporation. If the pool loses more with the pump running than with it off, look first at the equipment and the return pipes. If the loss is the same either way, the leak is more likely in the pool itself or the pipes below the water line.",
+          },
+        ],
+      },
+      {
+        heading: "Where do pool leaks usually happen?",
+        blocks: [
+          {
+            type: "p",
+            text: "Most pool leaks are at joints and fittings, where parts meet and seals wear, rather than in the middle of the pool wall.",
+          },
+          {
+            type: "ul",
+            items: [
+              "The pump: a worn shaft seal, a cracked housing or a loose lid can drip water, or let air in on the suction side.",
+              "The filter: a damaged lid O-ring, a loose drain plug or a cracked tank.",
+              "Valves: the backwash or multiport valve can let water bypass to the drain when it should be closed.",
+              "Plant room pipework and unions: joints that drip, or pipes that crack after years in the heat.",
+              "Skimmers and return fittings: the seal between the fitting and the pool wall can crack or shrink.",
+              "Light niches: water can escape around the light housing or along its cable conduit.",
+              "The pool shell: cracks in the render, or tiles that have lifted or fallen off, can mean water is getting behind the finish.",
+              "Buried pipes between the plant room and the pool, which can't be seen without specialist equipment.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What can you check yourself before calling someone?",
+        blocks: [
+          {
+            type: "p",
+            text: "You can look for most of the visible signs without opening any equipment.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Damp ground, puddles or green patches near the plant room or between it and the pool.",
+              "Water dripping under the pump or filter, or rust and white scale on fittings, which shows where water has been escaping.",
+              "Air bubbles in the pump's strainer basket, or bubbles coming out of the return jets, which can mean air is getting into the suction side.",
+              "Water running from the backwash line into the drain when the filter is not being backwashed.",
+              "Cracks, loose tiles or gaps around skimmers, lights and return fittings. Check these from the pool edge when the water is calm.",
+              "A water bill or a tank that suddenly needs refilling more than usual, if your pool is topped up automatically.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Switch the pump off at its isolator before touching anything in the plant room. Don't open the pump, filter or electrical parts, and don't run the pump dry. If the pool uses an automatic filler, note that it can hide a leak by refilling the pool, so turn it off during the bucket test.",
+          },
+        ],
+      },
+      {
+        heading: "What does Top Tier check and repair?",
+        blocks: [
+          {
+            type: "p",
+            text: "Our [[swimming pool maintenance|/services/swimming-pool-maintenance]] team checks the pump, the strainer basket, the filter and the pipework in the plant room, and looks at the skimmers and fittings around the pool.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Leaking pump seals, filter lids, unions and plant room pipe joints are repaired, and worn seals replaced.",
+              "If a pump or filter is not worth repairing, we can replace it. See our [[pool pump and filter maintenance|/services/swimming-pool-maintenance/pump-filter-maintenance]] service.",
+              "We tell you about cracked tiles, leaks or worn equipment we notice during the visit.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the leak is in the buried pipework or in the pool shell itself, finding it usually needs a specialist leak-detection or pool construction contractor. We will tell you if the signs point that way, so you can call the right people.",
+          },
+          {
+            type: "p",
+            text: "Regular care helps you spot a problem early. Our [[swimming pool maintenance checklist for Dubai villas|/blog/pool-maintenance-checklist-dubai-villa]] covers the daily, weekly and monthly checks.",
+          },
+        ],
+      },
+      {
+        heading: "How do you book a pool check?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send us your bucket test result, photos of the plant room and any damp patches, and your community or address on WhatsApp, or use our [[contact page|/contact]]. We will arrange a visit to check the equipment and fittings.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long should a bucket test run?",
+        answer:
+          "Run it for at least 24 hours with the pump on its normal schedule, then repeat it for 24 hours with the pump off. Don't swim, backwash or top up the pool while the test is running.",
+      },
+      {
+        question: "Can rain or a windy day spoil the bucket test?",
+        answer:
+          "Rain adds water to both the bucket and the pool, so it can hide a small loss. Wind affects both the same way. If it rains during the test, start it again.",
+      },
+      {
+        question: "Why does my pool lose more water when the pump is running?",
+        answer:
+          "That usually points to a leak on the pressure side, between the pump and the return fittings, such as a valve, a union or a return pipe. The pump pushes water out through the leak only while it runs.",
+      },
+      {
+        question: "Is a leaking pool dangerous?",
+        answer:
+          "A small leak is mainly a waste of water, but water escaping under the ground can wash out soil and damage paving or the ground near the pool over time. Water near the pump's electrics is a risk, so keep the plant room dry and switch off at the isolator if there is water around the equipment.",
+      },
+      {
+        question: "Should I keep topping up a leaking pool?",
+        answer:
+          "Keep the water above the skimmer opening so the pump doesn't draw in air, but have the leak found soon. Constant topping up also changes the water chemistry, so test and balance the water more often until it is fixed.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["swimming-pool-maintenance", "villa-maintenance", "plumbing"],
+  },
+  {
+    slug: "signs-home-needs-rewiring-dubai",
+    author: "maghaz",
+    title: "Does Your Home Need Rewiring? Warning Signs to Look For",
+    metaTitle: "Home Rewiring: Warning Signs to Look For",
+    callLabel: "Book an Electrician",
+    description:
+      "Home rewiring warning signs: repeated tripping, warm sockets, burning smells, too few sockets. What to do now and what a partial or full rewire involves.",
+    keyword: "home rewiring",
+    published: "2027-01-08",
+    updated: "2027-01-08",
+    readingMinutes: 6,
+    image: {
+      src: "/images/services/dubai/conduit-cables-rewiring-wall-dubai.jpg",
+      alt: "New electrical cables run through conduit chased into a wall during a home rewiring job",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "A home may need rewiring when breakers or the RCD trip again and again, sockets or switches feel warm or look scorched, you smell burning or hear buzzing, lights flicker, or you rely on extension leads. An electrician should test the wiring first, because many of these faults can be repaired without a full rewire.",
+    keyTakeaways: [
+      "A burning smell, scorch marks, smoke or a socket that is hot to touch are reasons to switch off and call an electrician the same day.",
+      "Repeated tripping, flickering lights and constant use of extension leads are signs to have the wiring tested soon.",
+      "Not every sign means a full rewire: a single circuit, socket or board is often repaired or replaced on its own.",
+      "A renovation, a new kitchen, extra ACs or an EV charger is the right moment to check whether the wiring and board can take the load.",
+      "In Dubai, the electricity supply comes through DEWA, so any change to the supply or the load should be planned with a qualified electrician.",
+    ],
+    sections: [
+      {
+        heading: "Which home rewiring warning signs need action today?",
+        blocks: [
+          {
+            type: "p",
+            text: "Some signs mean heat is building up somewhere in the wiring, and they should not wait. If you notice any of these, stop using the circuit and call an electrician the same day.",
+          },
+          {
+            type: "ul",
+            items: [
+              "A burning or hot plastic smell near a socket, switch, light fitting or the distribution board.",
+              "Scorch marks, brown or black discolouration, or melted plastic on a socket, plug or switch.",
+              "A socket, switch or plug that feels hot to touch, rather than just slightly warm from a heavy appliance.",
+              "Sparks or crackling when you plug something in or flick a switch.",
+              "Smoke from any electrical fitting. Leave the room, switch off at the board if it is safe to reach, and call for help.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which signs mean you should have the wiring checked soon?",
+        blocks: [
+          {
+            type: "p",
+            text: "Other signs are not emergencies on their own, but they point to wiring that is overloaded, ageing or damaged. Book an electrician to test it before the problem grows.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Breakers or the RCD trip again and again, especially on the same circuit. Our guide to [[why a breaker keeps tripping|/blog/why-does-my-breaker-keep-tripping]] explains the usual causes and what you can safely check yourself.",
+              "Lights flicker or dim when a large appliance or the AC starts.",
+              "A buzzing or humming sound from a socket, switch or the board.",
+              "Sockets that are loose, so plugs fall out or only work at an angle.",
+              "Too few sockets, so extension leads and adaptors are plugged in around the home, sometimes one into another.",
+              "Cable that looks brittle, cracked or crumbling where it enters a fitting, or wiring in several different colours and types added at different times.",
+              "Parts of the home wired after the original build, for example a converted garage or a room added on, where nobody knows how the wiring was done.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Does every warning sign mean a full home rewiring?",
+        blocks: [
+          {
+            type: "p",
+            text: "No. A full rewire replaces the wiring throughout the home, and it is usually the answer only when the installation as a whole is old, damaged or far too small for how the home is used today.",
+          },
+          {
+            type: "p",
+            text: "Many faults are local. A scorched socket may need a new socket and a remade connection. A circuit that trips may have one faulty appliance or one damaged length of cable. An old board may need upgrading while the cables in the walls are still sound. An electrician finds out which of these it is by testing, not by looking at the fittings alone.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Repair: one socket, switch, joint or length of cable is faulty and the rest of the circuit tests well.",
+              "Partial rewiring: one circuit or one area, such as the kitchen or a room added later, is overloaded or damaged.",
+              "Full rewiring: the wiring is old, damaged in many places, or its condition is unknown, and the home now carries far more load than it was wired for.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When should you check the wiring even without a fault?",
+        blocks: [
+          {
+            type: "p",
+            text: "Some changes to a home are a good moment to ask whether the wiring and the board can carry what you are adding, before anything goes wrong.",
+          },
+          {
+            type: "ul",
+            items: [
+              "A renovation or fit-out, when walls and ceilings are opened anyway and new cables are easier to run.",
+              "A new kitchen with an electric oven, hob, dishwasher and other large appliances on their own circuits.",
+              "Extra AC units, a larger water heater or a home office with several computers and screens.",
+              "An electric vehicle charger, which is a large load that normally needs its own circuit.",
+              "Buying or renting an older villa or apartment whose wiring history you don't know.",
+              "After a water leak or flooding has reached sockets, switches, the board or cables in the walls or ceiling.",
+            ],
+          },
+          {
+            type: "p",
+            text: "In Dubai, homes take their electricity supply from DEWA (Dubai Electricity and Water Authority). If the new load means the supply itself needs to change, that has to be arranged through DEWA, so plan it with a qualified electrician before you buy large new equipment.",
+          },
+        ],
+      },
+      {
+        heading: "What should you do while you wait for an electrician?",
+        blocks: [
+          {
+            type: "ol",
+            items: [
+              "Stop using the socket, switch or circuit that shows the problem, and unplug what is connected to it if it is safe to touch.",
+              "Switch off that circuit's breaker at the distribution board. If you can't tell which one it is, or the board itself smells or looks scorched, switch off the main switch.",
+              "Don't open the board, take fittings off the wall or try to rewire anything yourself.",
+              "Don't keep resetting a breaker or RCD that trips straight away. It is tripping to protect the circuit.",
+              "Take photos of the fitting, the board and any marks, and note when the problem happens, for example only when the AC or the oven is on. This helps the electrician find the cause faster.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What does home rewiring involve?",
+        blocks: [
+          {
+            type: "p",
+            text: "A rewire is a planned job, not just new cable. It starts with a survey of the existing wiring and a conversation about how the home is used, so the new circuits match the load.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Plan the circuits: how many are needed, where the sockets, switches and light points go, and what each circuit must carry.",
+              "Remove the old wiring, or isolate it and make it safe, so no dead or unsafe cable is left in the walls.",
+              "Run new cables in conduit or trunking, with joints in proper enclosures.",
+              "Fit the new sockets, switches and light points in the agreed positions.",
+              "Fit or upgrade the distribution board with suitable protection where the installation needs it.",
+              "Test and label every circuit before the power is restored, then make good the walls and ceilings ready for painting.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The work can often be phased room by room, so part of the home stays in use. Opening walls is the disruptive part, which is why a rewire fits well with a renovation that replaces the finishes anyway.",
+          },
+        ],
+      },
+      {
+        heading: "How do you book a wiring check with Top Tier?",
+        blocks: [
+          {
+            type: "p",
+            text: "Send photos of the problem socket, switch or board on WhatsApp, with a note of what happens and when. We check the wiring and tell you whether a repair is enough or whether [[home rewiring|/services/electrical/home-rewiring]] is worth considering, and we agree the scope and price before any work starts.",
+          },
+          {
+            type: "p",
+            text: "Smaller faults such as sockets, switches, lights and tripping circuits are covered by our [[electrical works|/services/electrical]] service. To arrange a visit, [[contact us|/contact]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a warm socket normal?",
+        answer:
+          "A socket can feel slightly warm while a heavy appliance such as a heater or iron runs on it. A socket that is hot, discoloured or smells of burning is not normal. Switch it off and have it checked.",
+      },
+      {
+        question: "Can I use extension leads instead of rewiring?",
+        answer:
+          "Extension leads are fine for occasional use, but relying on them in every room, or plugging one into another, can overload a socket. Needing them everywhere is a sign the home needs more sockets or circuits.",
+      },
+      {
+        question: "Can I stay at home during a rewire?",
+        answer:
+          "Often, yes, if the work is phased by area so that some rooms keep power while others are rewired. Agree the phasing before the job starts.",
+      },
+      {
+        question: "Does a new AC or EV charger mean I need rewiring?",
+        answer:
+          "Not always. It may only need a new dedicated circuit. An electrician checks whether the existing wiring, the board and the supply can take the extra load before it is installed.",
+      },
+      {
+        question: "Should I have the wiring checked after a water leak?",
+        answer:
+          "Yes. If water has reached sockets, switches, the board or cables in a wall or ceiling, switch off the affected circuits and have them tested before you use them again.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["electrical", "handyman", "renovation-fit-out"],
+  },
+  {
+    slug: "gypsum-partition-or-block-wall-dubai",
+    author: "maghaz",
+    title: "Gypsum Partition or Block Wall? Choosing for a Dubai Home or Office",
+    metaTitle: "Gypsum Partition or Block Wall? How to Choose",
+    callLabel: "Get a Partition Quote",
+    description:
+      "Gypsum partition or block wall? Compare speed, weight, mess, sound, moisture and fixings to choose the right wall for a Dubai apartment, villa or office.",
+    keyword: "gypsum partition",
+    published: "2027-01-09",
+    updated: "2027-01-09",
+    readingMinutes: 7,
+    image: {
+      src: "/images/services/dubai/gypsum-partition-metal-frame-dubai.jpg",
+      alt: "Metal stud frame of a gypsum partition wall being built inside a room before boarding",
+      width: 1920,
+      height: 1280,
+    },
+    quickAnswer:
+      "Choose a gypsum partition when you want a new wall built quickly, with little mess and little weight on the floor slab, in a dry room such as a bedroom or office. Choose a block wall where the wall will be wet, must carry very heavy fixings along its length, or where your building asks for one.",
+    keyTakeaways: [
+      "A gypsum partition is a non-structural wall: a light metal-stud frame with gypsum board fixed on both sides.",
+      "Gypsum partitions go up faster, weigh far less and make less dust and debris than block walls.",
+      "Insulation in the cavity and extra layers of board improve sound privacy in a gypsum partition.",
+      "Heavy items such as wall-mounted TVs and cabinets need backing fixed inside the frame before it is closed.",
+      "In Dubai towers and many communities, ask building management for their fit-out rules and approvals before any new wall is built.",
+    ],
+    sections: [
+      {
+        heading: "What is the difference between a gypsum partition and a block wall?",
+        blocks: [
+          {
+            type: "p",
+            text: "A gypsum partition is a light, dry-built wall, and a block wall is a heavy, wet-built one. Both can divide a room, but they are made, fixed and finished in very different ways.",
+          },
+          {
+            type: "p",
+            text: "A gypsum partition starts with metal tracks fixed to the floor and ceiling. Metal studs stand between them, cables and insulation go inside, and gypsum boards are screwed to both sides. The joints are taped and finished so the wall is ready for paint. A block wall is built from concrete blocks laid in mortar, then plastered on both sides once the mortar has set.",
+          },
+          {
+            type: "p",
+            text: "Neither wall in a fit-out holds up the building. Partitions of either kind are added inside an existing structure, so any change to the structure itself is a different job for an engineer.",
+          },
+        ],
+      },
+      {
+        heading: "How do gypsum partitions and block walls compare?",
+        blocks: [
+          {
+            type: "p",
+            text: "Here are the two side by side on the points that usually decide it.",
+          },
+          {
+            type: "p",
+            text: "Gypsum partition:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Speed: built and boarded in a short time, with no waiting for mortar or plaster to cure.",
+              "Weight: light, so it adds little load to the floor slab, which matters on upper floors.",
+              "Mess: cutting boards and fixing screws makes far less dust and rubble than blockwork.",
+              "Services: cables and small pipes run inside the frame before the boards go on.",
+              "Changes later: easier to open up, alter or remove.",
+              "Finish: smooth board surface ready for painting once the joints are finished.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Block wall:",
+          },
+          {
+            type: "ul",
+            items: [
+              "Speed: slower, because the mortar and plaster need time to set and dry.",
+              "Weight: heavy, so the floor has to be able to take the extra load.",
+              "Mess: cutting blocks and mixing mortar and plaster makes much more dust and waste.",
+              "Services: cables and pipes are chased into the blocks after the wall is built.",
+              "Changes later: harder and messier to alter or remove.",
+              "Strength: a solid surface that takes heavy fixings almost anywhere along the wall.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Is a gypsum partition good enough for sound privacy?",
+        blocks: [
+          {
+            type: "p",
+            text: "A gypsum partition can give good privacy between rooms if it is built for it, but a plain single-board wall with an empty cavity will let noticeably more sound through.",
+          },
+          {
+            type: "p",
+            text: "To make a gypsum partition quieter:",
+          },
+          {
+            type: "ol",
+            items: [
+              "Fill the cavity with insulation. This is the biggest single improvement.",
+              "Use two layers of board on each side instead of one.",
+              "Take the wall right up to the structural ceiling, not just to a false ceiling, or sound travels over the top.",
+              "Seal the gaps at the floor, the ceiling and around sockets and door frames.",
+              "Fit a solid door with seals. A hollow door in a well-built wall is usually the weakest point.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For a bedroom, a home office or a meeting room, tell whoever quotes for the wall that privacy matters, so insulation and extra boards are included in the price from the start.",
+          },
+        ],
+      },
+      {
+        heading: "Can you use a gypsum partition in a bathroom or kitchen?",
+        blocks: [
+          {
+            type: "p",
+            text: "Yes, in the right place and with the right board. Standard gypsum board is for dry rooms. Where there is steam or occasional splashing, moisture-resistant board is used instead.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Kitchens and utility rooms: moisture-resistant board is the usual choice behind splashback areas.",
+              "Bathrooms away from the shower: moisture-resistant board, with the finish chosen for a humid room.",
+              "Shower walls and areas that get soaked every day: these need a wall and waterproofing system made for constant water, and many people choose blockwork with a tiled finish there.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Steam and condensation cause damp in bathrooms, so a working extractor fan matters whichever wall you choose.",
+          },
+        ],
+      },
+      {
+        heading: "Can you hang a TV or cabinets on a gypsum partition?",
+        blocks: [
+          {
+            type: "p",
+            text: "Yes, if the wall is planned for it. Heavy items need solid backing fixed between the studs before the boards go on.",
+          },
+          {
+            type: "p",
+            text: "Backing can be timber or metal fixed inside the frame at the height of the TV bracket, the kitchen wall cabinets, the basin or the shelves. Light items such as pictures and small mirrors can use fixings made for hollow walls, but a large TV or a run of cabinets should never hang from the board alone.",
+          },
+          {
+            type: "p",
+            text: "This is why it helps to decide where the heavy items will go before the wall is built. Adding backing later means opening the board, fixing the backing and making the wall good again.",
+          },
+        ],
+      },
+      {
+        heading: "What about doors, sockets and fire safety?",
+        blocks: [
+          {
+            type: "p",
+            text: "All three are planned at the framing stage, so decide them before work starts.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Doors: the opening is framed with extra studs so the door hangs square and does not make the wall shake when it closes.",
+              "Sockets, switches and data points: the cables run inside the frame, and the boxes are fixed in line with the finished board.",
+              "Fire-rated walls: fire-rated gypsum boards exist, and some locations, such as walls next to corridors or between offices, may need a wall built to a set fire rating. Follow your building's and the authorities' requirements, and ask the building's fit-out team what applies to your unit.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What do you need to check before building a new wall?",
+        blocks: [
+          {
+            type: "p",
+            text: "Check the building's rules first, then the practical details.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Ask your building management or developer for their fit-out rules and approvals. Many Dubai towers and communities need approval for new walls, and set working hours and rules for moving materials.",
+              "If you rent, get the landlord's written agreement first.",
+              "Check that each new room will still have air conditioning, light and, for bedrooms, a window and a safe way out.",
+              "Check for smoke detectors, sprinklers and AC vents near the new wall, and ask the building whether they need to be moved or added.",
+              "Mark where sockets, switches, the TV and any cabinets will go.",
+              "Agree the finish: joints only, or primed and painted.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What affects the cost of a gypsum partition?",
+        blocks: [
+          {
+            type: "p",
+            text: "The price depends on the size of the wall and how much goes into it.",
+          },
+          {
+            type: "ul",
+            items: [
+              "The length and height of the partition.",
+              "The number of door and glazing openings.",
+              "Whether you need insulation, fire-rated or moisture-resistant boards.",
+              "How many cables, sockets and services run through the wall.",
+              "Backing for heavy fixings such as TVs and cabinets.",
+              "Whether painting and other finishing are included.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Send a plan or photos with measurements and say where the doors, sockets and heavy items need to go. A quote based on those details is much more accurate than a price per square metre.",
+          },
+        ],
+      },
+      {
+        heading: "How do we build gypsum partitions?",
+        blocks: [
+          {
+            type: "p",
+            text: "Our [[gypsum partition walls|/services/gypsum-false-ceiling/gypsum-partitions]] service covers the whole wall: setting out the line, fixing the floor and ceiling tracks, erecting the studs, placing cables and backing in the frame, adding insulation where needed, then boarding, taping and jointing both sides ready for painting. Door and glazing openings are framed so they are strong and square.",
+          },
+          {
+            type: "p",
+            text: "We also install false ceilings as part of our [[gypsum and false ceiling work|/services/gypsum-false-ceiling]]. If an existing ceiling is cracking, read our guide to [[cracks in gypsum false ceilings|/blog/gypsum-false-ceiling-cracks-dubai]]. To plan a new wall, [[send us the layout and photos|/contact]] on WhatsApp.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a gypsum partition a permanent wall?",
+        answer:
+          "It stays in place for as long as you need it, like any other wall. The difference is that it is non-structural and dry-built, so it is easier to alter or remove later than a block wall.",
+      },
+      {
+        question: "Is a gypsum partition strong enough for a door?",
+        answer:
+          "Yes. The door opening is framed with extra studs, and a proper frame is fixed to them, so the door hangs square and the wall stays firm when it closes.",
+      },
+      {
+        question: "Can a gypsum partition be painted or tiled?",
+        answer:
+          "It can be painted once the joints are finished and the board is primed. Tiles can go on suitable board in the right place, but check that the board and adhesive are made for tiles, and for wet areas use a waterproofing system first.",
+      },
+      {
+        question: "Does a gypsum partition need approval in a Dubai building?",
+        answer:
+          "Often, yes. Many towers and communities ask for approval before fit-out work such as new walls. Ask your building management or developer for their rules before work is booked.",
+      },
+      {
+        question: "Can cables and AC ducts go inside a gypsum partition?",
+        answer:
+          "Cables and small pipes can run inside the frame before the boards go on. Larger items such as AC ducts need space planned for them, and they can also be boxed in with gypsum.",
+      },
+    ],
+    sources: [],
+    relatedServiceSlugs: ["gypsum-false-ceiling", "renovation-fit-out", "carpentry"],
+  },
 ];
 
 // Articles are scheduled: each one goes live on its `published` date, Dubai
