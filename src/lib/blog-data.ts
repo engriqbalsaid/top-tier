@@ -791,7 +791,7 @@ export const blogPosts: BlogPost[] = [
           { type: "h3", text: "The roof, terrace or balcony above" },
           {
             type: "p",
-            text: "On top floors, and under terraces and balconies, failed roof waterproofing is the usual cause. These leaks often appear or get worse after rain.",
+            text: "On top floors, and under terraces and balconies, failed [[roof waterproofing|/blog/roof-waterproofing-signs-dubai]] is the usual cause. These leaks often appear or get worse after rain.",
           },
         ],
       },
